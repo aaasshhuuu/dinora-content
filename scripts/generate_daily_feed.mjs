@@ -85,7 +85,7 @@ DAILY QUOTA TO GENERATE:
 3. Global & Regional: ${extraRegionalDayNote} Plus 1 universal Good Morning / Affirmation quote in "en_global" for ["west","global"].
 4. ${festivalInstructions}`;
 
-const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}`;
+const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${API_KEY}`;
 const res = await fetch(url, {
   method: 'POST',
   headers: { 'Content-Type': 'application/json' },
