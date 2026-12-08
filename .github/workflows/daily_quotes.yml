@@ -1,0 +1,34 @@
+name: Dinora Daily AI Quotes & Festivals
+
+on:
+  schedule:
+    - cron: '30 22 * * *' # 4:00 AM IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout dinora-content
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate daily regional & festival quotes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/generate_daily_feed.mjs
+
+      - name: Commit & push updated feed
+        run: |
+          git config user.name "dinora-bot"
+          git config user.email "bot@dinora.app"
+          git add dinora_feed_v1.json
+          git diff --staged --quiet || git commit -m "chore: daily AI quotes & festival sync"
+          git push
