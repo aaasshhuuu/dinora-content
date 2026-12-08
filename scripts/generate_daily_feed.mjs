@@ -28,11 +28,11 @@ function diffDays(fromStr, toStr) {
 const WEEKDAY_THEMES = {
   1: { india: 'Somvar Mahadev / Lord Shiva Suprabhat', template: 'shiva_kailash', badgeHi: 'ॐ नमः शिवाय', tag: 'mahadev' },
   2: { india: 'Mangalvar Hanuman Ji Bajrangbali Blessings', template: 'saffron_bhakti', badgeHi: 'जय बजरंगबली', tag: 'hanuman' },
-  3: { india: 'Budhvar Ganesh Ji Shubh Aarambh', template: 'saffron_bhakti', badgeHi: 'श्री गणेशाय नमः', tag: 'ganesha' },
+  3: { india: 'Budhvar Ganesh Ji Shubh Aarambh', template: 'ganesha_gold', badgeHi: 'श्री गणेशाय नमः', tag: 'ganesha' },
   4: { india: 'Guruvar Sai Baba / Vishnu Guru Kripa', template: 'sunrise_lotus', badgeHi: 'ॐ साईं राम', tag: 'guruvar' },
   5: { india: 'Shukravar Maa Lakshmi / Maa Durga Blessings', template: 'sunrise_lotus', badgeHi: 'जय माता दी', tag: 'devi' },
   6: { india: 'Shanivar Shani Dev & Hanuman Protection', template: 'shiva_kailash', badgeHi: 'जय शनि देव', tag: 'shanivar' },
-  7: { india: 'Ravivar Surya Dev & Radha Krishna Morning', template: 'sunrise_lotus', badgeHi: 'राधे राधे', tag: 'krishna' },
+  7: { india: 'Ravivar Surya Dev & Radha Krishna Morning', template: 'radha_krishna', badgeHi: 'राधे राधे', tag: 'krishna' },
 };
 
 const today = getTodayIST();
@@ -50,6 +50,7 @@ const activeFestivals = calendar.filter((f) => {
 const validTemplateIds = [
   'parchment', 'soft_dawn', 'midnight', 'sage_calm', 'terracotta', 'minimal_pure',
   'saffron_bhakti', 'shiva_kailash', 'sunrise_lotus', 'emerald_crescent', 'golden_horizon',
+  'ganesha_gold', 'radha_krishna', 'uttarayan_kites',
   ...(feed.templates || []).map((t) => t.id),
 ];
 
