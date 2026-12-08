@@ -5,7 +5,10 @@
       "id": "festive_gold",
       "name": "Festive Sand & Gold",
       "backgroundColor": "#FAF2E3",
-      "gradientColors": ["#FBF6EC", "#F3E3C8"],
+      "gradientColors": [
+        "#FBF6EC",
+        "#F3E3C8"
+      ],
       "textHex": "#2C1D11",
       "accentHex": "#B36A1E",
       "borderHex": "#D4A857",
@@ -18,7 +21,10 @@
       "id": "monsoon_mist",
       "name": "Monsoon Mist",
       "backgroundColor": "#E5ECEE",
-      "gradientColors": ["#EDF3F4", "#D8E4E7"],
+      "gradientColors": [
+        "#EDF3F4",
+        "#D8E4E7"
+      ],
       "textHex": "#1B2A30",
       "accentHex": "#3A6B78",
       "borderHex": "#B5C9CE",
@@ -31,7 +37,10 @@
       "id": "winter_linen",
       "name": "Winter Linen",
       "backgroundColor": "#F3EFE8",
-      "gradientColors": ["#F7F4EE", "#EAE3D5"],
+      "gradientColors": [
+        "#F7F4EE",
+        "#EAE3D5"
+      ],
       "textHex": "#1E1D1B",
       "accentHex": "#9E4B2F",
       "borderHex": "#D7CEC0",
@@ -44,7 +53,10 @@
       "id": "new_year_noir",
       "name": "New Year Noir",
       "backgroundColor": "#121319",
-      "gradientColors": ["#121319", "#1E222E"],
+      "gradientColors": [
+        "#121319",
+        "#1E222E"
+      ],
       "textHex": "#F7F2E8",
       "accentHex": "#DFC280",
       "borderHex": "#59DFC280",
@@ -56,6 +68,188 @@
   ],
   "quotes": [
     {
+      "id": "ai_20261208_01",
+      "text": "मंगलवार का दिन हो, बजरंगबली का संग हो। हर संकट दूर हो, जीवन में खुशियों का रंग हो।",
+      "author": null,
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": 2,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hanuman",
+        "mangalvar",
+        "blessings"
+      ],
+      "deityOrMoodBadge": "जय बजरंगबली"
+    },
+    {
+      "id": "ai_20261208_02",
+      "text": "મંગળવારે હનુમાનજીના આશીર્વાદથી જીવનના દરેક સંકટ દૂર થાય અને સાહસ વધે.",
+      "author": null,
+      "category": "bhakti",
+      "languageCode": "gu",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": 2,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hanuman",
+        "mangalvar",
+        "blessings"
+      ],
+      "deityOrMoodBadge": "जय बजरंगबली"
+    },
+    {
+      "id": "ai_20261208_03",
+      "text": "मंगळवारच्या या पवित्र दिवशी बजरंगबलीच्या कृपेने आपल्या आयुष्यातील सर्व संकटे टळो.",
+      "author": null,
+      "category": "bhakti",
+      "languageCode": "mr",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": 2,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hanuman",
+        "mangalvar",
+        "blessings"
+      ],
+      "deityOrMoodBadge": "जय बजरंगबली"
+    },
+    {
+      "id": "ai_20261208_04",
+      "text": "Start this Tuesday with Lord Hanuman's courage in your heart. May all obstacles fade away.",
+      "author": null,
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": 2,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hanuman",
+        "mangalvar",
+        "blessings"
+      ],
+      "deityOrMoodBadge": "जय बजरंगबली"
+    },
+    {
+      "id": "ai_20261208_05",
+      "text": "रिश्ते और समय दोनों एक जैसे होते हैं, दोनों को संभाल कर रखना ही सच्ची समझदारी है।",
+      "author": null,
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "family",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "सुविचार"
+    },
+    {
+      "id": "ai_20261208_06",
+      "text": "સંબંધો અને સમય બંને એક સરખા છે, બંનેને સાચવીને રાખવા એ જ ખરી સમજદારી છે.",
+      "author": null,
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "family",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "सुविचार"
+    },
+    {
+      "id": "ai_20261208_07",
+      "text": "नाते आणि वेळ दोन्ही सारखेच असतात, दोघांना जपणे हीच आयुष्यातील खरी श्रीमंती आहे.",
+      "author": null,
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "family",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "सुविचार"
+    },
+    {
+      "id": "ai_20261208_08",
+      "text": "May your heart find tranquility in every moment, and your path be guided by inner light.",
+      "author": null,
+      "category": "gratitude",
+      "languageCode": "en_in",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "mena",
+        "global"
+      ],
+      "tags": [
+        "peace",
+        "gratitude",
+        "calm"
+      ],
+      "deityOrMoodBadge": "السلام"
+    },
+    {
+      "id": "ai_20261208_09",
+      "text": "Embrace the stillness of the morning. Small, steady steps today build the life you love.",
+      "author": null,
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "mindset",
+        "morning",
+        "growth"
+      ],
+      "deityOrMoodBadge": "Fresh Start"
+    },
+    {
       "id": "remote_en_global_mon_1",
       "text": "Begin Monday with steady attention rather than hurried urgency.",
       "category": "mindset",
@@ -63,16 +257,6 @@
       "defaultTemplateId": "winter_linen",
       "publishDate": "2026-12-05",
       "dayOfWeek": 1,
-      "isFestival": false
-    },
-    {
-      "id": "remote_en_global_tue_1",
-      "text": "Attention is the rarest form of generosity we offer each day.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "monsoon_mist",
-      "publishDate": "2025-01-01",
-      "dayOfWeek": 2,
       "isFestival": false
     },
     {
@@ -179,16 +363,6 @@
       "languageCode": "en_global",
       "defaultTemplateId": "winter_linen",
       "publishDate": "2027-01-10",
-      "isFestival": false
-    },
-    {
-      "id": "remote_en_in_mon_1",
-      "text": "Begin Monday with steady breath, clear intention, and quiet confidence.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "monsoon_mist",
-      "publishDate": "2025-01-01",
-      "dayOfWeek": 1,
       "isFestival": false
     },
     {
@@ -306,16 +480,6 @@
       "isFestival": true
     },
     {
-      "id": "remote_hi_mon_1",
-      "text": "हर हर महादेव। सोमवार की सुबह मन को असीम शांति और संकल्प का बल दे।",
-      "category": "bhakti",
-      "languageCode": "hi",
-      "defaultTemplateId": "festive_gold",
-      "publishDate": "2025-01-01",
-      "dayOfWeek": 1,
-      "isFestival": false
-    },
-    {
       "id": "remote_hi_tue_1",
       "text": "जय बजरंगबली। मंगलवार की पावन सुबह हर बाधा को साहस और धैर्य में बदल दे।",
       "category": "bhakti",
@@ -428,16 +592,6 @@
       "defaultTemplateId": "festive_gold",
       "publishDate": "2027-01-14",
       "isFestival": true
-    },
-    {
-      "id": "remote_gu_mon_1",
-      "text": "સોમવારની આ સવાર શાંતિ, સદ્ભાવ અને ઈશ્વરની કૃપાથી છલકાતી રહે.",
-      "category": "bhakti",
-      "languageCode": "gu",
-      "defaultTemplateId": "monsoon_mist",
-      "publishDate": "2025-01-01",
-      "dayOfWeek": 1,
-      "isFestival": false
     },
     {
       "id": "remote_gu_tue_1",
@@ -614,16 +768,6 @@
       "isFestival": false
     },
     {
-      "id": "remote_mr_sun_1",
-      "text": "रविवारची शांत सकाळ कुटुंबासोबतचे स्नेहबंध आणि कृतज्ञता अधिक गहिरी करो.",
-      "category": "morning",
-      "languageCode": "mr",
-      "defaultTemplateId": "monsoon_mist",
-      "publishDate": "2025-01-01",
-      "dayOfWeek": 7,
-      "isFestival": false
-    },
-    {
       "id": "remote_mr_dec_16",
       "text": "सातत्याने घेतलेला लहान प्रयत्नही मोठ्या बदलाची सुरुवात करतो.",
       "category": "motivation",
@@ -676,8 +820,13 @@
       "defaultTemplateId": "festive_gold",
       "publishDate": "2027-01-14",
       "isFestival": true,
-      "regions": ["india"],
-      "tags": ["festival", "sankranti"]
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "festival",
+        "sankranti"
+      ]
     },
     {
       "id": "remote_west_faith_sun_1",
@@ -688,8 +837,14 @@
       "publishDate": "2026-12-06",
       "dayOfWeek": 7,
       "isFestival": false,
-      "regions": ["west"],
-      "tags": ["faith", "sunday", "grace"],
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "faith",
+        "sunday",
+        "grace"
+      ],
       "deityOrMoodBadge": "Sunday Blessings"
     },
     {
@@ -700,8 +855,13 @@
       "defaultTemplateId": "golden_horizon",
       "publishDate": "2026-12-05",
       "isFestival": false,
-      "regions": ["west"],
-      "tags": ["affirmations", "mindset"],
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "affirmations",
+        "mindset"
+      ],
       "deityOrMoodBadge": "Morning Affirmation"
     },
     {
@@ -712,8 +872,13 @@
       "defaultTemplateId": "midnight",
       "publishDate": "2026-12-05",
       "isFestival": false,
-      "regions": ["west"],
-      "tags": ["stoic", "mindset"]
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "stoic",
+        "mindset"
+      ]
     },
     {
       "id": "remote_mena_jummah_1",
@@ -724,8 +889,14 @@
       "publishDate": "2026-12-05",
       "dayOfWeek": 5,
       "isFestival": false,
-      "regions": ["mena"],
-      "tags": ["jummah", "duas", "friday"],
+      "regions": [
+        "mena"
+      ],
+      "tags": [
+        "jummah",
+        "duas",
+        "friday"
+      ],
       "deityOrMoodBadge": "Jummah Mubarak"
     },
     {
@@ -736,8 +907,14 @@
       "defaultTemplateId": "emerald_crescent",
       "publishDate": "2026-12-05",
       "isFestival": false,
-      "regions": ["mena"],
-      "tags": ["duas", "peace", "morning"],
+      "regions": [
+        "mena"
+      ],
+      "tags": [
+        "duas",
+        "peace",
+        "morning"
+      ],
       "deityOrMoodBadge": "Morning Dua"
     },
     {
@@ -748,8 +925,14 @@
       "defaultTemplateId": "emerald_crescent",
       "publishDate": "2026-12-05",
       "isFestival": false,
-      "regions": ["mena"],
-      "tags": ["sabr", "gratitude", "peace"],
+      "regions": [
+        "mena"
+      ],
+      "tags": [
+        "sabr",
+        "gratitude",
+        "peace"
+      ],
       "deityOrMoodBadge": "Sabr & Shukr"
     },
     {
@@ -760,8 +943,14 @@
       "defaultTemplateId": "sunrise_lotus",
       "publishDate": "2026-12-05",
       "isFestival": false,
-      "regions": ["global"],
-      "tags": ["morning", "sunrise", "flowers"],
+      "regions": [
+        "global"
+      ],
+      "tags": [
+        "morning",
+        "sunrise",
+        "flowers"
+      ],
       "deityOrMoodBadge": "Morning Light"
     },
     {
@@ -773,8 +962,14 @@
       "publishDate": "2026-12-05",
       "dayOfWeek": 3,
       "isFestival": false,
-      "regions": ["india"],
-      "tags": ["bhakti", "ganesh", "wednesday"],
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "ganesh",
+        "wednesday"
+      ],
       "deityOrMoodBadge": "ॐ गं गणपतये नमः"
     },
     {
@@ -786,8 +981,14 @@
       "publishDate": "2026-12-05",
       "dayOfWeek": 5,
       "isFestival": false,
-      "regions": ["india"],
-      "tags": ["bhakti", "lakshmi", "friday"],
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "lakshmi",
+        "friday"
+      ],
       "deityOrMoodBadge": "जय माता दी"
     },
     {
@@ -798,8 +999,14 @@
       "defaultTemplateId": "sunrise_lotus",
       "publishDate": "2026-12-05",
       "isFestival": false,
-      "regions": ["india"],
-      "tags": ["suvichar", "family", "parents"],
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "family",
+        "parents"
+      ],
       "deityOrMoodBadge": "सुप्रभात"
     },
     {
@@ -811,8 +1018,14 @@
       "publishDate": "2026-12-05",
       "dayOfWeek": 4,
       "isFestival": false,
-      "regions": ["india"],
-      "tags": ["bhakti", "krishna", "thursday"],
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "krishna",
+        "thursday"
+      ],
       "deityOrMoodBadge": "જય શ્રી કૃષ્ણ"
     },
     {
@@ -824,8 +1037,14 @@
       "publishDate": "2026-12-05",
       "dayOfWeek": 6,
       "isFestival": false,
-      "regions": ["india"],
-      "tags": ["bhakti", "vitthal", "saturday"],
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "vitthal",
+        "saturday"
+      ],
       "deityOrMoodBadge": "राम कृष्ण हरी"
     },
     {
@@ -837,9 +1056,17 @@
       "publishDate": "2026-12-06",
       "dayOfWeek": 7,
       "isFestival": false,
-      "regions": ["india"],
-      "tags": ["bhakti", "surya", "family", "sunday"],
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "surya",
+        "family",
+        "sunday"
+      ],
       "deityOrMoodBadge": "Shubh Prabhat"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-08T10:33:08.245Z"
 }
