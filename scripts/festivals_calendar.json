@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Christmas",
+    "date": "2026-12-25",
+    "leadDays": 4,
+    "regions": ["west", "global", "india"],
+    "languages": ["en_global", "en_in", "hi", "gu", "mr"],
+    "templateId": "winter_linen",
+    "badge": "Merry Christmas",
+    "tags": ["festival", "christmas", "joy"]
+  },
+  {
+    "name": "New Year 2027",
+    "date": "2027-01-01",
+    "leadDays": 3,
+    "regions": ["india", "west", "mena", "global"],
+    "languages": ["en_global", "en_in", "hi", "gu", "mr"],
+    "templateId": "new_year_noir",
+    "badge": "Happy New Year 2027",
+    "tags": ["festival", "new_year", "fresh_start"]
+  },
+  {
+    "name": "Lohri",
+    "date": "2027-01-13",
+    "leadDays": 2,
+    "regions": ["india"],
+    "languages": ["hi", "en_in"],
+    "templateId": "saffron_bhakti",
+    "badge": "Happy Lohri",
+    "tags": ["festival", "lohri", "harvest"]
+  },
+  {
+    "name": "Makar Sankranti & Uttarayan",
+    "date": "2027-01-14",
+    "leadDays": 3,
+    "regions": ["india"],
+    "languages": ["hi", "gu", "mr", "en_in"],
+    "templateId": "sunrise_lotus",
+    "badge": "शुभ मकर संक्रांति",
+    "tags": ["festival", "sankranti", "uttarayan", "kites"]
+  },
+  {
+    "name": "Republic Day India",
+    "date": "2027-01-26",
+    "leadDays": 3,
+    "regions": ["india"],
+    "languages": ["hi", "gu", "mr", "en_in"],
+    "templateId": "saffron_bhakti",
+    "badge": "गणतंत्र दिवस",
+    "tags": ["festival", "republic_day", "india"]
+  },
+  {
+    "name": "Valentine's Day",
+    "date": "2027-02-14",
+    "leadDays": 3,
+    "regions": ["west", "global", "india"],
+    "languages": ["en_global", "en_in", "hi"],
+    "templateId": "soft_dawn",
+    "badge": "Love & Warmth",
+    "tags": ["festival", "love", "gratitude"]
+  },
+  {
+    "name": "International Women's Day",
+    "date": "2027-03-08",
+    "leadDays": 2,
+    "regions": ["india", "west", "global"],
+    "languages": ["en_global", "en_in", "hi", "gu", "mr"],
+    "templateId": "sunrise_lotus",
+    "badge": "Women's Day",
+    "tags": ["festival", "womens_day", "motivation"]
+  }
+]
