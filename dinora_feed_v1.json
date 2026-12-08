@@ -1,0 +1,681 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "festive_gold",
+      "name": "Festive Sand & Gold",
+      "backgroundColor": "#FAF2E3",
+      "gradientColors": ["#FBF6EC", "#F3E3C8"],
+      "textHex": "#2C1D11",
+      "accentHex": "#B36A1E",
+      "borderHex": "#D4A857",
+      "decorationStyle": "innerFrameQuoteMark",
+      "isDark": false,
+      "publishDate": "2025-01-01",
+      "isPro": true
+    },
+    {
+      "id": "monsoon_mist",
+      "name": "Monsoon Mist",
+      "backgroundColor": "#E5ECEE",
+      "gradientColors": ["#EDF3F4", "#D8E4E7"],
+      "textHex": "#1B2A30",
+      "accentHex": "#3A6B78",
+      "borderHex": "#B5C9CE",
+      "decorationStyle": "topHairline",
+      "isDark": false,
+      "publishDate": "2025-01-01",
+      "isPro": false
+    },
+    {
+      "id": "winter_linen",
+      "name": "Winter Linen",
+      "backgroundColor": "#F3EFE8",
+      "gradientColors": ["#F7F4EE", "#EAE3D5"],
+      "textHex": "#1E1D1B",
+      "accentHex": "#9E4B2F",
+      "borderHex": "#D7CEC0",
+      "decorationStyle": "softWashAccent",
+      "isDark": false,
+      "publishDate": "2026-12-05",
+      "isPro": false
+    },
+    {
+      "id": "new_year_noir",
+      "name": "New Year Noir",
+      "backgroundColor": "#121319",
+      "gradientColors": ["#121319", "#1E222E"],
+      "textHex": "#F7F2E8",
+      "accentHex": "#DFC280",
+      "borderHex": "#59DFC280",
+      "decorationStyle": "goldInnerFrame",
+      "isDark": true,
+      "publishDate": "2026-12-05",
+      "isPro": true
+    }
+  ],
+  "quotes": [
+    {
+      "id": "remote_en_global_mon_1",
+      "text": "Begin Monday with steady attention rather than hurried urgency.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 1,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_tue_1",
+      "text": "Attention is the rarest form of generosity we offer each day.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "monsoon_mist",
+      "publishDate": "2025-01-01",
+      "dayOfWeek": 2,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_wed_1",
+      "text": "I choose calm clarity over noisy perfection in everything I touch today.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 3,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_thu_1",
+      "text": "We suffer more often in imagination than in reality.",
+      "author": "Seneca",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 4,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_fri_1",
+      "text": "Gratitude turns ordinary mornings into quiet abundance.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 5,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_sat_1",
+      "text": "Slow down enough to notice what is already working in your life.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 6,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_sun_1",
+      "text": "Rest is not a reward for exhaustion; it is the foundation of clear thought.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-06",
+      "dayOfWeek": 7,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_dec_12",
+      "text": "Small honest habits practiced quietly outlast dramatic resolutions.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-12",
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_dec_18",
+      "text": "You have power over your mind—not outside events. Realize this, and you will find strength.",
+      "author": "Marcus Aurelius",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-18",
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_xmas_2026",
+      "text": "May this Christmas bring warm tables, unhurried laughter, and lasting peace to your home.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-25",
+      "isFestival": true
+    },
+    {
+      "id": "remote_en_global_dec_29",
+      "text": "Release what drained this year; carry forward only what felt true.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-29",
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_global_ny_2027",
+      "text": "Welcome 2027 with clear eyes, a steady heart, and room to grow gently.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "new_year_noir",
+      "publishDate": "2027-01-01",
+      "isFestival": true
+    },
+    {
+      "id": "remote_en_global_jan_10",
+      "text": "Consistency in calm weather prepares the spirit for sudden winds.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2027-01-10",
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_mon_1",
+      "text": "Begin Monday with steady breath, clear intention, and quiet confidence.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "monsoon_mist",
+      "publishDate": "2025-01-01",
+      "dayOfWeek": 1,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_tue_1",
+      "text": "Good morning — may sincere effort and grace walk beside you all Tuesday.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 2,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_wed_1",
+      "text": "Kind words spoken at dawn travel farther than loud promises made at dusk.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 3,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_thu_1",
+      "text": "Thursday prayer: Keep our hands purposeful, our minds humble, and our homes peaceful.",
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 4,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_fri_1",
+      "text": "Good morning — finish the week with patience, gratitude, and quiet dignity.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 5,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_sat_1",
+      "text": "Saturday calm: Discipline is simply choosing long-term peace over momentary comfort.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 6,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_sun_1",
+      "text": "Sunday morning blessings: Share tea with loved ones and let the mind rest lightly.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-06",
+      "dayOfWeek": 7,
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_dec_14",
+      "text": "Character is built in the small promises you keep when nobody is watching.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-14",
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_dec_20",
+      "text": "Faith is taking the first calm step even before the whole road appears.",
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-20",
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_xmas_2026",
+      "text": "Merry Christmas! Wishing your family warm joy, kindness, and bright peace this season.",
+      "category": "festival",
+      "languageCode": "en_in",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-25",
+      "isFestival": true
+    },
+    {
+      "id": "remote_en_in_ny_2027",
+      "text": "Happy New Year 2027! May every sunrise bring health, harmony, and meaningful milestones.",
+      "category": "festival",
+      "languageCode": "en_in",
+      "defaultTemplateId": "new_year_noir",
+      "publishDate": "2027-01-01",
+      "isFestival": true
+    },
+    {
+      "id": "remote_en_in_jan_08",
+      "text": "Steady progress each morning quietly transforms an entire year.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "monsoon_mist",
+      "publishDate": "2027-01-08",
+      "isFestival": false
+    },
+    {
+      "id": "remote_en_in_sankranti_2027",
+      "text": "Happy Makar Sankranti! Let sweet words, bright kites, and sunlit warmth fill your day.",
+      "category": "festival",
+      "languageCode": "en_in",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2027-01-14",
+      "isFestival": true
+    },
+    {
+      "id": "remote_hi_mon_1",
+      "text": "हर हर महादेव। सोमवार की सुबह मन को असीम शांति और संकल्प का बल दे।",
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2025-01-01",
+      "dayOfWeek": 1,
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_tue_1",
+      "text": "जय बजरंगबली। मंगलवार की पावन सुबह हर बाधा को साहस और धैर्य में बदल दे।",
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 2,
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_wed_1",
+      "text": "सुप्रभात — मीठी वाणी और शांत व्यवहार इंसान का सबसे सुंदर परिचय है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 3,
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_thu_1",
+      "text": "गुरुवार की सुबह ज्ञान, विनम्रता और सत्संग से जीवन को आलोकित करे।",
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 4,
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_fri_1",
+      "text": "सुप्रभात — छोटा ही सही, पर प्रतिदिन किया गया सच्चा प्रयास बड़ी सफलता गढ़ता है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 5,
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_sat_1",
+      "text": "शनिवार का सुविचार — जो मन को शांत रखे, वही सच्ची समृद्धि है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 6,
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_sun_1",
+      "text": "रविवार की सुनहरी धूप परिवार में स्नेह, स्वास्थ्य और मुस्कान लेकर आए।",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-06",
+      "dayOfWeek": 7,
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_dec_13",
+      "text": "समय और धैर्य के साथ कठिन से कठिन राह भी आसान हो जाती है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "monsoon_mist",
+      "publishDate": "2026-12-13",
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_dec_21",
+      "text": "सच्ची कृतज्ञता साधारण दिनों को भी उत्सव जैसा पावन बना देती है।",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-21",
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_xmas_2026",
+      "text": "क्रिसमस की हार्दिक शुभकामनाएँ — आपके घर-आँगन में प्रेम, शांति और खुशियाँ सदा मुस्कुराएं।",
+      "category": "festival",
+      "languageCode": "hi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-25",
+      "isFestival": true
+    },
+    {
+      "id": "remote_hi_ny_2027",
+      "text": "नव वर्ष 2027 की मंगलमय शुभकामनाएँ! नया साल नई आशा, उत्तम स्वास्थ्य और सार्थक प्रगति लाए।",
+      "category": "festival",
+      "languageCode": "hi",
+      "defaultTemplateId": "new_year_noir",
+      "publishDate": "2027-01-01",
+      "isFestival": true
+    },
+    {
+      "id": "remote_hi_jan_09",
+      "text": "हर सुबह एक नया अवसर है अपने विचारों को उजला और कर्मों को श्रेष्ठ बनाने का।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2027-01-09",
+      "isFestival": false
+    },
+    {
+      "id": "remote_hi_sankranti_2027",
+      "text": "मकर संक्रांति की मंगल शुभकामनाएँ — तिल-गुड़ की मिठास और सूर्य देव की ऊर्जा आपका जीवन आलोकित करे।",
+      "category": "festival",
+      "languageCode": "hi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2027-01-14",
+      "isFestival": true
+    },
+    {
+      "id": "remote_gu_mon_1",
+      "text": "સોમવારની આ સવાર શાંતિ, સદ્ભાવ અને ઈશ્વરની કૃપાથી છલકાતી રહે.",
+      "category": "bhakti",
+      "languageCode": "gu",
+      "defaultTemplateId": "monsoon_mist",
+      "publishDate": "2025-01-01",
+      "dayOfWeek": 1,
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_tue_1",
+      "text": "સુપ્રભાત — મંગળવારની આ સવાર નવી ઊર્જા, સાહસ અને શુભ વિચારો લઈને આવે.",
+      "category": "morning",
+      "languageCode": "gu",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 2,
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_wed_1",
+      "text": "શબ્દોમાં નમ્રતા અને હૃદયમાં સાચો ભાવ હોય તો દરેક સંબંધ મધુર બને છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 3,
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_thu_1",
+      "text": "ગુરુવારની પ્રાર્થના — સત્કર્મની સમજ અને મનની સ્થિરતા હંમેશાં અમારી સાથે રહે.",
+      "category": "bhakti",
+      "languageCode": "gu",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 4,
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_fri_1",
+      "text": "દરરોજનું નાનું પરંતુ નિયમિત મહેનતનું પગલું મોટા સપનાને સાકાર કરે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 5,
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_sat_1",
+      "text": "શનિવારનો સુવિચાર — ધીરજ અને વિશ્વાસથી લીધેલો નિર્ણય હંમેશાં ફળદાયી રહે છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 6,
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_sun_1",
+      "text": "રવિવારની શાંત સવાર પરિવારમાં પ્રેમ, આરોગ્ય અને હાસ્યનો ઉજાસ ફેલાવે.",
+      "category": "morning",
+      "languageCode": "gu",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-06",
+      "dayOfWeek": 7,
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_dec_15",
+      "text": "શાંત મન એ જ જીવનની સૌથી મોટી તાકાત અને સાચું સુખ છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-15",
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_dec_22",
+      "text": "જે લોકો કઠિન સમયમાં પણ આશા રાખે છે, એમનો માર્ગ સ્વયં ખૂલી જાય છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-22",
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_xmas_2026",
+      "text": "નાતાલની હાર્દિક શુભેચ્છાઓ — તમારા જીવનમાં પ્રેમ, શાંતિ અને આનંદનો ઉજાસ સદા રહે.",
+      "category": "festival",
+      "languageCode": "gu",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-25",
+      "isFestival": true
+    },
+    {
+      "id": "remote_gu_ny_2027",
+      "text": "નવા વર્ષ 2027 ની શુભકામનાઓ! આ વર્ષ આપના ઘરમાં તંદુરસ્તી, સમૃદ્ધિ અને શાંતિ લાવે.",
+      "category": "festival",
+      "languageCode": "gu",
+      "defaultTemplateId": "new_year_noir",
+      "publishDate": "2027-01-01",
+      "isFestival": true
+    },
+    {
+      "id": "remote_gu_jan_11",
+      "text": "સવારનો પહેલો વિચાર સકારાત્મક હોય તો આખો દિવસ ઉત્સાહથી ભરાઈ જાય છે.",
+      "category": "morning",
+      "languageCode": "gu",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2027-01-11",
+      "isFestival": false
+    },
+    {
+      "id": "remote_gu_uttarayan_2027",
+      "text": "ઉત્તરાયણ અને મકરસંક્રાંતિની શુભેચ્છાઓ! ઊંચા ઊડતા પતંગોની જેમ આપના સપના નવી ઊંચાઈએ પહોંચે.",
+      "category": "festival",
+      "languageCode": "gu",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2027-01-14",
+      "isFestival": true
+    },
+    {
+      "id": "remote_mr_mon_1",
+      "text": "सोमवारची पवित्र सकाळ आपल्या जीवनात समाधान, आरोग्य आणि नवी उमेद घेऊन येवो.",
+      "category": "bhakti",
+      "languageCode": "mr",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 1,
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_tue_1",
+      "text": "सुप्रभात — सकारात्मक विचार आणि प्रामाणिक कष्ट प्रत्येक दिवसाचे सोने करतात.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 2,
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_wed_1",
+      "text": "गोड बोलणे आणि शांत मन हेच माणसाचे खरे वैभव आहे.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 3,
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_thu_1",
+      "text": "गुरुवारची सकाळ सद्गुरूंच्या कृपेने मनाला शांती आणि विचारांना स्पष्टता देवो.",
+      "category": "bhakti",
+      "languageCode": "mr",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 4,
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_fri_1",
+      "text": "सुप्रभात — आजचा दिवस आपल्या कार्याला नवे यश आणि आनंद देवो.",
+      "category": "morning",
+      "languageCode": "mr",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 5,
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_sat_1",
+      "text": "शनिवारचा सुविचार — संकटातही शांत राहतो तोच खऱ्या अर्थाने पुढे जातो.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 6,
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_sun_1",
+      "text": "रविवारची शांत सकाळ कुटुंबासोबतचे स्नेहबंध आणि कृतज्ञता अधिक गहिरी करो.",
+      "category": "morning",
+      "languageCode": "mr",
+      "defaultTemplateId": "monsoon_mist",
+      "publishDate": "2025-01-01",
+      "dayOfWeek": 7,
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_dec_16",
+      "text": "सातत्याने घेतलेला लहान प्रयत्नही मोठ्या बदलाची सुरुवात करतो.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-16",
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_dec_23",
+      "text": "कृतज्ञतेची भावना सामान्य क्षणांनाही अविस्मरणीय बनवते.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-23",
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_xmas_2026",
+      "text": "नाताळ सणाच्या हार्दिक शुभेच्छा — आपल्या घरात प्रेम, आनंद आणि सुख-शांती नांदो.",
+      "category": "festival",
+      "languageCode": "mr",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-25",
+      "isFestival": true
+    },
+    {
+      "id": "remote_mr_ny_2027",
+      "text": "नवीन वर्ष २०२७ च्या मनःपूर्वक शुभेच्छा! हे वर्ष उत्तम आरोग्य, स्थैर्य आणि यश घेऊन येवो.",
+      "category": "festival",
+      "languageCode": "mr",
+      "defaultTemplateId": "new_year_noir",
+      "publishDate": "2027-01-01",
+      "isFestival": true
+    },
+    {
+      "id": "remote_mr_jan_12",
+      "text": "दररोज सकाळी मन शांत ठेवल्यास दिवसभराचे निर्णय अधिक अचूक होतात.",
+      "category": "morning",
+      "languageCode": "mr",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2027-01-12",
+      "isFestival": false
+    },
+    {
+      "id": "remote_mr_sankranti_2027",
+      "text": "मकर संक्रांतीच्या हार्दिक शुभेच्छा! तिळगुळ घ्या आणि गोड गोड बोला.",
+      "category": "festival",
+      "languageCode": "mr",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2027-01-14",
+      "isFestival": true
+    }
+  ]
+}
