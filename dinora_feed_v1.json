@@ -373,6 +373,207 @@
   ],
   "quotes": [
     {
+      "id": "ai_20261209_bhakti_hi",
+      "text": "ॐ गं गणपतये नमः। बुधवार की सुबह भगवान श्री गणेश आपके जीवन के सभी विघ्न दूर करें।",
+      "author": null,
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "ganesha_gold",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": 3,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "ganesha",
+        "budhvar",
+        "bhakti"
+      ],
+      "deityOrMoodBadge": "श्री गणेशाय नमः"
+    },
+    {
+      "id": "ai_20261209_bhakti_gu",
+      "text": "શાંતિ, સમૃદ્ધિ અને સદ્બુદ્ધિ આપનાર વિઘ્નહર્તા દેવ શ્રી ગણેશના ચરણોમાં શુભ બુધવારનું વંદન.",
+      "author": null,
+      "category": "bhakti",
+      "languageCode": "gu",
+      "defaultTemplateId": "ganesha_gold",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": 3,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "ganesha",
+        "budhvar",
+        "bhakti"
+      ],
+      "deityOrMoodBadge": "શ્રી ગણેશાય નમઃ"
+    },
+    {
+      "id": "ai_20261209_bhakti_mr",
+      "text": "श्री गणेशाच्या कृपा आशीर्वादाने तुमचा बुधवार आनंददायी आणि यशाने परिपूर्ण जावो. शुभ सकाळ!",
+      "author": null,
+      "category": "bhakti",
+      "languageCode": "mr",
+      "defaultTemplateId": "ganesha_gold",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": 3,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "ganesha",
+        "budhvar",
+        "bhakti"
+      ],
+      "deityOrMoodBadge": "श्री गणेशाय नमः"
+    },
+    {
+      "id": "ai_20261209_bhakti_enin",
+      "text": "May Lord Ganesha remove all obstacles and fill your Wednesday with wisdom and positivity. Shubh Budhvar!",
+      "author": null,
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "ganesha_gold",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": 3,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "ganesha",
+        "budhvar",
+        "bhakti"
+      ],
+      "deityOrMoodBadge": "Jai Ganesh"
+    },
+    {
+      "id": "ai_20261209_suvichar_hi",
+      "text": "अच्छे विचारों की महक हमेशा मन को शांत और जीवन को सुंदर बनाती है। सुप्रभात!",
+      "author": null,
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "positivity",
+        "morning"
+      ],
+      "deityOrMoodBadge": "सुप्रभात"
+    },
+    {
+      "id": "ai_20261209_suvichar_gu",
+      "text": "જે દિવસની શરૂઆત સંતોષ અને મીઠાસથી થાય, તે દિવસ કાયમ યાદગાર બની જાય છે. શુભ સવાર!",
+      "author": null,
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "gujarati",
+        "morning"
+      ],
+      "deityOrMoodBadge": "શુભ પ્રભાત"
+    },
+    {
+      "id": "ai_20261209_motivation_mr",
+      "text": "सतत प्रयत्न आणि सकारात्मक विचार हीच यशाची खरी किल्ली आहे. तुमचा दिवस छान जावो!",
+      "author": null,
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "motivation",
+        "marathi",
+        "morning"
+      ],
+      "deityOrMoodBadge": "शुभ सकाळ"
+    },
+    {
+      "id": "ai_20261209_gratitude_mena",
+      "text": "May peace fill your home and inner contentment guide your steps today.",
+      "author": null,
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "mena"
+      ],
+      "tags": [
+        "peace",
+        "gratitude",
+        "serenity"
+      ],
+      "deityOrMoodBadge": "Peace & Grace"
+    },
+    {
+      "id": "ai_20261209_mindset_west",
+      "text": "Focus on what you can control, let go of the rest, and move forward with purpose.",
+      "author": null,
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "mindset",
+        "focus",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Daily Mindset"
+    },
+    {
+      "id": "ai_20261209_affirmation_global",
+      "text": "Today brings fresh opportunities. Embrace each moment with a quiet confidence.",
+      "author": null,
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": null,
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "affirmation",
+        "morning",
+        "positivity"
+      ],
+      "deityOrMoodBadge": "Morning Calm"
+    },
+    {
       "id": "ai_20261209_01",
       "text": "बुधवार की शुरुआत गजानन के आशीर्वाद से हो, आपके जीवन के सारे विघ्न दूर हों। सुप्रभात!",
       "author": null,
@@ -1574,5 +1775,5 @@
       "deityOrMoodBadge": "Shubh Prabhat"
     }
   ],
-  "updatedAt": "2026-12-09T06:55:40.498Z"
+  "updatedAt": "2026-12-09T15:09:22.928Z"
 }
