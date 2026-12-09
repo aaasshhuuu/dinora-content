@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const API_KEY = process.env.GEMINI_API_KEY;
+const UNSPLASH_KEY = process.env.UNSPLASH_ACCESS_KEY || '';
 if (!API_KEY) {
   console.error('Missing GEMINI_API_KEY secret.');
   process.exit(1);
@@ -17,7 +18,7 @@ function getTodayIST() {
 
 function getIsoWeekday(dateStr) {
   const day = new Date(`${dateStr}T12:00:00Z`).getUTCDay();
-  return day === 0 ? 7 : day; // 1 = Mon .. 7 = Sun
+  return day === 0 ? 7 : day;
 }
 
 function diffDays(fromStr, toStr) {
@@ -35,9 +36,56 @@ const WEEKDAY_THEMES = {
   7: { india: 'Ravivar Surya Dev & Radha Krishna Morning', template: 'radha_krishna', badgeHi: 'राधे राधे', tag: 'krishna' },
 };
 
+const CURATED_BHAKTI_TEMPLATES = new Set([
+  'shiva_kailash',
+  'saffron_bhakti',
+  'ganesha_gold',
+  'radha_krishna',
+]);
+
+async function fetchUniqueUnsplashPhoto(query, usedUrls, pageSeed) {
+  if (!UNSPLASH_KEY || !query || typeof query !== 'string') return null;
+  const page = (pageSeed % 5) + 1;
+  const searchUrl =
+    `https://api.unsplash.com/search/photos?query=${encodeURIComponent(query.trim())}` +
+    `&orientation=portrait&content_filter=high&per_page=12&page=${page}`;
+
+  try {
+    const res = await fetch(searchUrl, {
+      headers: {
+        Authorization: `Client-ID ${UNSPLASH_KEY}`,
+        'Accept-Version': 'v1',
+      },
+    });
+    if (!res.ok) {
+      console.warn(`Unsplash search failed (${res.status}) for query: ${query}`);
+      return null;
+    }
+    const json = await res.json();
+    const results = Array.isArray(json.results) ? json.results : [];
+
+    for (const photo of results) {
+      const baseUrl = photo?.urls?.raw;
+      const candidate = baseUrl
+        ? `${baseUrl}&w=800&h=1000&fit=crop&auto=format&q=80`
+        : photo?.urls?.regular;
+      const dedupeKey = photo?.id || candidate;
+      if (candidate && dedupeKey && !usedUrls.has(dedupeKey) && !usedUrls.has(candidate)) {
+        usedUrls.add(dedupeKey);
+        usedUrls.add(candidate);
+        return candidate;
+      }
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
 const today = getTodayIST();
 const weekday = getIsoWeekday(today);
 const dayTheme = WEEKDAY_THEMES[weekday];
+const daySeed = Number(today.replaceAll('-', ''));
 
 const feed = JSON.parse(fs.readFileSync(FEED_PATH, 'utf8'));
 const calendar = JSON.parse(fs.readFileSync(CALENDAR_PATH, 'utf8'));
@@ -49,21 +97,21 @@ const activeFestivals = calendar.filter((f) => {
 
 const validTemplateIds = [
   'parchment', 'soft_dawn', 'midnight', 'sage_calm', 'terracotta', 'minimal_pure',
-  'saffron_bhakti', 'shiva_kailash', 'sunrise_lotus', 'emerald_crescent', 'golden_horizon',
-  'ganesha_gold', 'radha_krishna', 'uttarayan_kites',
+  'saffron_bhakti', 'shiva_kailash', 'ganesha_gold', 'radha_krishna', 'sunrise_lotus',
+  'uttarayan_kites', 'emerald_crescent', 'golden_horizon', 'winter_linen', 'new_year_noir',
   ...(feed.templates || []).map((t) => t.id),
 ];
 
 const festivalInstructions = activeFestivals.length
   ? `UPCOMING FESTIVALS ACTIVE TODAY (${today}):
 ${activeFestivals.map((f) => `- ${f.name} on ${f.date} (regions: ${f.regions.join(',')}, languages: ${f.languages.join(',')}, templateId: "${f.templateId}", badge: "${f.badge}", tags: ${JSON.stringify(f.tags)})`).join('\n')}
-Generate 1 heartfelt festival wish per active festival language with "isFestival": true and "category": "festival".`
+Generate 1 heartfelt festival wish per active festival language with "isFestival": true, "category": "festival", and a vivid 2-3 word English "imageQuery" matching the festival (e.g. "warm christmas lights", "gold fireworks night", "colorful kites sky").`
   : 'No major festival within lead window today; focus on crisp daily quotes.';
 
 const extraRegionalDayNote =
-  weekday === 5 ? 'Today is Friday: include 1 Jummah Mubarak quote for region "mena" (category "jummah", template "emerald_crescent").'
-  : weekday === 7 ? 'Today is Sunday: include 1 Sunday Faith & Grace blessing for region "west" (category "faith", template "golden_horizon").'
-  : 'Include 1 uplifting peace/gratitude quote for "mena" ("emerald_crescent") and 1 calm morning mindset quote for "west" ("golden_horizon").';
+  weekday === 5 ? 'Today is Friday: include 1 Jummah Mubarak quote for region "mena" (category "jummah", template "emerald_crescent", imageQuery "islamic lantern night").'
+  : weekday === 7 ? 'Today is Sunday: include 1 Sunday Faith & Grace blessing for region "west" (category "faith", template "golden_horizon", imageQuery "golden sunlight clouds").'
+  : 'Include 1 uplifting peace/gratitude quote for "mena" ("emerald_crescent", imageQuery "crescent moon night sky") and 1 calm morning mindset quote for "west" ("golden_horizon", imageQuery "minimalist sunrise hills").';
 
 const prompt = `Generate fresh, original, culturally authentic daily status quotes for Dinora for date ${today} (ISO weekday ${weekday}).
 Return ONLY a valid JSON array of quote objects. Each object MUST have:
@@ -79,11 +127,12 @@ Return ONLY a valid JSON array of quote objects. Each object MUST have:
 - "regions": non-empty array from ["india","west","mena","global"]
 - "tags": 2-3 lowercase tags
 - "deityOrMoodBadge": optional short culturally fitting badge (e.g. "${dayTheme.badgeHi}") or null
+- "imageQuery": simple 2-3 word English Unsplash photo query for a clean aesthetic vertical background (e.g. "golden sunrise lake", "pink lotus dew", "warm morning chai", "misty mountains dawn", "marigold flowers glow", "soft rose sunlight"). Set null for Hindu deity Bhakti quotes so curated devotional artwork is used.
 
 DAILY QUOTA TO GENERATE:
-1. India (${dayTheme.india}): 1 Bhakti Good Morning quote EACH in "hi", "gu", "mr", and "en_in" using template "${dayTheme.template}" and tag "${dayTheme.tag}".
-2. India Suvichar / Family Morning: 1 warm Suvichar/Motivation quote EACH in "hi", "gu", "mr" using "sunrise_lotus" or "parchment".
-3. Global & Regional: ${extraRegionalDayNote} Plus 1 universal Good Morning / Affirmation quote in "en_global" for ["west","global"].
+1. India (${dayTheme.india}): 1 Bhakti Good Morning quote EACH in "hi", "gu", "mr", and "en_in" using template "${dayTheme.template}", tag "${dayTheme.tag}", and "imageQuery": null.
+2. India Suvichar / Family Morning: 1 warm Suvichar/Motivation quote EACH in "hi", "gu", "mr" using "sunrise_lotus" or "parchment" with a unique scenic "imageQuery" for each.
+3. Global & Regional: ${extraRegionalDayNote} Plus 1 universal Good Morning / Affirmation quote in "en_global" for ["west","global"] with a fresh aesthetic "imageQuery".
 4. ${festivalInstructions}`;
 
 const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${API_KEY}`;
@@ -113,19 +162,38 @@ if (!Array.isArray(generated) || generated.length === 0) {
 const existingQuotes = Array.isArray(feed.quotes) ? feed.quotes : [];
 const seenIds = new Set(existingQuotes.map((q) => q.id));
 const seenTexts = new Set(existingQuotes.map((q) => (q.text || '').trim().toLowerCase()));
+const usedPhotoUrls = new Set(
+  existingQuotes.map((q) => q.backgroundImageUrl).filter(Boolean),
+);
 
-const validNewQuotes = generated.filter((q) => {
-  if (!q || typeof q.id !== 'string' || typeof q.text !== 'string' || !q.languageCode || !q.category) return false;
+const validNewQuotes = [];
+let photoCount = 0;
+
+for (let i = 0; i < generated.length; i++) {
+  const q = generated[i];
+  if (!q || typeof q.id !== 'string' || typeof q.text !== 'string' || !q.languageCode || !q.category) continue;
   const norm = q.text.trim().toLowerCase();
-  if (norm.length < 10 || seenIds.has(q.id) || seenTexts.has(norm)) return false;
+  if (norm.length < 10 || seenIds.has(q.id) || seenTexts.has(norm)) continue;
   if (!validTemplateIds.includes(q.defaultTemplateId)) q.defaultTemplateId = 'sunrise_lotus';
+
+  const isCuratedBhakti =
+    q.category === 'bhakti' && CURATED_BHAKTI_TEMPLATES.has(q.defaultTemplateId);
+
+  if (!isCuratedBhakti && q.imageQuery) {
+    const photoUrl = await fetchUniqueUnsplashPhoto(q.imageQuery, usedPhotoUrls, daySeed + i);
+    if (photoUrl) {
+      q.backgroundImageUrl = photoUrl;
+      photoCount++;
+    }
+  }
+
+  delete q.imageQuery;
   q.publishDate = today;
   seenIds.add(q.id);
   seenTexts.add(norm);
-  return true;
-});
+  validNewQuotes.push(q);
+}
 
-// Keep quotes from the last 45 days + any future-scheduled/evergreen quotes
 const prunedOld = existingQuotes.filter((q) => {
   if (!q.publishDate) return true;
   return diffDays(q.publishDate, today) <= 45;
@@ -135,7 +203,6 @@ feed.quotes = [...validNewQuotes, ...prunedOld];
 feed.updatedAt = new Date().toISOString();
 
 fs.writeFileSync(FEED_PATH, `${JSON.stringify(feed, null, 2)}\n`, 'utf8');
-console.log(`Added ${validNewQuotes.length} quotes for ${today} (active festivals: ${activeFestivals.map((f) => f.name).join(', ') || 'none'}). Total quotes: ${feed.quotes.length}`);
+console.log(`Added ${validNewQuotes.length} quotes (${photoCount} with unique Unsplash HD backgrounds) for ${today}. Total: ${feed.quotes.length}`);
 
-// Best-effort jsDelivr CDN cache purge
 await fetch(PURGE_URL).catch(() => {});
