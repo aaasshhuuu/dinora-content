@@ -23,6 +23,7 @@ jobs:
       - name: Generate daily regional & festival quotes
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: node scripts/generate_daily_feed.mjs
 
       - name: Commit & push updated feed
