@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T19:42:44.238Z",
+  "totalQuotes": 1000,
+  "buckets": {
+    "india_morning": {
+      "path": "feeds/india_morning.json",
+      "region": "india",
+      "category": "morning",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:26:29.762Z"
+    },
+    "india_bhakti": {
+      "path": "feeds/india_bhakti.json",
+      "region": "india",
+      "category": "bhakti",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:28:48.867Z"
+    },
+    "india_suvichar": {
+      "path": "feeds/india_suvichar.json",
+      "region": "india",
+      "category": "suvichar",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:31:08.391Z"
+    },
+    "india_motivation": {
+      "path": "feeds/india_motivation.json",
+      "region": "india",
+      "category": "motivation",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:33:36.256Z"
+    },
+    "india_festival": {
+      "path": "feeds/india_festival.json",
+      "region": "india",
+      "category": "festival",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:35:32.405Z"
+    },
+    "global_morning": {
+      "path": "feeds/global_morning.json",
+      "region": "global",
+      "category": "morning",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:37:01.068Z"
+    },
+    "global_motivation": {
+      "path": "feeds/global_motivation.json",
+      "region": "global",
+      "category": "motivation",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:37:58.106Z"
+    },
+    "global_mindset": {
+      "path": "feeds/global_mindset.json",
+      "region": "global",
+      "category": "mindset",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:38:47.304Z"
+    },
+    "global_faith": {
+      "path": "feeds/global_faith.json",
+      "region": "global",
+      "category": "faith",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:40:17.734Z"
+    },
+    "mena_duas": {
+      "path": "feeds/mena_duas.json",
+      "region": "mena",
+      "category": "duas",
+      "count": 100,
+      "updatedAt": "2026-12-09T19:42:44.232Z"
+    }
+  }
+}

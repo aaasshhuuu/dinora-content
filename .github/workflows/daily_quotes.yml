@@ -30,6 +30,6 @@ jobs:
         run: |
           git config user.name "dinora-bot"
           git config user.email "bot@dinora.app"
-          git add dinora_feed_v1.json
+          git add -A dinora_feed_v1.json feeds
           git diff --staged --quiet || git commit -m "chore: daily AI quotes & festival sync"
           git push
