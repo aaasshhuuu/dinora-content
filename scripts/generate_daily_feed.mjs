@@ -135,18 +135,36 @@ DAILY QUOTA TO GENERATE:
 3. Global & Regional: ${extraRegionalDayNote} Plus 1 universal Good Morning / Affirmation quote in "en_global" for ["west","global"] with a fresh aesthetic "imageQuery".
 4. ${festivalInstructions}`;
 
-const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${API_KEY}`;
-const res = await fetch(url, {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/json' },
-  body: JSON.stringify({
-    contents: [{ parts: [{ text: prompt }] }],
-    generationConfig: { responseMimeType: 'application/json', temperature: 0.85 },
-  }),
-});
+const MODELS = ['gemini-3.5-flash-lite', 'gemini-3.5-flash'];
+let res;
 
-if (!res.ok) {
-  console.error('Gemini API error:', res.status, await res.text());
+outer: for (let attempt = 1; attempt <= 3; attempt++) {
+  for (const model of MODELS) {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${API_KEY}`;
+    res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: { responseMimeType: 'application/json', temperature: 0.85 },
+      }),
+    });
+    if (res.ok) {
+      console.log(`Generated quotes using ${model} (attempt ${attempt}).`);
+      break outer;
+    }
+    console.warn(`${model} returned ${res.status} on attempt ${attempt}.`);
+    if (res.status !== 503 && res.status !== 429 && res.status !== 404) break outer;
+  }
+  if (attempt < 3) {
+    const waitMs = attempt * 15000;
+    console.warn(`All models busy, retrying in ${waitMs / 1000}s...`);
+    await new Promise((r) => setTimeout(r, waitMs));
+  }
+}
+
+if (!res || !res.ok) {
+  console.error('Gemini API error:', res?.status, res ? await res.text() : 'no response');
   process.exit(1);
 }
 
