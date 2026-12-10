@@ -3,1675 +3,16 @@
   "bucket": "global_morning",
   "region": "global",
   "category": "morning",
-  "count": 100,
-  "updatedAt": "2026-12-09T19:37:01.068Z",
+  "count": 103,
+  "updatedAt": "2026-12-10T10:35:45.637Z",
   "quotes": [
     {
-      "id": "seed_global_morning_001",
-      "text": "The first sip rises like a slow confession to the quiet room.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "coffee",
-        "silence",
-        "ritual"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1763092806312-33b5ea429ee2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_002",
-      "text": "Golden light spills across the wooden floor, asking for nothing.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "dawn",
-        "light",
-        "presence"
-      ],
-      "deityOrMoodBadge": "Golden Hour",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1778837705704-bf471bea9130?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_003",
-      "text": "In the unhurried steam of morning, the mind finds its true horizon.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "clarity",
-        "steam",
-        "coffee"
-      ],
-      "deityOrMoodBadge": "Slow Living",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1721665161187-20d25ea0a827?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_004",
-      "text": "Dawn arrives not with a rush, but with the gentle breath of gold.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "sunrise",
-        "peace",
-        "dawn"
-      ],
-      "deityOrMoodBadge": "Calm Morning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1681689930606-4375bbffdb31?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_005",
-      "text": "Hold the warm ceramic. Let the rest of the world wait outside.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "mug",
-        "presence",
-        "solitude"
-      ],
-      "deityOrMoodBadge": "Quiet Presence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1778340002632-39f861f8f310?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_006",
-      "text": "A quiet cup of coffee is a sacred pause before the noise begins.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "coffee",
-        "peace",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1763935260883-af0832d2f46d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_007",
-      "text": "Shadows recede as amber light touches the edges of the day.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "light",
-        "shadow",
-        "dawn"
-      ],
-      "deityOrMoodBadge": "Golden Hour",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1793199965906-765679d9051a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_008",
-      "text": "To sit in morning silence is to be fully alive in the present.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "silence",
-        "presence",
-        "mindfulness"
-      ],
-      "deityOrMoodBadge": "Slow Living",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1707361903275-9f5ce6060ddf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_009",
-      "text": "The aroma of dark roast meets the crisp promise of early light.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "coffee",
-        "aroma",
-        "dawn"
-      ],
-      "deityOrMoodBadge": "Quiet Presence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1793199965921-27e1584a5409?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_010",
-      "text": "Soft rays stretch across the room, painting stillness in gold.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "light",
-        "stillness",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760772485277-45c59c4ee91d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_011",
-      "text": "In the margin of the morning, everything feels possible.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "hope",
-        "morning",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "Calm Morning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1778518674137-08bbd2a72cd3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_012",
-      "text": "Unhurried breaths mirror the slow climb of the morning sun.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "breath",
-        "sun",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Slow Living",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1783890301034-7dd2c39371d2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_013",
-      "text": "Sip by sip, the morning dissolves the remnants of sleep.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "coffee",
-        "awakening",
-        "ritual"
-      ],
-      "deityOrMoodBadge": "Quiet Presence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1774110805362-b4940bfa77ca?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_014",
-      "text": "Golden dawn offers a clean page before the ink of noon.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "dawn",
-        "clarity",
-        "focus"
-      ],
-      "deityOrMoodBadge": "Golden Hour",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775694315698-31c469c21380?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_015",
-      "text": "Let the morning coffee be your anchor in a drifting world.",
+      "id": "seed_global_morning_099",
+      "text": "Set your emotional boundaries before you step into the collective hum.",
       "category": "morning",
       "languageCode": "en_global",
       "defaultTemplateId": "sunrise_lotus",
       "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "coffee",
-        "anchor",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1781377282952-959eb14ead57?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_016",
-      "text": "The quiet hours before sunrise hold the truest version of you.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "solitude",
-        "truth",
-        "dawn"
-      ],
-      "deityOrMoodBadge": "Calm Morning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791046592099-51ae2de5db81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_017",
-      "text": "Warm cups and cool morning air create an unspoken harmony.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "coffee",
-        "air",
-        "harmony"
-      ],
-      "deityOrMoodBadge": "Quiet Presence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1771227176230-8dab1cb27aad?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_018",
-      "text": "A wash of amber light turns ordinary walls into cathedral stone.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "light",
-        "beauty",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Golden Hour",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1796406067015-2509614bb9d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_019",
-      "text": "Breathe in the slow dawn. Exhale the need to rush.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "breath",
-        "slow",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Slow Living",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1759164318815-346001a3122a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_020",
-      "text": "Early light reveals the beauty of things left untouched.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "minimal",
-        "light",
-        "simplicity"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1780840883709-15fa88fc9d48?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_021",
-      "text": "The first warm drop is a reminder to simply be here.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "coffee",
-        "presence",
-        "mindfulness"
-      ],
-      "deityOrMoodBadge": "Quiet Presence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762564047746-64b90863969c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_022",
-      "text": "Silent mornings build a fortress of peace around the heart.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "peace",
-        "silence",
-        "heart"
-      ],
-      "deityOrMoodBadge": "Calm Morning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1793199965963-3bd431a8e624?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_023",
-      "text": "Watch the steam rise and let your thoughts drift away.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "steam",
-        "release",
-        "coffee"
-      ],
-      "deityOrMoodBadge": "Slow Living",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1794922378049-150a11ea426e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_024",
-      "text": "Golden shadows lengthen, whispering the day into existence.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "shadows",
-        "dawn",
-        "poetry"
-      ],
-      "deityOrMoodBadge": "Golden Hour",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1786908122254-215568ddd73c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_025",
-      "text": "An unhurried morning is the ultimate luxury of modern life.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "luxury",
-        "slow",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Quiet Presence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758304106222-d3a87245de54?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_026",
-      "text": "Before the world wakes to ask, the early morning simply gives.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "stillness",
-        "morning",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "First Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1604583720708-919f398a7c0f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_027",
-      "text": "In the hush before daylight breaks, your mind finds its true center.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "silence",
-        "morning",
-        "mindfulness"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1794035858529-d341c9e6c3bd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_028",
-      "text": "The blue hour carries no demands, only space to exist.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "dawn",
-        "peace",
-        "minimal"
-      ],
-      "deityOrMoodBadge": "Blue Hour",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1787612498813-3382a366fc8b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_029",
-      "text": "Dawn does not rush to prove itself; it simply arrives.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "nature",
-        "patience",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Stillness",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1795369462350-7b2d587e7e68?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_030",
-      "text": "Claim the silent hour; it is where clarity chooses to rest.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "clarity",
-        "morning",
-        "focus"
-      ],
-      "deityOrMoodBadge": "Silent Hour",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1663830364590-781b65fa13a6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_031",
-      "text": "A quiet room and early sky—the simplest form of wealth.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "simplicity",
-        "morning",
-        "gratitude"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760898216113-62ae59f9603b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_032",
-      "text": "Before the noise gathers, listen to the stillness within.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "stillness",
-        "mindfulness",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Inner Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791041809480-03dcb56f2c76?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_033",
-      "text": "Dawn light spills across the floor, unasked and unhurried.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "dawn",
-        "grace",
-        "morning"
-      ],
-      "deityOrMoodBadge": "First Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760839937747-232a62aea79b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_034",
-      "text": "Meet the day in quietness before it demands your voice.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "silence",
-        "morning",
-        "presence"
-      ],
-      "deityOrMoodBadge": "Stillness",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1790589029281-99e004f3b1c3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_035",
-      "text": "The stillness of first light is a blank canvas for the soul.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "clarity",
-        "morning",
-        "soul"
-      ],
-      "deityOrMoodBadge": "Dawn Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1781624355613-4ed465f6a551?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_036",
-      "text": "Long shadows and cool air: morning in its purest form.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "simplicity",
-        "dawn",
-        "nature"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1596169439431-73ca2ac945c7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_037",
-      "text": "Let the world wait a little longer while you gather yourself.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "slow living",
-        "morning",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Quiet Moments",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1517216252749-a49ef3c08455?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_038",
-      "text": "Soft grey light brings a quiet invitation to just be.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "stillness",
-        "morning",
-        "mindfulness"
-      ],
-      "deityOrMoodBadge": "Soft Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1604842591960-5ce2a7933397?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_039",
-      "text": "In the unscripted morning air, peace needs no justification.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "peace",
-        "morning",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "First Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1687436583975-1ea5a34becc2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_040",
-      "text": "The day is youngest when you watch it wake in solitude.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "solitude",
-        "morning",
-        "dawn"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1645038151657-dafdef4611f0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_041",
-      "text": "Walk softly into the new day; it has not yet learned to hurry.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "slow living",
-        "patience",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Stillness",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1713262846906-099b5c1131a2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_042",
-      "text": "Before emails and echoes, there is only this quiet room.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "minimal",
-        "morning",
-        "focus"
-      ],
-      "deityOrMoodBadge": "Quiet Hours",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1593347038632-a3da8e429092?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_043",
-      "text": "Rest in the slow amber dawn before the sun demands action.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "dawn",
-        "peace",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Amber Dawn",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1489321336462-efe12c02d099?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_044",
-      "text": "A peaceful morning is not found; it is intentionally kept.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "mindfulness",
-        "morning",
-        "intent"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1691753281437-fdea6191f46f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_045",
-      "text": "Cool morning breeze, silent room—the day begins in grace.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "grace",
-        "morning",
-        "stillness"
-      ],
-      "deityOrMoodBadge": "Morning Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1624854518123-02d06ac9e469?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_046",
-      "text": "Notice how quietly light replaces shade, without any fanfare.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "nature",
-        "mindfulness",
-        "morning"
-      ],
-      "deityOrMoodBadge": "First Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1594716233209-8a3840e19655?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_047",
-      "text": "The early hour holds a secret stillness meant only for you.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "solitude",
-        "stillness",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Silent Hour",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1768154460611-9100cbbd146f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_048",
-      "text": "Let your first thought today be space, not speed.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "clarity",
-        "slow living",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Mindful Morning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1589449023739-3b84399404c1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_049",
-      "text": "The horizon widens gently, asking nothing of you yet.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "horizon",
-        "peace",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Golden Horizon",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1788303214129-6247d6210d81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_050",
-      "text": "Quiet mornings teach us how to fill our own cup first.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "self care",
-        "morning",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762565155227-d29333bf4020?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_051",
-      "text": "Salt air and soft light carry the quiet promise of a fresh start.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "ocean",
-        "morning",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "Ocean Air",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1662180417642-3e5995716254?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_052",
-      "text": "Pine needles damp with dew; breathe in the clean, unhurried day.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "forest",
-        "nature",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Forest Morning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1627551202544-a234f9581950?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_053",
-      "text": "Light filters through the tide, reminding us that clarity takes time.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "clarity",
-        "ocean",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Gentle Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1691513217211-9ed733933c92?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_054",
-      "text": "Before the world gathers momentum, rest in this vast, quiet morning.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "stillness",
-        "morning",
-        "space"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1664363430817-872a2b80c49d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_055",
-      "text": "Ocean winds sweep away yesterday's dust. Start light today.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "ocean",
-        "freshness",
-        "renewal"
-      ],
-      "deityOrMoodBadge": "Ocean Air",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1666554928551-718e72f9723a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_056",
-      "text": "A cool forest breeze restores what hurry eroded.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "forest",
-        "peace",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "Forest Air",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1731176999274-ef56fee88012?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_057",
-      "text": "Dawn does not rush the sun; allow yourself an unhurried rise.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "slow living",
-        "dawn",
-        "patience"
-      ],
-      "deityOrMoodBadge": "Slow Dawn",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1565464089202-6b5d0ba084de?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_058",
-      "text": "Fresh canopy mist and quiet coffee—the simplest form of grace.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "simplicity",
-        "morning",
-        "grace"
-      ],
-      "deityOrMoodBadge": "Quiet Morning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1704035180188-84b458ce1eb5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_059",
-      "text": "Hear the distant surf: a rhythmic reminder to breathe deeply.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "ocean",
-        "breath",
-        "calm"
-      ],
-      "deityOrMoodBadge": "Ocean Breeze",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1731177002720-653b31ec36b8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_060",
-      "text": "Let your thoughts settle like still water in the first morning light.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "clarity",
-        "mindfulness",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Clarity",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1750568744519-6d32bb73fd22?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_061",
-      "text": "The woods hold no expectations for your day, only quiet space.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "forest",
-        "space",
-        "nature"
-      ],
-      "deityOrMoodBadge": "Forest Dawn",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1661245433488-9d7860be0f26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_062",
-      "text": "Salty dawn mist clears the mind far better than urgency ever could.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "ocean",
-        "clarity",
-        "calm"
-      ],
-      "deityOrMoodBadge": "Ocean Air",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1674493558187-bf8cacec88d6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_063",
-      "text": "Gentle sunlight on cold glass; a serene beginning unfolds.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "light",
-        "serenity",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1609915189900-455ffd52e50f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_064",
-      "text": "Step into the crisp morning as if the world were newly born.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "optimism",
-        "fresh",
-        "morning"
-      ],
-      "deityOrMoodBadge": "New Beginning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762096070919-3f618d472611?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_065",
-      "text": "Forest air carries the wisdom of standing tall and rooted.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "nature",
-        "grounding",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Forest Wisdom",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1776754373117-a4e06909cb25?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_066",
-      "text": "Morning waves wash the shore clean; leave your worries on yesterday's sand.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "ocean",
-        "renewal",
-        "release"
-      ],
-      "deityOrMoodBadge": "Ocean Shore",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1764755932155-dabbee87df7e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_067",
-      "text": "In the soft light of early morning, peace requires no effort.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "peace",
-        "ease",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Quiet Dawn",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1675848311787-d2706fce4aed?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_068",
-      "text": "Crisp horizon lines remind us that every day brings a wider view.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "horizon",
-        "clarity",
-        "perspective"
-      ],
-      "deityOrMoodBadge": "Horizon View",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1587522630593-3b9e5f3255f2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_069",
-      "text": "Breathe in the cold forest ozone and let your shoulders drop.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "forest",
-        "relaxation",
-        "breath"
-      ],
-      "deityOrMoodBadge": "Forest Air",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1780664555037-9f44a8142c61?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_070",
-      "text": "The sea meets the sunrise quietly; no need to shout your intentions.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "ocean",
-        "stillness",
-        "intent"
-      ],
-      "deityOrMoodBadge": "Ocean Sunrise",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325143-82f65346218e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_071",
-      "text": "A slow morning is a quiet gift you give to your future self.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "slow living",
-        "care",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Slow Morning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1630853141918-516c8ea429a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_072",
-      "text": "Coastal breezes whisper that hope is simply fresh air arriving.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "ocean",
-        "hope",
-        "fresh"
-      ],
-      "deityOrMoodBadge": "Coastal Breeze",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1612688242445-c057ca80e837?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_073",
-      "text": "Sunlight filtered through tall pines makes space for quiet wonder.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "forest",
-        "wonder",
-        "light"
-      ],
-      "deityOrMoodBadge": "Forest Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760662939135-d13f04cc3a13?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_074",
-      "text": "Unhurried steps on damp earth anchor the mind for hours to come.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "grounding",
-        "nature",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "Grounded",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1588495713371-29b091c0343f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_075",
-      "text": "Welcome the day with open hands and the stillness of the ocean floor.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "ocean",
-        "stillness",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Deep Stillness",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1615852993296-b42d4dbb5555?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_076",
-      "text": "Protect the first hour of your day like an unwritten page.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "soft boundaries",
-        "intent",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1780479485424-0a47971bbc1b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_077",
-      "text": "Before the world asks for your energy, offer it to your own peace.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "mindful",
-        "boundaries",
-        "silence"
-      ],
-      "deityOrMoodBadge": "Quiet Soul",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1634835767078-aa41708c4fbc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_078",
-      "text": "Let the early quiet be a fortress against the rushing afternoon.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "slow living",
-        "peace",
-        "dawn"
-      ],
-      "deityOrMoodBadge": "Soft Dawn",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1720118727706-3cd1da365366?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_079",
-      "text": "A gentle morning is the art of letting the rush wait.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "minimal",
-        "patience",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Golden Hour",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1778835548903-4c22d991bec6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_080",
-      "text": "Draw soft boundaries around your awakening; let nothing rush your soul.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-01",
       "isFestival": false,
       "regions": [
         "global",
@@ -1679,96 +20,12 @@
       ],
       "tags": [
         "boundaries",
-        "soul",
-        "calm"
+        "energy",
+        "emotions"
       ],
-      "deityOrMoodBadge": "Inner Peace",
+      "deityOrMoodBadge": "Protected",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791064520312-9947ba45b3d5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_081",
-      "text": "Sip your tea slowly. The day will demand enough of you soon enough.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "ritual",
-        "presence",
-        "tea"
-      ],
-      "deityOrMoodBadge": "Mindful Pause",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775214593099-15fac0470bda?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_082",
-      "text": "True clarity is found in the spaces where you say no to the noise.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "clarity",
-        "boundaries",
-        "minimal"
-      ],
-      "deityOrMoodBadge": "Pure Mind",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1623177623458-8139031f7593?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_083",
-      "text": "Rise with intention, not obligation. The dawn belongs to you.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "intention",
-        "sunrise",
-        "freedom"
-      ],
-      "deityOrMoodBadge": "New Day",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1788512925586-32743ccd7796?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_084",
-      "text": "Your morning rhythm sets the anchor for everything that follows.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "rhythm",
-        "anchor",
-        "focus"
-      ],
-      "deityOrMoodBadge": "Grounded",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1620116365405-ea027a649693?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1766573194296-016875306068?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_morning_085",
@@ -1792,6 +49,216 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1554325149-9988c6e7b480?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_morning_071",
+      "text": "A slow morning is a quiet gift you give to your future self.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "slow living",
+        "care",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Slow Morning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1630853141918-516c8ea429a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_057",
+      "text": "Dawn does not rush the sun; allow yourself an unhurried rise.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "slow living",
+        "dawn",
+        "patience"
+      ],
+      "deityOrMoodBadge": "Slow Dawn",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1565464089202-6b5d0ba084de?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_043",
+      "text": "Rest in the slow amber dawn before the sun demands action.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "dawn",
+        "peace",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Amber Dawn",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1489321336462-efe12c02d099?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_029",
+      "text": "Dawn does not rush to prove itself; it simply arrives.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "nature",
+        "patience",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Stillness",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1795369462350-7b2d587e7e68?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_015",
+      "text": "Let the morning coffee be your anchor in a drifting world.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "coffee",
+        "anchor",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1781377282952-959eb14ead57?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_001",
+      "text": "The first sip rises like a slow confession to the quiet room.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "coffee",
+        "silence",
+        "ritual"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1763092806312-33b5ea429ee2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_17",
+      "text": "Simplicity in the morning creates space for depth throughout the day.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "simplicity",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Minimal",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1581877396642-db231a3493b4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4OTg5NDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_16",
+      "text": "Step into the morning light with a steady pace and an open mind.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "morning",
+        "start",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Fresh Start",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1731176999723-23289a72db2f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4OTg5NDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_15",
+      "text": "The quiet hours before sunrise hold the clearest intentions of the day.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "morning",
+        "clarity",
+        "dawn"
+      ],
+      "deityOrMoodBadge": "Quiet Dawn",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1625582421536-996d0cf9adcd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4OTg5NDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_100",
+      "text": "May your morning be light on expectations and heavy on peace.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "blessing",
+        "peace",
+        "light"
+      ],
+      "deityOrMoodBadge": "Peaceful Dawn",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1778494183137-43db6a44b2bd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_morning_086",
       "text": "Let the morning light remind you that beginnings require no noise.",
       "category": "morning",
@@ -1811,6 +278,132 @@
       "deityOrMoodBadge": "Soft Light",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1529767203443-a617595c8825?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_072",
+      "text": "Coastal breezes whisper that hope is simply fresh air arriving.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "ocean",
+        "hope",
+        "fresh"
+      ],
+      "deityOrMoodBadge": "Coastal Breeze",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1612688242445-c057ca80e837?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_058",
+      "text": "Fresh canopy mist and quiet coffee—the simplest form of grace.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "simplicity",
+        "morning",
+        "grace"
+      ],
+      "deityOrMoodBadge": "Quiet Morning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1704035180188-84b458ce1eb5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_044",
+      "text": "A peaceful morning is not found; it is intentionally kept.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "mindfulness",
+        "morning",
+        "intent"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1691753281437-fdea6191f46f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_030",
+      "text": "Claim the silent hour; it is where clarity chooses to rest.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "clarity",
+        "morning",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Silent Hour",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1663830364590-781b65fa13a6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_016",
+      "text": "The quiet hours before sunrise hold the truest version of you.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "solitude",
+        "truth",
+        "dawn"
+      ],
+      "deityOrMoodBadge": "Calm Morning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791046592099-51ae2de5db81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_002",
+      "text": "Golden light spills across the wooden floor, asking for nothing.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "dawn",
+        "light",
+        "presence"
+      ],
+      "deityOrMoodBadge": "Golden Hour",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1778837705704-bf471bea9130?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_morning_087",
@@ -1834,6 +427,132 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1780396379048-060659d2a943?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_morning_073",
+      "text": "Sunlight filtered through tall pines makes space for quiet wonder.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "forest",
+        "wonder",
+        "light"
+      ],
+      "deityOrMoodBadge": "Forest Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760662939135-d13f04cc3a13?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_059",
+      "text": "Hear the distant surf: a rhythmic reminder to breathe deeply.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "ocean",
+        "breath",
+        "calm"
+      ],
+      "deityOrMoodBadge": "Ocean Breeze",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1731177002720-653b31ec36b8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_045",
+      "text": "Cool morning breeze, silent room—the day begins in grace.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "grace",
+        "morning",
+        "stillness"
+      ],
+      "deityOrMoodBadge": "Morning Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1624854518123-02d06ac9e469?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_031",
+      "text": "A quiet room and early sky—the simplest form of wealth.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "simplicity",
+        "morning",
+        "gratitude"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760898216113-62ae59f9603b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_017",
+      "text": "Warm cups and cool morning air create an unspoken harmony.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "coffee",
+        "air",
+        "harmony"
+      ],
+      "deityOrMoodBadge": "Quiet Presence",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1771227176230-8dab1cb27aad?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_003",
+      "text": "In the unhurried steam of morning, the mind finds its true horizon.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "clarity",
+        "steam",
+        "coffee"
+      ],
+      "deityOrMoodBadge": "Slow Living",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1721665161187-20d25ea0a827?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_morning_088",
       "text": "Begin slowly. There is deep intelligence in taking your time.",
       "category": "morning",
@@ -1853,6 +572,132 @@
       "deityOrMoodBadge": "Slow Living",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1764588037043-0fcea37695b6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_074",
+      "text": "Unhurried steps on damp earth anchor the mind for hours to come.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "grounding",
+        "nature",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Grounded",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1588495713371-29b091c0343f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_060",
+      "text": "Let your thoughts settle like still water in the first morning light.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "clarity",
+        "mindfulness",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Clarity",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1750568744519-6d32bb73fd22?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_046",
+      "text": "Notice how quietly light replaces shade, without any fanfare.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "nature",
+        "mindfulness",
+        "morning"
+      ],
+      "deityOrMoodBadge": "First Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1594716233209-8a3840e19655?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_032",
+      "text": "Before the noise gathers, listen to the stillness within.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "stillness",
+        "mindfulness",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Inner Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791041809480-03dcb56f2c76?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_018",
+      "text": "A wash of amber light turns ordinary walls into cathedral stone.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "light",
+        "beauty",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Golden Hour",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1796406067015-2509614bb9d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_004",
+      "text": "Dawn arrives not with a rush, but with the gentle breath of gold.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "sunrise",
+        "peace",
+        "dawn"
+      ],
+      "deityOrMoodBadge": "Calm Morning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1681689930606-4375bbffdb31?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_morning_089",
@@ -1876,6 +721,132 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1772442363712-67d3d7132c47?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_morning_075",
+      "text": "Welcome the day with open hands and the stillness of the ocean floor.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "ocean",
+        "stillness",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Deep Stillness",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1615852993296-b42d4dbb5555?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_061",
+      "text": "The woods hold no expectations for your day, only quiet space.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "forest",
+        "space",
+        "nature"
+      ],
+      "deityOrMoodBadge": "Forest Dawn",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1661245433488-9d7860be0f26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_047",
+      "text": "The early hour holds a secret stillness meant only for you.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "solitude",
+        "stillness",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Silent Hour",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1768154460611-9100cbbd146f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_033",
+      "text": "Dawn light spills across the floor, unasked and unhurried.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "dawn",
+        "grace",
+        "morning"
+      ],
+      "deityOrMoodBadge": "First Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760839937747-232a62aea79b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_019",
+      "text": "Breathe in the slow dawn. Exhale the need to rush.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "breath",
+        "slow",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Slow Living",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1759164318815-346001a3122a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_005",
+      "text": "Hold the warm ceramic. Let the rest of the world wait outside.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "mug",
+        "presence",
+        "solitude"
+      ],
+      "deityOrMoodBadge": "Quiet Presence",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1778340002632-39f861f8f310?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_morning_090",
       "text": "Unplug the dawn. Let your first connection be with yourself.",
       "category": "minimal",
@@ -1895,6 +866,132 @@
       "deityOrMoodBadge": "Unplugged",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1758974643303-df01b895e6a7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_076",
+      "text": "Protect the first hour of your day like an unwritten page.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "soft boundaries",
+        "intent",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1780479485424-0a47971bbc1b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_062",
+      "text": "Salty dawn mist clears the mind far better than urgency ever could.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "ocean",
+        "clarity",
+        "calm"
+      ],
+      "deityOrMoodBadge": "Ocean Air",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1674493558187-bf8cacec88d6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_048",
+      "text": "Let your first thought today be space, not speed.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "clarity",
+        "slow living",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Mindful Morning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1589449023739-3b84399404c1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_034",
+      "text": "Meet the day in quietness before it demands your voice.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "silence",
+        "morning",
+        "presence"
+      ],
+      "deityOrMoodBadge": "Stillness",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1790589029281-99e004f3b1c3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_020",
+      "text": "Early light reveals the beauty of things left untouched.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "light",
+        "simplicity"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1780840883709-15fa88fc9d48?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_006",
+      "text": "A quiet cup of coffee is a sacred pause before the noise begins.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "coffee",
+        "peace",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1763935260883-af0832d2f46d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_morning_091",
@@ -1918,6 +1015,132 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1760278041709-e54cb1dca123?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_morning_077",
+      "text": "Before the world asks for your energy, offer it to your own peace.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "mindful",
+        "boundaries",
+        "silence"
+      ],
+      "deityOrMoodBadge": "Quiet Soul",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1634835767078-aa41708c4fbc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_063",
+      "text": "Gentle sunlight on cold glass; a serene beginning unfolds.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "light",
+        "serenity",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1609915189900-455ffd52e50f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_049",
+      "text": "The horizon widens gently, asking nothing of you yet.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "horizon",
+        "peace",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Golden Horizon",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1788303214129-6247d6210d81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_035",
+      "text": "The stillness of first light is a blank canvas for the soul.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "clarity",
+        "morning",
+        "soul"
+      ],
+      "deityOrMoodBadge": "Dawn Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1781624355613-4ed465f6a551?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_021",
+      "text": "The first warm drop is a reminder to simply be here.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "coffee",
+        "presence",
+        "mindfulness"
+      ],
+      "deityOrMoodBadge": "Quiet Presence",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1762564047746-64b90863969c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_007",
+      "text": "Shadows recede as amber light touches the edges of the day.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "light",
+        "shadow",
+        "dawn"
+      ],
+      "deityOrMoodBadge": "Golden Hour",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1793199965906-765679d9051a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_morning_092",
       "text": "Let soft light filter into your thoughts before you let the world in.",
       "category": "morning",
@@ -1937,6 +1160,132 @@
       "deityOrMoodBadge": "Gentle Dawn",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1634768291716-4f1fa5cea55d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_078",
+      "text": "Let the early quiet be a fortress against the rushing afternoon.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "slow living",
+        "peace",
+        "dawn"
+      ],
+      "deityOrMoodBadge": "Soft Dawn",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1720118727706-3cd1da365366?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_064",
+      "text": "Step into the crisp morning as if the world were newly born.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "optimism",
+        "fresh",
+        "morning"
+      ],
+      "deityOrMoodBadge": "New Beginning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1762096070919-3f618d472611?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_050",
+      "text": "Quiet mornings teach us how to fill our own cup first.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "self care",
+        "morning",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1762565155227-d29333bf4020?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_036",
+      "text": "Long shadows and cool air: morning in its purest form.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "simplicity",
+        "dawn",
+        "nature"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1596169439431-73ca2ac945c7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_022",
+      "text": "Silent mornings build a fortress of peace around the heart.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "peace",
+        "silence",
+        "heart"
+      ],
+      "deityOrMoodBadge": "Calm Morning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1793199965963-3bd431a8e624?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_008",
+      "text": "To sit in morning silence is to be fully alive in the present.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "silence",
+        "presence",
+        "mindfulness"
+      ],
+      "deityOrMoodBadge": "Slow Living",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1707361903275-9f5ce6060ddf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_morning_093",
@@ -1960,6 +1309,132 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1748859221059-dff6271a3ec3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_morning_079",
+      "text": "A gentle morning is the art of letting the rush wait.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "patience",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Golden Hour",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1778835548903-4c22d991bec6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_065",
+      "text": "Forest air carries the wisdom of standing tall and rooted.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "nature",
+        "grounding",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Forest Wisdom",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1776754373117-a4e06909cb25?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_051",
+      "text": "Salt air and soft light carry the quiet promise of a fresh start.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "ocean",
+        "morning",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Ocean Air",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1662180417642-3e5995716254?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_037",
+      "text": "Let the world wait a little longer while you gather yourself.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "slow living",
+        "morning",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Quiet Moments",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1517216252749-a49ef3c08455?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_023",
+      "text": "Watch the steam rise and let your thoughts drift away.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "steam",
+        "release",
+        "coffee"
+      ],
+      "deityOrMoodBadge": "Slow Living",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1794922378049-150a11ea426e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_009",
+      "text": "The aroma of dark roast meets the crisp promise of early light.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "coffee",
+        "aroma",
+        "dawn"
+      ],
+      "deityOrMoodBadge": "Quiet Presence",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1793199965921-27e1584a5409?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_morning_094",
       "text": "Give your morning the luxury of empty space and quiet intention.",
       "category": "morning",
@@ -1979,6 +1454,132 @@
       "deityOrMoodBadge": "Quiet Luxury",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1781625195617-6c099d471f9f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_080",
+      "text": "Draw soft boundaries around your awakening; let nothing rush your soul.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "boundaries",
+        "soul",
+        "calm"
+      ],
+      "deityOrMoodBadge": "Inner Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791064520312-9947ba45b3d5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_066",
+      "text": "Morning waves wash the shore clean; leave your worries on yesterday's sand.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "ocean",
+        "renewal",
+        "release"
+      ],
+      "deityOrMoodBadge": "Ocean Shore",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1764755932155-dabbee87df7e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_052",
+      "text": "Pine needles damp with dew; breathe in the clean, unhurried day.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "forest",
+        "nature",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Forest Morning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1627551202544-a234f9581950?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_038",
+      "text": "Soft grey light brings a quiet invitation to just be.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "stillness",
+        "morning",
+        "mindfulness"
+      ],
+      "deityOrMoodBadge": "Soft Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1604842591960-5ce2a7933397?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_024",
+      "text": "Golden shadows lengthen, whispering the day into existence.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "shadows",
+        "dawn",
+        "poetry"
+      ],
+      "deityOrMoodBadge": "Golden Hour",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1786908122254-215568ddd73c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_010",
+      "text": "Soft rays stretch across the room, painting stillness in gold.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "light",
+        "stillness",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760772485277-45c59c4ee91d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_morning_095",
@@ -2002,6 +1603,132 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1787469207839-42f2d7f59780?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_morning_081",
+      "text": "Sip your tea slowly. The day will demand enough of you soon enough.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "ritual",
+        "presence",
+        "tea"
+      ],
+      "deityOrMoodBadge": "Mindful Pause",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775214593099-15fac0470bda?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_067",
+      "text": "In the soft light of early morning, peace requires no effort.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "peace",
+        "ease",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Quiet Dawn",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1675848311787-d2706fce4aed?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_053",
+      "text": "Light filters through the tide, reminding us that clarity takes time.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "clarity",
+        "ocean",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Gentle Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1691513217211-9ed733933c92?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_039",
+      "text": "In the unscripted morning air, peace needs no justification.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "peace",
+        "morning",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "First Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1687436583975-1ea5a34becc2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_025",
+      "text": "An unhurried morning is the ultimate luxury of modern life.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "luxury",
+        "slow",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Quiet Presence",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758304106222-d3a87245de54?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_011",
+      "text": "In the margin of the morning, everything feels possible.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "hope",
+        "morning",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Calm Morning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1778518674137-08bbd2a72cd3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_morning_096",
       "text": "Letting go of urgency is the sweetest way to start a day.",
       "category": "morning",
@@ -2021,6 +1748,132 @@
       "deityOrMoodBadge": "Easy Morning",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1739081711376-f52158938992?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_082",
+      "text": "True clarity is found in the spaces where you say no to the noise.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "clarity",
+        "boundaries",
+        "minimal"
+      ],
+      "deityOrMoodBadge": "Pure Mind",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1623177623458-8139031f7593?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_068",
+      "text": "Crisp horizon lines remind us that every day brings a wider view.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "horizon",
+        "clarity",
+        "perspective"
+      ],
+      "deityOrMoodBadge": "Horizon View",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1587522630593-3b9e5f3255f2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_054",
+      "text": "Before the world gathers momentum, rest in this vast, quiet morning.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "stillness",
+        "morning",
+        "space"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1664363430817-872a2b80c49d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_040",
+      "text": "The day is youngest when you watch it wake in solitude.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "solitude",
+        "morning",
+        "dawn"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1645038151657-dafdef4611f0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_026",
+      "text": "Before the world wakes to ask, the early morning simply gives.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "stillness",
+        "morning",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "First Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1604583720708-919f398a7c0f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_012",
+      "text": "Unhurried breaths mirror the slow climb of the morning sun.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "breath",
+        "sun",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Slow Living",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1783890301034-7dd2c39371d2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_morning_097",
@@ -2044,6 +1897,132 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1778172064871-c144af4cbf67?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_morning_083",
+      "text": "Rise with intention, not obligation. The dawn belongs to you.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "intention",
+        "sunrise",
+        "freedom"
+      ],
+      "deityOrMoodBadge": "New Day",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1788512925586-32743ccd7796?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_069",
+      "text": "Breathe in the cold forest ozone and let your shoulders drop.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "forest",
+        "relaxation",
+        "breath"
+      ],
+      "deityOrMoodBadge": "Forest Air",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1780664555037-9f44a8142c61?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_055",
+      "text": "Ocean winds sweep away yesterday's dust. Start light today.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "ocean",
+        "freshness",
+        "renewal"
+      ],
+      "deityOrMoodBadge": "Ocean Air",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1666554928551-718e72f9723a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_041",
+      "text": "Walk softly into the new day; it has not yet learned to hurry.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "slow living",
+        "patience",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Stillness",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1713262846906-099b5c1131a2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_027",
+      "text": "In the hush before daylight breaks, your mind finds its true center.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "silence",
+        "morning",
+        "mindfulness"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1794035858529-d341c9e6c3bd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_013",
+      "text": "Sip by sip, the morning dissolves the remnants of sleep.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "coffee",
+        "awakening",
+        "ritual"
+      ],
+      "deityOrMoodBadge": "Quiet Presence",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1774110805362-b4940bfa77ca?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_morning_098",
       "text": "Observe the morning light without needing to capture or measure it.",
       "category": "morning",
@@ -2065,46 +2044,130 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1785716549824-e77465184263?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_morning_099",
-      "text": "Set your emotional boundaries before you step into the collective hum.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "boundaries",
-        "energy",
-        "emotions"
-      ],
-      "deityOrMoodBadge": "Protected",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1766573194296-016875306068?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_100",
-      "text": "May your morning be light on expectations and heavy on peace.",
+      "id": "seed_global_morning_084",
+      "text": "Your morning rhythm sets the anchor for everything that follows.",
       "category": "morning",
       "languageCode": "en_global",
       "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-09",
+      "publishDate": "2026-11-27",
       "isFestival": false,
       "regions": [
         "global",
         "west"
       ],
       "tags": [
-        "blessing",
-        "peace",
-        "light"
+        "rhythm",
+        "anchor",
+        "focus"
       ],
-      "deityOrMoodBadge": "Peaceful Dawn",
+      "deityOrMoodBadge": "Grounded",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1778494183137-43db6a44b2bd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1620116365405-ea027a649693?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_070",
+      "text": "The sea meets the sunrise quietly; no need to shout your intentions.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "ocean",
+        "stillness",
+        "intent"
+      ],
+      "deityOrMoodBadge": "Ocean Sunrise",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325143-82f65346218e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_056",
+      "text": "A cool forest breeze restores what hurry eroded.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "forest",
+        "peace",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Forest Air",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1731176999274-ef56fee88012?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_042",
+      "text": "Before emails and echoes, there is only this quiet room.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "morning",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Quiet Hours",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1593347038632-a3da8e429092?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_028",
+      "text": "The blue hour carries no demands, only space to exist.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "dawn",
+        "peace",
+        "minimal"
+      ],
+      "deityOrMoodBadge": "Blue Hour",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1787612498813-3382a366fc8b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_morning_014",
+      "text": "Golden dawn offers a clean page before the ink of noon.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "dawn",
+        "clarity",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Golden Hour",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775694315698-31c469c21380?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     }
   ]
 }

@@ -3,272 +3,14 @@
   "bucket": "india_motivation",
   "region": "india",
   "category": "motivation",
-  "count": 100,
-  "updatedAt": "2026-12-09T19:33:36.256Z",
+  "count": 102,
+  "updatedAt": "2026-12-10T10:35:45.637Z",
   "quotes": [
     {
-      "id": "seed_india_motivation_001",
-      "text": "शोर मत कर, तेरी मेहनत को खुद ब खुद एक दिन गूंजने दे।",
+      "id": "seed_india_motivation_099",
+      "text": "Integrity in small deeds builds the foundation for extraordinary victories.",
       "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "discipline",
-        "hard work"
-      ],
-      "deityOrMoodBadge": "सुप्रभात",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1687166431515-123c0419a89b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_002",
-      "text": "रोज़ का एक छोटा कदम, कल की बड़ी मंज़िल की नींव रखता है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "consistency",
-        "steps"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1512641406448-6574e777bec6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_003",
-      "text": "अंधेरे कमरे में जलाया गया छोटा सा दीया भी रास्ता दिखा देता है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hope",
-        "perseverance"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1503117388374-af436bb2be2c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_004",
-      "text": "उठो, सूरज की पहली किरण के साथ अपने संकल्प को पक्का करो।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "purpose",
-        "morning"
-      ],
-      "deityOrMoodBadge": "सुप्रभात",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1696332223399-5238fd1ca9d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_005",
-      "text": "खुद पर भरोसा रख, बिना शोर मचाए अपनी राह पर चलता चल।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "self belief",
-        "patience"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1629601255171-cd39e46474bf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_006",
-      "text": "सफलता कोई इत्तेफाक नहीं, रोज़ की खामोश तपस्या का फल है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "discipline",
-        "success"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1611762083363-c0dc116a4640?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_007",
-      "text": "आज की मेहनत कल के सुकून का सबसे पक्का वादा है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "effort",
-        "future"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1587654094848-f0b347e97797?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_008",
-      "text": "દરરોજનું નાનું ડગલું જ એક દિવસ મોટી મંઝિલ સર કરાવે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "consistency",
-        "steps"
-      ],
-      "deityOrMoodBadge": "સવારનો પ્રકાશ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1622541347076-4502d9dc16fd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_009",
-      "text": "મૌન રહીને કરેલી મહેનત એક દિવસ સફળતાનો પડઘो पाડે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "discipline",
-        "hard work"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1631777437196-d240f86f5e97?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_010",
-      "text": "વહેલી સવારનો સંકલ્પ આખો દિવસ ઉર્જાથી ભરી દે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "purpose",
-        "morning"
-      ],
-      "deityOrMoodBadge": "જય શ્રી કૃષ્ણ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1622970706525-e8e5770cd3dd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_011",
-      "text": "ધીરજ અને નિષ્ઠાથી કરેલું કામ ક્યારેય એળે નથી જતું.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "faith"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1608671612333-ffd3bf5467f9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_012",
-      "text": "જાત પર ભરોસો રાખીને આજથી જ એક નવી શરૂઆત કરો.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "self belief",
-        "start"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1766869380049-03682d0bd583?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_013",
-      "text": "નાની નાની ટેવો જ માણસનું મોટું ભવિષ્ય ઘડે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "habits",
-        "discipline"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1635958850261-fcd0e2a9995f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_014",
-      "text": "વિઘ્નો ગમે તેવા હોય, તમારો ઉત્સાહ ક્યારેય ન ઘટવા દો.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "courage",
-        "perseverance"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1598909317747-5bce614abdbd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_015",
-      "text": "रोजच्या छोट्या सवयीच माणसाला मोठ्या यशापर्यंत पोहोचवतात.",
-      "category": "motivation",
-      "languageCode": "mr",
+      "languageCode": "en_in",
       "defaultTemplateId": "minimal_pure",
       "publishDate": "2026-12-10",
       "isFestival": false,
@@ -276,1042 +18,30 @@
         "india"
       ],
       "tags": [
-        "habits",
-        "discipline"
+        "integrity",
+        "character"
       ],
-      "deityOrMoodBadge": "सुप्रभात",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1637944531598-c3a9f647f81f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1702814352746-01fc23881513?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_motivation_016",
-      "text": "सकाळच्या शांततेत घेतलेला एक योग्य निर्णय आयुष्य बदलू शकतो.",
+      "id": "seed_india_motivation_085",
+      "text": "જે વ્યક્તિ પોતાના મનને જીતી લે છે, તે સમગ્ર સંસારને જીતવાની ક્ષમતા રાખે છે.",
       "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "purpose",
-        "morning"
-      ],
-      "deityOrMoodBadge": "जय महाराष्ट्र",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1603911148670-c78217dedc3c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_017",
-      "text": "प्रयत्न प्रामाणिक असले की यश मिळायला उशीर होत नाही.",
-      "category": "motivation",
-      "languageCode": "mr",
+      "languageCode": "gu",
       "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "effort",
-        "success"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1662228252507-1dbff12fcc74?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_018",
-      "text": "स्वतःवरचा विश्वास हाच यशाचा पहिला आणि सर्वात मोठा पायरी आहे.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "self belief",
-        "courage"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1772397523794-f418db0617d7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_019",
-      "text": "नकारात्मकतेला थारा देऊ नका, तुमची मेहनतच तुमचे उत्तर असेल.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hard work",
-        "focus"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775132678839-ae617629aea6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_020",
-      "text": "प्रत्येक नवीन दिवस म्हणजे स्वतःला सिद्ध करण्याची नवी संधी.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "opportunity",
-        "growth"
-      ],
-      "deityOrMoodBadge": "सुप्रभात",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1792892199194-2d28b6f7aeb4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_021",
-      "text": "Quiet consistency beats loud bursts of motivation every single time.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "consistency",
-        "discipline"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1782244104483-1b4ea3e8338f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_022",
-      "text": "Win the morning in silence, and you will win the entire day.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "morning",
-        "purpose"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1765120400556-c57ff526310d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_023",
-      "text": "Small daily disciplines build unshakeable inner strength over time.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-02",
+      "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
         "discipline",
-        "strength"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1777659026007-83a8be7983dd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_024",
-      "text": "Let your persistent efforts speak louder than your ambitions.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hard work",
-        "action"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1769114385454-6bc0abc84b51?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_025",
-      "text": "Trust the power of showing up for yourself, day after quiet day.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "self belief",
-        "perseverance"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1702814352773-8191f16906a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_026",
-      "text": "गहरी चोट ही अक्सर इंसान को अंदर से मजबूत बनाती है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "resilience",
-        "strength"
-      ],
-      "deityOrMoodBadge": "आत्मविश्वास",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1781624355664-eacca15d8d67?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_027",
-      "text": "મુશ્કેલીઓથી ડરવાને બદલે તેને પોતાની તાકાત બનાવો.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "courage",
-        "resilience"
-      ],
-      "deityOrMoodBadge": "હિંમત",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1783219865519-e056329eace7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_028",
-      "text": "संकटांना घाबरू नका, तीच आपल्याला घडवण्याची संधी देतात.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "perseverance",
-        "growth"
-      ],
-      "deityOrMoodBadge": "जिद्द",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791341408067-c681e420b0c6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_029",
-      "text": "The toughest storms reveal the strength you never knew you had.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "resilience",
-        "strength"
-      ],
-      "deityOrMoodBadge": "Inner Strength",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1745905469968-dc9251b82cc1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_030",
-      "text": "मुश्किलें कितनी भी हों, अगर नियत साफ़ है तो रास्ता मिल ही जाता है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "perseverance",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "धैर्य",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1641307734426-35217b09f50b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_031",
-      "text": "પડીને ફરી ઊભા થવાની હિંમત જ માણસને સાચો વિજેતા બનાવે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "resilience",
-        "courage"
-      ],
-      "deityOrMoodBadge": "વિજય",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758786971029-d7187161e626?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_032",
-      "text": "स्वतःच्या क्षमतेवर विश्वास ठेवा, प्रत्येक वादळ शमेल.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "self-belief",
-        "courage"
-      ],
-      "deityOrMoodBadge": "आत्मविश्वास",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758608631036-7a2370684905?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_033",
-      "text": "Fall down seven times, stand up eight with even greater resolve.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "perseverance",
-        "grit"
-      ],
-      "deityOrMoodBadge": "Never Give Up",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1790620172580-b97d4d73cd63?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_034",
-      "text": "खुद पर यकीन रखो, गिरकर उठने वाला ही इतिहास रचता है।",
-      "author": "Swami Vivekananda",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "self-belief",
-        "resilience"
-      ],
-      "deityOrMoodBadge": "उत्साह",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1769407790979-b8d968da0ecd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_035",
-      "text": "પોતાના પરનો વિશ્વાસ જ દરેક કઠિન પરિસ્થિતિને સરળ બનાવે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "self-belief",
-        "strength"
-      ],
-      "deityOrMoodBadge": "આત્મવિશ્વાસ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1784065647713-d50e315596d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_036",
-      "text": "जिद्द अशी ठेवा की समोर येणारे प्रत्येक आव्हान लहान वाटेल.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "grit",
-        "perseverance"
-      ],
-      "deityOrMoodBadge": "दृढ निश्चय",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1656877280239-e94807c536cb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_037",
-      "text": "Every struggle you face today is building the foundation for tomorrow.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "growth",
-        "struggle"
-      ],
-      "deityOrMoodBadge": "Hope",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1711816769781-0a8194f44399?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_038",
-      "text": "खामोशी से की गई मेहनत एक दिन शोर मचाती है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hardwork",
-        "discipline"
-      ],
-      "deityOrMoodBadge": "कर्म",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775513999069-318837c9b21b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_039",
-      "text": "ધીરજ અને સખત પરિશ્રમ આગળ મોટી તકલીફો પણ નાની લાગે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "hardwork"
-      ],
-      "deityOrMoodBadge": "સહનશીલતા",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1594731804139-d70328c07f4a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_040",
-      "text": "शांतपणे केलेले कष्ट एक दिवस तुमचे नाव जगभर पोहोचવतील.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hardwork",
-        "discipline"
-      ],
-      "deityOrMoodBadge": "सत्यमेव जयते",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1548479019-1edbd60c39e2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_041",
-      "text": "Quiet perseverance turns impossible odds into undeniable success.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "perseverance",
-        "success"
-      ],
-      "deityOrMoodBadge": "Quiet Strength",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1544655205-dcbeb868c648?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_042",
-      "text": "संघर्ष जितना कठिन होगा, जीत उतनी ही शानदार होगी।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "struggle",
-        "victory"
-      ],
-      "deityOrMoodBadge": "संकल्प",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1768219565623-501f93ae384b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_043",
-      "text": "અંધારું ગમે તેટલું ઘેરું હોય, એક નાનો દીવો પણ રસ્તો બતાવે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hope",
-        "resilience"
-      ],
-      "deityOrMoodBadge": "આશા",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1656877280226-ebf9ea8b1303?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_044",
-      "text": "पडून पुन्हा उठणे यातच माणसाचा खरा विजय दडलेला असतो.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "resilience",
-        "courage"
-      ],
-      "deityOrMoodBadge": "प्रयत्न",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1752223638233-4c9545333f89?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_045",
-      "text": "Belief in yourself is the first step toward overcoming any trial.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "self-belief",
-        "courage"
-      ],
-      "deityOrMoodBadge": "Self-Trust",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1620116396087-610ad6206d78?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_046",
-      "text": "उम्मीद मत छोड़ना, अंधेरा चाहे जितना गहरा हो, सवेरा आता ही है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hope",
-        "perseverance"
-      ],
-      "deityOrMoodBadge": "आशा",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1769407955077-aea9116ae55b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_047",
-      "text": "સતત મહેનત અને આત્મવિશ્વાસ જ સફળતાની ખરી ચાવી છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "discipline",
-        "self-belief"
-      ],
-      "deityOrMoodBadge": "સફળતા",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1584892905725-bdac5b99e55a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_048",
-      "text": "संघर्षाच्या काळात खचून न जाता ध्येयावर लक्ष ठेवा.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "focus",
-        "resilience"
-      ],
-      "deityOrMoodBadge": "ध्येय",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1590906811362-527c7b20ab51?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_049",
-      "text": "Do not fear the dark phases; they teach you how to shine on your own.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "strength",
-        "resilience"
-      ],
-      "deityOrMoodBadge": "Shine On",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775129667571-7fa3f51c05e3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_050",
-      "text": "True character is forged when you choose to keep going despite the pain.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "character",
-        "perseverance"
-      ],
-      "deityOrMoodBadge": "Grit",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325596-ff11b14d05e2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_051",
-      "text": "नयी शुरुआत के लिए किसी खास दिन का इंतजार मत करो, आज ही पहला कदम उठाओ।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "fresh start",
-        "courage"
-      ],
-      "deityOrMoodBadge": "नयी शुरुआत",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325139-bbd006cd3e5a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_052",
-      "text": "भटकाव तुम्हें रोकेंगे, पर तुम्हारा लक्ष्य ही तुम्हारी असली पहचान बनेगा।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "focus",
-        "discipline"
-      ],
-      "deityOrMoodBadge": "एकाग्रता",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1544116677-f46470b8d04b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_053",
-      "text": "अपने हुनर को इतना निखारो कि तुम्हारी मेहनत ही तुम्हारा परिचय बन जाए।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "craftsmanship",
-        "hard work"
-      ],
-      "deityOrMoodBadge": "अभ्यास",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1780479764372-903555fd172a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_054",
-      "text": "पुराने पन्नों को बंद किए बिना, ज़िंदगी का नया अध्याय शुरू नहीं होता।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "fresh start",
-        "life"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1785474445369-409f6acec42b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_055",
-      "text": "शोर की दुनिया में अपने काम पर ध्यान देना ही असली साधना है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "focus",
-        "dedication"
-      ],
-      "deityOrMoodBadge": "आत्मसंयम",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1526887593587-a307ea5d46b4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_056",
-      "text": "प्रतिदिन का निरंतर अभ्यास ही साधारण इंसान को अपने काम का उस्ताद बनाता है।",
-      "category": "motivation",
-      "languageCode": "hi",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "mastery",
-        "consistency"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1597593873848-409a508574f9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_057",
-      "text": "નવી શરૂઆત કરવા માટે ઉંમર કે સમય નથી જોવાતો, બસ હિંમત જોઈએ.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "fresh start",
-        "courage"
-      ],
-      "deityOrMoodBadge": "નવું પ્રભાત",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1587522384446-64daf3e2689a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_058",
-      "text": "ધ્યાન લક્ષ્ય પર રાખો, આસપાસના અવાજો આપોઆપ બંધ થઈ જશે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "focus",
-        "clarity"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1624749076747-79f933b8b671?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_059",
-      "text": "તમારા કામમાં એટલી નિપુણતા મેળવો કે તમારી જગ્યા કોઈ ન લઈ શકે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "mastery",
-        "excellence"
-      ],
-      "deityOrMoodBadge": "પરિશ્રમ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1789157666158-3bd0739bba6f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_060",
-      "text": "ભૂલોમાંથી શીખીને ફરી ઊભા થવું એ જ સફળતાનો સાચો માર્ગ છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "resilience",
-        "learning"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1660914166057-9e46ac4f45b8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_061",
-      "text": "દરેક ક્ષણે વિचलित થવા કરતાં એક ધ્યેય પર મક્કમ રહેવું વધુ સારું.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "focus",
-        "determination"
-      ],
-      "deityOrMoodBadge": "એકાગ્રતા",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1686620668299-e1a5f90fc215?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_062",
-      "text": "સતત રિયાઝ અને નિષ્ઠા જ કળાને શ્રેષ્ઠ અને અમર બનાવે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "craftsmanship",
-        "practice"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1599767785828-af38ab7dd324?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_063",
-      "text": "नवी सुरुवात करण्याची हिंमत दाखवा, यशाचा मार्ग आपोआप सापडेल.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "fresh start",
-        "hope"
-      ],
-      "deityOrMoodBadge": "नवी उमेद",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1661701816394-725e08664c7c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_064",
-      "text": "लक्ष्य एकाग्र असेल तर आजूबाजूचा गोंधळ कधीच अडथळा ठरत नाही.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "focus",
         "mindset"
       ],
+      "deityOrMoodBadge": "સંકલ્પ",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1696562168053-e43598d8958c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_065",
-      "text": "आपल्या कौशल्यात इतके निपुण व्हा की जगाला तुमच्या कामाची दखल घ्यावीच लागेल.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "mastery",
-        "dedication"
-      ],
-      "deityOrMoodBadge": "सराव",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1546889405-19975f23ddb3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_066",
-      "text": "भूतकाळ विसरून आज पुन्हा नव्याने उभे राहणे हीच खरी ताकद आहे.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "courage",
-        "strength"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1693774418962-8c0b1d4a9e50?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_067",
-      "text": "लक्ष विचलित करणाऱ्या गोष्टींपासून दूर राहणे हीच प्रगतीची पहिली पायरी आहे.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "focus",
-        "discipline"
-      ],
-      "deityOrMoodBadge": "ध्येय",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1601895905331-5c877f444583?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_068",
-      "text": "दररोजचा प्रामाणिक सराव तुम्हाला तुमच्या क्षेत्रातील निपुण बनवतो.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "practice",
-        "craftsmanship"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1718061474357-1511b1934a17?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_069",
-      "text": "Do not let the noise of the crowd distract you from your quiet practice.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "focus",
-        "quiet work"
-      ],
-      "deityOrMoodBadge": "Quiet Focus",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1729247787394-40d6c18ea62c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_070",
-      "text": "Starting fresh is not a loss; it is your chance to build better this time.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "fresh start",
-        "growth"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1606240174351-2d6976744e43?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758164285285-ce4615a3906d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_motivation_071",
@@ -1333,6 +63,180 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1672327338991-3992ca28c751?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_motivation_057",
+      "text": "નવી શરૂઆત કરવા માટે ઉંમર કે સમય નથી જોવાતો, બસ હિંમત જોઈએ.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "fresh start",
+        "courage"
+      ],
+      "deityOrMoodBadge": "નવું પ્રભાત",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1587522384446-64daf3e2689a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_043",
+      "text": "અંધારું ગમે તેટલું ઘેરું હોય, એક નાનો દીવો પણ રસ્તો બતાવે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hope",
+        "resilience"
+      ],
+      "deityOrMoodBadge": "આશા",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1656877280226-ebf9ea8b1303?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_029",
+      "text": "The toughest storms reveal the strength you never knew you had.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "resilience",
+        "strength"
+      ],
+      "deityOrMoodBadge": "Inner Strength",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1745905469968-dc9251b82cc1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_015",
+      "text": "रोजच्या छोट्या सवयीच माणसाला मोठ्या यशापर्यंत पोहोचवतात.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "habits",
+        "discipline"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1637944531598-c3a9f647f81f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_001",
+      "text": "शोर मत कर, तेरी मेहनत को खुद ब खुद एक दिन गूंजने दे।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "discipline",
+        "hard work"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1687166431515-123c0419a89b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_12",
+      "text": "मुश्किलें रास्ते रोक सकती हैं, लेकिन हौसला कभी नहीं हारने देना चाहिए।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "motivation",
+        "courage",
+        "goals"
+      ],
+      "deityOrMoodBadge": "प्रेरणा",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1632972015887-e5a348067f6b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NzJ8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4OTg5NDB8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_11",
+      "text": "Believe in your hustle. Every small step today builds the grand future of tomorrow.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "motivation",
+        "success",
+        "hustle"
+      ],
+      "deityOrMoodBadge": "उत्साह",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1534162802244-d6f69e9048da?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NzF8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4OTg5NDB8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_100",
+      "text": "Arise, awake, and stop not until the goal is reached.",
+      "author": "Swami Vivekananda",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "resolve",
+        "courage"
+      ],
+      "deityOrMoodBadge": "Awakening",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1779109994692-8da4dc513db9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_086",
+      "text": "જ્યાં સુધી પરિણામ ન મળે ત્યાં સુધી શાંત રહીને કામ કરવું એ જ સાચી સાધના છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hard work",
+        "focus"
+      ],
+      "deityOrMoodBadge": "સાધના",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1774901128045-fc6da3a0dc28?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_motivation_072",
       "text": "Clear your mind of distractions and let your work be your only identity.",
       "category": "motivation",
@@ -1349,6 +253,119 @@
       ],
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1518232601530-bd3483328189?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_058",
+      "text": "ધ્યાન લક્ષ્ય પર રાખો, આસપાસના અવાજો આપોઆપ બંધ થઈ જશે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "focus",
+        "clarity"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1624749076747-79f933b8b671?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_044",
+      "text": "पडून पुन्हा उठणे यातच माणसाचा खरा विजय दडलेला असतो.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "resilience",
+        "courage"
+      ],
+      "deityOrMoodBadge": "प्रयत्न",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1752223638233-4c9545333f89?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_030",
+      "text": "मुश्किलें कितनी भी हों, अगर नियत साफ़ है तो रास्ता मिल ही जाता है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "perseverance",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "धैर्य",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1641307734426-35217b09f50b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_016",
+      "text": "सकाळच्या शांततेत घेतलेला एक योग्य निर्णय आयुष्य बदलू शकतो.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "purpose",
+        "morning"
+      ],
+      "deityOrMoodBadge": "जय महाराष्ट्र",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1603911148670-c78217dedc3c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_002",
+      "text": "रोज़ का एक छोटा कदम, कल की बड़ी मंज़िल की नींव रखता है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "consistency",
+        "steps"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1512641406448-6574e777bec6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_087",
+      "text": "પડકારોથી ભાગવા કરતાં તેનો હિંમતપૂર્વક સામનો કરવો એ જ શ્રેષ્ઠ પુરુષાર્થ છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "courage",
+        "strength"
+      ],
+      "deityOrMoodBadge": "પુરુષાર્થ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1764386095901-0c555caadc19?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_motivation_073",
@@ -1370,6 +387,118 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1564485067513-275e530307e8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_motivation_059",
+      "text": "તમારા કામમાં એટલી નિપુણતા મેળવો કે તમારી જગ્યા કોઈ ન લઈ શકે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "mastery",
+        "excellence"
+      ],
+      "deityOrMoodBadge": "પરિશ્રમ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1789157666158-3bd0739bba6f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_045",
+      "text": "Belief in yourself is the first step toward overcoming any trial.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "self-belief",
+        "courage"
+      ],
+      "deityOrMoodBadge": "Self-Trust",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1620116396087-610ad6206d78?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_031",
+      "text": "પડીને ફરી ઊભા થવાની હિંમત જ માણસને સાચો વિજેતા બનાવે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "resilience",
+        "courage"
+      ],
+      "deityOrMoodBadge": "વિજય",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758786971029-d7187161e626?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_017",
+      "text": "प्रयत्न प्रामाणिक असले की यश मिळायला उशीर होत नाही.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "effort",
+        "success"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1662228252507-1dbff12fcc74?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_003",
+      "text": "अंधेरे कमरे में जलाया गया छोटा सा दीया भी रास्ता दिखा देता है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hope",
+        "perseverance"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1503117388374-af436bb2be2c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_088",
+      "text": "महान ध्येय गाठण्यासाठी असीम धैर्य आणि शांत सातत्य आवश्यक असते.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "perseverance"
+      ],
+      "deityOrMoodBadge": "धैर्य",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1761572591240-7903d05dccc5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_motivation_074",
       "text": "Refine your craft until your effort speaks louder than any words ever could.",
       "category": "motivation",
@@ -1386,6 +515,118 @@
       ],
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1595181864057-c6ab1287e291?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_060",
+      "text": "ભૂલોમાંથી શીખીને ફરી ઊભા થવું એ જ સફળતાનો સાચો માર્ગ છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "resilience",
+        "learning"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1660914166057-9e46ac4f45b8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_046",
+      "text": "उम्मीद मत छोड़ना, अंधेरा चाहे जितना गहरा हो, सवेरा आता ही है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hope",
+        "perseverance"
+      ],
+      "deityOrMoodBadge": "आशा",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1769407955077-aea9116ae55b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_032",
+      "text": "स्वतःच्या क्षमतेवर विश्वास ठेवा, प्रत्येक वादळ शमेल.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "self-belief",
+        "courage"
+      ],
+      "deityOrMoodBadge": "आत्मविश्वास",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758608631036-7a2370684905?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_018",
+      "text": "स्वतःवरचा विश्वास हाच यशाचा पहिला आणि सर्वात मोठा पायरी आहे.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "self belief",
+        "courage"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1772397523794-f418db0617d7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_004",
+      "text": "उठो, सूरज की पहली किरण के साथ अपने संकल्प को पक्का करो।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "purpose",
+        "morning"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1696332223399-5238fd1ca9d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_089",
+      "text": "आपल्या कामातील प्रामाणिकपणा हाच आपला खरा परिचय आणि सामर्थ्य आहे.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "integrity",
+        "work ethic"
+      ],
+      "deityOrMoodBadge": "निष्ठा",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1772282289442-6563a93dcffb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_motivation_075",
@@ -1408,6 +649,118 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1561140067-ebde563eb9ae?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_motivation_061",
+      "text": "દરેક ક્ષણે વિचलित થવા કરતાં એક ધ્યેય પર મક્કમ રહેવું વધુ સારું.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "focus",
+        "determination"
+      ],
+      "deityOrMoodBadge": "એકાગ્રતા",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1686620668299-e1a5f90fc215?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_047",
+      "text": "સતત મહેનત અને આત્મવિશ્વાસ જ સફળતાની ખરી ચાવી છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "discipline",
+        "self-belief"
+      ],
+      "deityOrMoodBadge": "સફળતા",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1584892905725-bdac5b99e55a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_033",
+      "text": "Fall down seven times, stand up eight with even greater resolve.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "perseverance",
+        "grit"
+      ],
+      "deityOrMoodBadge": "Never Give Up",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1790620172580-b97d4d73cd63?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_019",
+      "text": "नकारात्मकतेला थारा देऊ नका, तुमची मेहनतच तुमचे उत्तर असेल.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hard work",
+        "focus"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775132678839-ae617629aea6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_005",
+      "text": "खुद पर भरोसा रख, बिना शोर मचाए अपनी राह पर चलता चल।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "self belief",
+        "patience"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1629601255171-cd39e46474bf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_090",
+      "text": "परिस्थिती कितीही कठीण असली तरी स्वतःवरचा विश्वास ढळू देऊ नका.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "self belief",
+        "courage"
+      ],
+      "deityOrMoodBadge": "आत्मविश्वास",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1763801174380-ac13419a7793?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_motivation_076",
       "text": "एक विचार लो और उसी को अपना जीवन बना लो; उसी का स्वप्न देखो और उसी को जियो।",
       "author": "Swami Vivekananda",
@@ -1426,6 +779,119 @@
       "deityOrMoodBadge": "आत्मविश्वास",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1547665865-a2b9f27cf5c6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_062",
+      "text": "સતત રિયાઝ અને નિષ્ઠા જ કળાને શ્રેષ્ઠ અને અમર બનાવે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "craftsmanship",
+        "practice"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1599767785828-af38ab7dd324?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_048",
+      "text": "संघर्षाच्या काळात खचून न जाता ध्येयावर लक्ष ठेवा.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "focus",
+        "resilience"
+      ],
+      "deityOrMoodBadge": "ध्येय",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1590906811362-527c7b20ab51?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_034",
+      "text": "खुद पर यकीन रखो, गिरकर उठने वाला ही इतिहास रचता है।",
+      "author": "Swami Vivekananda",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "self-belief",
+        "resilience"
+      ],
+      "deityOrMoodBadge": "उत्साह",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1769407790979-b8d968da0ecd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_020",
+      "text": "प्रत्येक नवीन दिवस म्हणजे स्वतःला सिद्ध करण्याची नवी संधी.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "opportunity",
+        "growth"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1792892199194-2d28b6f7aeb4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_006",
+      "text": "सफलता कोई इत्तेफाक नहीं, रोज़ की खामोश तपस्या का फल है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "discipline",
+        "success"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1611762083363-c0dc116a4640?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_091",
+      "text": "जिंकण्याची खरी सुरुवात मनातील भीती संपल्यावरच होते.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "courage",
+        "mindset"
+      ],
+      "deityOrMoodBadge": "निर्भयता",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1776715139255-3068783e5bee?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_motivation_077",
@@ -1447,6 +913,119 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1766405531080-202f7f45b01e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_motivation_063",
+      "text": "नवी सुरुवात करण्याची हिंमत दाखवा, यशाचा मार्ग आपोआप सापडेल.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "fresh start",
+        "hope"
+      ],
+      "deityOrMoodBadge": "नवी उमेद",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1661701816394-725e08664c7c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_049",
+      "text": "Do not fear the dark phases; they teach you how to shine on your own.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "strength",
+        "resilience"
+      ],
+      "deityOrMoodBadge": "Shine On",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775129667571-7fa3f51c05e3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_035",
+      "text": "પોતાના પરનો વિશ્વાસ જ દરેક કઠિન પરિસ્થિતિને સરળ બનાવે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "self-belief",
+        "strength"
+      ],
+      "deityOrMoodBadge": "આત્મવિશ્વાસ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1784065647713-d50e315596d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_021",
+      "text": "Quiet consistency beats loud bursts of motivation every single time.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "consistency",
+        "discipline"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1782244104483-1b4ea3e8338f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_007",
+      "text": "आज की मेहनत कल के सुकून का सबसे पक्का वादा है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "effort",
+        "future"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1587654094848-f0b347e97797?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_092",
+      "text": "शांतपणे केलेली मेहनत एक दिवस उघडपणे यशाचा जयघोष करते.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hard work",
+        "discipline"
+      ],
+      "deityOrMoodBadge": "साधना",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1704280419331-1772cae28639?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_motivation_078",
       "text": "जब तक आप स्वयं पर विश्वास नहीं करते, तब तक ईश्वर पर भी विश्वास नहीं कर सकते।",
       "author": "Swami Vivekananda",
@@ -1464,6 +1043,119 @@
       ],
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1672327338682-09176981bbe9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_064",
+      "text": "लक्ष्य एकाग्र असेल तर आजूबाजूचा गोंधळ कधीच अडथळा ठरत नाही.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "focus",
+        "mindset"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1696562168053-e43598d8958c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_050",
+      "text": "True character is forged when you choose to keep going despite the pain.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "character",
+        "perseverance"
+      ],
+      "deityOrMoodBadge": "Grit",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325596-ff11b14d05e2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_036",
+      "text": "जिद्द अशी ठेवा की समोर येणारे प्रत्येक आव्हान लहान वाटेल.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "grit",
+        "perseverance"
+      ],
+      "deityOrMoodBadge": "दृढ निश्चय",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1656877280239-e94807c536cb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_022",
+      "text": "Win the morning in silence, and you will win the entire day.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "purpose"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1765120400556-c57ff526310d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_008",
+      "text": "દરરોજનું નાનું ડગલું જ એક દિવસ મોટી મંઝિલ સર કરાવે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "consistency",
+        "steps"
+      ],
+      "deityOrMoodBadge": "સવારનો પ્રકાશ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1622541347076-4502d9dc16fd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_093",
+      "text": "संकल्पाची ताकद मोठी असेल तर कोणतीही अडचण तुम्हाला रोखू शकत नाही.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "resolve",
+        "determination"
+      ],
+      "deityOrMoodBadge": "संकल्प",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1773583653607-85125d1f9264?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_motivation_079",
@@ -1485,6 +1177,118 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1781625195544-4bedad2524aa?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_motivation_065",
+      "text": "आपल्या कौशल्यात इतके निपुण व्हा की जगाला तुमच्या कामाची दखल घ्यावीच लागेल.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "mastery",
+        "dedication"
+      ],
+      "deityOrMoodBadge": "सराव",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1546889405-19975f23ddb3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_051",
+      "text": "नयी शुरुआत के लिए किसी खास दिन का इंतजार मत करो, आज ही पहला कदम उठाओ।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "fresh start",
+        "courage"
+      ],
+      "deityOrMoodBadge": "नयी शुरुआत",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325139-bbd006cd3e5a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_037",
+      "text": "Every struggle you face today is building the foundation for tomorrow.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "growth",
+        "struggle"
+      ],
+      "deityOrMoodBadge": "Hope",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1711816769781-0a8194f44399?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_023",
+      "text": "Small daily disciplines build unshakeable inner strength over time.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "discipline",
+        "strength"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1777659026007-83a8be7983dd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_009",
+      "text": "મૌન રહીને કરેલી મહેનત એક દિવસ સફળતાનો પડઘो पाડે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "discipline",
+        "hard work"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1631777437196-d240f86f5e97?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_094",
+      "text": "Great empires of success are not built in haste; they demand quiet patience and unbreakable resolve.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "resolve"
+      ],
+      "deityOrMoodBadge": "Quiet Strength",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1788929500097-372916505ac2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_motivation_080",
       "text": "धीमे चलो मगर रुको मत; महान निर्माण समय और अटूट निष्ठा मांगते हैं।",
       "category": "motivation",
@@ -1502,6 +1306,118 @@
       "deityOrMoodBadge": "निरंतरता",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1660687446309-5030e137aab6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_066",
+      "text": "भूतकाळ विसरून आज पुन्हा नव्याने उभे राहणे हीच खरी ताकद आहे.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "courage",
+        "strength"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1693774418962-8c0b1d4a9e50?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_052",
+      "text": "भटकाव तुम्हें रोकेंगे, पर तुम्हारा लक्ष्य ही तुम्हारी असली पहचान बनेगा।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "focus",
+        "discipline"
+      ],
+      "deityOrMoodBadge": "एकाग्रता",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1544116677-f46470b8d04b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_038",
+      "text": "खामोशी से की गई मेहनत एक दिन शोर मचाती है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hardwork",
+        "discipline"
+      ],
+      "deityOrMoodBadge": "कर्म",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775513999069-318837c9b21b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_024",
+      "text": "Let your persistent efforts speak louder than your ambitions.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hard work",
+        "action"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1769114385454-6bc0abc84b51?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_010",
+      "text": "વહેલી સવારનો સંકલ્પ આખો દિવસ ઉર્જાથી ભરી દે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "purpose",
+        "morning"
+      ],
+      "deityOrMoodBadge": "જય શ્રી કૃષ્ણ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1622970706525-e8e5770cd3dd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_095",
+      "text": "Let your work be so pure that it needs no loud announcement, only quiet execution.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "integrity",
+        "discipline"
+      ],
+      "deityOrMoodBadge": "Integrity",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1761625887177-5574ce54f4d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_motivation_081",
@@ -1524,257 +1440,29 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1778365243035-03b38a64e15f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_motivation_082",
-      "text": "મોટા સપનાઓ સમય માગે છે; ઉતાવળ સાધનાને નષ્ટ કરે છે, ધૈર્ય તેને અમર બનાવે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "dreams"
-      ],
-      "deityOrMoodBadge": "ધૈર્ય",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1785680975815-59f143d1479d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_083",
-      "text": "ઈમાનદારીથી કરેલું નાનું કામ પણ દંભના મોટા અહંકાર કરતાં વધુ મૂલ્યવાન છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "integrity",
-        "work"
-      ],
-      "deityOrMoodBadge": "સત્ય",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1622541356000-fcd1ff935245?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_084",
-      "text": "પોતાના નિર્ધારિત માર્ગ પર ચાલવા માટે અથાંગ આત્મવિશ્વાસ અને શાંત શ્રદ્ધા જરૂરી છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "self belief",
-        "courage"
-      ],
-      "deityOrMoodBadge": "આત્મવિશ્વાસ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1773408152358-38f383848bc6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_085",
-      "text": "જે વ્યક્તિ પોતાના મનને જીતી લે છે, તે સમગ્ર સંસારને જીતવાની ક્ષમતા રાખે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "discipline",
-        "mindset"
-      ],
-      "deityOrMoodBadge": "સંકલ્પ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758164285285-ce4615a3906d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_086",
-      "text": "જ્યાં સુધી પરિણામ ન મળે ત્યાં સુધી શાંત રહીને કામ કરવું એ જ સાચી સાધના છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hard work",
-        "focus"
-      ],
-      "deityOrMoodBadge": "સાધના",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1774901128045-fc6da3a0dc28?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_087",
-      "text": "પડકારોથી ભાગવા કરતાં તેનો હિંમતપૂર્વક સામનો કરવો એ જ શ્રેષ્ઠ પુરુષાર્થ છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "courage",
-        "strength"
-      ],
-      "deityOrMoodBadge": "પુરુષાર્થ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1764386095901-0c555caadc19?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_088",
-      "text": "महान ध्येय गाठण्यासाठी असीम धैर्य आणि शांत सातत्य आवश्यक असते.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "perseverance"
-      ],
-      "deityOrMoodBadge": "धैर्य",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1761572591240-7903d05dccc5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_089",
-      "text": "आपल्या कामातील प्रामाणिकपणा हाच आपला खरा परिचय आणि सामर्थ्य आहे.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "integrity",
-        "work ethic"
-      ],
-      "deityOrMoodBadge": "निष्ठा",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1772282289442-6563a93dcffb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_090",
-      "text": "परिस्थिती कितीही कठीण असली तरी स्वतःवरचा विश्वास ढळू देऊ नका.",
+      "id": "seed_india_motivation_067",
+      "text": "लक्ष विचलित करणाऱ्या गोष्टींपासून दूर राहणे हीच प्रगतीची पहिली पायरी आहे.",
       "category": "motivation",
       "languageCode": "mr",
       "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-05",
+      "publishDate": "2026-11-30",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "self belief",
-        "courage"
-      ],
-      "deityOrMoodBadge": "आत्मविश्वास",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1763801174380-ac13419a7793?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_091",
-      "text": "जिंकण्याची खरी सुरुवात मनातील भीती संपल्यावरच होते.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "courage",
-        "mindset"
-      ],
-      "deityOrMoodBadge": "निर्भयता",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1776715139255-3068783e5bee?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_092",
-      "text": "शांतपणे केलेली मेहनत एक दिवस उघडपणे यशाचा जयघोष करते.",
-      "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hard work",
+        "focus",
         "discipline"
       ],
-      "deityOrMoodBadge": "साधना",
+      "deityOrMoodBadge": "ध्येय",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1704280419331-1772cae28639?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1601895905331-5c877f444583?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_motivation_093",
-      "text": "संकल्पाची ताकद मोठी असेल तर कोणतीही अडचण तुम्हाला रोखू शकत नाही.",
+      "id": "seed_india_motivation_053",
+      "text": "अपने हुनर को इतना निखारो कि तुम्हारी मेहनत ही तुम्हारा परिचय बन जाए।",
       "category": "motivation",
-      "languageCode": "mr",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "resolve",
-        "determination"
-      ],
-      "deityOrMoodBadge": "संकल्प",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1773583653607-85125d1f9264?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_094",
-      "text": "Great empires of success are not built in haste; they demand quiet patience and unbreakable resolve.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "resolve"
-      ],
-      "deityOrMoodBadge": "Quiet Strength",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1788929500097-372916505ac2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_095",
-      "text": "Let your work be so pure that it needs no loud announcement, only quiet execution.",
-      "category": "motivation",
-      "languageCode": "en_in",
+      "languageCode": "hi",
       "defaultTemplateId": "minimal_pure",
       "publishDate": "2026-11-30",
       "isFestival": false,
@@ -1782,12 +1470,67 @@
         "india"
       ],
       "tags": [
-        "integrity",
-        "discipline"
+        "craftsmanship",
+        "hard work"
       ],
-      "deityOrMoodBadge": "Integrity",
+      "deityOrMoodBadge": "अभ्यास",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1761625887177-5574ce54f4d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1780479764372-903555fd172a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_039",
+      "text": "ધીરજ અને સખત પરિશ્રમ આગળ મોટી તકલીફો પણ નાની લાગે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "hardwork"
+      ],
+      "deityOrMoodBadge": "સહનશીલતા",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1594731804139-d70328c07f4a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_025",
+      "text": "Trust the power of showing up for yourself, day after quiet day.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "self belief",
+        "perseverance"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1702814352773-8191f16906a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_011",
+      "text": "ધીરજ અને નિષ્ઠાથી કરેલું કામ ક્યારેય એળે નથી જતું.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "faith"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1608671612333-ffd3bf5467f9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_motivation_096",
@@ -1810,6 +1553,117 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1760904292847-cf62a8e1345a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_motivation_082",
+      "text": "મોટા સપનાઓ સમય માગે છે; ઉતાવળ સાધનાને નષ્ટ કરે છે, ધૈર્ય તેને અમર બનાવે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "dreams"
+      ],
+      "deityOrMoodBadge": "ધૈર્ય",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1785680975815-59f143d1479d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_068",
+      "text": "दररोजचा प्रामाणिक सराव तुम्हाला तुमच्या क्षेत्रातील निपुण बनवतो.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "practice",
+        "craftsmanship"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1718061474357-1511b1934a17?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_054",
+      "text": "पुराने पन्नों को बंद किए बिना, ज़िंदगी का नया अध्याय शुरू नहीं होता।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "fresh start",
+        "life"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1785474445369-409f6acec42b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_040",
+      "text": "शांतपणे केलेले कष्ट एक दिवस तुमचे नाव जगभर पोहोचવतील.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "saffron_bhakti",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "hardwork",
+        "discipline"
+      ],
+      "deityOrMoodBadge": "सत्यमेव जयते",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1548479019-1edbd60c39e2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_026",
+      "text": "गहरी चोट ही अक्सर इंसान को अंदर से मजबूत बनाती है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "resilience",
+        "strength"
+      ],
+      "deityOrMoodBadge": "आत्मविश्वास",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1781624355664-eacca15d8d67?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_012",
+      "text": "જાત પર ભરોસો રાખીને આજથી જ એક નવી શરૂઆત કરો.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "self belief",
+        "start"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1766869380049-03682d0bd583?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_motivation_097",
       "text": "Doubt cuts deeper than failure ever will. Trust your inner light and keep moving forward.",
       "category": "motivation",
@@ -1827,6 +1681,119 @@
       "deityOrMoodBadge": "Self Belief",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1615888967016-0c9f016f3507?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_083",
+      "text": "ઈમાનદારીથી કરેલું નાનું કામ પણ દંભના મોટા અહંકાર કરતાં વધુ મૂલ્યવાન છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "integrity",
+        "work"
+      ],
+      "deityOrMoodBadge": "સત્ય",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1622541356000-fcd1ff935245?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_069",
+      "text": "Do not let the noise of the crowd distract you from your quiet practice.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "focus",
+        "quiet work"
+      ],
+      "deityOrMoodBadge": "Quiet Focus",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1729247787394-40d6c18ea62c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_055",
+      "text": "शोर की दुनिया में अपने काम पर ध्यान देना ही असली साधना है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "focus",
+        "dedication"
+      ],
+      "deityOrMoodBadge": "आत्मसंयम",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1526887593587-a307ea5d46b4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_041",
+      "text": "Quiet perseverance turns impossible odds into undeniable success.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "perseverance",
+        "success"
+      ],
+      "deityOrMoodBadge": "Quiet Strength",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1544655205-dcbeb868c648?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_027",
+      "text": "મુશ્કેલીઓથી ડરવાને બદલે તેને પોતાની તાકાત બનાવો.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "courage",
+        "resilience"
+      ],
+      "deityOrMoodBadge": "હિંમત",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1783219865519-e056329eace7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_013",
+      "text": "નાની નાની ટેવો જ માણસનું મોટું ભવિષ્ય ઘડે છે.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "habits",
+        "discipline"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1635958850261-fcd0e2a9995f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_motivation_098",
@@ -1848,42 +1815,115 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1702814352762-4b8a5cd3f312?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_motivation_099",
-      "text": "Integrity in small deeds builds the foundation for extraordinary victories.",
+      "id": "seed_india_motivation_084",
+      "text": "પોતાના નિર્ધારિત માર્ગ પર ચાલવા માટે અથાંગ આત્મવિશ્વાસ અને શાંત શ્રદ્ધા જરૂરી છે.",
       "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-10",
+      "languageCode": "gu",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-27",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "integrity",
-        "character"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1702814352746-01fc23881513?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_100",
-      "text": "Arise, awake, and stop not until the goal is reached.",
-      "author": "Swami Vivekananda",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "resolve",
+        "self belief",
         "courage"
       ],
-      "deityOrMoodBadge": "Awakening",
+      "deityOrMoodBadge": "આત્મવિશ્વાસ",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1779109994692-8da4dc513db9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1773408152358-38f383848bc6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_070",
+      "text": "Starting fresh is not a loss; it is your chance to build better this time.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "fresh start",
+        "growth"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1606240174351-2d6976744e43?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_056",
+      "text": "प्रतिदिन का निरंतर अभ्यास ही साधारण इंसान को अपने काम का उस्ताद बनाता है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "mastery",
+        "consistency"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1597593873848-409a508574f9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_042",
+      "text": "संघर्ष जितना कठिन होगा, जीत उतनी ही शानदार होगी।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "struggle",
+        "victory"
+      ],
+      "deityOrMoodBadge": "संकल्प",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1768219565623-501f93ae384b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_028",
+      "text": "संकटांना घाबरू नका, तीच आपल्याला घडवण्याची संधी देतात.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "perseverance",
+        "growth"
+      ],
+      "deityOrMoodBadge": "जिद्द",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791341408067-c681e420b0c6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_motivation_014",
+      "text": "વિઘ્નો ગમે તેવા હોય, તમારો ઉત્સાહ ક્યારેય ન ઘટવા દો.",
+      "category": "motivation",
+      "languageCode": "gu",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "courage",
+        "perseverance"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1598909317747-5bce614abdbd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     }
   ]
 }

@@ -3,1444 +3,48 @@
   "bucket": "global_faith",
   "region": "global",
   "category": "faith",
-  "count": 100,
-  "updatedAt": "2026-12-09T19:40:17.734Z",
+  "count": 102,
+  "updatedAt": "2026-12-10T10:35:45.637Z",
   "quotes": [
     {
-      "id": "seed_global_faith_001",
-      "text": "Sunday morning invites us to lay down the week's heavy burdens and breathe in the quiet grace of unhurried rest.",
+      "id": "seed_global_faith_099",
+      "text": "As this new day begins, quiet my anxieties and clothe me in Your steady, serving grace.",
       "category": "faith",
       "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
+      "defaultTemplateId": "winter_linen",
       "publishDate": "2026-12-10",
-      "dayOfWeek": 7,
       "isFestival": false,
       "regions": [
         "west"
       ],
       "tags": [
-        "sunday grace",
-        "rest",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760839937747-232a62aea79b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_002",
-      "text": "In the gentle quiet of this morning, let your soul find its anchor in simple, steady hope.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-09",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "quiet prayer",
-        "hope",
-        "faith"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1790589029281-99e004f3b1c3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_003",
-      "text": "May the peace of Sunday settle over your home, bringing warmth, healing, and deep gratitude.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-08",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "gratitude",
-        "home",
-        "blessing"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1781624355613-4ed465f6a551?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_004",
-      "text": "Slow down your steps today. Listen to the quiet whispers of grace guiding your heart toward peace.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-07",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "unhurried rest",
-        "grace",
-        "soul"
-      ],
-      "deityOrMoodBadge": "Quiet Rest",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1596169439431-73ca2ac945c7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_005",
-      "text": "A grateful heart is the quietest sanctuary where faith finds room to breathe and grow.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "gratitude",
-        "sanctuary",
-        "faith"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1517216252749-a49ef3c08455?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_006",
-      "text": "Let the morning light remind you that every new day is an unwritten canvas of divine mercy.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "mercy",
-        "morning light",
-        "hope"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1604842591960-5ce2a7933397?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_007",
-      "text": "There is sacred strength in simply sitting still and trusting the path that brought you here.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-04",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "trust",
-        "strength",
-        "stillness"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1687436583975-1ea5a34becc2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_008",
-      "text": "Receive this Sunday as a gift of breathing space—a holy pause between yesterday and tomorrow.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-03",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "sunday",
-        "rest",
-        "pause"
-      ],
-      "deityOrMoodBadge": "Quiet Rest",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1645038151657-dafdef4611f0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_009",
-      "text": "In every whispered prayer of thanks, the heart aligns with the quiet rhythm of grace.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "prayer",
-        "gratitude",
-        "peace"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1713262846906-099b5c1131a2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_010",
-      "text": "May your coffee be warm, your morning unhurried, and your spirit enveloped in quiet grace.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-01",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "warmth",
-        "sunday",
-        "grace"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1593347038632-a3da8e429092?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_011",
-      "text": "Faith isn't always shouting from the rooftops; often, it is a quiet sigh of trust in the dark.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "faith",
-        "trust",
-        "quiet prayer"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1489321336462-efe12c02d099?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_012",
-      "text": "Take refuge in the stillness today. Let go of what was and rest in what is.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-29",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "stillness",
-        "rest",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1691753281437-fdea6191f46f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_013",
-      "text": "Gratitude turns what we have into enough, and every ordinary moment into a sacred blessing.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "gratitude",
-        "blessing",
-        "abundance"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1624854518123-02d06ac9e469?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_014",
-      "text": "Let the gentle quiet of this day restore the places inside you that have grown tired.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-11-27",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "rest",
-        "restoration",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Quiet Rest",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1594716233209-8a3840e19655?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_015",
-      "text": "A Sunday well spent brings a week of content. Anchor your heart in peace before the dawn breaks.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "sunday",
         "peace",
-        "contentment"
+        "grace",
+        "morning prayer"
       ],
-      "deityOrMoodBadge": "Sunday Grace",
+      "deityOrMoodBadge": "Soft Dawn",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1768154460611-9100cbbd146f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1587654094848-f0b347e97797?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_faith_016",
-      "text": "Count your mercies like morning stars—each one a quiet reminder of an unfailing love.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "mercies",
-        "love",
-        "gratitude"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1589449023739-3b84399404c1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_017",
-      "text": "True worship often happens without words—just a heart laid open in deep, thankful surrender.",
+      "id": "seed_global_faith_085",
+      "text": "Lord, shape my thoughts with Your wisdom so I may bring clarity where there is confusion.",
       "category": "faith",
       "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-08",
-      "dayOfWeek": 7,
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
         "west"
       ],
       "tags": [
-        "worship",
-        "surrender",
+        "wisdom",
+        "clarity",
         "prayer"
       ],
+      "deityOrMoodBadge": "Soft Dawn",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1788303214129-6247d6210d81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_018",
-      "text": "May your spirit feel lighter today, unburdened by worry and cradled in timeless grace.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-07",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "grace",
-        "lightness",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762565155227-d29333bf4020?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_019",
-      "text": "Breathe deep. You are held, you are guided, and you are deeply loved this very moment.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "loved",
-        "guided",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Quiet Rest",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1662180417642-3e5995716254?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_020",
-      "text": "Let the stillness of Sunday morning wash away the noise and clutter of the passing week.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-05",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "stillness",
-        "sunday",
-        "quiet"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1627551202544-a234f9581950?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_021",
-      "text": "There is a quiet holiness in a cup of tea, an open book, and an unhurried morning.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-04",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "holiness",
-        "morning",
-        "simplicity"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1691513217211-9ed733933c92?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_022",
-      "text": "Turn your worries into quiet prayers and watch how gently peace fills the empty spaces.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "prayer",
-        "peace",
-        "trust"
-      ],
-      "deityOrMoodBadge": "Quiet Rest",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1664363430817-872a2b80c49d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_023",
-      "text": "May your heart be a garden of gratitude, watered by daily grace and warmed by quiet hope.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "gratitude",
-        "garden",
-        "hope"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1666554928551-718e72f9723a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_024",
-      "text": "Rest is not a luxury; it is a sacred rhythm built into the very fabric of our souls.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-01",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "rest",
-        "sacred",
-        "soul"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1731176999274-ef56fee88012?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_025",
-      "text": "As the sun rises today, let thanksgiving be the first melody that echoes in your heart.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-30",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "sunrise",
-        "thanksgiving",
-        "heart"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1565464089202-6b5d0ba084de?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_026",
-      "text": "When the path ahead is hidden in mist, trust the hand that guides your very next step.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "faith",
-        "trust"
-      ],
-      "deityOrMoodBadge": "Divine Timing",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1704035180188-84b458ce1eb5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_027",
-      "text": "God's timing is never rushed, never late, and always perfectly tailored for your soul.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "faith",
-        "patience"
-      ],
-      "deityOrMoodBadge": "Divine Timing",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1731177002720-653b31ec36b8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_028",
-      "text": "Even in the darkest valley, hope is a quiet spark that refuses to be extinguished.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "hope",
-        "light"
-      ],
-      "deityOrMoodBadge": "Steadfast Hope",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1750568744519-6d32bb73fd22?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_029",
-      "text": "Rest your weary heart today. What is divine grace has prepared for you will not pass you by.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-10",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "rest",
-        "faith"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1661245433488-9d7860be0f26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_030",
-      "text": "Uncertainty is merely the canvas where divine grace paints its quietest masterpieces.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "grace",
-        "trust"
-      ],
-      "deityOrMoodBadge": "Quiet Faith",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1674493558187-bf8cacec88d6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_031",
-      "text": "Thankfulness converts everyday moments into quiet sanctuaries of peace.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "gratitude",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Heartfelt Thanks",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775571549876-8014f4a66836?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_032",
-      "text": "You do not need to see the whole staircase to take a single step in faith.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "faith",
-        "courage"
-      ],
-      "deityOrMoodBadge": "Quiet Faith",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1769969459415-0d7338e60e4d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_033",
-      "text": "In the waiting room of life, hope is the song that keeps our spirit steadfast.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "hope",
-        "patience"
-      ],
-      "deityOrMoodBadge": "Steadfast Hope",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_034",
-      "text": "May the peace of this Sunday morning settle deeply into your heart and home.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-05",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "sunday",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1677088359746-9213fd17a17d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_035",
-      "text": "Grace does not demand perfection; it simply asks you to come as you are.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "grace",
-        "acceptance"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1609523235355-82f40b23a6f2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_036",
-      "text": "When answers are slow to come, let quiet trust be your anchor in the storm.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "trust",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Quiet Faith",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1444724334165-e7050f2229a1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_037",
-      "text": "A grateful heart sees blessings even in the seeds that have not yet bloomed.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "gratitude",
-        "hope"
-      ],
-      "deityOrMoodBadge": "Heartfelt Thanks",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1729013315108-1ee4f528f84e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_038",
-      "text": "Quiet your soul today; the same love that holds the stars is holding you.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "faith",
-        "love"
-      ],
-      "deityOrMoodBadge": "Quiet Prayer",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1673083636122-107bf34f8db7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_039",
-      "text": "Hope is not the absence of doubt, but the quiet whisper that God is still good.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "hope",
-        "trust"
-      ],
-      "deityOrMoodBadge": "Steadfast Hope",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1665162848578-6fefca8e76d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_040",
-      "text": "Scatter your worries like autumn leaves and let divine grace restore your peace.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "peace",
-        "grace"
-      ],
-      "deityOrMoodBadge": "Quiet Prayer",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1608029550343-c368870178ca?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_041",
-      "text": "Sunday carries a gentle reminder: you are allowed to rest and simply be.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-28",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "sunday",
-        "rest"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1691862041020-8b00c32b84d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_042",
-      "text": "Trust the unfolding of your story; every season serves a divine purpose.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "trust",
-        "purpose"
-      ],
-      "deityOrMoodBadge": "Divine Timing",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1662568136531-1cbb8b41338a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_043",
-      "text": "In every whispered prayer, love hears what words can never fully express.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "prayer",
-        "love"
-      ],
-      "deityOrMoodBadge": "Quiet Prayer",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1643299340054-99bccf7a2db3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_044",
-      "text": "Gratitude opens our eyes to the quiet miracles unfolding all around us.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "gratitude",
-        "miracles"
-      ],
-      "deityOrMoodBadge": "Heartfelt Thanks",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1610108668370-3694da6e665f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_045",
-      "text": "Hold fast to hope, for the dawn has never failed to break after the night.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "hope",
-        "dawn"
-      ],
-      "deityOrMoodBadge": "Steadfast Hope",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1722858343903-7de9e4491cc8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_046",
-      "text": "Let go of the timeline you created and embrace the timing you were given.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "trust",
-        "patience"
-      ],
-      "deityOrMoodBadge": "Divine Timing",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1630131779357-1e3c803d37d9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_047",
-      "text": "May your heart find quiet strength in knowing you are never truly alone.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "strength",
-        "faith"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1682936586931-8ed31b8e2d43?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_048",
-      "text": "A single thankful breath can turn a heavy day into a sacred doorway to peace.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "gratitude",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Heartfelt Thanks",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1686081530942-c5b76dbf4942?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_049",
-      "text": "Be still today. God is working in the silent spaces you cannot yet see.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "faith",
-        "stillness"
-      ],
-      "deityOrMoodBadge": "Quiet Faith",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1546975313-c2a873d092d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_050",
-      "text": "May this quiet Sabbath bring rest to your mind, warmth to your heart, and peace to your home.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-03",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "sabbath",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1794665322257-618de207bc65?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_051",
-      "text": "The smell of morning coffee and a house at rest are small mercies that whisper grace.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "morning light",
-        "home",
-        "blessings"
-      ],
-      "deityOrMoodBadge": "Quiet Morning",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760454220892-2fe92960cb29?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_052",
-      "text": "May your kitchen always be warm and your table surrounded by laughter and love.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "family",
-        "home",
-        "gratitude"
-      ],
-      "deityOrMoodBadge": "Daily Bread",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758243488496-e722a506c53e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_053",
-      "text": "There is holy quiet in the way sunlight rests on a quiet Tuesday afternoon.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "daylight",
-        "presence",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Soft Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1767850677999-8dab18e1e513?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_054",
-      "text": "Thank You, Lord, for the familiar footsteps that make this house a true home.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "prayer",
-        "home",
-        "family"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1789146689984-c2cce497693f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_055",
-      "text": "A soft word from a loved one can heal the weary corners of a long day.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "loved ones",
-        "comfort",
-        "kindness"
-      ],
-      "deityOrMoodBadge": "Heartfelt",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1795231969940-e424f9076c1d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_056",
-      "text": "Sundays are for folded hands, slow coffee, and thanking God for the journey so far.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-27",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "sabbath",
-        "coffee",
-        "sunday"
-      ],
-      "deityOrMoodBadge": "Sunday Rest",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1767601047601-beb016409dc0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_057",
-      "text": "Notice the small kindnesses given today; they are breadcrumbs from heaven.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "miracles",
-        "grace",
-        "awareness"
-      ],
-      "deityOrMoodBadge": "Small Mercies",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758304295760-34c6ddb5a98b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_058",
-      "text": "When we count our blessings, the walls of our home feel wider and brighter.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "gratitude",
-        "home",
-        "joy"
-      ],
-      "deityOrMoodBadge": "Abundant Heart",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1786728193994-ebc7f5a77eee?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_059",
-      "text": "Lord, bless the hands that prepare our meals and the hearts that share them.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "table prayer",
-        "family",
-        "blessing"
-      ],
-      "deityOrMoodBadge": "Daily Bread",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1793461103123-4a3ee0f9f280?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_060",
-      "text": "The simple gift of a shared cup of tea can mend what fatigue tries to break.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "friendship",
-        "comfort",
-        "tea"
-      ],
-      "deityOrMoodBadge": "Shared Moments",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1761800459257-51dc80488352?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_061",
-      "text": "Let gratitude be the first voice you hear when you open your eyes each morning.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "morning",
-        "thankfulness",
-        "awakening"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1768072313343-c13308a2ca5d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_062",
-      "text": "Safe within four walls and warm beneath a blanket, we find our everyday sanctuary.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "sanctuary",
-        "safety",
-        "home"
-      ],
-      "deityOrMoodBadge": "Safe Haven",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1763295714571-01cdbb39aa14?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_063",
-      "text": "A heart that looks for goodness will find it hiding in the most ordinary places.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "optimism",
-        "faith",
-        "beauty"
-      ],
-      "deityOrMoodBadge": "Pure Vision",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1763128062815-91867d84367b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_064",
-      "text": "May your evening be filled with the sweet relief of a day well lived and loved.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "evening",
-        "peace",
-        "rest"
-      ],
-      "deityOrMoodBadge": "Evening Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1573131153082-dcd70e318e0c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_065",
-      "text": "Home is not just a place we dwell, but the love that waits for us at the door.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "home",
-        "family",
-        "love"
-      ],
-      "deityOrMoodBadge": "Warm Hearth",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1779114690607-57d5b0a2c562?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_066",
-      "text": "Thank God for the laughter of children echoing through the halls of an ordinary day.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "children",
-        "joy",
-        "laughter"
-      ],
-      "deityOrMoodBadge": "Pure Joy",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791631589804-bf0a54a530dc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_067",
-      "text": "In the quiet hum of the refrigerator and the ticking clock, God keeps watch.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "presence",
-        "quietude",
-        "faith"
-      ],
-      "deityOrMoodBadge": "Divine Care",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762490100892-7d714ddf1ab8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_068",
-      "text": "A Sunday well spent brings a content heart and strength for the week ahead.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-29",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "sunday",
-        "rest",
-        "renewal"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1759627025419-f34a73ecbd0c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_069",
-      "text": "The soft patter of rain on the roof is a lullaby written by the Creator.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "rain",
-        "nature",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Nature's Lullaby",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791631589823-bc2f7ebc338c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_070",
-      "text": "Praise be for old friends who know our flaws and love our stories anyway.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "friendship",
-        "grace",
-        "love"
-      ],
-      "deityOrMoodBadge": "Deep Bonds",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1790361109853-24567834a171?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1792552597990-17c0a176f8a4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_faith_071",
@@ -1464,6 +68,191 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1774812254364-2204d7b75b61?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_faith_057",
+      "text": "Notice the small kindnesses given today; they are breadcrumbs from heaven.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "miracles",
+        "grace",
+        "awareness"
+      ],
+      "deityOrMoodBadge": "Small Mercies",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758304295760-34c6ddb5a98b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_043",
+      "text": "In every whispered prayer, love hears what words can never fully express.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "prayer",
+        "love"
+      ],
+      "deityOrMoodBadge": "Quiet Prayer",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1643299340054-99bccf7a2db3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_029",
+      "text": "Rest your weary heart today. What is divine grace has prepared for you will not pass you by.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-10",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "rest",
+        "faith"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1661245433488-9d7860be0f26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_015",
+      "text": "A Sunday well spent brings a week of content. Anchor your heart in peace before the dawn breaks.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-10",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "sunday",
+        "peace",
+        "contentment"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1768154460611-9100cbbd146f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_001",
+      "text": "Sunday morning invites us to lay down the week's heavy burdens and breathe in the quiet grace of unhurried rest.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-10",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "sunday grace",
+        "rest",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760839937747-232a62aea79b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_24",
+      "text": "Gratitude turns what we have into enough, and opens the door to abundance.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "abundance",
+        "grace"
+      ],
+      "deityOrMoodBadge": "Gratitude",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760405451113-c2d674dacf64?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4OTg5NDB8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_23",
+      "text": "Faith is the quiet anchor that holds fast when the winds of life shift.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "faith",
+        "anchor",
+        "trust"
+      ],
+      "deityOrMoodBadge": "Faith",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775485484256-56419c57af82?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4OTg5NDB8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_100",
+      "text": "Grant me a heart that overflows with gratitude and hands willing to share Your blessings.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "generosity",
+        "blessing"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1622541347076-4502d9dc16fd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_086",
+      "text": "Pour Your gentle spirit into my soul this morning, washing away haste and worry.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "calm",
+        "gentleness",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775700676054-e01fcd337c13?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_faith_072",
       "text": "A clean mug, a favorite blanket, and a heart full of thanks—what more is needed?",
       "category": "gratitude",
@@ -1483,6 +272,129 @@
       "deityOrMoodBadge": "Simple Gifts",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1784288195848-bc8fa9b5d89d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_058",
+      "text": "When we count our blessings, the walls of our home feel wider and brighter.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "home",
+        "joy"
+      ],
+      "deityOrMoodBadge": "Abundant Heart",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1786728193994-ebc7f5a77eee?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_044",
+      "text": "Gratitude opens our eyes to the quiet miracles unfolding all around us.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "miracles"
+      ],
+      "deityOrMoodBadge": "Heartfelt Thanks",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1610108668370-3694da6e665f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_030",
+      "text": "Uncertainty is merely the canvas where divine grace paints its quietest masterpieces.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "grace",
+        "trust"
+      ],
+      "deityOrMoodBadge": "Quiet Faith",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1674493558187-bf8cacec88d6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_016",
+      "text": "Count your mercies like morning stars—each one a quiet reminder of an unfailing love.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "mercies",
+        "love",
+        "gratitude"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1589449023739-3b84399404c1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_002",
+      "text": "In the gentle quiet of this morning, let your soul find its anchor in simple, steady hope.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "quiet prayer",
+        "hope",
+        "faith"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1790589029281-99e004f3b1c3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_087",
+      "text": "Equip me with the quiet fortitude needed to lift up someone who stumbles today.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "strength",
+        "service",
+        "compassion"
+      ],
+      "deityOrMoodBadge": "Quiet Prayer",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1772581602416-5d153a664704?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_faith_073",
@@ -1506,290 +418,105 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1787071319112-009eeade66ad?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_faith_074",
-      "text": "Every small act of care within these walls is a prayer made visible.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "kindness",
-        "home",
-        "action"
-      ],
-      "deityOrMoodBadge": "Silent Prayer",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1688040697056-14d0b1bb5653?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_075",
-      "text": "Thank You, Lord, for the quiet miracles of health, shelter, and another sunrise.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "sunrise",
-        "health",
-        "gratitude"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762996568654-469f10915e84?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_076",
-      "text": "Lord, grant me the gentleness to touch wounded hearts with quiet grace today.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "morning prayer",
-        "gentleness",
-        "grace"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1765460988561-1306edccd8c8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_077",
-      "text": "As the sun rises, fill my mind with Your wisdom and my hands with Your steady strength.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "wisdom",
-        "strength",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Quiet Prayer",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1766179864686-35977500ead1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_078",
-      "text": "Grant me the patience to listen before I speak, and the grace to serve without looking for applause.",
+      "id": "seed_global_faith_059",
+      "text": "Lord, bless the hands that prepare our meals and the hearts that share them.",
       "category": "faith",
       "languageCode": "en_global",
       "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-03",
+      "publishDate": "2026-12-08",
       "isFestival": false,
       "regions": [
         "west",
         "global"
       ],
       "tags": [
-        "service",
-        "patience",
-        "wisdom"
+        "table prayer",
+        "family",
+        "blessing"
       ],
-      "deityOrMoodBadge": "Sunday Grace",
+      "deityOrMoodBadge": "Daily Bread",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1785253548514-215b69cd8f71?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1793461103123-4a3ee0f9f280?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_faith_079",
-      "text": "Father, make my spirit soft enough to hold another's burden without growing weary.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "compassion",
-        "strength",
-        "prayer"
-      ],
-      "deityOrMoodBadge": "Soft Dawn",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791739567253-85d305045b2e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_080",
-      "text": "Awakening to Your light, I ask for the courage to walk humbly and serve faithfully today.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "courage",
-        "humility",
-        "service"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1748684333045-bb23bde31f95?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_081",
-      "text": "Lord, lace my words with kindness this morning so I may bring comfort to those I meet.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "kindness",
-        "comfort",
-        "prayer"
-      ],
-      "deityOrMoodBadge": "Quiet Prayer",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1646353901907-3d65f4f32e5e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_082",
-      "text": "Give me the wisdom to recognize the quiet opportunities to do good that cross my path today.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "wisdom",
-        "guidance",
-        "service"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1681134087422-02c3d2a345e9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_083",
-      "text": "Thank You for this new day, and for the strength to be an instrument of Your peace.",
-      "category": "gratitude",
-      "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "peace",
-        "gratitude",
-        "strength"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1766004436632-982e9866259c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_084",
-      "text": "May my heart remain tender in a troubled world, anchored deeply in Your endless love.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "love",
-        "faith",
-        "gentleness"
-      ],
-      "deityOrMoodBadge": "Quiet Prayer",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1792134886291-ad2e12e36eb8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_085",
-      "text": "Lord, shape my thoughts with Your wisdom so I may bring clarity where there is confusion.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "wisdom",
-        "clarity",
-        "prayer"
-      ],
-      "deityOrMoodBadge": "Soft Dawn",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1792552597990-17c0a176f8a4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_086",
-      "text": "Pour Your gentle spirit into my soul this morning, washing away haste and worry.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "calm",
-        "gentleness",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775700676054-e01fcd337c13?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_087",
-      "text": "Equip me with the quiet fortitude needed to lift up someone who stumbles today.",
+      "id": "seed_global_faith_045",
+      "text": "Hold fast to hope, for the dawn has never failed to break after the night.",
       "category": "faith",
       "languageCode": "en_global",
       "defaultTemplateId": "winter_linen",
       "publishDate": "2026-12-08",
       "isFestival": false,
       "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "hope",
+        "dawn"
+      ],
+      "deityOrMoodBadge": "Steadfast Hope",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1722858343903-7de9e4491cc8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_031",
+      "text": "Thankfulness converts everyday moments into quiet sanctuaries of peace.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Heartfelt Thanks",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775571549876-8014f4a66836?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_017",
+      "text": "True worship often happens without words—just a heart laid open in deep, thankful surrender.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
         "west"
       ],
       "tags": [
-        "strength",
-        "service",
-        "compassion"
+        "worship",
+        "surrender",
+        "prayer"
       ],
-      "deityOrMoodBadge": "Quiet Prayer",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1772581602416-5d153a664704?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1788303214129-6247d6210d81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_003",
+      "text": "May the peace of Sunday settle over your home, bringing warmth, healing, and deep gratitude.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-08",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "gratitude",
+        "home",
+        "blessing"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1781624355613-4ed465f6a551?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_faith_088",
@@ -1813,6 +540,130 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1675735119126-576318d5b5fa?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_faith_074",
+      "text": "Every small act of care within these walls is a prayer made visible.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "kindness",
+        "home",
+        "action"
+      ],
+      "deityOrMoodBadge": "Silent Prayer",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1688040697056-14d0b1bb5653?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_060",
+      "text": "The simple gift of a shared cup of tea can mend what fatigue tries to break.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "friendship",
+        "comfort",
+        "tea"
+      ],
+      "deityOrMoodBadge": "Shared Moments",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1761800459257-51dc80488352?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_046",
+      "text": "Let go of the timeline you created and embrace the timing you were given.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "trust",
+        "patience"
+      ],
+      "deityOrMoodBadge": "Divine Timing",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1630131779357-1e3c803d37d9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_032",
+      "text": "You do not need to see the whole staircase to take a single step in faith.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "faith",
+        "courage"
+      ],
+      "deityOrMoodBadge": "Quiet Faith",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1769969459415-0d7338e60e4d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_018",
+      "text": "May your spirit feel lighter today, unburdened by worry and cradled in timeless grace.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-07",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "grace",
+        "lightness",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1762565155227-d29333bf4020?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_004",
+      "text": "Slow down your steps today. Listen to the quiet whispers of grace guiding your heart toward peace.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-07",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "unhurried rest",
+        "grace",
+        "soul"
+      ],
+      "deityOrMoodBadge": "Quiet Rest",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1596169439431-73ca2ac945c7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDMwNnww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_faith_089",
       "text": "Father, give me eyes to see the lonely and a heart ready to extend Your welcome.",
       "category": "faith",
@@ -1831,6 +682,129 @@
       "deityOrMoodBadge": "Sunday Grace",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1769129026206-e9cb83e550dd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_075",
+      "text": "Thank You, Lord, for the quiet miracles of health, shelter, and another sunrise.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "sunrise",
+        "health",
+        "gratitude"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1762996568654-469f10915e84?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_061",
+      "text": "Let gratitude be the first voice you hear when you open your eyes each morning.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "morning",
+        "thankfulness",
+        "awakening"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1768072313343-c13308a2ca5d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_047",
+      "text": "May your heart find quiet strength in knowing you are never truly alone.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "strength",
+        "faith"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1682936586931-8ed31b8e2d43?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_033",
+      "text": "In the waiting room of life, hope is the song that keeps our spirit steadfast.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "hope",
+        "patience"
+      ],
+      "deityOrMoodBadge": "Steadfast Hope",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_019",
+      "text": "Breathe deep. You are held, you are guided, and you are deeply loved this very moment.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "loved",
+        "guided",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Quiet Rest",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1662180417642-3e5995716254?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_005",
+      "text": "A grateful heart is the quietest sanctuary where faith finds room to breathe and grow.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "sanctuary",
+        "faith"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1517216252749-a49ef3c08455?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_faith_090",
@@ -1854,6 +828,129 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1792552597973-c1dad75c9ebe?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjh8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_faith_076",
+      "text": "Lord, grant me the gentleness to touch wounded hearts with quiet grace today.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "morning prayer",
+        "gentleness",
+        "grace"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1765460988561-1306edccd8c8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_062",
+      "text": "Safe within four walls and warm beneath a blanket, we find our everyday sanctuary.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "sanctuary",
+        "safety",
+        "home"
+      ],
+      "deityOrMoodBadge": "Safe Haven",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1763295714571-01cdbb39aa14?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_048",
+      "text": "A single thankful breath can turn a heavy day into a sacred doorway to peace.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Heartfelt Thanks",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1686081530942-c5b76dbf4942?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_034",
+      "text": "May the peace of this Sunday morning settle deeply into your heart and home.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "sunday",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1677088359746-9213fd17a17d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_020",
+      "text": "Let the stillness of Sunday morning wash away the noise and clutter of the passing week.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-05",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "stillness",
+        "sunday",
+        "quiet"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1627551202544-a234f9581950?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_006",
+      "text": "Let the morning light remind you that every new day is an unwritten canvas of divine mercy.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "mercy",
+        "morning light",
+        "hope"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1604842591960-5ce2a7933397?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_faith_091",
       "text": "When my own energy fails, be the deep well of strength from which I draw to serve others.",
       "category": "faith",
@@ -1872,6 +969,128 @@
       "deityOrMoodBadge": "Soft Dawn",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1788724773929-17de78c31b09?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_077",
+      "text": "As the sun rises, fill my mind with Your wisdom and my hands with Your steady strength.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "wisdom",
+        "strength",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Quiet Prayer",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1766179864686-35977500ead1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_063",
+      "text": "A heart that looks for goodness will find it hiding in the most ordinary places.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "optimism",
+        "faith",
+        "beauty"
+      ],
+      "deityOrMoodBadge": "Pure Vision",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1763128062815-91867d84367b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_049",
+      "text": "Be still today. God is working in the silent spaces you cannot yet see.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "faith",
+        "stillness"
+      ],
+      "deityOrMoodBadge": "Quiet Faith",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1546975313-c2a873d092d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_035",
+      "text": "Grace does not demand perfection; it simply asks you to come as you are.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "grace",
+        "acceptance"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1609523235355-82f40b23a6f2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_021",
+      "text": "There is a quiet holiness in a cup of tea, an open book, and an unhurried morning.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-04",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "holiness",
+        "morning",
+        "simplicity"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1691513217211-9ed733933c92?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_007",
+      "text": "There is sacred strength in simply sitting still and trusting the path that brought you here.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-04",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "trust",
+        "strength",
+        "stillness"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1687436583975-1ea5a34becc2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_faith_092",
@@ -1895,6 +1114,130 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1770995307508-5d40bddf056a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_faith_078",
+      "text": "Grant me the patience to listen before I speak, and the grace to serve without looking for applause.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "service",
+        "patience",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1785253548514-215b69cd8f71?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_064",
+      "text": "May your evening be filled with the sweet relief of a day well lived and loved.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "evening",
+        "peace",
+        "rest"
+      ],
+      "deityOrMoodBadge": "Evening Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1573131153082-dcd70e318e0c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_050",
+      "text": "May this quiet Sabbath bring rest to your mind, warmth to your heart, and peace to your home.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-03",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "sabbath",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1794665322257-618de207bc65?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_036",
+      "text": "When answers are slow to come, let quiet trust be your anchor in the storm.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "trust",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Quiet Faith",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1444724334165-e7050f2229a1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_022",
+      "text": "Turn your worries into quiet prayers and watch how gently peace fills the empty spaces.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "prayer",
+        "peace",
+        "trust"
+      ],
+      "deityOrMoodBadge": "Quiet Rest",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1664363430817-872a2b80c49d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_008",
+      "text": "Receive this Sunday as a gift of breathing space—a holy pause between yesterday and tomorrow.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-03",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "sunday",
+        "rest",
+        "pause"
+      ],
+      "deityOrMoodBadge": "Quiet Rest",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1645038151657-dafdef4611f0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_faith_093",
       "text": "Lord, grant me the discernment to know when to speak and the grace of healing silence.",
       "category": "faith",
@@ -1913,6 +1256,129 @@
       "deityOrMoodBadge": "Quiet Prayer",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1687166431515-123c0419a89b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_079",
+      "text": "Father, make my spirit soft enough to hold another's burden without growing weary.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "compassion",
+        "strength",
+        "prayer"
+      ],
+      "deityOrMoodBadge": "Soft Dawn",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791739567253-85d305045b2e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_065",
+      "text": "Home is not just a place we dwell, but the love that waits for us at the door.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "home",
+        "family",
+        "love"
+      ],
+      "deityOrMoodBadge": "Warm Hearth",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1779114690607-57d5b0a2c562?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_051",
+      "text": "The smell of morning coffee and a house at rest are small mercies that whisper grace.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "morning light",
+        "home",
+        "blessings"
+      ],
+      "deityOrMoodBadge": "Quiet Morning",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760454220892-2fe92960cb29?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_037",
+      "text": "A grateful heart sees blessings even in the seeds that have not yet bloomed.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "hope"
+      ],
+      "deityOrMoodBadge": "Heartfelt Thanks",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1729013315108-1ee4f528f84e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_023",
+      "text": "May your heart be a garden of gratitude, watered by daily grace and warmed by quiet hope.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "garden",
+        "hope"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1666554928551-718e72f9723a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_009",
+      "text": "In every whispered prayer of thanks, the heart aligns with the quiet rhythm of grace.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "prayer",
+        "gratitude",
+        "peace"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1713262846906-099b5c1131a2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_faith_094",
@@ -1936,6 +1402,129 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1512641406448-6574e777bec6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_faith_080",
+      "text": "Awakening to Your light, I ask for the courage to walk humbly and serve faithfully today.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "courage",
+        "humility",
+        "service"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1748684333045-bb23bde31f95?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_066",
+      "text": "Thank God for the laughter of children echoing through the halls of an ordinary day.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "children",
+        "joy",
+        "laughter"
+      ],
+      "deityOrMoodBadge": "Pure Joy",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791631589804-bf0a54a530dc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_052",
+      "text": "May your kitchen always be warm and your table surrounded by laughter and love.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "family",
+        "home",
+        "gratitude"
+      ],
+      "deityOrMoodBadge": "Daily Bread",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758243488496-e722a506c53e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_038",
+      "text": "Quiet your soul today; the same love that holds the stars is holding you.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "faith",
+        "love"
+      ],
+      "deityOrMoodBadge": "Quiet Prayer",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1673083636122-107bf34f8db7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_024",
+      "text": "Rest is not a luxury; it is a sacred rhythm built into the very fabric of our souls.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-01",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "rest",
+        "sacred",
+        "soul"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1731176999274-ef56fee88012?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_010",
+      "text": "May your coffee be warm, your morning unhurried, and your spirit enveloped in quiet grace.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-01",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "warmth",
+        "sunday",
+        "grace"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1593347038632-a3da8e429092?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_faith_095",
       "text": "Fill my morning with quiet trust so I can face whatever demands the day brings.",
       "category": "faith",
@@ -1954,6 +1543,130 @@
       "deityOrMoodBadge": "Soft Dawn",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1503117388374-af436bb2be2c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_081",
+      "text": "Lord, lace my words with kindness this morning so I may bring comfort to those I meet.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "kindness",
+        "comfort",
+        "prayer"
+      ],
+      "deityOrMoodBadge": "Quiet Prayer",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1646353901907-3d65f4f32e5e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_067",
+      "text": "In the quiet hum of the refrigerator and the ticking clock, God keeps watch.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "presence",
+        "quietude",
+        "faith"
+      ],
+      "deityOrMoodBadge": "Divine Care",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1762490100892-7d714ddf1ab8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_053",
+      "text": "There is holy quiet in the way sunlight rests on a quiet Tuesday afternoon.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "daylight",
+        "presence",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Soft Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1767850677999-8dab18e1e513?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_039",
+      "text": "Hope is not the absence of doubt, but the quiet whisper that God is still good.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "hope",
+        "trust"
+      ],
+      "deityOrMoodBadge": "Steadfast Hope",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1665162848578-6fefca8e76d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_025",
+      "text": "As the sun rises today, let thanksgiving be the first melody that echoes in your heart.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-30",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "sunrise",
+        "thanksgiving",
+        "heart"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1565464089202-6b5d0ba084de?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_011",
+      "text": "Faith isn't always shouting from the rooftops; often, it is a quiet sigh of trust in the dark.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "faith",
+        "trust",
+        "quiet prayer"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1489321336462-efe12c02d099?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_faith_096",
@@ -1977,6 +1690,128 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1696332223399-5238fd1ca9d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_faith_082",
+      "text": "Give me the wisdom to recognize the quiet opportunities to do good that cross my path today.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "wisdom",
+        "guidance",
+        "service"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1681134087422-02c3d2a345e9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_068",
+      "text": "A Sunday well spent brings a content heart and strength for the week ahead.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-29",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "sunday",
+        "rest",
+        "renewal"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1759627025419-f34a73ecbd0c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_054",
+      "text": "Thank You, Lord, for the familiar footsteps that make this house a true home.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "prayer",
+        "home",
+        "family"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1789146689984-c2cce497693f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_040",
+      "text": "Scatter your worries like autumn leaves and let divine grace restore your peace.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "peace",
+        "grace"
+      ],
+      "deityOrMoodBadge": "Quiet Prayer",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1608029550343-c368870178ca?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_026",
+      "text": "When the path ahead is hidden in mist, trust the hand that guides your very next step.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "faith",
+        "trust"
+      ],
+      "deityOrMoodBadge": "Divine Timing",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1704035180188-84b458ce1eb5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_012",
+      "text": "Take refuge in the stillness today. Let go of what was and rest in what is.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-29",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "stillness",
+        "rest",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1691753281437-fdea6191f46f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_faith_097",
       "text": "Lord, give me the inner resolve to stand firm in truth while remaining gentle in spirit.",
       "category": "faith",
@@ -1995,6 +1830,129 @@
       "deityOrMoodBadge": "Quiet Prayer",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1629601255171-cd39e46474bf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_083",
+      "text": "Thank You for this new day, and for the strength to be an instrument of Your peace.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "peace",
+        "gratitude",
+        "strength"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1766004436632-982e9866259c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_069",
+      "text": "The soft patter of rain on the roof is a lullaby written by the Creator.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "rain",
+        "nature",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Nature's Lullaby",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791631589823-bc2f7ebc338c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_055",
+      "text": "A soft word from a loved one can heal the weary corners of a long day.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "loved ones",
+        "comfort",
+        "kindness"
+      ],
+      "deityOrMoodBadge": "Heartfelt",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1795231969940-e424f9076c1d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_041",
+      "text": "Sunday carries a gentle reminder: you are allowed to rest and simply be.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-11-28",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "sunday",
+        "rest"
+      ],
+      "deityOrMoodBadge": "Sunday Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1691862041020-8b00c32b84d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_027",
+      "text": "God's timing is never rushed, never late, and always perfectly tailored for your soul.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "faith",
+        "patience"
+      ],
+      "deityOrMoodBadge": "Divine Timing",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1731177002720-653b31ec36b8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_013",
+      "text": "Gratitude turns what we have into enough, and every ordinary moment into a sacred blessing.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "blessing",
+        "abundance"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1624854518123-02d06ac9e469?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_faith_098",
@@ -2018,45 +1976,128 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1611762083363-c0dc116a4640?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_faith_099",
-      "text": "As this new day begins, quiet my anxieties and clothe me in Your steady, serving grace.",
+      "id": "seed_global_faith_084",
+      "text": "May my heart remain tender in a troubled world, anchored deeply in Your endless love.",
       "category": "faith",
       "languageCode": "en_global",
-      "defaultTemplateId": "winter_linen",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "peace",
-        "grace",
-        "morning prayer"
-      ],
-      "deityOrMoodBadge": "Soft Dawn",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1587654094848-f0b347e97797?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_100",
-      "text": "Grant me a heart that overflows with gratitude and hands willing to share Your blessings.",
-      "category": "gratitude",
-      "languageCode": "en_global",
       "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-09",
+      "publishDate": "2026-11-27",
       "isFestival": false,
       "regions": [
         "west",
         "global"
       ],
       "tags": [
-        "gratitude",
-        "generosity",
-        "blessing"
+        "love",
+        "faith",
+        "gentleness"
       ],
-      "deityOrMoodBadge": "Morning Light",
+      "deityOrMoodBadge": "Quiet Prayer",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1622541347076-4502d9dc16fd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Z29sZGVuJTIwY2xvdWRzJTIwZGF3bnxlbnwxfDF8fHwxNzk2ODQ0Mjk1fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1792134886291-ad2e12e36eb8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_070",
+      "text": "Praise be for old friends who know our flaws and love our stories anyway.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "friendship",
+        "grace",
+        "love"
+      ],
+      "deityOrMoodBadge": "Deep Bonds",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1790361109853-24567834a171?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_056",
+      "text": "Sundays are for folded hands, slow coffee, and thanking God for the journey so far.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-27",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "sabbath",
+        "coffee",
+        "sunday"
+      ],
+      "deityOrMoodBadge": "Sunday Rest",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1767601047601-beb016409dc0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_042",
+      "text": "Trust the unfolding of your story; every season serves a divine purpose.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "trust",
+        "purpose"
+      ],
+      "deityOrMoodBadge": "Divine Timing",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1662568136531-1cbb8b41338a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_028",
+      "text": "Even in the darkest valley, hope is a quiet spark that refuses to be extinguished.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "hope",
+        "light"
+      ],
+      "deityOrMoodBadge": "Steadfast Hope",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1750568744519-6d32bb73fd22?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_faith_014",
+      "text": "Let the gentle quiet of this day restore the places inside you that have grown tired.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-11-27",
+      "dayOfWeek": 7,
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "rest",
+        "restoration",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Quiet Rest",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1594716233209-8a3840e19655?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     }
   ]
 }

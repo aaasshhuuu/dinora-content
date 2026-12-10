@@ -3,14 +3,14 @@
   "bucket": "india_suvichar",
   "region": "india",
   "category": "suvichar",
-  "count": 100,
-  "updatedAt": "2026-12-09T19:31:08.391Z",
+  "count": 102,
+  "updatedAt": "2026-12-10T10:35:45.637Z",
   "quotes": [
     {
-      "id": "seed_india_suvichar_001",
-      "text": "मीठे बोल से बिगड़े काम संवर जाते हैं, और अहंकार से बने काम भी बिगड़ जाते हैं।",
+      "id": "seed_india_suvichar_099",
+      "text": "A humble heart carries no heavy burden, while pride breaks under its own weight.",
       "category": "suvichar",
-      "languageCode": "hi",
+      "languageCode": "en_in",
       "defaultTemplateId": "terracotta",
       "publishDate": "2026-12-10",
       "isFestival": false,
@@ -18,273 +18,112 @@
         "india"
       ],
       "tags": [
-        "suvichar",
-        "kindness",
-        "speech"
-      ],
-      "deityOrMoodBadge": "मीठी वाणी",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1734831621454-53150edb7037?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_002",
-      "text": "फलदार वृक्ष हमेशा झुककर चलते हैं, नम्रता ही इंसान की असली सुंदरता है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
         "humility",
-        "wisdom",
-        "suvichar"
-      ],
-      "deityOrMoodBadge": "नम्रता",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1724093117418-4e03547a9cb3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_003",
-      "text": "मौन रहने से मन शांत रहता है और कटु वचन बोलने का पश्चाताप नहीं होता।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "silence",
+        "ego",
         "peace"
       ],
-      "deityOrMoodBadge": "शांत मन",
+      "deityOrMoodBadge": "Gentle Wisdom",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1597755410007-609618cd146f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1748684333045-bb23bde31f95?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_suvichar_004",
-      "text": "जब वाणी में मिठास और व्यवहार में सरलता होती है, तो हर दिल में अपना स्थान बन जाता है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "kindness",
-        "relationships",
-        "suvichar"
-      ],
-      "deityOrMoodBadge": "सुविचार",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1583917020303-3297eacafbd2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_005",
-      "text": "क्रोध में बोला गया एक शब्द वर्षों के रिश्तों को छिन्न-भिन्न कर सकता है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "anger",
-        "speech",
-        "self control"
-      ],
-      "deityOrMoodBadge": "संयम",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1719838251080-466c8b1f6b9d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_006",
-      "text": "ज्ञानी वही है जो शब्दों का प्रयोग औषधि की तरह करे, घाव देने के लिए नहीं।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "wisdom",
-        "words",
-        "kindness"
-      ],
-      "deityOrMoodBadge": "सद्विचार",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1567873298894-ddb3be38c9f4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_007",
-      "text": "મીઠું બોલવું એ કોઈ ખર્ચ વગરનું દાન છે, જે સામે વાળાનું દિલ જીતી લે છે.",
+      "id": "seed_india_suvichar_085",
+      "text": "ક્ષમા આપવી એ નબળાઈ નથી પણ મોટા મનની સુંદર નિશાની છે.",
       "category": "suvichar",
       "languageCode": "gu",
       "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-04",
+      "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
+        "forgiveness",
         "kindness",
-        "speech",
         "suvichar"
       ],
-      "deityOrMoodBadge": "મધુર વાણી",
+      "deityOrMoodBadge": "ક્ષમા ગુણ",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1723270740778-7d3b3af6bd1e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791631589804-bf0a54a530dc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_suvichar_008",
-      "text": "નમ્રતા એ કોઈ નબળાઈ નથી, પણ સંસ્કારોની સાચી ઓળખ છે.",
+      "id": "seed_india_suvichar_071",
+      "text": "वेळ सगळ्यांचीच बदलते, गरज असते ती फक्त योग्य कर्माची आणि संयमाची.",
       "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "humility",
-        "character",
-        "values"
-      ],
-      "deityOrMoodBadge": "નમ્રતા",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1636650011454-96a219d3e759?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_009",
-      "text": "શાંત મનથી લીધેલો નિર્ણય હંમેશા જીવનને સાચી દિશા આપે છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "peace",
-        "wisdom",
-        "mindfulness"
-      ],
-      "deityOrMoodBadge": "શાંતિ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1564904652205-3f3c1369472c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_010",
-      "text": "વૃક્ષ પર ફળ આવે ત્યારે ડાળીઓ ઝૂકી જાય છે, માણસમાં જ્ઞાન આવે ત્યારે નમ્રતા આવે છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
+      "languageCode": "mr",
       "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-01",
+      "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "humility",
-        "wisdom",
-        "life lessons"
-      ],
-      "deityOrMoodBadge": "સદ્વિચાર",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1727061949200-6234e63a6bfe?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_011",
-      "text": "કડવા વેણ બોલવા કરતાં મૌન રહેવું વધુ શ્રેષ્ઠ છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "silence",
-        "speech",
+        "time",
+        "karma",
         "patience"
       ],
-      "deityOrMoodBadge": "મૌન સંયમ",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1635740108870-df79aef53911?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758243488496-e722a506c53e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_suvichar_012",
-      "text": "હૃદયમાં પ્રેમ અને વાણીમાં નમ્રતા હોય તો ઘર જ મંદિર બની જાય છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "love",
-        "family",
-        "humility"
-      ],
-      "deityOrMoodBadge": "સુવિચાર",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1692941980489-0f9935456e0d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_013",
-      "text": "जीभेवर गोडवा आणि मनात नम्रता असेल तर जगात सर्वत्र आपुलकी मिळते.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "kindness",
-        "speech",
-        "marathi suvichar"
-      ],
-      "deityOrMoodBadge": "गोड वाणी",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1709139133126-5ce0bd0f28b5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_014",
-      "text": "झाडाला फळे आली की त्याच्या फांद्या झुकतात; माणसाला ज्ञान मिळाले की तो नम्र होतो.",
+      "id": "seed_india_suvichar_057",
+      "text": "कष्टाविना केलेले प्रामाणिक प्रयत्न कधीही वाया जात नाहीत.",
       "category": "suvichar",
       "languageCode": "mr",
       "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-27",
+      "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "humility",
-        "knowledge",
-        "wisdom"
+        "effort",
+        "karma",
+        "success"
       ],
-      "deityOrMoodBadge": "नम्रता",
+      "deityOrMoodBadge": "शुभ सकाळ",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1693068803712-db3da5d4f7c2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1673083636122-107bf34f8db7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_043",
+      "text": "आई-वडिलांच्या हातावर हात ठेवून दिलेला शब्द कधीही निष्फळ जात नाही.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "parents",
+        "trust",
+        "promise"
+      ],
+      "deityOrMoodBadge": "विश्वास",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1730477471857-70055570f530?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_029",
+      "text": "जिस घर में मां-बाप का सम्मान होता है, वहां ईश्वर का वास होता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "parents",
+        "respect",
+        "home"
+      ],
+      "deityOrMoodBadge": "श्रद्धा",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1774199957345-dc08021c9b26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_015",
@@ -307,6 +146,185 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1724115919056-7556f6fb890f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_suvichar_001",
+      "text": "मीठे बोल से बिगड़े काम संवर जाते हैं, और अहंकार से बने काम भी बिगड़ जाते हैं।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "kindness",
+        "speech"
+      ],
+      "deityOrMoodBadge": "मीठी वाणी",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1734831621454-53150edb7037?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_10",
+      "text": "સંસ્કાર અને સારો સ્વભાવ એ જ માણસની ખરી મૂડી છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "values",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "सुविचार",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1737384205807-0dfb8d7cbd6e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NzB8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4OTg5NDB8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_09",
+      "text": "कर्म वो आईना है जो हमें हमारा असली चेहरा दिखा देता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "karma",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "सुविचार",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1748877974457-09534885a643?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Njl8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4OTg5NDB8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_100",
+      "text": "Winning an argument often costs a relationship; choose kindness over proving a point.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "kindness",
+        "relationships",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Choose Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1646353901907-3d65f4f32e5e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_086",
+      "text": "ગુસ્સાની એક ક્ષણને જીતી લેવાથી સો દિવસોના પસ્તાવાથી બચી શકાય છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "anger",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "સંયમ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1762490100892-7d714ddf1ab8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_072",
+      "text": "Trust the process of life; what is meant for you will never bypass your sincere efforts.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "trust",
+        "effort",
+        "destiny"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1767850677999-8dab18e1e513?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_058",
+      "text": "फळाची अपेक्षा न करता केलेला चांगला कर्मच खरी पूजा आहे.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "karma",
+        "duty",
+        "wisdom"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1665162848578-6fefca8e76d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_044",
+      "text": "कुटुंबातील प्रत्येक जण जेव्हा एकमेकांची काळजी घेतो, तेव्हा घर स्वर्ग बनते.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "family",
+        "home",
+        "harmony"
+      ],
+      "deityOrMoodBadge": "सुखद घर",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1769096914380-0b2dc5243c80?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_030",
+      "text": "छोट-छोट्या गोष्टींमधील काळजी म्हणजे खऱ्या प्रेमाची आणि नात्यांची ओळख.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "care",
+        "family",
+        "relations"
+      ],
+      "deityOrMoodBadge": "मायेची साद",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1559401285-24f55014d9d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_suvichar_016",
       "text": "मौनामध्ये प्रचंड शक्ती असते, निष्कारण वादापेक्षा मौन बाळगणे कधीही उत्तम.",
       "category": "suvichar",
@@ -325,6 +343,124 @@
       "deityOrMoodBadge": "शांत मन",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1613209643431-2a85361d6e33?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_002",
+      "text": "फलदार वृक्ष हमेशा झुककर चलते हैं, नम्रता ही इंसान की असली सुंदरता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "humility",
+        "wisdom",
+        "suvichar"
+      ],
+      "deityOrMoodBadge": "नम्रता",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1724093117418-4e03547a9cb3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_087",
+      "text": "નમ્રતા એવું આભૂષણ છે જે મનુષ્યના વ્યક્તિત્વને વધુ સુંદર બનાવે છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "humility",
+        "character",
+        "suvichar"
+      ],
+      "deityOrMoodBadge": "નમ્રતા",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1759627025419-f34a73ecbd0c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_073",
+      "text": "Patience is quiet strength that turns obstacles into stepping stones.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "strength",
+        "wisdom"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1789146689984-c2cce497693f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_059",
+      "text": "योग्य वेळेची वाट पाहण्याची ताकद ज्याच्याकडे आहे, तो सर्वकाही जिंको शकतो.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "time",
+        "victory"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1608029550343-c368870178ca?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_045",
+      "text": "માતા-પિતાની આંખોમાં આંસુ લાવનાર વ્યક્તિ ક્યારેય જીવનમાં સુખી થતો નથી.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "parents",
+        "karma",
+        "respect"
+      ],
+      "deityOrMoodBadge": "ધર્મ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1773432748387-0c22ceec2925?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_031",
+      "text": "आई-वडिलांच्या चेहऱ्यावरचे समाधान हीच माणसाची सर्वात मोठी कमाई असते.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "parents",
+        "gratitude",
+        "life"
+      ],
+      "deityOrMoodBadge": "आदर",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1784471965188-2d7baa68b16d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_017",
@@ -347,6 +483,125 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1717446483192-a4c059c62ecd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_suvichar_003",
+      "text": "मौन रहने से मन शांत रहता है और कटु वचन बोलने का पश्चाताप नहीं होता।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "silence",
+        "peace"
+      ],
+      "deityOrMoodBadge": "शांत मन",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1597755410007-609618cd146f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_088",
+      "text": "સાચો વિજય બીજાને હરાવવામાં નથી, પરંતુ પોતાના અહંકારને જીતવામાં છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "ego",
+        "victory",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "આત્મજ્ઞાન",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791631589823-bc2f7ebc338c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_074",
+      "text": "Every sincere action creates an echo of goodness in the universe.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "karma",
+        "action",
+        "goodness"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1795231969940-e424f9076c1d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_060",
+      "text": "True patience is not waiting passively, but trusting the steady flow of time.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "time",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "Inner Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1691862041020-8b00c32b84d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_046",
+      "text": "આપણા સ્વજનો માટે નિઃસ્વાર્થભાવે કરેલી નાનામાં નાની મદદ પણ મોટું પુણ્ય છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "selfless",
+        "family",
+        "karma"
+      ],
+      "deityOrMoodBadge": "પુણ્ય",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791997121997-a3c1e798d1d9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_032",
+      "text": "कुटुंब हे एक असे झाड आहे, जिथे दुःखातही सावली मिळती आणि आधारही.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "family",
+        "support",
+        "bonds"
+      ],
+      "deityOrMoodBadge": "कुटुंब",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1774177272281-4fad536653e7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_suvichar_018",
       "text": "शब्दांचा वापर विचारपूर्वक करा, कारण बोललेले शब्द परत घेता येत नाहीत.",
       "category": "suvichar",
@@ -367,6 +622,126 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1732432692308-c78319d02dcc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_suvichar_004",
+      "text": "जब वाणी में मिठास और व्यवहार में सरलता होती है, तो हर दिल में अपना स्थान बन जाता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "kindness",
+        "relationships",
+        "suvichar"
+      ],
+      "deityOrMoodBadge": "सुविचार",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1583917020303-3297eacafbd2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_089",
+      "text": "भांडणात जिंकण्यापेक्षा नाती टिकवण्यात खरी सुज्ञता असते.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "relationships",
+        "peace",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "सुविचार",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1790361109853-24567834a171?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_075",
+      "text": "धैर्य और निरंतर प्रयास बड़े से बड़े पहाड़ को भी झुका सकते हैं।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "effort",
+        "strength"
+      ],
+      "deityOrMoodBadge": "अटल विश्वास",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1767601047601-beb016409dc0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_061",
+      "text": "Your honest efforts are seeds planted in the fertile soil of destiny.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "effort",
+        "karma",
+        "destiny"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1662568136531-1cbb8b41338a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_047",
+      "text": "The warmth of a family is built on silent sacrifices made without expecting praise.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sacrifice",
+        "family",
+        "warmth"
+      ],
+      "deityOrMoodBadge": "Deep Soul",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1730150413498-5898215935d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_033",
+      "text": "न बोलता केलेली आपुलकीची सेवा शब्दांपेक्षा जास्त काळ मनात टिकते.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "silent_care",
+        "love",
+        "peace"
+      ],
+      "deityOrMoodBadge": "मौन सेवा",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1785485466531-0f4a232f91cf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_suvichar_019",
       "text": "A gentle word can heal broken hearts, while harsh words break gentle bonds.",
       "category": "suvichar",
@@ -385,6 +760,125 @@
       "deityOrMoodBadge": "Kind Words",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1772891752655-51da1563edf6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_005",
+      "text": "क्रोध में बोला गया एक शब्द वर्षों के रिश्तों को छिन्न-भिन्न कर सकता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "anger",
+        "speech",
+        "self control"
+      ],
+      "deityOrMoodBadge": "संयम",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1719838251080-466c8b1f6b9d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_090",
+      "text": "स्वतःचा अहंकार सोडून दिलेली क्षमा मनात खरी शांती निर्माण करते.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "forgiveness",
+        "ego",
+        "peace"
+      ],
+      "deityOrMoodBadge": "मनःशांती",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1774812254364-2204d7b75b61?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_076",
+      "text": "बहस जीतने से बेहतर है मन की शांति चुनना; अहंकार झुकता है तो रिश्ते बच जाते हैं।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "peace",
+        "ego",
+        "relationships"
+      ],
+      "deityOrMoodBadge": "शांति और संयम",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758304295760-34c6ddb5a98b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_062",
+      "text": "Karma never misses its address; give your sincere efforts and let time work.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "karma",
+        "effort",
+        "time"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1643299340054-99bccf7a2db3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_048",
+      "text": "Respecting your elders is the root from which all noble human virtues grow.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "respect",
+        "virtue",
+        "elders"
+      ],
+      "deityOrMoodBadge": "Virtue",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1780906778792-71121f1cd13e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_034",
+      "text": "માતા-પિતાના ચરણોમાં જ સમસ્ત તીર્થધામો અને સાચી દુઆઓ વસે છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "parents",
+        "blessings",
+        "devotion"
+      ],
+      "deityOrMoodBadge": "માતૃપિતૃ વંદના",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1783823550968-d680c839b441?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_020",
@@ -408,1111 +902,44 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1783053589615-8495d7492d14?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_suvichar_021",
-      "text": "A calm mind in a storm is the greatest strength a human can possess.",
+      "id": "seed_india_suvichar_006",
+      "text": "ज्ञानी वही है जो शब्दों का प्रयोग औषधि की तरह करे, घाव देने के लिए नहीं।",
       "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "inner peace",
-        "strength"
-      ],
-      "deityOrMoodBadge": "Inner Calm",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1692132104736-893a7ff80212?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_022",
-      "text": "Speak only when your words are more beautiful than silence.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "silence",
-        "speech",
-        "mindfulness"
-      ],
-      "deityOrMoodBadge": "Noble Thought",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1777542847398-cfc4f7f947d7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_023",
-      "text": "True dignity comes not from pride, but from the sweetness of your speech.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "dignity",
-        "kindness",
-        "character"
-      ],
-      "deityOrMoodBadge": "Daily Suvichar",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1731084713821-2f0d2fce208b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_024",
-      "text": "Kindness in words creates confidence, kindness in thinking creates profoundness.",
-      "category": "suvichar",
-      "languageCode": "en_in",
+      "languageCode": "hi",
       "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-01",
+      "publishDate": "2026-12-05",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "kindness",
-        "thoughts",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "Gentle Heart",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1716410997100-42c74a1906cc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_025",
-      "text": "A tree laden with fruit bows low; a person rich in wisdom remains humble.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "humility",
         "wisdom",
-        "suvichar"
+        "words",
+        "kindness"
       ],
-      "deityOrMoodBadge": "Timeless Wisdom",
+      "deityOrMoodBadge": "सद्विचार",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1767549008117-6ddc6a74ecdb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1567873298894-ddb3be38c9f4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_suvichar_026",
-      "text": "माता-पिता का आशीर्वाद ही जीवन की सबसे बड़ी पूंजी है, बाकी सब मोहमाया है।",
+      "id": "seed_india_suvichar_091",
+      "text": "मौन हे अनेक व्यर्थ वादांवरचे सर्वात शांत आणि प्रभावी उत्तर आहे.",
       "category": "suvichar",
-      "languageCode": "hi",
+      "languageCode": "mr",
       "defaultTemplateId": "terracotta",
-      "publishDate": "2026-11-29",
+      "publishDate": "2026-12-04",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "parents",
-        "blessings",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "संस्कार",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1730477470203-91b3a496608a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_027",
-      "text": "परिवार के साथ बिताया हर पल भविष्य की सबसे सुनहरी याद बनता है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "family",
-        "bonds",
-        "love"
-      ],
-      "deityOrMoodBadge": "अपनापन",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1790492989349-773db1dd592c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_028",
-      "text": "बिना कहे अपनों की तकलीफ समझ लेना ही सच्चा मौन प्रेम है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "care",
         "silence",
-        "empathy"
-      ],
-      "deityOrMoodBadge": "सुप्रभात",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1764300448033-1cbbd56bac7c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_029",
-      "text": "जिस घर में मां-बाप का सम्मान होता है, वहां ईश्वर का वास होता है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "parents",
-        "respect",
-        "home"
-      ],
-      "deityOrMoodBadge": "श्रद्धा",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1774199957345-dc08021c9b26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_030",
-      "text": "छोट-छोट्या गोष्टींमधील काळजी म्हणजे खऱ्या प्रेमाची आणि नात्यांची ओळख.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "care",
-        "family",
-        "relations"
-      ],
-      "deityOrMoodBadge": "मायेची साद",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1559401285-24f55014d9d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_031",
-      "text": "आई-वडिलांच्या चेहऱ्यावरचे समाधान हीच माणसाची सर्वात मोठी कमाई असते.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "parents",
-        "gratitude",
-        "life"
-      ],
-      "deityOrMoodBadge": "आदर",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1784471965188-2d7baa68b16d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_032",
-      "text": "कुटुंब हे एक असे झाड आहे, जिथे दुःखातही सावली मिळती आणि आधारही.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "family",
-        "support",
-        "bonds"
-      ],
-      "deityOrMoodBadge": "कुटुंब",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1774177272281-4fad536653e7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_033",
-      "text": "न बोलता केलेली आपुलकीची सेवा शब्दांपेक्षा जास्त काळ मनात टिकते.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "silent_care",
-        "love",
-        "peace"
-      ],
-      "deityOrMoodBadge": "मौन सेवा",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1785485466531-0f4a232f91cf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_034",
-      "text": "માતા-પિતાના ચરણોમાં જ સમસ્ત તીર્થધામો અને સાચી દુઆઓ વસે છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "parents",
-        "blessings",
-        "devotion"
-      ],
-      "deityOrMoodBadge": "માતૃપિતૃ વંદના",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1783823550968-d680c839b441?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_035",
-      "text": "જે ઘરમાં વડીલોનો આદર થાય છે, ત્યાં શાંતિ અને સમૃદ્ધિ કાયમ રહે છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "respect",
-        "elders",
-        "home"
-      ],
-      "deityOrMoodBadge": "સંસ્કાર",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1789337631523-19a4753c5bdf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_036",
-      "text": "કોઈપણ દેખાડા વગર થતી અબોલ સેવા જ સાચા પરિવારની ધરોહર છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "silent_care",
-        "family",
-        "pure_love"
-      ],
-      "deityOrMoodBadge": "આંતરિક પ્રેમ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1771154591053-192af6b33297?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_037",
-      "text": "પરિવાર એ સુખ-દુઃખની વહેંચણીથી બનતો એક મજબૂત અને પવિત્ર સેતુ છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "family_bonds",
-        "unity",
-        "love"
-      ],
-      "deityOrMoodBadge": "પરિવાર",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1721916576872-0c57ba8e4d71?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_038",
-      "text": "Silent acts of care and devotion hold a family together through every storm.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "family",
-        "care",
-        "devotion"
-      ],
-      "deityOrMoodBadge": "Inner Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1790011486359-fa2459ec02ab?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_039",
-      "text": "Honoring your parents daily brings a quiet grace that no worldly success can match.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "parents",
-        "grace",
-        "respect"
-      ],
-      "deityOrMoodBadge": "Timeless Wisdom",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1793794071704-07c9116cfc10?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_040",
-      "text": "True love in a family speaks softly through little acts of selfless service.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "love",
-        "family_bonds",
-        "service"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1559401285-f88a11a82de5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_041",
-      "text": "घर की नींव मजबूत रखनी हो, तो बड़ों के अनुभवों को हमेशा सिर माथे पर रखो।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "elders",
-        "experience",
-        "home"
-      ],
-      "deityOrMoodBadge": "अनुभव",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1731085135161-79b261cb776d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_042",
-      "text": "दूसरों की खुशी के लिए चुपचाप किए गए त्याग ही रिश्ते को अमर बनाते हैं।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "sacrifice",
-        "relationships",
-        "care"
-      ],
-      "deityOrMoodBadge": "समर्पण",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1761574015712-5b44fcd350f5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_043",
-      "text": "आई-वडिलांच्या हातावर हात ठेवून दिलेला शब्द कधीही निष्फळ जात नाही.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "parents",
-        "trust",
-        "promise"
-      ],
-      "deityOrMoodBadge": "विश्वास",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1730477471857-70055570f530?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_044",
-      "text": "कुटुंबातील प्रत्येक जण जेव्हा एकमेकांची काळजी घेतो, तेव्हा घर स्वर्ग बनते.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "family",
-        "home",
-        "harmony"
-      ],
-      "deityOrMoodBadge": "सुखद घर",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1769096914380-0b2dc5243c80?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_045",
-      "text": "માતા-પિતાની આંખોમાં આંસુ લાવનાર વ્યક્તિ ક્યારેય જીવનમાં સુખી થતો નથી.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "parents",
-        "karma",
-        "respect"
-      ],
-      "deityOrMoodBadge": "ધર્મ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1773432748387-0c22ceec2925?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_046",
-      "text": "આપણા સ્વજનો માટે નિઃસ્વાર્થભાવે કરેલી નાનામાં નાની મદદ પણ મોટું પુણ્ય છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "selfless",
-        "family",
-        "karma"
-      ],
-      "deityOrMoodBadge": "પુણ્ય",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791997121997-a3c1e798d1d9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_047",
-      "text": "The warmth of a family is built on silent sacrifices made without expecting praise.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "sacrifice",
-        "family",
-        "warmth"
-      ],
-      "deityOrMoodBadge": "Deep Soul",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1730150413498-5898215935d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_048",
-      "text": "Respecting your elders is the root from which all noble human virtues grow.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "respect",
-        "virtue",
-        "elders"
-      ],
-      "deityOrMoodBadge": "Virtue",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1780906778792-71121f1cd13e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_049",
-      "text": "जब अपने पास हों, तो हर संकट एक छोटी सी परीक्षा बनकर रह जाता है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "family",
-        "strength",
-        "support"
-      ],
-      "deityOrMoodBadge": "सहारा",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1773919690874-a27dc0210adc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_050",
-      "text": "नात्यांमध्ये अहंकार गळून पडतो, तेव्हाच प्रेमाची खरी गोडी अनुभवता येते.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "relationships",
-        "humility",
-        "love"
-      ],
-      "deityOrMoodBadge": "आपुलकी",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1784194138272-59fe09dc7ec4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_051",
-      "text": "धैर्य और सच्चा कर्म ही इंसान के जीवन की सबसे बड़ी पूंजी है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "karma",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "सुप्रभात",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1759036170431-717f10f902a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_052",
-      "text": "समय और धैर्य हर बड़े से बड़े घाव को भर देते हैं।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "time",
-        "patience",
-        "life"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_053",
-      "text": "कर्म का बीज बोया है तो फसल भी वक्त पर ही पकड़ेगी।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "karma",
-        "effort",
-        "trust"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1677088359746-9213fd17a17d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_054",
-      "text": "ધીરજ અને સાચા પ્રયત્નોનું ફળ હંમેશાં મીઠું હોય છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "effort",
-        "success"
-      ],
-      "deityOrMoodBadge": "શુભ સવાર",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1609523235355-82f40b23a6f2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_055",
-      "text": "કર્મ કરો અને સમય પર ભરોસો રાખો, બાકી બધું કુદરત સંભાળશે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "karma",
-        "time",
-        "trust"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1444724334165-e7050f2229a1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_056",
-      "text": "ધીરજ એ કોઈ નબળાઈ નથી, પણ મુશ્કેલ સમયમાં જીતવાની તાકાત છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "strength",
-        "life"
-      ],
-      "deityOrMoodBadge": "શાંતિ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1729013315108-1ee4f528f84e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_057",
-      "text": "कष्टाविना केलेले प्रामाणिक प्रयत्न कधीही वाया जात नाहीत.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "effort",
-        "karma",
-        "success"
-      ],
-      "deityOrMoodBadge": "शुभ सकाळ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1673083636122-107bf34f8db7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_058",
-      "text": "फळाची अपेक्षा न करता केलेला चांगला कर्मच खरी पूजा आहे.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "karma",
-        "duty",
-        "wisdom"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1665162848578-6fefca8e76d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_059",
-      "text": "योग्य वेळेची वाट पाहण्याची ताकद ज्याच्याकडे आहे, तो सर्वकाही जिंको शकतो.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "time",
-        "victory"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1608029550343-c368870178ca?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_060",
-      "text": "True patience is not waiting passively, but trusting the steady flow of time.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "time",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "Inner Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1691862041020-8b00c32b84d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_061",
-      "text": "Your honest efforts are seeds planted in the fertile soil of destiny.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "effort",
-        "karma",
-        "destiny"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1662568136531-1cbb8b41338a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_062",
-      "text": "Karma never misses its address; give your sincere efforts and let time work.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "karma",
-        "effort",
-        "time"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1643299340054-99bccf7a2db3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_063",
-      "text": "सत्य और कर्म के मार्ग पर चलने वाले को कभी न कभी सफलता मिलती है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "truth",
-        "karma",
-        "success"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1610108668370-3694da6e665f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_064",
-      "text": "वक्त आने पर हर एक अच्छे कर्म का मीठा फल जरूर मिलता है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "karma",
-        "time",
-        "patience"
-      ],
-      "deityOrMoodBadge": "सुप्रभात",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1722858343903-7de9e4491cc8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_065",
-      "text": "जल्दबाजी से रास्ते लंबे लगते हैं, और धैर्य से कठिन रास्ते भी आसान हो जाते हैं।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "journey",
-        "life"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1630131779357-1e3c803d37d9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_066",
-      "text": "સમય દરેક ઘા રૂઝવી દે છે, શરત માત્ર એટલી કે ધીરજ ન ખોવી.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "time",
-        "patience",
-        "healing"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1682936586931-8ed31b8e2d43?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_067",
-      "text": "જે માણસ મુશ્કેલીમાં પણ ધીરજ રાખે છે, તેનો સમય ચોક્કસ બદલાય છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "time",
-        "hope"
-      ],
-      "deityOrMoodBadge": "શુભ સવાર",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1686081530942-c5b76dbf4942?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_068",
-      "text": "નિષ્ઠાપૂર્વક કરેલું શ્રમ ક્યારેય એળે નથી જતું, મોડું થાય પણ ફળ ચોક્કસ મળે છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "effort",
-        "karma",
-        "patience"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1546975313-c2a873d092d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_069",
-      "text": "संयम आणि प्रामाणिक प्रयत्न हीच माणसाची खरी संपत्ती आहे.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "effort",
-        "wealth"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1794665322257-618de207bc65?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_070",
-      "text": "आज लावलेल्या कष्टांच्या रोपट्याला उद्या कर्माचे सुंदर फूल येते.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "effort",
-        "karma",
-        "growth"
-      ],
-      "deityOrMoodBadge": "शुभ सकाळ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760454220892-2fe92960cb29?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_071",
-      "text": "वेळ सगळ्यांचीच बदलते, गरज असते ती फक्त योग्य कर्माची आणि संयमाची.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "time",
-        "karma",
-        "patience"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758243488496-e722a506c53e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_072",
-      "text": "Trust the process of life; what is meant for you will never bypass your sincere efforts.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "trust",
-        "effort",
-        "destiny"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1767850677999-8dab18e1e513?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_073",
-      "text": "Patience is quiet strength that turns obstacles into stepping stones.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "strength",
-        "wisdom"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1789146689984-c2cce497693f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_074",
-      "text": "Every sincere action creates an echo of goodness in the universe.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "karma",
-        "action",
-        "goodness"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1795231969940-e424f9076c1d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_075",
-      "text": "धैर्य और निरंतर प्रयास बड़े से बड़े पहाड़ को भी झुका सकते हैं।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "effort",
-        "strength"
-      ],
-      "deityOrMoodBadge": "अटल विश्वास",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1767601047601-beb016409dc0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_076",
-      "text": "बहस जीतने से बेहतर है मन की शांति चुनना; अहंकार झुकता है तो रिश्ते बच जाते हैं।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
         "peace",
-        "ego",
-        "relationships"
+        "patience"
       ],
-      "deityOrMoodBadge": "शांति और संयम",
+      "deityOrMoodBadge": "मौन",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758304295760-34c6ddb5a98b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1784288195848-bc8fa9b5d89d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_077",
@@ -1535,6 +962,125 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1786728193994-ebc7f5a77eee?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_suvichar_063",
+      "text": "सत्य और कर्म के मार्ग पर चलने वाले को कभी न कभी सफलता मिलती है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "truth",
+        "karma",
+        "success"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1610108668370-3694da6e665f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_049",
+      "text": "जब अपने पास हों, तो हर संकट एक छोटी सी परीक्षा बनकर रह जाता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "family",
+        "strength",
+        "support"
+      ],
+      "deityOrMoodBadge": "सहारा",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1773919690874-a27dc0210adc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_035",
+      "text": "જે ઘરમાં વડીલોનો આદર થાય છે, ત્યાં શાંતિ અને સમૃદ્ધિ કાયમ રહે છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "respect",
+        "elders",
+        "home"
+      ],
+      "deityOrMoodBadge": "સંસ્કાર",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1789337631523-19a4753c5bdf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_021",
+      "text": "A calm mind in a storm is the greatest strength a human can possess.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "inner peace",
+        "strength"
+      ],
+      "deityOrMoodBadge": "Inner Calm",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1692132104736-893a7ff80212?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_007",
+      "text": "મીઠું બોલવું એ કોઈ ખર્ચ વગરનું દાન છે, જે સામે વાળાનું દિલ જીતી લે છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "kindness",
+        "speech",
+        "suvichar"
+      ],
+      "deityOrMoodBadge": "મધુર વાણી",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1723270740778-7d3b3af6bd1e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_092",
+      "text": "जिथे नम्रता असते तिथेच सुखाची आणि समाधानाची खरी सावली असते.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "humility",
+        "contentment",
+        "peace"
+      ],
+      "deityOrMoodBadge": "नम्रता",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1787071319112-009eeade66ad?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_suvichar_078",
       "text": "मौन रहने से कई अनकहे विवाद खत्म हो जाते हैं, हर बात का जवाब देना जरूरी नहीं।",
       "category": "suvichar",
@@ -1553,6 +1099,126 @@
       "deityOrMoodBadge": "मौन",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1793461103123-4a3ee0f9f280?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_064",
+      "text": "वक्त आने पर हर एक अच्छे कर्म का मीठा फल जरूर मिलता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "karma",
+        "time",
+        "patience"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1722858343903-7de9e4491cc8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_050",
+      "text": "नात्यांमध्ये अहंकार गळून पडतो, तेव्हाच प्रेमाची खरी गोडी अनुभवता येते.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "relationships",
+        "humility",
+        "love"
+      ],
+      "deityOrMoodBadge": "आपुलकी",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1784194138272-59fe09dc7ec4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_036",
+      "text": "કોઈપણ દેખાડા વગર થતી અબોલ સેવા જ સાચા પરિવારની ધરોહર છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "silent_care",
+        "family",
+        "pure_love"
+      ],
+      "deityOrMoodBadge": "આંતરિક પ્રેમ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1771154591053-192af6b33297?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_022",
+      "text": "Speak only when your words are more beautiful than silence.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "silence",
+        "speech",
+        "mindfulness"
+      ],
+      "deityOrMoodBadge": "Noble Thought",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1777542847398-cfc4f7f947d7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_008",
+      "text": "નમ્રતા એ કોઈ નબળાઈ નથી, પણ સંસ્કારોની સાચી ઓળખ છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "humility",
+        "character",
+        "values"
+      ],
+      "deityOrMoodBadge": "નમ્રતા",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1636650011454-96a219d3e759?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_093",
+      "text": "चूक कोणाचीही असो, माफी मागून नातं जोडणाराच मनाचा श्रीमंत असतो.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "forgiveness",
+        "relationships",
+        "kindness"
+      ],
+      "deityOrMoodBadge": "सद्विचार",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1688040697056-14d0b1bb5653?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_079",
@@ -1576,270 +1242,10 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1761800459257-51dc80488352?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_suvichar_080",
-      "text": "क्रोध में लिया गया निर्णय और अहंकार में बोला गया शब्द हमेशा पछतावा देता है।",
+      "id": "seed_india_suvichar_065",
+      "text": "जल्दबाजी से रास्ते लंबे लगते हैं, और धैर्य से कठिन रास्ते भी आसान हो जाते हैं।",
       "category": "suvichar",
       "languageCode": "hi",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "anger",
-        "ego",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "सद्विचार",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1768072313343-c13308a2ca5d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_081",
-      "text": "माफ़ी माँगना कमजोरी नहीं, बल्कि रिश्तों को सहेजने वाले विशाल मन की पहचान है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "forgiveness",
-        "relationships",
-        "kindness"
-      ],
-      "deityOrMoodBadge": "क्षमा",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1763295714571-01cdbb39aa14?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_082",
-      "text": "शांत मन ही सबसे बड़ा धन है, किसी विवाद में हार जाने से इंसान छोटा नहीं होता।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "peace",
-        "humility",
-        "suvichar"
-      ],
-      "deityOrMoodBadge": "सुविचार",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1763128062815-91867d84367b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_083",
-      "text": "અહંકાર છોડીને નમ્ર બનવું એ જ સાચી સમજદારી અને મનની સાચી શાંતિ છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "ego",
-        "humility",
-        "peace"
-      ],
-      "deityOrMoodBadge": "શાંતિ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1573131153082-dcd70e318e0c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_084",
-      "text": "દરેક દલીલ જીતવી જરૂરી નથી, ક્યારેક સંબંધો સાચવવા મૌન રહેવું શ્રેષ્ઠ છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "relationships",
-        "silence",
-        "peace"
-      ],
-      "deityOrMoodBadge": "સુવિચાર",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1779114690607-57d5b0a2c562?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_085",
-      "text": "ક્ષમા આપવી એ નબળાઈ નથી પણ મોટા મનની સુંદર નિશાની છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "forgiveness",
-        "kindness",
-        "suvichar"
-      ],
-      "deityOrMoodBadge": "ક્ષમા ગુણ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791631589804-bf0a54a530dc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_086",
-      "text": "ગુસ્સાની એક ક્ષણને જીતી લેવાથી સો દિવસોના પસ્તાવાથી બચી શકાય છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "patience",
-        "anger",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "સંયમ",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762490100892-7d714ddf1ab8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_087",
-      "text": "નમ્રતા એવું આભૂષણ છે જે મનુષ્યના વ્યક્તિત્વને વધુ સુંદર બનાવે છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "humility",
-        "character",
-        "suvichar"
-      ],
-      "deityOrMoodBadge": "નમ્રતા",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1759627025419-f34a73ecbd0c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_088",
-      "text": "સાચો વિજય બીજાને હરાવવામાં નથી, પરંતુ પોતાના અહંકારને જીતવામાં છે.",
-      "category": "suvichar",
-      "languageCode": "gu",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "ego",
-        "victory",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "આત્મજ્ઞાન",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791631589823-bc2f7ebc338c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_089",
-      "text": "भांडणात जिंकण्यापेक्षा नाती टिकवण्यात खरी सुज्ञता असते.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "relationships",
-        "peace",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "सुविचार",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1790361109853-24567834a171?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_090",
-      "text": "स्वतःचा अहंकार सोडून दिलेली क्षमा मनात खरी शांती निर्माण करते.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "forgiveness",
-        "ego",
-        "peace"
-      ],
-      "deityOrMoodBadge": "मनःशांती",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1774812254364-2204d7b75b61?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_091",
-      "text": "मौन हे अनेक व्यर्थ वादांवरचे सर्वात शांत आणि प्रभावी उत्तर आहे.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "silence",
-        "peace",
-        "patience"
-      ],
-      "deityOrMoodBadge": "मौन",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1784288195848-bc8fa9b5d89d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_092",
-      "text": "जिथे नम्रता असते तिथेच सुखाची आणि समाधानाची खरी सावली असते.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "humility",
-        "contentment",
-        "peace"
-      ],
-      "deityOrMoodBadge": "नम्रता",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1787071319112-009eeade66ad?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_093",
-      "text": "चूक कोणाचीही असो, माफी मागून नातं जोडणाराच मनाचा श्रीमंत असतो.",
-      "category": "suvichar",
-      "languageCode": "mr",
       "defaultTemplateId": "sage_calm",
       "publishDate": "2026-12-02",
       "isFestival": false,
@@ -1847,13 +1253,92 @@
         "india"
       ],
       "tags": [
-        "forgiveness",
-        "relationships",
-        "kindness"
+        "patience",
+        "journey",
+        "life"
       ],
-      "deityOrMoodBadge": "सद्विचार",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1688040697056-14d0b1bb5653?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1630131779357-1e3c803d37d9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_051",
+      "text": "धैर्य और सच्चा कर्म ही इंसान के जीवन की सबसे बड़ी पूंजी है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "karma",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1759036170431-717f10f902a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_037",
+      "text": "પરિવાર એ સુખ-દુઃખની વહેંચણીથી બનતો એક મજબૂત અને પવિત્ર સેતુ છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "family_bonds",
+        "unity",
+        "love"
+      ],
+      "deityOrMoodBadge": "પરિવાર",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1721916576872-0c57ba8e4d71?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_023",
+      "text": "True dignity comes not from pride, but from the sweetness of your speech.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "dignity",
+        "kindness",
+        "character"
+      ],
+      "deityOrMoodBadge": "Daily Suvichar",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1731084713821-2f0d2fce208b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_009",
+      "text": "શાંત મનથી લીધેલો નિર્ણય હંમેશા જીવનને સાચી દિશા આપે છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "peace",
+        "wisdom",
+        "mindfulness"
+      ],
+      "deityOrMoodBadge": "શાંતિ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1564904652205-3f3c1369472c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_094",
@@ -1876,6 +1361,124 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1762996568654-469f10915e84?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_suvichar_080",
+      "text": "क्रोध में लिया गया निर्णय और अहंकार में बोला गया शब्द हमेशा पछतावा देता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "anger",
+        "ego",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "सद्विचार",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1768072313343-c13308a2ca5d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_066",
+      "text": "સમય દરેક ઘા રૂઝવી દે છે, શરત માત્ર એટલી કે ધીરજ ન ખોવી.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "time",
+        "patience",
+        "healing"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1682936586931-8ed31b8e2d43?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_052",
+      "text": "समय और धैर्य हर बड़े से बड़े घाव को भर देते हैं।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "time",
+        "patience",
+        "life"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_038",
+      "text": "Silent acts of care and devotion hold a family together through every storm.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "family",
+        "care",
+        "devotion"
+      ],
+      "deityOrMoodBadge": "Inner Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1790011486359-fa2459ec02ab?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_024",
+      "text": "Kindness in words creates confidence, kindness in thinking creates profoundness.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "kindness",
+        "thoughts",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "Gentle Heart",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1716410997100-42c74a1906cc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_010",
+      "text": "વૃક્ષ પર ફળ આવે ત્યારે ડાળીઓ ઝૂકી જાય છે, માણસમાં જ્ઞાન આવે ત્યારે નમ્રતા આવે છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "humility",
+        "wisdom",
+        "life lessons"
+      ],
+      "deityOrMoodBadge": "સદ્વિચાર",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1727061949200-6234e63a6bfe?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_suvichar_095",
       "text": "Choosing peace over an argument is not weakness; it is protecting your inner calm.",
       "category": "suvichar",
@@ -1894,6 +1497,126 @@
       "deityOrMoodBadge": "Inner Peace",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1765460988561-1306edccd8c8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_081",
+      "text": "माफ़ी माँगना कमजोरी नहीं, बल्कि रिश्तों को सहेजने वाले विशाल मन की पहचान है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "forgiveness",
+        "relationships",
+        "kindness"
+      ],
+      "deityOrMoodBadge": "क्षमा",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1763295714571-01cdbb39aa14?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_067",
+      "text": "જે માણસ મુશ્કેલીમાં પણ ધીરજ રાખે છે, તેનો સમય ચોક્કસ બદલાય છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "time",
+        "hope"
+      ],
+      "deityOrMoodBadge": "શુભ સવાર",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1686081530942-c5b76dbf4942?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_053",
+      "text": "कर्म का बीज बोया है तो फसल भी वक्त पर ही पकड़ेगी।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "karma",
+        "effort",
+        "trust"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1677088359746-9213fd17a17d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_039",
+      "text": "Honoring your parents daily brings a quiet grace that no worldly success can match.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "parents",
+        "grace",
+        "respect"
+      ],
+      "deityOrMoodBadge": "Timeless Wisdom",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1793794071704-07c9116cfc10?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_025",
+      "text": "A tree laden with fruit bows low; a person rich in wisdom remains humble.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "humility",
+        "wisdom",
+        "suvichar"
+      ],
+      "deityOrMoodBadge": "Timeless Wisdom",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1767549008117-6ddc6a74ecdb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_011",
+      "text": "કડવા વેણ બોલવા કરતાં મૌન રહેવું વધુ શ્રેષ્ઠ છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "silence",
+        "speech",
+        "patience"
+      ],
+      "deityOrMoodBadge": "મૌન સંયમ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1635740108870-df79aef53911?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_096",
@@ -1916,6 +1639,125 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1766179864686-35977500ead1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_india_suvichar_082",
+      "text": "शांत मन ही सबसे बड़ा धन है, किसी विवाद में हार जाने से इंसान छोटा नहीं होता।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "peace",
+        "humility",
+        "suvichar"
+      ],
+      "deityOrMoodBadge": "सुविचार",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1763128062815-91867d84367b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_068",
+      "text": "નિષ્ઠાપૂર્વક કરેલું શ્રમ ક્યારેય એળે નથી જતું, મોડું થાય પણ ફળ ચોક્કસ મળે છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "effort",
+        "karma",
+        "patience"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1546975313-c2a873d092d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_054",
+      "text": "ધીરજ અને સાચા પ્રયત્નોનું ફળ હંમેશાં મીઠું હોય છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "effort",
+        "success"
+      ],
+      "deityOrMoodBadge": "શુભ સવાર",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1609523235355-82f40b23a6f2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_040",
+      "text": "True love in a family speaks softly through little acts of selfless service.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "love",
+        "family_bonds",
+        "service"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1559401285-f88a11a82de5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_026",
+      "text": "माता-पिता का आशीर्वाद ही जीवन की सबसे बड़ी पूंजी है, बाकी सब मोहमाया है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "parents",
+        "blessings",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "संस्कार",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1730477470203-91b3a496608a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_012",
+      "text": "હૃદયમાં પ્રેમ અને વાણીમાં નમ્રતા હોય તો ઘર જ મંદિર બની જાય છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "love",
+        "family",
+        "humility"
+      ],
+      "deityOrMoodBadge": "સુવિચાર",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1692941980489-0f9935456e0d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_india_suvichar_097",
       "text": "When you step down from your ego, every relationship becomes simple and peaceful.",
       "category": "suvichar",
@@ -1934,6 +1776,124 @@
       "deityOrMoodBadge": "Humility",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1785253548514-215b69cd8f71?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_083",
+      "text": "અહંકાર છોડીને નમ્ર બનવું એ જ સાચી સમજદારી અને મનની સાચી શાંતિ છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "ego",
+        "humility",
+        "peace"
+      ],
+      "deityOrMoodBadge": "શાંતિ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1573131153082-dcd70e318e0c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_069",
+      "text": "संयम आणि प्रामाणिक प्रयत्न हीच माणसाची खरी संपत्ती आहे.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "effort",
+        "wealth"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1794665322257-618de207bc65?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_055",
+      "text": "કર્મ કરો અને સમય પર ભરોસો રાખો, બાકી બધું કુદરત સંભાળશે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "karma",
+        "time",
+        "trust"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1444724334165-e7050f2229a1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_041",
+      "text": "घर की नींव मजबूत रखनी हो, तो बड़ों के अनुभवों को हमेशा सिर माथे पर रखो।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "elders",
+        "experience",
+        "home"
+      ],
+      "deityOrMoodBadge": "अनुभव",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1731085135161-79b261cb776d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_027",
+      "text": "परिवार के साथ बिताया हर पल भविष्य की सबसे सुनहरी याद बनता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "family",
+        "bonds",
+        "love"
+      ],
+      "deityOrMoodBadge": "अपनापन",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1790492989349-773db1dd592c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_013",
+      "text": "जीभेवर गोडवा आणि मनात नम्रता असेल तर जगात सर्वत्र आपुलकी मिळते.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "kindness",
+        "speech",
+        "marathi suvichar"
+      ],
+      "deityOrMoodBadge": "गोड वाणी",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1709139133126-5ce0bd0f28b5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_098",
@@ -1956,44 +1916,124 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1791739567253-85d305045b2e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_suvichar_099",
-      "text": "A humble heart carries no heavy burden, while pride breaks under its own weight.",
+      "id": "seed_india_suvichar_084",
+      "text": "દરેક દલીલ જીતવી જરૂરી નથી, ક્યારેક સંબંધો સાચવવા મૌન રહેવું શ્રેષ્ઠ છે.",
       "category": "suvichar",
-      "languageCode": "en_in",
+      "languageCode": "gu",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "relationships",
+        "silence",
+        "peace"
+      ],
+      "deityOrMoodBadge": "સુવિચાર",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1779114690607-57d5b0a2c562?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_070",
+      "text": "आज लावलेल्या कष्टांच्या रोपट्याला उद्या कर्माचे सुंदर फूल येते.",
+      "category": "suvichar",
+      "languageCode": "mr",
       "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-10",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "effort",
+        "karma",
+        "growth"
+      ],
+      "deityOrMoodBadge": "शुभ सकाळ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760454220892-2fe92960cb29?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_056",
+      "text": "ધીરજ એ કોઈ નબળાઈ નથી, પણ મુશ્કેલ સમયમાં જીતવાની તાકાત છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "patience",
+        "strength",
+        "life"
+      ],
+      "deityOrMoodBadge": "શાંતિ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1729013315108-1ee4f528f84e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_042",
+      "text": "दूसरों की खुशी के लिए चुपचाप किए गए त्याग ही रिश्ते को अमर बनाते हैं।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sacrifice",
+        "relationships",
+        "care"
+      ],
+      "deityOrMoodBadge": "समर्पण",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1761574015712-5b44fcd350f5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_028",
+      "text": "बिना कहे अपनों की तकलीफ समझ लेना ही सच्चा मौन प्रेम है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "care",
+        "silence",
+        "empathy"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1764300448033-1cbbd56bac7c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_suvichar_014",
+      "text": "झाडाला फळे आली की त्याच्या फांद्या झुकतात; माणसाला ज्ञान मिळाले की तो नम्र होतो.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-11-27",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
         "humility",
-        "ego",
-        "peace"
+        "knowledge",
+        "wisdom"
       ],
-      "deityOrMoodBadge": "Gentle Wisdom",
+      "deityOrMoodBadge": "नम्रता",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1748684333045-bb23bde31f95?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_100",
-      "text": "Winning an argument often costs a relationship; choose kindness over proving a point.",
-      "category": "suvichar",
-      "languageCode": "en_in",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "kindness",
-        "relationships",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Choose Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1646353901907-3d65f4f32e5e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1693068803712-db3da5d4f7c2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     }
   ]
 }

@@ -3,15 +3,15 @@
   "bucket": "global_mindset",
   "region": "global",
   "category": "mindset",
-  "count": 100,
-  "updatedAt": "2026-12-09T19:38:47.304Z",
+  "count": 102,
+  "updatedAt": "2026-12-10T10:35:45.637Z",
   "quotes": [
     {
-      "id": "seed_global_mindset_001",
-      "text": "I protect my energy with quiet resolve, knowing my boundaries are sacred.",
-      "category": "affirmations",
+      "id": "seed_global_mindset_099",
+      "text": "I step back from the rushing current and learn the profound strength of staying still.",
+      "category": "stoic",
       "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
+      "defaultTemplateId": "parchment",
       "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
@@ -19,587 +19,36 @@
         "global"
       ],
       "tags": [
-        "boundaries",
-        "energy",
-        "calm"
-      ],
-      "deityOrMoodBadge": "Quiet Strength",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1781377282952-959eb14ead57?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_002",
-      "text": "Clarity finds me when I stop forcing answers and simply let the dust settle.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "clarity",
-        "peace",
-        "focus"
-      ],
-      "deityOrMoodBadge": "Inner Stillness",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791046592099-51ae2de5db81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_003",
-      "text": "I am rooted in my own truth, entirely unmoved by the chaos around me.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "stoic",
-        "grounded",
-        "truth"
-      ],
-      "deityOrMoodBadge": "Steady Mind",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1771227176230-8dab1cb27aad?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_004",
-      "text": "Today, I choose the quiet power of saying no without a single apology.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "boundaries",
-        "power",
-        "choice"
-      ],
-      "deityOrMoodBadge": "Healthy Space",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1796406067015-2509614bb9d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_005",
-      "text": "My peace is too expensive to trade for someone else's urgency.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "peace",
-        "boundaries",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "Calm Confidence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1759164318815-346001a3122a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_006",
-      "text": "I breathe in clarity and exhale the heavy expectations of the world.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "breath",
-        "clarity",
-        "release"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1780840883709-15fa88fc9d48?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_007",
-      "text": "True confidence is silent. It does not need to announce its presence.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "confidence",
-        "stoic",
-        "silence"
-      ],
-      "deityOrMoodBadge": "Quiet Power",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762564047746-64b90863969c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_008",
-      "text": "I let go of what I cannot control, finding absolute freedom in acceptance.",
-      "author": "Marcus Aurelius",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "control",
-        "freedom",
-        "acceptance"
-      ],
-      "deityOrMoodBadge": "Stoic Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1793199965963-3bd431a8e624?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_009",
-      "text": "My focus is my sanctuary; I decide who and what gets to enter.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "focus",
-        "sanctuary",
-        "mindset"
-      ],
-      "deityOrMoodBadge": "Pure Focus",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1794922378049-150a11ea426e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_010",
-      "text": "I am the architect of my calmness, building walls that protect my joy.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "calm",
-        "joy",
-        "boundaries"
-      ],
-      "deityOrMoodBadge": "Joy & Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1786908122254-215568ddd73c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_011",
-      "text": "In the quiet spaces between thoughts, I find my unshakeable clarity.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "thoughts",
-        "clarity",
-        "silence"
-      ],
-      "deityOrMoodBadge": "Deep Calm",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758304106222-d3a87245de54?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_012",
-      "text": "I honor my limits as fiercely as I pursue my ambitions.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "limits",
-        "ambition",
-        "balance"
-      ],
-      "deityOrMoodBadge": "Healthy Balance",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1604583720708-919f398a7c0f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_013",
-      "text": "Whatever can wait for tomorrow does not deserve my peace tonight.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "peace",
-        "rest",
-        "boundaries"
-      ],
-      "deityOrMoodBadge": "Restful Mind",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1794035858529-d341c9e6c3bd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_014",
-      "text": "I step back from the noise to remember who I truly am.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "solitude",
-        "identity",
-        "mindset"
-      ],
-      "deityOrMoodBadge": "Self Discovery",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1787612498813-3382a366fc8b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_015",
-      "text": "Confidence is not the absence of doubt, but the mastery of action despite it.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "confidence",
-        "action",
+        "strength",
+        "stillness",
         "stoic"
       ],
-      "deityOrMoodBadge": "Bold Resolve",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1795369462350-7b2d587e7e68?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1786728193994-ebc7f5a77eee?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_016",
-      "text": "I release the need to fix everything. Some things only need my detachment.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "detachment",
-        "peace",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "Graceful Release",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1517216252749-a49ef3c08455?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_017",
-      "text": "My clarity is my compass. I move forward only when the path feels true.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "compass",
-        "truth",
-        "direction"
-      ],
-      "deityOrMoodBadge": "True North",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1604842591960-5ce2a7933397?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_018",
-      "text": "I hold my opinions lightly and my boundaries firmly.",
+      "id": "seed_global_mindset_085",
+      "text": "I choose the quiet art of finishing one thing deeply over starting ten things shallowly.",
       "category": "minimal",
       "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "boundaries",
-        "wisdom",
-        "flexibility"
-      ],
-      "deityOrMoodBadge": "Firm Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1687436583975-1ea5a34becc2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_019",
-      "text": "I refuse to let the urgency of others become the anxiety of my mind.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "anxiety",
-        "boundaries",
-        "calm"
-      ],
-      "deityOrMoodBadge": "Calm Defense",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1645038151657-dafdef4611f0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_020",
-      "text": "I am steady like the earth beneath feet that have walked many storms.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "steady",
-        "strength",
-        "resilience"
-      ],
-      "deityOrMoodBadge": "Deep Roots",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1713262846906-099b5c1131a2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_021",
-      "text": "Simplicity is the ultimate sophistication of a disciplined mind.",
-      "author": "Seneca",
-      "category": "stoic",
-      "languageCode": "en_global",
       "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-04",
+      "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
         "west",
         "global"
       ],
       "tags": [
-        "simplicity",
-        "discipline",
-        "mind"
+        "focus",
+        "depth",
+        "art"
       ],
-      "deityOrMoodBadge": "Pure Wisdom",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1593347038632-a3da8e429092?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1610108668370-3694da6e665f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_022",
-      "text": "I choose deliberate quiet over endless noise every single day.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "quiet",
-        "choice",
-        "minimal"
-      ],
-      "deityOrMoodBadge": "Deep Silence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1489321336462-efe12c02d099?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_023",
-      "text": "My self-respect speaks in a voice too clear for doubt to interrupt.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "respect",
-        "voice",
-        "confidence"
-      ],
-      "deityOrMoodBadge": "Clear Voice",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1691753281437-fdea6191f46f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_024",
-      "text": "I let go of the script written by others and author my own calm.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "authorship",
-        "calm",
-        "autonomy"
-      ],
-      "deityOrMoodBadge": "Own Author",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1624854518123-02d06ac9e469?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_025",
-      "text": "I am unshakeable because my validation comes from within, not without.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "validation",
-        "strength",
-        "inner"
-      ],
-      "deityOrMoodBadge": "Inner Anchor",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1594716233209-8a3840e19655?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_026",
-      "text": "The world demands my reaction; I offer it my stillness instead.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "detachment",
-        "peace",
-        "calm"
-      ],
-      "deityOrMoodBadge": "Quiet Mind",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1768154460611-9100cbbd146f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_027",
-      "text": "I lay down the heavy burden of trying to control the uncontrollable.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "surrender",
-        "stoic",
-        "ease"
-      ],
-      "deityOrMoodBadge": "Inner Anchor",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1589449023739-3b84399404c1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_028",
-      "text": "External chaos has no jurisdiction over the sovereign state of my mind.",
-      "author": "Marcus Aurelius",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "sovereignty",
-        "stoic",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "True North",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1788303214129-6247d6210d81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_029",
-      "text": "I starve the drama of my attention and feed my focus to my peace.",
+      "id": "seed_global_mindset_071",
+      "text": "I strip away mental clutter until my thoughts reflect the simple beauty of an open horizon.",
       "category": "affirmations",
       "languageCode": "en_global",
       "defaultTemplateId": "golden_horizon",
@@ -610,287 +59,33 @@
         "global"
       ],
       "tags": [
-        "focus",
-        "boundaries",
-        "energy"
+        "clutter",
+        "horizon",
+        "affirmation"
       ],
-      "deityOrMoodBadge": "Deep Roots",
+      "deityOrMoodBadge": "Open Horizon",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762565155227-d29333bf4020?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1634768291716-4f1fa5cea55d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_030",
-      "text": "Between what happens and how I respond lies my absolute sanctuary.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "sanctuary",
-        "response",
-        "mind"
-      ],
-      "deityOrMoodBadge": "Pure Presence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1662180417642-3e5995716254?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_031",
-      "text": "I measure my wealth by how little I need to feel completely settled.",
-      "author": "Seneca",
+      "id": "seed_global_mindset_057",
+      "text": "My mental clarity is forged in the quiet spaces where I refuse to entertain unnecessary drama.",
       "category": "minimal",
       "languageCode": "en_global",
       "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-08",
+      "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
         "west",
         "global"
       ],
       "tags": [
-        "simplicity",
         "minimal",
-        "wealth"
+        "clarity",
+        "silence"
       ],
-      "deityOrMoodBadge": "Quiet Wealth",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1627551202544-a234f9581950?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_032",
-      "text": "Let the storm rage at the surface; my depths remain entirely untouched.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "depths",
-        "stillness",
-        "strength"
-      ],
-      "deityOrMoodBadge": "Ocean Depth",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1691513217211-9ed733933c92?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_033",
-      "text": "I conserve my power by refusing to argue with reality.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "acceptance",
-        "power",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "Radical Acceptance",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1664363430817-872a2b80c49d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_034",
-      "text": "Not every loud opinion deserves a seat at the table of my thoughts.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "filtering",
-        "mind",
-        "boundaries"
-      ],
-      "deityOrMoodBadge": "Selective Focus",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1666554928551-718e72f9723a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_035",
-      "text": "I am the architect of my attention, locking the gates against trivia.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "attention",
-        "minimal",
-        "guard"
-      ],
-      "deityOrMoodBadge": "Guarded Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1731176999274-ef56fee88012?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_036",
-      "text": "When opinions fly like dust, I anchor my vision in what is real.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "vision",
-        "truth",
-        "grounded"
-      ],
-      "deityOrMoodBadge": "Clear Sight",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1565464089202-6b5d0ba084de?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_037",
-      "text": "I refuse to let the fleeting moods of others dictate my inner weather.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "weather",
-        "boundaries",
-        "steady"
-      ],
-      "deityOrMoodBadge": "Constant Sky",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1704035180188-84b458ce1eb5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_038",
-      "text": "True detachment is loving the world fiercely while needing nothing from it.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "detachment",
-        "love",
-        "freedom"
-      ],
-      "deityOrMoodBadge": "Wise Heart",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1731177002720-653b31ec36b8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_039",
-      "text": "I find infinite freedom in the realization that I cannot please everyone.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "freedom",
-        "release",
-        "truth"
-      ],
-      "deityOrMoodBadge": "Unburdened",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1750568744519-6d32bb73fd22?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_040",
-      "text": "My peace is too expensive to spend on things outside my control.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "peace",
-        "control",
-        "value"
-      ],
-      "deityOrMoodBadge": "Priceless Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1661245433488-9d7860be0f26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_041",
-      "text": "I watch my thoughts drift by like clouds, refusing to board any of them.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "observer",
-        "thoughts",
-        "calm"
-      ],
-      "deityOrMoodBadge": "Silent Observer",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1674493558187-bf8cacec88d6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_042",
-      "text": "Silence is not empty; it is fiercely full of my own restored energy.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "silence",
-        "energy",
-        "minimal"
-      ],
-      "deityOrMoodBadge": "Full Silence",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1609915189900-455ffd52e50f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1720118727706-3cd1da365366?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_043",
@@ -914,6 +109,192 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1762096070919-3f618d472611?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_mindset_029",
+      "text": "I starve the drama of my attention and feed my focus to my peace.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "focus",
+        "boundaries",
+        "energy"
+      ],
+      "deityOrMoodBadge": "Deep Roots",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1762565155227-d29333bf4020?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_015",
+      "text": "Confidence is not the absence of doubt, but the mastery of action despite it.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "confidence",
+        "action",
+        "stoic"
+      ],
+      "deityOrMoodBadge": "Bold Resolve",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1795369462350-7b2d587e7e68?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_001",
+      "text": "I protect my energy with quiet resolve, knowing my boundaries are sacred.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "boundaries",
+        "energy",
+        "calm"
+      ],
+      "deityOrMoodBadge": "Quiet Strength",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1781377282952-959eb14ead57?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_22",
+      "text": "I am resilient, grounded, and fully equipped for whatever today brings.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "affirmations",
+        "resilience",
+        "power"
+      ],
+      "deityOrMoodBadge": "Affirmation",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1759164317124-a4ded88c0cb6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4OTg5NDB8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261210_21",
+      "text": "Your perspective shapes your reality; choose an angle of possibility.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "mindset",
+        "perspective",
+        "growth"
+      ],
+      "deityOrMoodBadge": "Perspective",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1776804474498-9a8b12446988?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4OTg5NDB8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_100",
+      "text": "I choose depth over distraction, letting go of everything that pulls me thin.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "depth",
+        "distraction",
+        "minimal"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1793461103123-4a3ee0f9f280?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_086",
+      "text": "Slowing down reveals the spaces between thoughts where true perspective lives.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "perspective",
+        "slow",
+        "space"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1722858343903-7de9e4491cc8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_072",
+      "text": "My peace is anchored too deep for casual winds to pull me from my course.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "anchored",
+        "peace",
+        "minimal"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775571549876-8014f4a66836?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_058",
+      "text": "I release the heavy armor of constant reaction and step into the light of deliberate response.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "response",
+        "affirmation",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Daily Anchor",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1778835548903-4c22d991bec6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_mindset_044",
       "text": "A calm mind asks few questions and accepts the quiet strength within.",
       "category": "stoic",
@@ -933,6 +314,131 @@
       "deityOrMoodBadge": "Quiet Strength",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1776754373117-a4e06909cb25?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_030",
+      "text": "Between what happens and how I respond lies my absolute sanctuary.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "sanctuary",
+        "response",
+        "mind"
+      ],
+      "deityOrMoodBadge": "Pure Presence",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1662180417642-3e5995716254?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_016",
+      "text": "I release the need to fix everything. Some things only need my detachment.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "detachment",
+        "peace",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "Graceful Release",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1517216252749-a49ef3c08455?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_002",
+      "text": "Clarity finds me when I stop forcing answers and simply let the dust settle.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-09",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "clarity",
+        "peace",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Inner Stillness",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791046592099-51ae2de5db81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_087",
+      "text": "I protect my stillness as the rarest asset in an overstimulated world.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "stillness",
+        "protection",
+        "stoic"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1630131779357-1e3c803d37d9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_073",
+      "text": "I practice the art of letting things be, watching the world without needing to fix every edge.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "acceptance",
+        "mindset",
+        "art"
+      ],
+      "deityOrMoodBadge": "Art of Letting Be",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1769969459415-0d7338e60e4d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_059",
+      "text": "A mature heart knows when to close the door on noise without slamming it on its own grace.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "grace",
+        "maturity",
+        "boundaries"
+      ],
+      "deityOrMoodBadge": "Graceful Strength",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791064520312-9947ba45b3d5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_045",
@@ -957,283 +463,33 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1764755932155-dabbee87df7e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_046",
-      "text": "My mind is a fortress where no uninvited worry is permitted to stay.",
-      "author": "Marcus Aurelius",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "fortress",
-        "worry",
-        "mind"
-      ],
-      "deityOrMoodBadge": "Mental Fortress",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1675848311787-d2706fce4aed?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_047",
-      "text": "I release the scoreboard of life and simply focus on playing clean.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "release",
-        "focus",
-        "integrity"
-      ],
-      "deityOrMoodBadge": "Clean Slate",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1587522630593-3b9e5f3255f2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_048",
-      "text": "I am rooted in my own truth, swaying freely with whatever comes.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "truth",
-        "roots",
-        "flexibility"
-      ],
-      "deityOrMoodBadge": "Deep Roots",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1780664555037-9f44a8142c61?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_049",
-      "text": "By expecting nothing outside my control, I am perpetually astonished by peace.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "expectations",
-        "peace",
-        "stoic"
-      ],
-      "deityOrMoodBadge": "Zenith Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325143-82f65346218e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_050",
-      "text": "I step out of the current of collective panic and stand on solid ground.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "grounded",
-        "panic",
-        "solid"
-      ],
-      "deityOrMoodBadge": "Solid Ground",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1630853141918-516c8ea429a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_051",
-      "text": "Emotional maturity is learning to pause before your instincts write a check your peace cannot cash.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "emotional maturity",
-        "clarity",
-        "stoic"
-      ],
-      "deityOrMoodBadge": "Inner Stillness",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1612688242445-c057ca80e837?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_052",
-      "text": "I guard my mental clarity like a rare flame in a storm, refusing to let random chaos put it out.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "mental clarity",
-        "protection",
-        "boundaries"
-      ],
-      "deityOrMoodBadge": "Quiet Mind",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760662939135-d13f04cc3a13?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_053",
-      "text": "Protecting your inner stillness means refusing to participate in conversations that demand your panic.",
+      "id": "seed_global_mindset_031",
+      "text": "I measure my wealth by how little I need to feel completely settled.",
+      "author": "Seneca",
       "category": "minimal",
       "languageCode": "en_global",
       "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-30",
+      "publishDate": "2026-12-08",
       "isFestival": false,
       "regions": [
         "west",
         "global"
       ],
       "tags": [
-        "stillness",
-        "peace",
-        "minimal"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1588495713371-29b091c0343f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_054",
-      "text": "I allow the world to spin wildly on its axis while my own center remains completely unmoved.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "grounded",
-        "affirmation",
-        "balance"
-      ],
-      "deityOrMoodBadge": "Global Mindset",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1615852993296-b42d4dbb5555?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_055",
-      "text": "True emotional maturity is realizing not every provocation deserves an RSVP from your nervous system.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "maturity",
-        "wisdom",
-        "stoic"
-      ],
-      "deityOrMoodBadge": "Calm Focus",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1780479485424-0a47971bbc1b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_056",
-      "text": "I filter my thoughts through a simple test: Does this mental real estate serve my expansion?",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "expansion",
-        "mindset",
-        "clarity"
-      ],
-      "deityOrMoodBadge": "Deep Focus",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1634835767078-aa41708c4fbc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_057",
-      "text": "My mental clarity is forged in the quiet spaces where I refuse to entertain unnecessary drama.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
+        "simplicity",
         "minimal",
-        "clarity",
-        "silence"
+        "wealth"
       ],
+      "deityOrMoodBadge": "Quiet Wealth",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1720118727706-3cd1da365366?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1627551202544-a234f9581950?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_058",
-      "text": "I release the heavy armor of constant reaction and step into the light of deliberate response.",
+      "id": "seed_global_mindset_017",
+      "text": "My clarity is my compass. I move forward only when the path feels true.",
       "category": "affirmations",
       "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "response",
-        "affirmation",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Daily Anchor",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1778835548903-4c22d991bec6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_059",
-      "text": "A mature heart knows when to close the door on noise without slamming it on its own grace.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
+      "defaultTemplateId": "midnight",
       "publishDate": "2026-12-08",
       "isFestival": false,
       "regions": [
@@ -1241,20 +497,41 @@
         "global"
       ],
       "tags": [
-        "grace",
-        "maturity",
-        "boundaries"
+        "compass",
+        "truth",
+        "direction"
       ],
-      "deityOrMoodBadge": "Graceful Strength",
+      "deityOrMoodBadge": "True North",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1791064520312-9947ba45b3d5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1604842591960-5ce2a7933397?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_060",
-      "text": "I treat my inner stillness as sacred ground, letting only what elevates me cross the threshold.",
-      "category": "mindset",
+      "id": "seed_global_mindset_003",
+      "text": "I am rooted in my own truth, entirely unmoved by the chaos around me.",
+      "category": "stoic",
       "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-08",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "stoic",
+        "grounded",
+        "truth"
+      ],
+      "deityOrMoodBadge": "Steady Mind",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1771227176230-8dab1cb27aad?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_088",
+      "text": "Depth requires silence, and silence requires the courage to disconnect.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
       "publishDate": "2026-12-07",
       "isFestival": false,
       "regions": [
@@ -1262,283 +539,12 @@
         "global"
       ],
       "tags": [
-        "stillness",
-        "sacred",
-        "mindset"
-      ],
-      "deityOrMoodBadge": "Sacred Space",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775214593099-15fac0470bda?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_061",
-      "text": "Clarity is not the absence of fog, but the courage to keep walking until the path appears.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "clarity",
-        "courage",
-        "path"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1623177623458-8139031f7593?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_062",
-      "text": "I am the architect of my own emotional climate; no storm from the outside is permitted inside.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "climate",
-        "affirmation",
-        "shield"
-      ],
-      "deityOrMoodBadge": "Inner Shield",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1788512925586-32743ccd7796?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_063",
-      "text": "Emotional maturity means letting people misunderstand your journey while you walk it in peace.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "journey",
-        "peace",
-        "maturity"
+        "silence",
+        "depth",
+        "courage"
       ],
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1620116365405-ea027a649693?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_064",
-      "text": "I preserve my energy by refusing to argue with opinions that stem from closed perspectives.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "energy",
-        "perspective",
-        "mindset"
-      ],
-      "deityOrMoodBadge": "Reserved Energy",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325149-9988c6e7b480?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_065",
-      "text": "Stillness is where the heavy debris of daily anxiety settles, leaving behind pure, clear water.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "stillness",
-        "anxiety",
-        "water"
-      ],
-      "deityOrMoodBadge": "Clear Waters",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1529767203443-a617595c8825?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_066",
-      "text": "I choose the quiet power of alignment over the loud exhaustion of trying to fit in.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-01",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "alignment",
-        "power",
-        "affirmation"
-      ],
-      "deityOrMoodBadge": "True Alignment",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1780396379048-060659d2a943?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_067",
-      "text": "Mental clarity is the ultimate luxury, cultivated by subtracting the trivial from daily life.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-30",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "luxury",
-        "clarity",
-        "minimal"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1764588037043-0fcea37695b6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_068",
-      "text": "When the world demands immediate outrage, my greatest rebellion is deliberate patience.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-29",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "patience",
-        "rebellion",
-        "stoic"
-      ],
-      "deityOrMoodBadge": "Silent Power",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1772442363712-67d3d7132c47?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_069",
-      "text": "I protect my inner sanctuary by recognizing that not every emergency belongs to me.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "sanctuary",
-        "boundaries",
-        "mindset"
-      ],
-      "deityOrMoodBadge": "Sanctuary",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758974643303-df01b895e6a7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_070",
-      "text": "True maturity looks like holding space for others without letting their turbulence sink your ship.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "maturity",
-        "stability",
-        "wisdom"
-      ],
-      "deityOrMoodBadge": "Steady Helm",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760278041709-e54cb1dca123?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_071",
-      "text": "I strip away mental clutter until my thoughts reflect the simple beauty of an open horizon.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "clutter",
-        "horizon",
-        "affirmation"
-      ],
-      "deityOrMoodBadge": "Open Horizon",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1634768291716-4f1fa5cea55d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_072",
-      "text": "My peace is anchored too deep for casual winds to pull me from my course.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "anchored",
-        "peace",
-        "minimal"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775571549876-8014f4a66836?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_073",
-      "text": "I practice the art of letting things be, watching the world without needing to fix every edge.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "acceptance",
-        "mindset",
-        "art"
-      ],
-      "deityOrMoodBadge": "Art of Letting Be",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1769969459415-0d7338e60e4d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1682936586931-8ed31b8e2d43?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_074",
@@ -1562,6 +568,132 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_mindset_060",
+      "text": "I treat my inner stillness as sacred ground, letting only what elevates me cross the threshold.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "stillness",
+        "sacred",
+        "mindset"
+      ],
+      "deityOrMoodBadge": "Sacred Space",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775214593099-15fac0470bda?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_046",
+      "text": "My mind is a fortress where no uninvited worry is permitted to stay.",
+      "author": "Marcus Aurelius",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "fortress",
+        "worry",
+        "mind"
+      ],
+      "deityOrMoodBadge": "Mental Fortress",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1675848311787-d2706fce4aed?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_032",
+      "text": "Let the storm rage at the surface; my depths remain entirely untouched.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "depths",
+        "stillness",
+        "strength"
+      ],
+      "deityOrMoodBadge": "Ocean Depth",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1691513217211-9ed733933c92?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_018",
+      "text": "I hold my opinions lightly and my boundaries firmly.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "boundaries",
+        "wisdom",
+        "flexibility"
+      ],
+      "deityOrMoodBadge": "Firm Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1687436583975-1ea5a34becc2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_004",
+      "text": "Today, I choose the quiet power of saying no without a single apology.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-07",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "boundaries",
+        "power",
+        "choice"
+      ],
+      "deityOrMoodBadge": "Healthy Space",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1796406067015-2509614bb9d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_089",
+      "text": "I am accountable for the depth of my focus, not the velocity of my output.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "focus",
+        "output",
+        "mindset"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1686081530942-c5b76dbf4942?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_mindset_075",
       "text": "In the architecture of a balanced life, inner stillness is the foundation upon which everything stands.",
       "category": "mindset",
@@ -1581,6 +713,131 @@
       "deityOrMoodBadge": "Solid Foundation",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1677088359746-9213fd17a17d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_061",
+      "text": "Clarity is not the absence of fog, but the courage to keep walking until the path appears.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "clarity",
+        "courage",
+        "path"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1623177623458-8139031f7593?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_047",
+      "text": "I release the scoreboard of life and simply focus on playing clean.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "release",
+        "focus",
+        "integrity"
+      ],
+      "deityOrMoodBadge": "Clean Slate",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1587522630593-3b9e5f3255f2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_033",
+      "text": "I conserve my power by refusing to argue with reality.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "acceptance",
+        "power",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Radical Acceptance",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1664363430817-872a2b80c49d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_019",
+      "text": "I refuse to let the urgency of others become the anxiety of my mind.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "anxiety",
+        "boundaries",
+        "calm"
+      ],
+      "deityOrMoodBadge": "Calm Defense",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1645038151657-dafdef4611f0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_005",
+      "text": "My peace is too expensive to trade for someone else's urgency.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-06",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "peace",
+        "boundaries",
+        "wisdom"
+      ],
+      "deityOrMoodBadge": "Calm Confidence",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1759164318815-346001a3122a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_090",
+      "text": "When everything calls for my attention, I give mine only to what endures.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "attention",
+        "endurance",
+        "stoic"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1546975313-c2a873d092d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_076",
@@ -1604,6 +861,131 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1609523235355-82f40b23a6f2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_mindset_062",
+      "text": "I am the architect of my own emotional climate; no storm from the outside is permitted inside.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "climate",
+        "affirmation",
+        "shield"
+      ],
+      "deityOrMoodBadge": "Inner Shield",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1788512925586-32743ccd7796?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_048",
+      "text": "I am rooted in my own truth, swaying freely with whatever comes.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "truth",
+        "roots",
+        "flexibility"
+      ],
+      "deityOrMoodBadge": "Deep Roots",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1780664555037-9f44a8142c61?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_034",
+      "text": "Not every loud opinion deserves a seat at the table of my thoughts.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "filtering",
+        "mind",
+        "boundaries"
+      ],
+      "deityOrMoodBadge": "Selective Focus",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1666554928551-718e72f9723a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_020",
+      "text": "I am steady like the earth beneath feet that have walked many storms.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "steady",
+        "strength",
+        "resilience"
+      ],
+      "deityOrMoodBadge": "Deep Roots",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1713262846906-099b5c1131a2?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_006",
+      "text": "I breathe in clarity and exhale the heavy expectations of the world.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-05",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "breath",
+        "clarity",
+        "release"
+      ],
+      "deityOrMoodBadge": "Morning Light",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1780840883709-15fa88fc9d48?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_091",
+      "text": "I find freedom in subtraction, knowing less noise allows more life.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "subtraction",
+        "freedom",
+        "minimal"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1794665322257-618de207bc65?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_mindset_077",
       "text": "Slow is not a lack of progress; it is the refusal to sacrifice depth for speed.",
       "category": "mindset",
@@ -1622,6 +1004,131 @@
       ],
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1444724334165-e7050f2229a1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_063",
+      "text": "Emotional maturity means letting people misunderstand your journey while you walk it in peace.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "journey",
+        "peace",
+        "maturity"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1620116365405-ea027a649693?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_049",
+      "text": "By expecting nothing outside my control, I am perpetually astonished by peace.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "expectations",
+        "peace",
+        "stoic"
+      ],
+      "deityOrMoodBadge": "Zenith Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325143-82f65346218e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_035",
+      "text": "I am the architect of my attention, locking the gates against trivia.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "attention",
+        "minimal",
+        "guard"
+      ],
+      "deityOrMoodBadge": "Guarded Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1731176999274-ef56fee88012?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_021",
+      "text": "Simplicity is the ultimate sophistication of a disciplined mind.",
+      "author": "Seneca",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "simplicity",
+        "discipline",
+        "mind"
+      ],
+      "deityOrMoodBadge": "Pure Wisdom",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1593347038632-a3da8e429092?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_007",
+      "text": "True confidence is silent. It does not need to announce its presence.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-04",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "confidence",
+        "stoic",
+        "silence"
+      ],
+      "deityOrMoodBadge": "Quiet Power",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1762564047746-64b90863969c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_092",
+      "text": "True clarity is born when I stop rushing to conclusions and allow things to unfold.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "clarity",
+        "patience",
+        "unfolding"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760454220892-2fe92960cb29?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_078",
@@ -1645,6 +1152,132 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1729013315108-1ee4f528f84e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_mindset_064",
+      "text": "I preserve my energy by refusing to argue with opinions that stem from closed perspectives.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "energy",
+        "perspective",
+        "mindset"
+      ],
+      "deityOrMoodBadge": "Reserved Energy",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325149-9988c6e7b480?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_050",
+      "text": "I step out of the current of collective panic and stand on solid ground.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "grounded",
+        "panic",
+        "solid"
+      ],
+      "deityOrMoodBadge": "Solid Ground",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1630853141918-516c8ea429a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_036",
+      "text": "When opinions fly like dust, I anchor my vision in what is real.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "vision",
+        "truth",
+        "grounded"
+      ],
+      "deityOrMoodBadge": "Clear Sight",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1565464089202-6b5d0ba084de?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_022",
+      "text": "I choose deliberate quiet over endless noise every single day.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "quiet",
+        "choice",
+        "minimal"
+      ],
+      "deityOrMoodBadge": "Deep Silence",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1489321336462-efe12c02d099?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_008",
+      "text": "I let go of what I cannot control, finding absolute freedom in acceptance.",
+      "author": "Marcus Aurelius",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-03",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "control",
+        "freedom",
+        "acceptance"
+      ],
+      "deityOrMoodBadge": "Stoic Grace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1793199965963-3bd431a8e624?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_093",
+      "text": "I refuse to let the speed of the crowd dictate the rhythm of my soul.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "rhythm",
+        "soul",
+        "sovereignty"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758243488496-e722a506c53e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_mindset_079",
       "text": "I let go of a thousand small demands to make room for one essential truth.",
       "category": "minimal",
@@ -1663,6 +1296,131 @@
       ],
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1673083636122-107bf34f8db7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Nnx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_065",
+      "text": "Stillness is where the heavy debris of daily anxiety settles, leaving behind pure, clear water.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "stillness",
+        "anxiety",
+        "water"
+      ],
+      "deityOrMoodBadge": "Clear Waters",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1529767203443-a617595c8825?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_051",
+      "text": "Emotional maturity is learning to pause before your instincts write a check your peace cannot cash.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "emotional maturity",
+        "clarity",
+        "stoic"
+      ],
+      "deityOrMoodBadge": "Inner Stillness",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1612688242445-c057ca80e837?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_037",
+      "text": "I refuse to let the fleeting moods of others dictate my inner weather.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "weather",
+        "boundaries",
+        "steady"
+      ],
+      "deityOrMoodBadge": "Constant Sky",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1704035180188-84b458ce1eb5?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_023",
+      "text": "My self-respect speaks in a voice too clear for doubt to interrupt.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "respect",
+        "voice",
+        "confidence"
+      ],
+      "deityOrMoodBadge": "Clear Voice",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1691753281437-fdea6191f46f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_009",
+      "text": "My focus is my sanctuary; I decide who and what gets to enter.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-02",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "focus",
+        "sanctuary",
+        "mindset"
+      ],
+      "deityOrMoodBadge": "Pure Focus",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1794922378049-150a11ea426e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_094",
+      "text": "Simplicity is the deliberate choice to water only what makes me grow.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "growth",
+        "simplicity",
+        "focus"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1767850677999-8dab18e1e513?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_080",
@@ -1686,270 +1444,72 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1665162848578-6fefca8e76d1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_081",
-      "text": "I honor my attention by refusing to scatter it across things that do not matter.",
+      "id": "seed_global_mindset_066",
+      "text": "I choose the quiet power of alignment over the loud exhaustion of trying to fit in.",
       "category": "affirmations",
       "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-11-30",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-01",
       "isFestival": false,
       "regions": [
         "west",
         "global"
       ],
       "tags": [
-        "focus",
-        "attention",
+        "alignment",
+        "power",
+        "affirmation"
+      ],
+      "deityOrMoodBadge": "True Alignment",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1780396379048-060659d2a943?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_052",
+      "text": "I guard my mental clarity like a rare flame in a storm, refusing to let random chaos put it out.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "mental clarity",
+        "protection",
         "boundaries"
       ],
+      "deityOrMoodBadge": "Quiet Mind",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1608029550343-c368870178ca?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760662939135-d13f04cc3a13?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_082",
-      "text": "To move slowly through a fast world is an act of quiet, persistent sovereignty.",
+      "id": "seed_global_mindset_038",
+      "text": "True detachment is loving the world fiercely while needing nothing from it.",
       "category": "stoic",
       "languageCode": "en_global",
       "defaultTemplateId": "midnight",
-      "publishDate": "2026-11-29",
+      "publishDate": "2026-12-01",
       "isFestival": false,
       "regions": [
         "west",
         "global"
       ],
       "tags": [
-        "sovereignty",
-        "slow",
-        "stoic"
+        "detachment",
+        "love",
+        "freedom"
       ],
+      "deityOrMoodBadge": "Wise Heart",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1691862041020-8b00c32b84d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1731177002720-653b31ec36b8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_083",
-      "text": "I strip away the non-essential until my days are measured by depth, not tasks.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-11-28",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "minimal",
-        "depth",
-        "simplicity"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1662568136531-1cbb8b41338a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_084",
-      "text": "My peace does not negotiate with the frantic timelines of modern pressure.",
+      "id": "seed_global_mindset_024",
+      "text": "I let go of the script written by others and author my own calm.",
       "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-11-27",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "peace",
-        "boundaries",
-        "mindset"
-      ],
-      "deityOrMoodBadge": "Inner Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1643299340054-99bccf7a2db3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_085",
-      "text": "I choose the quiet art of finishing one thing deeply over starting ten things shallowly.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "focus",
-        "depth",
-        "art"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1610108668370-3694da6e665f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_086",
-      "text": "Slowing down reveals the spaces between thoughts where true perspective lives.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-09",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "perspective",
-        "slow",
-        "space"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1722858343903-7de9e4491cc8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_087",
-      "text": "I protect my stillness as the rarest asset in an overstimulated world.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-08",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "stillness",
-        "protection",
-        "stoic"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1630131779357-1e3c803d37d9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_088",
-      "text": "Depth requires silence, and silence requires the courage to disconnect.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-07",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "silence",
-        "depth",
-        "courage"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1682936586931-8ed31b8e2d43?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_089",
-      "text": "I am accountable for the depth of my focus, not the velocity of my output.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-06",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "focus",
-        "output",
-        "mindset"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1686081530942-c5b76dbf4942?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_090",
-      "text": "When everything calls for my attention, I give mine only to what endures.",
-      "category": "stoic",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-05",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "attention",
-        "endurance",
-        "stoic"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1546975313-c2a873d092d8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_091",
-      "text": "I find freedom in subtraction, knowing less noise allows more life.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-04",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "subtraction",
-        "freedom",
-        "minimal"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1794665322257-618de207bc65?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_092",
-      "text": "True clarity is born when I stop rushing to conclusions and allow things to unfold.",
-      "category": "mindset",
-      "languageCode": "en_global",
-      "defaultTemplateId": "sage_calm",
-      "publishDate": "2026-12-03",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "clarity",
-        "patience",
-        "unfolding"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1760454220892-2fe92960cb29?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_093",
-      "text": "I refuse to let the speed of the crowd dictate the rhythm of my soul.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-02",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "rhythm",
-        "soul",
-        "sovereignty"
-      ],
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1758243488496-e722a506c53e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_094",
-      "text": "Simplicity is the deliberate choice to water only what makes me grow.",
-      "category": "minimal",
       "languageCode": "en_global",
       "defaultTemplateId": "minimal_pure",
       "publishDate": "2026-12-01",
@@ -1959,12 +1519,34 @@
         "global"
       ],
       "tags": [
-        "growth",
-        "simplicity",
-        "focus"
+        "authorship",
+        "calm",
+        "autonomy"
       ],
+      "deityOrMoodBadge": "Own Author",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1767850677999-8dab18e1e513?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1624854518123-02d06ac9e469?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_010",
+      "text": "I am the architect of my calmness, building walls that protect my joy.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-01",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "calm",
+        "joy",
+        "boundaries"
+      ],
+      "deityOrMoodBadge": "Joy & Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1786908122254-215568ddd73c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_095",
@@ -1985,6 +1567,129 @@
       ],
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1789146689984-c2cce497693f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjJ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_081",
+      "text": "I honor my attention by refusing to scatter it across things that do not matter.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "focus",
+        "attention",
+        "boundaries"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1608029550343-c368870178ca?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OHx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_067",
+      "text": "Mental clarity is the ultimate luxury, cultivated by subtracting the trivial from daily life.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "luxury",
+        "clarity",
+        "minimal"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1764588037043-0fcea37695b6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_053",
+      "text": "Protecting your inner stillness means refusing to participate in conversations that demand your panic.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "stillness",
+        "peace",
+        "minimal"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1588495713371-29b091c0343f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_039",
+      "text": "I find infinite freedom in the realization that I cannot please everyone.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "freedom",
+        "release",
+        "truth"
+      ],
+      "deityOrMoodBadge": "Unburdened",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1750568744519-6d32bb73fd22?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_025",
+      "text": "I am unshakeable because my validation comes from within, not without.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "validation",
+        "strength",
+        "inner"
+      ],
+      "deityOrMoodBadge": "Inner Anchor",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1594716233209-8a3840e19655?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_011",
+      "text": "In the quiet spaces between thoughts, I find my unshakeable clarity.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-30",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "thoughts",
+        "clarity",
+        "silence"
+      ],
+      "deityOrMoodBadge": "Deep Calm",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758304106222-d3a87245de54?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_096",
@@ -2008,6 +1713,131 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1795231969940-e424f9076c1d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjN8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
+      "id": "seed_global_mindset_082",
+      "text": "To move slowly through a fast world is an act of quiet, persistent sovereignty.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "sovereignty",
+        "slow",
+        "stoic"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1691862041020-8b00c32b84d4?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OXx8Y2FsbSUyMGZvcmVzdCUyMG1vcm5pbmclMjBmb2d8ZW58MXwxfHx8MTc5Njg0NDI5M3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_068",
+      "text": "When the world demands immediate outrage, my greatest rebellion is deliberate patience.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "patience",
+        "rebellion",
+        "stoic"
+      ],
+      "deityOrMoodBadge": "Silent Power",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1772442363712-67d3d7132c47?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_054",
+      "text": "I allow the world to spin wildly on its axis while my own center remains completely unmoved.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "grounded",
+        "affirmation",
+        "balance"
+      ],
+      "deityOrMoodBadge": "Global Mindset",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1615852993296-b42d4dbb5555?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_040",
+      "text": "My peace is too expensive to spend on things outside my control.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "peace",
+        "control",
+        "value"
+      ],
+      "deityOrMoodBadge": "Priceless Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1661245433488-9d7860be0f26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_026",
+      "text": "The world demands my reaction; I offer it my stillness instead.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "detachment",
+        "peace",
+        "calm"
+      ],
+      "deityOrMoodBadge": "Quiet Mind",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1768154460611-9100cbbd146f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDF8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_012",
+      "text": "I honor my limits as fiercely as I pursue my ambitions.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-29",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "limits",
+        "ambition",
+        "balance"
+      ],
+      "deityOrMoodBadge": "Healthy Balance",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1604583720708-919f398a7c0f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
       "id": "seed_global_mindset_097",
       "text": "I measure my worth by the depth of my presence, not the volume of my busyness.",
       "category": "affirmations",
@@ -2026,6 +1856,131 @@
       ],
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1767601047601-beb016409dc0?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjR8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_083",
+      "text": "I strip away the non-essential until my days are measured by depth, not tasks.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "minimal",
+        "depth",
+        "simplicity"
+      ],
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1662568136531-1cbb8b41338a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_069",
+      "text": "I protect my inner sanctuary by recognizing that not every emergency belongs to me.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "sanctuary",
+        "boundaries",
+        "mindset"
+      ],
+      "deityOrMoodBadge": "Sanctuary",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1758974643303-df01b895e6a7?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_055",
+      "text": "True emotional maturity is realizing not every provocation deserves an RSVP from your nervous system.",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "maturity",
+        "wisdom",
+        "stoic"
+      ],
+      "deityOrMoodBadge": "Calm Focus",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1780479485424-0a47971bbc1b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_041",
+      "text": "I watch my thoughts drift by like clouds, refusing to board any of them.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "observer",
+        "thoughts",
+        "calm"
+      ],
+      "deityOrMoodBadge": "Silent Observer",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1674493558187-bf8cacec88d6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_027",
+      "text": "I lay down the heavy burden of trying to control the uncontrollable.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "surrender",
+        "stoic",
+        "ease"
+      ],
+      "deityOrMoodBadge": "Inner Anchor",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1589449023739-3b84399404c1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_013",
+      "text": "Whatever can wait for tomorrow does not deserve my peace tonight.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-28",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "peace",
+        "rest",
+        "boundaries"
+      ],
+      "deityOrMoodBadge": "Restful Mind",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1794035858529-d341c9e6c3bd?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTh8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_098",
@@ -2048,44 +2003,131 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1758304295760-34c6ddb5a98b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_099",
-      "text": "I step back from the rushing current and learn the profound strength of staying still.",
+      "id": "seed_global_mindset_084",
+      "text": "My peace does not negotiate with the frantic timelines of modern pressure.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "peace",
+        "boundaries",
+        "mindset"
+      ],
+      "deityOrMoodBadge": "Inner Peace",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1643299340054-99bccf7a2db3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_070",
+      "text": "True maturity looks like holding space for others without letting their turbulence sink your ship.",
       "category": "stoic",
       "languageCode": "en_global",
       "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-10",
+      "publishDate": "2026-11-27",
       "isFestival": false,
       "regions": [
         "west",
         "global"
       ],
       "tags": [
-        "strength",
-        "stillness",
-        "stoic"
+        "maturity",
+        "stability",
+        "wisdom"
       ],
+      "deityOrMoodBadge": "Steady Helm",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1786728193994-ebc7f5a77eee?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjZ8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1760278041709-e54cb1dca123?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_mindset_100",
-      "text": "I choose depth over distraction, letting go of everything that pulls me thin.",
+      "id": "seed_global_mindset_056",
+      "text": "I filter my thoughts through a simple test: Does this mental real estate serve my expansion?",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "expansion",
+        "mindset",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Deep Focus",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1634835767078-aa41708c4fbc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_042",
+      "text": "Silence is not empty; it is fiercely full of my own restored energy.",
       "category": "minimal",
       "languageCode": "en_global",
       "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-09",
+      "publishDate": "2026-11-27",
       "isFestival": false,
       "regions": [
         "west",
         "global"
       ],
       "tags": [
-        "depth",
-        "distraction",
+        "silence",
+        "energy",
         "minimal"
       ],
+      "deityOrMoodBadge": "Full Silence",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1793461103123-4a3ee0f9f280?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1609915189900-455ffd52e50f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_028",
+      "text": "External chaos has no jurisdiction over the sovereign state of my mind.",
+      "author": "Marcus Aurelius",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "sovereignty",
+        "stoic",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "True North",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1788303214129-6247d6210d81?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_global_mindset_014",
+      "text": "I step back from the noise to remember who I truly am.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-11-27",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "solitude",
+        "identity",
+        "mindset"
+      ],
+      "deityOrMoodBadge": "Self Discovery",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1787612498813-3382a366fc8b?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     }
   ]
 }
