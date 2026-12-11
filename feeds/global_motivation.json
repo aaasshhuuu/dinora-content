@@ -3,9 +3,73 @@
   "bucket": "global_motivation",
   "region": "global",
   "category": "motivation",
-  "count": 103,
-  "updatedAt": "2026-12-10T10:35:45.637Z",
+  "count": 106,
+  "updatedAt": "2026-12-11T11:40:25.504Z",
   "quotes": [
+    {
+      "id": "ai_20261211_20",
+      "text": "Control your responses, master your focus, and let external chaos pass by untouched.",
+      "author": "Marcus Aurelius",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "stoic",
+        "mastery",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Inner Citadel",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1722884263519-f6981e9deabb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY5ODkyMTl8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_19",
+      "text": "Momentum is built through tiny, relentless daily decisions to keep moving forward.",
+      "category": "motivation",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "momentum",
+        "discipline",
+        "habits"
+      ],
+      "deityOrMoodBadge": "Momentum",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1608682285597-156feb50eb4e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY5ODkyMTl8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_18",
+      "text": "Push past the hesitation. The breakthrough you are looking for lives just beyond your comfort zone.",
+      "category": "motivation",
+      "languageCode": "en_global",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "motivation",
+        "growth",
+        "action"
+      ],
+      "deityOrMoodBadge": "Driven",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1530778838737-82ad66d184a8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY5ODkyMTl8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
     {
       "id": "seed_global_motivation_099",
       "text": "Do not let the urgency of others hijack your essential work.",

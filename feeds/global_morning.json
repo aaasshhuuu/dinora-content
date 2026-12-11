@@ -3,9 +3,72 @@
   "bucket": "global_morning",
   "region": "global",
   "category": "morning",
-  "count": 103,
-  "updatedAt": "2026-12-10T10:35:45.637Z",
+  "count": 106,
+  "updatedAt": "2026-12-11T11:40:25.504Z",
   "quotes": [
+    {
+      "id": "ai_20261211_17",
+      "text": "Simplicity in the morning creates space for clarity throughout the rest of your day.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "clarity",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Minimalist Calm",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1777304610417-92e9f08cca36?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA3fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_16",
+      "text": "Step into the morning air with the quiet confidence that today can be entirely your own.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "morning",
+        "confidence",
+        "day"
+      ],
+      "deityOrMoodBadge": "Fresh Start",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1779871018746-6489d307c595?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA2fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_15",
+      "text": "The quiet hours before the world wakes hold a pure, untouched energy waiting for your intention.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "morning",
+        "quiet",
+        "intention"
+      ],
+      "deityOrMoodBadge": "Dawn Clarity",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1779610792732-f9d23292e9ef?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA1fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
     {
       "id": "seed_global_morning_099",
       "text": "Set your emotional boundaries before you step into the collective hum.",

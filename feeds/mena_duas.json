@@ -3,9 +3,50 @@
   "bucket": "mena_duas",
   "region": "mena",
   "category": "duas",
-  "count": 102,
-  "updatedAt": "2026-12-10T10:35:45.637Z",
+  "count": 104,
+  "updatedAt": "2026-12-11T11:40:25.504Z",
   "quotes": [
+    {
+      "id": "ai_20261211_26",
+      "text": "Patience is not simply enduring hardship, it is trusting the wisdom of the Al-Wadud through every season.",
+      "category": "duas",
+      "languageCode": "en_global",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "mena"
+      ],
+      "tags": [
+        "sabr",
+        "dua",
+        "trust"
+      ],
+      "deityOrMoodBadge": "Sabr & Tawakkul",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1761508400065-e6f93d5ec8ea?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTJ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_25",
+      "text": "May this blessed Friday bring serenity to your heart, forgiveness to your soul, and light to your path.",
+      "category": "jummah",
+      "languageCode": "en_global",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-11",
+      "dayOfWeek": 5,
+      "isFestival": false,
+      "regions": [
+        "mena"
+      ],
+      "tags": [
+        "jummah",
+        "blessing",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Jummah Mubarak",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1613448428894-af9d283e4533?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTF8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
     {
       "id": "seed_mena_duas_099",
       "text": "O Allah, let peace enter our doors before us, and let malice depart from our hearts completely.",

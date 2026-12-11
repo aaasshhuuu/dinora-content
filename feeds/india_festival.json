@@ -3,9 +3,49 @@
   "bucket": "india_festival",
   "region": "india",
   "category": "festival",
-  "count": 102,
-  "updatedAt": "2026-12-10T10:35:45.637Z",
+  "count": 104,
+  "updatedAt": "2026-12-11T11:40:25.504Z",
   "quotes": [
+    {
+      "id": "ai_20261211_14",
+      "text": "Count your blessings and celebrate the gift of a beautiful life surrounded by loved ones.",
+      "category": "festival",
+      "languageCode": "en_in",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "celebration",
+        "gratitude",
+        "joy"
+      ],
+      "deityOrMoodBadge": "Blessed",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1777832900457-39488ed9b2cb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA0fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_13",
+      "text": "जीवन के हर छोटे पल में आनंद ढूंढना ही असली उत्सव है। अपनों का साथ ही सबसे बड़ा उपहार है।",
+      "category": "festival",
+      "languageCode": "hi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "celebration",
+        "gratitude",
+        "joy"
+      ],
+      "deityOrMoodBadge": "उत्सव",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1786104571766-a8fa1d0ca8a6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTAzfHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
     {
       "id": "seed_india_festival_099",
       "text": "May the thread of love tied today strengthen your bond through every walk of life.",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T10:35:45.637Z",
+  "updatedAt": "2026-12-11T11:40:25.504Z",
   "templates": [
     {
       "id": "festive_gold",
@@ -374,44 +374,456 @@
   ],
   "quotes": [
     {
-      "id": "seed_india_morning_099",
-      "text": "Breathe in the fresh morning air, whisper a little prayer, and embrace today with joy.",
+      "id": "ai_20261211_08",
+      "text": "Embrace the fresh morning breeze with a grateful heart and a joyful spirit. Good morning!",
       "category": "morning",
       "languageCode": "en_in",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-11",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "breeze",
-        "prayer",
-        "joy"
+        "morning",
+        "grateful",
+        "fresh"
       ],
-      "deityOrMoodBadge": "Morning Light",
+      "deityOrMoodBadge": "Good Morning",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1738669466110-b0cd5afc3456?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1748792979927-c2293bad512e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTh8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2OTg5MjE4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_bhakti_099",
-      "text": "A home blessed by the Divine Mother radiates warmth, harmony, and endless abundance.",
+      "id": "ai_20261211_04",
+      "text": "May Goddess Lakshmi bless your home with endless abundance and peace this sacred Friday morning.",
       "category": "bhakti",
       "languageCode": "en_in",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-10",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-11",
+      "dayOfWeek": 5,
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "household",
-        "blessing",
-        "harmony"
+        "devi",
+        "lakshmi",
+        "blessings"
       ],
-      "deityOrMoodBadge": "Sacred Home",
+      "deityOrMoodBadge": "Maa Lakshmi",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1654342552199-b4df1e488a80?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775582336543-79ac54082d1a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTR8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2OTg5MjE4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_10",
+      "text": "સારા વિચારો અને સત્કાર્યો જ મનુષ્યની ખરી ઓળખ અને મૂડી છે.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "thoughts",
+        "life"
+      ],
+      "deityOrMoodBadge": "સુવિચાર",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1776499303653-c5941a0f5a9f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTAwfHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_12",
+      "text": "मुश्किलें रास्ते रोक सकती हैं, हौसला रखने वालों के इरादे कभी नहीं। आगे बढ़ते रहो!",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "motivation",
+        "courage",
+        "success"
+      ],
+      "deityOrMoodBadge": "जीत की ओर",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1777542842174-c4975e65cd91?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTAyfHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_14",
+      "text": "Count your blessings and celebrate the gift of a beautiful life surrounded by loved ones.",
+      "category": "festival",
+      "languageCode": "en_in",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "celebration",
+        "gratitude",
+        "joy"
+      ],
+      "deityOrMoodBadge": "Blessed",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1777832900457-39488ed9b2cb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA0fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_17",
+      "text": "Simplicity in the morning creates space for clarity throughout the rest of your day.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "clarity",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Minimalist Calm",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1777304610417-92e9f08cca36?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA3fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_20",
+      "text": "Control your responses, master your focus, and let external chaos pass by untouched.",
+      "author": "Marcus Aurelius",
+      "category": "stoic",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "stoic",
+        "mastery",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Inner Citadel",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1722884263519-f6981e9deabb?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY5ODkyMTl8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_22",
+      "text": "I release the need for perfection and embrace the steady grace of daily progress.",
+      "category": "affirmations",
+      "languageCode": "en_global",
+      "defaultTemplateId": "winter_linen",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "affirmation",
+        "grace",
+        "progress"
+      ],
+      "deityOrMoodBadge": "Self-Compassion",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1632639678646-27d05e5ef7df?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTV8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY5ODkyMTl8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_24",
+      "text": "Gratitude transforms ordinary moments into sacred spaces of deep appreciation and peace.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "gratitude",
+        "peace",
+        "sacred"
+      ],
+      "deityOrMoodBadge": "Thankful Heart",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1784194137705-1edf688c48cf?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA5fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_26",
+      "text": "Patience is not simply enduring hardship, it is trusting the wisdom of the Al-Wadud through every season.",
+      "category": "duas",
+      "languageCode": "en_global",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "mena"
+      ],
+      "tags": [
+        "sabr",
+        "dua",
+        "trust"
+      ],
+      "deityOrMoodBadge": "Sabr & Tawakkul",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1761508400065-e6f93d5ec8ea?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTJ8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_07",
+      "text": "नव्या दिवसाची नवी सुरुवात, उत्साहाने भरलेला प्रत्येक क्षण असो. सुप्रभात!",
+      "category": "morning",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "marathi"
+      ],
+      "deityOrMoodBadge": "शुभ सकाळ",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1791296809697-532cb28c5783?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTd8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2OTg5MjE4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_03",
+      "text": "शुक्रवारના આ પવિત્ર દિવસે માં લક્ષ્મીજીના આશીર્વાદથી આપનું જીવન સુખ અને સમૃદ્ધિથી ભરાઈ જાઓ.",
+      "category": "bhakti",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-11",
+      "dayOfWeek": 5,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "devi",
+        "lakshmi",
+        "shukravar"
+      ],
+      "deityOrMoodBadge": "जय माता दी",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1783092972436-4bfec4d38b26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTN8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2OTg5MjE4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_09",
+      "text": "कर्म वो आईना है जो हमारा असली चेहरा दुनिया के सामने बेदाग पेश करता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "karma",
+        "truth"
+      ],
+      "deityOrMoodBadge": "अनमोल वचन",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1730477470345-1780490973dc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTl8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2OTg5MjE4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_11",
+      "text": "Push your limits today, because the only person you need to beat is who you were yesterday.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "motivation",
+        "growth",
+        "success"
+      ],
+      "deityOrMoodBadge": "Stay Strong",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1730477470892-287337ac941e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTAxfHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_13",
+      "text": "जीवन के हर छोटे पल में आनंद ढूंढना ही असली उत्सव है। अपनों का साथ ही सबसे बड़ा उपहार है।",
+      "category": "festival",
+      "languageCode": "hi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "celebration",
+        "gratitude",
+        "joy"
+      ],
+      "deityOrMoodBadge": "उत्सव",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1786104571766-a8fa1d0ca8a6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTAzfHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_16",
+      "text": "Step into the morning air with the quiet confidence that today can be entirely your own.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "morning",
+        "confidence",
+        "day"
+      ],
+      "deityOrMoodBadge": "Fresh Start",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1779871018746-6489d307c595?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA2fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_19",
+      "text": "Momentum is built through tiny, relentless daily decisions to keep moving forward.",
+      "category": "motivation",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "momentum",
+        "discipline",
+        "habits"
+      ],
+      "deityOrMoodBadge": "Momentum",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1608682285597-156feb50eb4e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY5ODkyMTl8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_21",
+      "text": "Shift your perspective from what is lacking to what is currently within your power to build.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sage_calm",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "west",
+        "global"
+      ],
+      "tags": [
+        "mindset",
+        "growth",
+        "power"
+      ],
+      "deityOrMoodBadge": "Perspective Shift",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1745910020846-3d4d0088d24d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY5ODkyMTl8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_23",
+      "text": "Trust in the timing of your journey, knowing that every unseen door opens at the exact right moment.",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "west"
+      ],
+      "tags": [
+        "faith",
+        "trust",
+        "timing"
+      ],
+      "deityOrMoodBadge": "Divine Timing",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1774499646163-bc12eddc6075?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA4fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_25",
+      "text": "May this blessed Friday bring serenity to your heart, forgiveness to your soul, and light to your path.",
+      "category": "jummah",
+      "languageCode": "en_global",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-11",
+      "dayOfWeek": 5,
+      "isFestival": false,
+      "regions": [
+        "mena"
+      ],
+      "tags": [
+        "jummah",
+        "blessing",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Jummah Mubarak",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1613448428894-af9d283e4533?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTF8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_06",
+      "text": "દરેક નવી સવાર જીવનમાં નવી ઉર્જા અને નવી આશાઓ લઈને આવે છે. સુપ્રભાત!",
+      "category": "morning",
+      "languageCode": "gu",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "energy"
+      ],
+      "deityOrMoodBadge": "સુપ્રભાત",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1792722632247-8c0579f75a01?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTZ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2OTg5MjE4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_02",
+      "text": "शुक्रवारी माँ लक्ष्मीची कृपा आपल्या सर्वांच्या आयुष्यात सुख, संपत्ती आणि समृद्धी घेऊन येवो.",
+      "category": "bhakti",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-11",
+      "dayOfWeek": 5,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "devi",
+        "lakshmi",
+        "shukravar"
+      ],
+      "deityOrMoodBadge": "श्री लक्ष्मी नमस्तुभ्यम्",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1759442727303-4c08421317d6?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTJ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2OTg5MjE4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_099",
@@ -472,46 +884,46 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1762894123650-e0e165901cbc?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MzAzfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_morning_099",
-      "text": "Set your emotional boundaries before you step into the collective hum.",
+      "id": "ai_20261211_15",
+      "text": "The quiet hours before the world wakes hold a pure, untouched energy waiting for your intention.",
       "category": "morning",
       "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-10",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-11",
       "isFestival": false,
       "regions": [
         "global",
         "west"
       ],
       "tags": [
-        "boundaries",
-        "energy",
-        "emotions"
+        "morning",
+        "quiet",
+        "intention"
       ],
-      "deityOrMoodBadge": "Protected",
+      "deityOrMoodBadge": "Dawn Clarity",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1766573194296-016875306068?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1779610792732-f9d23292e9ef?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTA1fHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_motivation_099",
-      "text": "Do not let the urgency of others hijack your essential work.",
+      "id": "ai_20261211_18",
+      "text": "Push past the hesitation. The breakthrough you are looking for lives just beyond your comfort zone.",
       "category": "motivation",
       "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-11",
       "isFestival": false,
       "regions": [
         "global",
         "west"
       ],
       "tags": [
-        "priorities",
-        "boundaries",
-        "focus"
+        "motivation",
+        "growth",
+        "action"
       ],
-      "deityOrMoodBadge": "Deep Work",
+      "deityOrMoodBadge": "Driven",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1696562168053-e43598d8958c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1530778838737-82ad66d184a8?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTF8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY5ODkyMTl8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_099",
@@ -574,45 +986,45 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1791739567253-85d305045b2e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTd8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDI5NHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_morning_085",
-      "text": "આજનો સૂર્યોદય તમારા જીવનમાં નવું અજવાળું અને મનમાં અવિચળ શાંતિ લાવે.",
+      "id": "ai_20261211_05",
+      "text": "हर नई सुबह एक नया अवसर है, अपने सपनों को हकीकत में बदलने का। सुप्रभात!",
       "category": "morning",
-      "languageCode": "gu",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
+      "languageCode": "hi",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-11",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "sunrise",
-        "light",
-        "peace"
+        "morning",
+        "suprabhat",
+        "positivity"
       ],
-      "deityOrMoodBadge": "सुप्रभात",
+      "deityOrMoodBadge": "शुभ प्रभात",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1766671965452-95c6eb93440e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1783293290266-e83499921b5d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTV8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2OTg5MjE4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_bhakti_085",
-      "text": "સૂર્યનારાયણના પ્રતાપથી અંધકાર મટે છે અને જીવનમાં નવું તેજ પ્રગટે છે.",
+      "id": "ai_20261211_01",
+      "text": "शुक्रवार के पावन दिन माँ लक्ष्मी की कृपा से आपके घर में सुख, शांति और समृद्धि का वास हो।",
       "category": "bhakti",
-      "languageCode": "gu",
+      "languageCode": "hi",
       "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-10",
-      "dayOfWeek": 7,
+      "publishDate": "2026-12-11",
+      "dayOfWeek": 5,
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "surya",
-        "light",
-        "morning"
+        "devi",
+        "lakshmi",
+        "shukravar"
       ],
-      "deityOrMoodBadge": "સૂર્ય ઉપાસના",
+      "deityOrMoodBadge": "जय माँ लक्ष्मी",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1775482080527-9c90bc22b32d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fGJyYXNzJTIwb2lsJTIwbGFtcCUyMHdhcm0lMjBib2tlaHxlbnwxfDF8fHwxNzk2ODQ0Mjk5fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1767966999024-b6e1787bb97d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8OTF8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2OTg5MjE4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_085",
@@ -674,11 +1086,11 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1558440643-09aaa05eb53c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDR8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MzAzfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_morning_085",
-      "text": "In the stillness of dawn, design a day that honors your well-being.",
+      "id": "seed_global_morning_099",
+      "text": "Set your emotional boundaries before you step into the collective hum.",
       "category": "morning",
       "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
+      "defaultTemplateId": "sunrise_lotus",
       "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
@@ -686,20 +1098,20 @@
         "west"
       ],
       "tags": [
-        "wellness",
-        "design",
-        "peace"
+        "boundaries",
+        "energy",
+        "emotions"
       ],
-      "deityOrMoodBadge": "Stillness",
+      "deityOrMoodBadge": "Protected",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325149-9988c6e7b480?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1766573194296-016875306068?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_motivation_085",
-      "text": "The hardest part of any journey is staying until it is done.",
+      "id": "seed_global_motivation_099",
+      "text": "Do not let the urgency of others hijack your essential work.",
       "category": "motivation",
       "languageCode": "en_global",
-      "defaultTemplateId": "midnight",
+      "defaultTemplateId": "golden_horizon",
       "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
@@ -707,13 +1119,13 @@
         "west"
       ],
       "tags": [
-        "perseverance",
-        "finishing",
-        "grit"
+        "priorities",
+        "boundaries",
+        "focus"
       ],
-      "deityOrMoodBadge": "Full Circle",
+      "deityOrMoodBadge": "Deep Work",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1643080631704-d6b8c0ee077f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1696562168053-e43598d8958c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_085",
@@ -776,28 +1188,28 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1779114690607-57d5b0a2c562?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8M3x8d2FybSUyMGxhbnRlcm4lMjBuaWdodCUyMHNreXxlbnwxfDF8fHwxNzk2ODQ0Mjk0fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_morning_071",
-      "text": "May the sweet breeze of dawn refresh your spirit and bring quiet contentment to your heart.",
+      "id": "seed_india_morning_099",
+      "text": "Breathe in the fresh morning air, whisper a little prayer, and embrace today with joy.",
       "category": "morning",
       "languageCode": "en_in",
-      "defaultTemplateId": "sunrise_lotus",
+      "defaultTemplateId": "golden_horizon",
       "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "dawn",
-        "serenity",
-        "morning"
+        "breeze",
+        "prayer",
+        "joy"
       ],
-      "deityOrMoodBadge": "Dawn Serenity",
+      "deityOrMoodBadge": "Morning Light",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1773083405725-721c720ab2de?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1738669466110-b0cd5afc3456?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQzMDF8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_bhakti_071",
-      "text": "Surrender your worries at the feet of Kanhaiya and wake up to boundless joy.",
+      "id": "seed_india_bhakti_099",
+      "text": "A home blessed by the Divine Mother radiates warmth, harmony, and endless abundance.",
       "category": "bhakti",
       "languageCode": "en_in",
       "defaultTemplateId": "saffron_bhakti",
@@ -807,13 +1219,13 @@
         "india"
       ],
       "tags": [
-        "surrender",
-        "kanhaiya",
-        "joy"
+        "household",
+        "blessing",
+        "harmony"
       ],
-      "deityOrMoodBadge": "Morning Grace",
+      "deityOrMoodBadge": "Sacred Home",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1740570227077-d52a2eb53544?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDJ8fGJyYXNzJTIwb2lsJTIwbGFtcCUyMHdhcm0lMjBib2tlaHxlbnwxfDF8fHwxNzk2ODQ0Mjk5fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1654342552199-b4df1e488a80?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDB8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_071",
@@ -874,11 +1286,11 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1548150084-0e9358816cfa?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQyOTd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_morning_071",
-      "text": "A slow morning is a quiet gift you give to your future self.",
+      "id": "seed_global_morning_085",
+      "text": "In the stillness of dawn, design a day that honors your well-being.",
       "category": "morning",
       "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
+      "defaultTemplateId": "minimal_pure",
       "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
@@ -886,19 +1298,18 @@
         "west"
       ],
       "tags": [
-        "slow living",
-        "care",
-        "morning"
+        "wellness",
+        "design",
+        "peace"
       ],
-      "deityOrMoodBadge": "Slow Morning",
+      "deityOrMoodBadge": "Stillness",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1630853141918-516c8ea429a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1554325149-9988c6e7b480?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTN8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_motivation_071",
-      "text": "Control the response, for you cannot author the events that test you.",
-      "author": "Epictetus",
-      "category": "stoic",
+      "id": "seed_global_motivation_085",
+      "text": "The hardest part of any journey is staying until it is done.",
+      "category": "motivation",
       "languageCode": "en_global",
       "defaultTemplateId": "midnight",
       "publishDate": "2026-12-10",
@@ -908,13 +1319,13 @@
         "west"
       ],
       "tags": [
-        "control",
-        "response",
-        "epictetus"
+        "perseverance",
+        "finishing",
+        "grit"
       ],
-      "deityOrMoodBadge": "Inner Control",
+      "deityOrMoodBadge": "Full Circle",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1584892905725-bdac5b99e55a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1643080631704-d6b8c0ee077f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0MzAwfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_071",
@@ -979,45 +1390,45 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1764143475624-e172b272bafe?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTl8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_india_morning_057",
-      "text": "સવારની તાજી હવા અને ઈશ્વરનું સ્મરણ તમારા આખા દિવસને આનંદમય બનાવે.",
+      "id": "seed_india_morning_085",
+      "text": "આજનો સૂર્યોદય તમારા જીવનમાં નવું અજવાળું અને મનમાં અવિચળ શાંતિ લાવે.",
       "category": "morning",
+      "languageCode": "gu",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-10",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sunrise",
+        "light",
+        "peace"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1766671965452-95c6eb93440e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjV8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "seed_india_bhakti_085",
+      "text": "સૂર્યનારાયણના પ્રતાપથી અંધકાર મટે છે અને જીવનમાં નવું તેજ પ્રગટે છે.",
+      "category": "bhakti",
       "languageCode": "gu",
       "defaultTemplateId": "sunrise_lotus",
       "publishDate": "2026-12-10",
+      "dayOfWeek": 7,
       "isFestival": false,
       "regions": [
         "india"
       ],
       "tags": [
-        "shubh_prabhat",
-        "gujarati",
-        "prarthana"
+        "surya",
+        "light",
+        "morning"
       ],
-      "deityOrMoodBadge": "શુભ પ્રભાત",
+      "deityOrMoodBadge": "સૂર્ય ઉપાસના",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1774633764833-2ffd7976fc1f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MjkxfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_bhakti_057",
-      "text": "કાન્હાની વાંસળીના સુરમાં જીવનું પરમ કલ્યાણ અને શાંતિ છુપાયેલાં છે.",
-      "category": "bhakti",
-      "languageCode": "gu",
-      "defaultTemplateId": "radha_krishna",
-      "publishDate": "2026-12-10",
-      "dayOfWeek": 3,
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "krishna",
-        "bansuri",
-        "peace"
-      ],
-      "deityOrMoodBadge": "Jai Shree Krishna",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1753010835250-5d7821c0b1be?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjd8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0Mjg4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1775482080527-9c90bc22b32d?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTZ8fGJyYXNzJTIwb2lsJTIwbGFtcCUyMHdhcm0lMjBib2tlaHxlbnwxfDF8fHwxNzk2ODQ0Mjk5fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_india_suvichar_057",
@@ -1079,11 +1490,11 @@
       "backgroundImageUrl": "https://images.unsplash.com/photo-1657301220886-b9b08555c783?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQyOTd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_morning_057",
-      "text": "Dawn does not rush the sun; allow yourself an unhurried rise.",
+      "id": "seed_global_morning_071",
+      "text": "A slow morning is a quiet gift you give to your future self.",
       "category": "morning",
       "languageCode": "en_global",
-      "defaultTemplateId": "sunrise_lotus",
+      "defaultTemplateId": "soft_dawn",
       "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
@@ -1092,19 +1503,20 @@
       ],
       "tags": [
         "slow living",
-        "dawn",
-        "patience"
+        "care",
+        "morning"
       ],
-      "deityOrMoodBadge": "Slow Dawn",
+      "deityOrMoodBadge": "Slow Morning",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1565464089202-6b5d0ba084de?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTV8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1630853141918-516c8ea429a9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzl8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
-      "id": "seed_global_motivation_057",
-      "text": "Patience is active strategy, not passive waiting.",
+      "id": "seed_global_motivation_071",
+      "text": "Control the response, for you cannot author the events that test you.",
+      "author": "Epictetus",
       "category": "stoic",
       "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
+      "defaultTemplateId": "midnight",
       "publishDate": "2026-12-10",
       "isFestival": false,
       "regions": [
@@ -1112,13 +1524,13 @@
         "west"
       ],
       "tags": [
-        "patience",
-        "strategy",
-        "action"
+        "control",
+        "response",
+        "epictetus"
       ],
-      "deityOrMoodBadge": "Silent Power",
+      "deityOrMoodBadge": "Inner Control",
       "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1790620172580-b97d4d73cd63?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NHx8bWluaW1hbGlzdCUyMHdvcmtzcGFjZSUyMG1vcm5pbmclMjBjb2ZmZWV8ZW58MXwxfHx8MTc5Njg0NDI5OHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1584892905725-bdac5b99e55a?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTh8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     },
     {
       "id": "seed_global_mindset_057",
@@ -1181,411 +1593,6 @@
       "deityOrMoodBadge": "Jummah Mubarak",
       "textPlacement": "bottom",
       "backgroundImageUrl": "https://images.unsplash.com/photo-1778172064871-c144af4cbf67?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NXx8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_morning_043",
-      "text": "सूर्याच्या सोनेरी किरणांप्रमाणे तुमचे ध्येय आज यशाच्या शिखरावर पोहोचो.",
-      "category": "morning",
-      "languageCode": "mr",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "किरण",
-        "ध्येय",
-        "यश"
-      ],
-      "deityOrMoodBadge": "प्रगती",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1784369298934-618070c3b4f9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MjkxfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_bhakti_043",
-      "text": "Start your day with Ganesha's blessing, transforming every stumbling block into a stepping stone.",
-      "category": "bhakti",
-      "languageCode": "en_in",
-      "defaultTemplateId": "ganesha_gold",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "ganesh",
-        "auspicious",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Morning Light",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1607979065841-c79d3b2acfa9?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTN8fG1pc3R5JTIwbW91bnRhaW4lMjBzdW5yaXNlJTIwZGFya3xlbnwxfDF8fHwxNzk2ODQ0Mjg4fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_043",
-      "text": "आई-वडिलांच्या हातावर हात ठेवून दिलेला शब्द कधीही निष्फळ जात नाही.",
-      "category": "suvichar",
-      "languageCode": "mr",
-      "defaultTemplateId": "sunrise_lotus",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "parents",
-        "trust",
-        "promise"
-      ],
-      "deityOrMoodBadge": "विश्वास",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1730477471857-70055570f530?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTJ8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_043",
-      "text": "અંધારું ગમે તેટલું ઘેરું હોય, એક નાનો દીવો પણ રસ્તો બતાવે છે.",
-      "category": "motivation",
-      "languageCode": "gu",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hope",
-        "resilience"
-      ],
-      "deityOrMoodBadge": "આશા",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1656877280226-ebf9ea8b1303?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTR8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQyOTh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_festival_043",
-      "text": "भक्तीच्या रंगात न्हाऊन निघू दे हे मन, महाशिवरात्रीच्या पावन पर्वाच्या हार्दिक शुभेच्छा!",
-      "category": "festival",
-      "languageCode": "mr",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-10",
-      "isFestival": true,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "shivratri",
-        "bhakti"
-      ],
-      "deityOrMoodBadge": "हर हर महादेव",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1497290756760-23ac55edf36f?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mnx8cXVpZXQlMjBvY2VhbiUyMHN1bnJpc2V8ZW58MXwxfHx8MTc5Njg0NDI5N3ww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_043",
-      "text": "Rest in the slow amber dawn before the sun demands action.",
-      "category": "morning",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "dawn",
-        "peace",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Amber Dawn",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1489321336462-efe12c02d099?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_motivation_043",
-      "text": "A bold step into the unknown clears away a dozen anxious theories.",
-      "category": "motivation",
-      "languageCode": "en_global",
-      "defaultTemplateId": "terracotta",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "bravery",
-        "uncertainty",
-        "action"
-      ],
-      "deityOrMoodBadge": "Bold Move",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1764143458473-ffffec0bad84?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MjF8fG1pbmltYWxpc3QlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwxfDF8fHwxNzk2ODQ0MjkyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_043",
-      "text": "I let go of the need to understand every twist in the road.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "trust",
-        "flow",
-        "release"
-      ],
-      "deityOrMoodBadge": "Gentle Flow",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762096070919-3f618d472611?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzJ8fG1pbmltYWxpc3QlMjB3b3Jrc3BhY2UlMjBtb3JuaW5nJTIwY29mZmVlfGVufDF8MXx8fDE3OTY4NDQzMDh8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_043",
-      "text": "In every whispered prayer, love hears what words can never fully express.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "prayer",
-        "love"
-      ],
-      "deityOrMoodBadge": "Quiet Prayer",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1643299340054-99bccf7a2db3?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTF8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQyOTN8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_mena_duas_043",
-      "text": "Ya Rabb, open the doors of sustenance and ease for everyone seeking Your help today.",
-      "category": "duas",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "dayOfWeek": 5,
-      "isFestival": false,
-      "regions": [
-        "mena"
-      ],
-      "tags": [
-        "dua",
-        "barakah",
-        "ease"
-      ],
-      "deityOrMoodBadge": "Friday Dua",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1694225870916-b3316980de63?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTF8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDMwNXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_morning_029",
-      "text": "सुबह की शांत हवा और मन में अटूट विश्वास, आज के हर काम को आसान बनाएगा।",
-      "category": "morning",
-      "languageCode": "hi",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "शांति",
-        "विश्वास",
-        "सकारात्मकता"
-      ],
-      "deityOrMoodBadge": "सुप्रभात",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1752006183632-5971d41f13db?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fHBpbmslMjBsb3R1cyUyMHdhdGVyJTIwZGV3fGVufDF8MXx8fDE3OTY4NDQyODl8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_bhakti_029",
-      "text": "वीर हनुमान का अजेय बल और अखंड भक्ति हमारे मन को अडिग बनाती है।",
-      "category": "bhakti",
-      "languageCode": "hi",
-      "defaultTemplateId": "saffron_bhakti",
-      "publishDate": "2026-12-10",
-      "dayOfWeek": 2,
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "hanuman",
-        "devotion",
-        "strength"
-      ],
-      "deityOrMoodBadge": "संकटमोचन",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1752667846235-e1113704493c?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mjl8fGJyYXNzJTIwb2lsJTIwbGFtcCUyMHdhcm0lMjBib2tlaHxlbnwxfDF8fHwxNzk2ODQ0Mjg3fDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_suvichar_029",
-      "text": "जिस घर में मां-बाप का सम्मान होता है, वहां ईश्वर का वास होता है।",
-      "category": "suvichar",
-      "languageCode": "hi",
-      "defaultTemplateId": "parchment",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "parents",
-        "respect",
-        "home"
-      ],
-      "deityOrMoodBadge": "श्रद्धा",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1774199957345-dc08021c9b26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzh8fG1hcmlnb2xkJTIwZmxvd2VycyUyMHNvZnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2ODQ0MzAyfDA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_motivation_029",
-      "text": "The toughest storms reveal the strength you never knew you had.",
-      "category": "motivation",
-      "languageCode": "en_in",
-      "defaultTemplateId": "midnight",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "resilience",
-        "strength"
-      ],
-      "deityOrMoodBadge": "Inner Strength",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1745905469968-dc9251b82cc1?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MzB8fGdvbGRlbiUyMGNsb3VkcyUyMGRhd258ZW58MXwxfHx8MTc5Njg0NDI5NXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_india_festival_029",
-      "text": "रंगों का यह पावन पर्व मिटा दे हर दूरी, दिल से दिल मिले और हर मनोकामना हो पूरी।",
-      "category": "festival",
-      "languageCode": "hi",
-      "defaultTemplateId": "radha_krishna",
-      "publishDate": "2026-12-10",
-      "isFestival": true,
-      "regions": [
-        "india"
-      ],
-      "tags": [
-        "holi",
-        "harmony"
-      ],
-      "deityOrMoodBadge": "होली उत्सव",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1761139844053-48346487b456?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDh8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDMwNXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_morning_029",
-      "text": "Dawn does not rush to prove itself; it simply arrives.",
-      "category": "minimal",
-      "languageCode": "en_global",
-      "defaultTemplateId": "minimal_pure",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "nature",
-        "patience",
-        "morning"
-      ],
-      "deityOrMoodBadge": "Stillness",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1795369462350-7b2d587e7e68?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NjB8fGNhbG0lMjBmb3Jlc3QlMjBtb3JuaW5nJTIwZm9nfGVufDF8MXx8fDE3OTY4NDQzMDR8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_motivation_029",
-      "text": "Excellence is paid for in the currency of messy first attempts.",
-      "category": "motivation",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "global",
-        "west"
-      ],
-      "tags": [
-        "craft",
-        "grit",
-        "standards"
-      ],
-      "deityOrMoodBadge": "High Craft",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1766573194296-016875306068?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8N3x8bWluaW1hbGlzdCUyMHN1bnJpc2UlMjBob3Jpem9ufGVufDF8MXx8fDE3OTY4NDQyOTJ8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_mindset_029",
-      "text": "I starve the drama of my attention and feed my focus to my peace.",
-      "category": "affirmations",
-      "languageCode": "en_global",
-      "defaultTemplateId": "golden_horizon",
-      "publishDate": "2026-12-10",
-      "isFestival": false,
-      "regions": [
-        "west",
-        "global"
-      ],
-      "tags": [
-        "focus",
-        "boundaries",
-        "energy"
-      ],
-      "deityOrMoodBadge": "Deep Roots",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1762565155227-d29333bf4020?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NDZ8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_global_faith_029",
-      "text": "Rest your weary heart today. What is divine grace has prepared for you will not pass you by.",
-      "category": "faith",
-      "languageCode": "en_global",
-      "defaultTemplateId": "soft_dawn",
-      "publishDate": "2026-12-10",
-      "dayOfWeek": 7,
-      "isFestival": false,
-      "regions": [
-        "west"
-      ],
-      "tags": [
-        "rest",
-        "faith"
-      ],
-      "deityOrMoodBadge": "Sunday Grace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1661245433488-9d7860be0f26?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8NTl8fHF1aWV0JTIwb2NlYW4lMjBzdW5yaXNlfGVufDF8MXx8fDE3OTY4NDQzMDd8MA&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
-    },
-    {
-      "id": "seed_mena_duas_029",
-      "text": "Send abundance of Salawat upon the Prophet today, and feel tranquility fill your soul.",
-      "category": "jummah",
-      "languageCode": "en_global",
-      "defaultTemplateId": "emerald_crescent",
-      "publishDate": "2026-12-10",
-      "dayOfWeek": 5,
-      "isFestival": false,
-      "regions": [
-        "mena"
-      ],
-      "tags": [
-        "salawat",
-        "friday",
-        "tranquility"
-      ],
-      "deityOrMoodBadge": "Salawat & Peace",
-      "textPlacement": "bottom",
-      "backgroundImageUrl": "https://images.unsplash.com/photo-1712899536711-c5f2cea1ec99?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8Mzd8fHdhcm0lMjBsYW50ZXJuJTIwbmlnaHQlMjBza3l8ZW58MXwxfHx8MTc5Njg0NDMwNXww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
     }
   ]
 }

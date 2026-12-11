@@ -3,9 +3,49 @@
   "bucket": "india_motivation",
   "region": "india",
   "category": "motivation",
-  "count": 102,
-  "updatedAt": "2026-12-10T10:35:45.637Z",
+  "count": 104,
+  "updatedAt": "2026-12-11T11:40:25.504Z",
   "quotes": [
+    {
+      "id": "ai_20261211_12",
+      "text": "मुश्किलें रास्ते रोक सकती हैं, हौसला रखने वालों के इरादे कभी नहीं। आगे बढ़ते रहो!",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "motivation",
+        "courage",
+        "success"
+      ],
+      "deityOrMoodBadge": "जीत की ओर",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1777542842174-c4975e65cd91?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTAyfHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
+    {
+      "id": "ai_20261211_11",
+      "text": "Push your limits today, because the only person you need to beat is who you were yesterday.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-11",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "motivation",
+        "growth",
+        "success"
+      ],
+      "deityOrMoodBadge": "Stay Strong",
+      "textPlacement": "bottom",
+      "backgroundImageUrl": "https://images.unsplash.com/photo-1730477470892-287337ac941e?ixid=M3wxMTU4MDM3fDB8MXxzZWFyY2h8MTAxfHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBzb2Z0JTIwbGlnaHR8ZW58MXwxfHx8MTc5Njk4OTIxOHww&ixlib=rb-4.1.0&w=800&h=1000&fit=crop&auto=format&q=80"
+    },
     {
       "id": "seed_india_motivation_099",
       "text": "Integrity in small deeds builds the foundation for extraordinary victories.",
