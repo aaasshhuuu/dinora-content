@@ -3,9 +3,34 @@
   "bucket": "global_morning",
   "region": "global",
   "category": "morning",
-  "count": 106,
-  "updatedAt": "2026-12-11T11:40:25.504Z",
+  "count": 107,
+  "updatedAt": "2026-12-11T18:54:05.922Z",
   "quotes": [
+    {
+      "id": "cf_20261212_global_minimal_en_global_20",
+      "text": "Simplify your thoughts, declutter your ambitions, and find quiet contentment in the present moment as it unfolds right now.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "minimalism",
+        "stillness",
+        "present"
+      ],
+      "deityOrMoodBadge": "Stillness",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
     {
       "id": "ai_20261211_17",
       "text": "Simplicity in the morning creates space for clarity throughout the rest of your day.",

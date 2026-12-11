@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T11:40:25.504Z",
-  "totalQuotes": 1052,
+  "updatedAt": "2026-12-11T18:54:05.922Z",
+  "totalQuotes": 1088,
   "buckets": {
     "india_morning": {
       "path": "feeds/india_morning.json",
       "region": "india",
       "category": "morning",
-      "count": 108,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 116,
+      "updatedAt": "2026-12-11T18:54:05.922Z"
     },
     "india_bhakti": {
       "path": "feeds/india_bhakti.json",
       "region": "india",
       "category": "bhakti",
-      "count": 108,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 115,
+      "updatedAt": "2026-12-11T18:54:05.922Z"
     },
     "india_suvichar": {
       "path": "feeds/india_suvichar.json",
       "region": "india",
       "category": "suvichar",
-      "count": 104,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 106,
+      "updatedAt": "2026-12-11T18:54:05.922Z"
     },
     "india_motivation": {
       "path": "feeds/india_motivation.json",
       "region": "india",
       "category": "motivation",
-      "count": 104,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 105,
+      "updatedAt": "2026-12-11T18:54:05.922Z"
     },
     "india_festival": {
       "path": "feeds/india_festival.json",
@@ -42,8 +42,8 @@
       "path": "feeds/global_morning.json",
       "region": "global",
       "category": "morning",
-      "count": 106,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 107,
+      "updatedAt": "2026-12-11T18:54:05.922Z"
     },
     "global_motivation": {
       "path": "feeds/global_motivation.json",
@@ -56,15 +56,15 @@
       "path": "feeds/global_mindset.json",
       "region": "global",
       "category": "mindset",
-      "count": 104,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 105,
+      "updatedAt": "2026-12-11T18:54:05.922Z"
     },
     "global_faith": {
       "path": "feeds/global_faith.json",
       "region": "global",
       "category": "faith",
-      "count": 104,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 105,
+      "updatedAt": "2026-12-11T18:54:05.922Z"
     },
     "mena_duas": {
       "path": "feeds/mena_duas.json",
@@ -72,6 +72,13 @@
       "category": "duas",
       "count": 104,
       "updatedAt": "2026-12-11T11:40:25.504Z"
+    },
+    "india_videos": {
+      "path": "feeds/india_videos.json",
+      "region": "india",
+      "category": "videos",
+      "count": 15,
+      "updatedAt": "2026-12-11T18:54:05.922Z"
     }
   }
 }

@@ -3,9 +3,240 @@
   "bucket": "india_bhakti",
   "region": "india",
   "category": "bhakti",
-  "count": 108,
-  "updatedAt": "2026-12-11T11:40:25.504Z",
+  "count": 115,
+  "updatedAt": "2026-12-11T18:54:05.922Z",
   "quotes": [
+    {
+      "id": "cf_20261212_sikh_daily_pa_09",
+      "text": "ਵਾਹਿਗੁਰੂ ਜੀ ਦੀ ਕਿਰਪਾ ਨਾਲ ਹਰ ਪਲ ਚੜ੍ਹਦੀ ਕਲਾ ਵਿੱਚ ਰਹੋ ਅਤੇ ਸਰਬੱਤ ਦੇ ਭਲੇ ਦੀ ਅਰਦਾਸ ਨਾਲ ਦਿਨ ਦੀ ਸ਼ੁਰੂਆਤ ਕਰੋ।",
+      "category": "bhakti",
+      "languageCode": "pa",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sikh",
+        "waheguru",
+        "bhakti",
+        "video",
+        "gurbani",
+        "chardikala"
+      ],
+      "deityOrMoodBadge": "ਸਤਿਨਾਮੁ ਵਾਹਿਗੁਰੂ",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.mp4",
+      "faithTag": "sikh",
+      "stateTags": [
+        "PB",
+        "HR",
+        "DL",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_sikh_daily_en_in_10",
+      "text": "May Waheguru bless your heart with eternal optimism of Chardi Kala and guide your thoughts toward the well-being of all.",
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sikh",
+        "waheguru",
+        "bhakti",
+        "video",
+        "blessings",
+        "peace"
+      ],
+      "deityOrMoodBadge": "Satnam Waheguru",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.mp4",
+      "faithTag": "sikh",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
+    {
+      "id": "cf_20261212_hindu_daily_ta_04",
+      "text": "சனி பகவானின் அருளால் உங்கள் வாழ்வில் உள்ள தடைகள் நீங்கி, நேர்மையான பாதையில் பயணிக்க மன அமைதியும் தைரியமும் கிடைக்கட்டும்.",
+      "category": "bhakti",
+      "languageCode": "ta",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "tamil",
+        "devotion"
+      ],
+      "deityOrMoodBadge": "ஜெய் சனீஸ்வரர்",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "TN"
+      ]
+    },
+    {
+      "id": "cf_20261212_hindu_daily_mr_03",
+      "text": "शनिदेवाच्या कृपेने आयुष्यातील सर्व संकटे दूर होवोत आणि सत्कर्माच्या मार्गावर चालण्याची सद्बुद्धी तुम्हास सदैव लाभो.",
+      "category": "bhakti",
+      "languageCode": "mr",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shanidev",
+        "marathi",
+        "devotion"
+      ],
+      "deityOrMoodBadge": "जय शनिदेव",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261212_hindu_daily_hi_01",
+      "text": "शनिदेव की कृपा से जीवन के सभी कष्ट दूर हों, कर्मों में सच्चाई और मन में अटूट निष्ठा बनी रहे।",
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shanidev",
+        "saturday"
+      ],
+      "deityOrMoodBadge": "जय शनिदेव",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_hindu_daily_gu_02",
+      "text": "શનિદેવના આશીર્વાદથી જીવનના સઘળા દુઃખો દૂર થાય અને સત્યના માર્ગે ચાલવાની સાચી શક્તિ અને શાંતિ પ્રાપ્ત થાય.",
+      "category": "bhakti",
+      "languageCode": "gu",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shanidev",
+        "gujarati"
+      ],
+      "deityOrMoodBadge": "જય શનિદેવ",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "GJ"
+      ]
+    },
+    {
+      "id": "cf_20261212_hindu_daily_en_in_05",
+      "text": "May Lord Shani bless your life with justice, patience, and strength to walk steadfastly on the path of truth and righteousness.",
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shanidev",
+        "saturday",
+        "blessings"
+      ],
+      "deityOrMoodBadge": "Jai Shani Dev",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
     {
       "id": "ai_20261211_04",
       "text": "May Goddess Lakshmi bless your home with endless abundance and peace this sacred Friday morning.",

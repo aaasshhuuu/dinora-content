@@ -3,9 +3,33 @@
   "bucket": "global_faith",
   "region": "global",
   "category": "faith",
-  "count": 104,
-  "updatedAt": "2026-12-11T11:40:25.504Z",
+  "count": 105,
+  "updatedAt": "2026-12-11T18:54:05.922Z",
   "quotes": [
+    {
+      "id": "cf_20261212_global_minimal_en_global_21",
+      "text": "Gratitude is the quiet awareness that every ordinary breath holds a silent, remarkable gift waiting to be noticed today.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "gratitude",
+        "awareness"
+      ],
+      "deityOrMoodBadge": "Quiet Graces",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
     {
       "id": "ai_20261211_24",
       "text": "Gratitude transforms ordinary moments into sacred spaces of deep appreciation and peace.",
