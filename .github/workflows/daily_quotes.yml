@@ -1,8 +1,7 @@
 name: Dinora Daily AI Quotes & Festivals
 
 on:
-  schedule:
-    - cron: '30 22 * * *' # 4:00 AM IST daily
+  # Daily 4:00 AM IST cron is handled by daily_dinora_factory.yml to avoid feed conflicts.
   workflow_dispatch:
 
 permissions:
