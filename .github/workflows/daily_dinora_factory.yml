@@ -24,13 +24,20 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Ensure FFmpeg is installed
+      - name: Setup Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ensure FFmpeg & Python TTS dependencies are installed
         run: |
           if ! command -v ffmpeg >/dev/null 2>&1; then
             sudo apt-get update
             sudo apt-get install -y ffmpeg
           fi
           ffmpeg -version | head -n 2
+          python3 -m pip install --quiet --upgrade pip
+          pip install --quiet edge-tts gTTS
 
       - name: Run Daily Crafto Content Factory
         env:
@@ -43,11 +50,11 @@ jobs:
         run: |
           git config user.name "dinora-bot"
           git config user.email "bot@dinora.app"
-          git add -A -- dinora_feed_v1.json feeds media
+          git add -A -- dinora_feed_v1.json feeds media history
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore: daily Crafto artworks, 9:16 videos & quotes"
+          git commit -m "chore: daily Crafto artworks, 9:16 videos, audio & quotes"
           git pull --rebase origin main
           git push origin main

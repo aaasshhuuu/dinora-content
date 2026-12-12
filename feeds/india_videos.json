@@ -4,7 +4,7 @@
   "region": "india",
   "category": "videos",
   "count": 15,
-  "updatedAt": "2026-12-11T18:54:05.922Z",
+  "updatedAt": "2026-12-12T07:40:37.139Z",
   "quotes": [
     {
       "id": "cf_20261212_sikh_daily_pa_09",
@@ -36,7 +36,10 @@
         "HR",
         "DL",
         "HP"
-      ]
+      ],
+      "ribbonTitle": "ਸਤਿਨਾਮੁ ਵਾਹਿਗੁਰੂ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "ਸਤਿਨਾਮੁ ਵਾਹਿਗੁਰੂ! ਅੱਜ ਦੀ ਸੁਹਾਵਣੀ ਸਵੇਰ ਦੀਆਂ ਸਾਰਿਆਂ ਨੂੰ ਸ਼ੁਭਕਾਮਨਾਵਾਂ। {name} ਵੱਲੋਂ ਤੁਹਾਡਾ ਦਿਨ ਖੁਸ਼ੀਆਂ ਭਰਿਆ ਹੋਵੇ।"
     },
     {
       "id": "cf_20261212_sikh_daily_en_in_10",
@@ -72,7 +75,10 @@
         "TE",
         "WB",
         "OTHER"
-      ]
+      ],
+      "ribbonTitle": "Satnam Waheguru",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Satnam Waheguru! Warm morning greetings from {name}. May your day be filled with peace and positivity."
     },
     {
       "id": "cf_20261212_muslim_daily_ur_06",
@@ -105,7 +111,10 @@
         "TE",
         "JK",
         "MH"
-      ]
+      ],
+      "ribbonTitle": "صبح بخیر",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "صبح بخیر! اس خوبصورت صبح کی آپ سب کو دلی مبارکباد۔ {name} کی طرف سے آپ کا دن خیروبرکت والا ہو۔"
     },
     {
       "id": "cf_20261212_muslim_daily_hi_07",
@@ -143,7 +152,10 @@
         "CG",
         "UK",
         "HP"
-      ]
+      ],
+      "ribbonTitle": "दुआ और सब्र",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "दुआ और सब्र! आज की इस पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।"
     },
     {
       "id": "cf_20261212_muslim_daily_en_in_08",
@@ -179,7 +191,10 @@
         "TE",
         "WB",
         "OTHER"
-      ]
+      ],
+      "ribbonTitle": "Morning Dua",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Morning Dua! Warm morning greetings from {name}. May your day be filled with peace and positivity."
     },
     {
       "id": "cf_20261212_morning_india_ta_15",
@@ -208,7 +223,10 @@
       "faithTag": "all",
       "stateTags": [
         "TN"
-      ]
+      ],
+      "ribbonTitle": "காலை வணக்கம்",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "காலை வணக்கம்! இந்த இனிய காலை வணக்கம் அனைவருக்கும். {name} சார்பில் உங்கள் நாள் மங்களகரமாக அமையட்டும்."
     },
     {
       "id": "cf_20261212_morning_india_mr_13",
@@ -237,7 +255,10 @@
       "faithTag": "all",
       "stateTags": [
         "MH"
-      ]
+      ],
+      "ribbonTitle": "शुभ प्रभात",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "शुभ प्रभात! आजच्या या पावन सकाळच्या सर्वांना शुभ सकाळ। {name} कडून तुमचा दिवस आनंददायी जावो।"
     },
     {
       "id": "cf_20261212_morning_india_hi_11",
@@ -274,7 +295,10 @@
         "CG",
         "UK",
         "HP"
-      ]
+      ],
+      "ribbonTitle": "शुभ प्रभात",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "शुभ प्रभात! आज की इस पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।"
     },
     {
       "id": "cf_20261212_morning_india_gu_12",
@@ -303,7 +327,10 @@
       "faithTag": "all",
       "stateTags": [
         "GJ"
-      ]
+      ],
+      "ribbonTitle": "શુભ પ્રભાત",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "શુભ પ્રભાત! આજની આ પવિત્ર સવારની આપ સૌને શુભ પ્રભાત। {name} તરફથી આપનો દિવસ મંગળમય રહે।"
     },
     {
       "id": "cf_20261212_morning_india_bn_14",
@@ -333,7 +360,10 @@
       "stateTags": [
         "WB",
         "AS"
-      ]
+      ],
+      "ribbonTitle": "শুভ সকাল",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "শুভ সকাল! এই সুন্দর সকালের শুভেচ্ছা সবাইকে। {name}-এর পক্ষ থেকে আপনার দিনটি শুভ হোক।"
     },
     {
       "id": "cf_20261212_hindu_daily_ta_04",
@@ -362,7 +392,10 @@
       "faithTag": "hindu",
       "stateTags": [
         "TN"
-      ]
+      ],
+      "ribbonTitle": "ஜெய் சனீஸ்வரர்",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "ஜெய் சனீஸ்வரர்! இந்த இனிய காலை வணக்கம் அனைவருக்கும். {name} சார்பில் உங்கள் நாள் மங்களகரமாக அமையட்டும்."
     },
     {
       "id": "cf_20261212_hindu_daily_mr_03",
@@ -392,7 +425,10 @@
       "faithTag": "hindu",
       "stateTags": [
         "MH"
-      ]
+      ],
+      "ribbonTitle": "जय शनिदेव",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "जय शनिदेव! आजच्या या पावन सकाळच्या सर्वांना शुभ सकाळ। {name} कडून तुमचा दिवस आनंददायी जावो।"
     },
     {
       "id": "cf_20261212_hindu_daily_hi_01",
@@ -430,7 +466,10 @@
         "CG",
         "UK",
         "HP"
-      ]
+      ],
+      "ribbonTitle": "जय शनिदेव",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "जय शनिदेव! आज की इस पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।"
     },
     {
       "id": "cf_20261212_hindu_daily_gu_02",
@@ -459,7 +498,10 @@
       "faithTag": "hindu",
       "stateTags": [
         "GJ"
-      ]
+      ],
+      "ribbonTitle": "જય શનિદેવ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "જય શનિદેવ! આજની આ પવિત્ર સવારની આપ સૌને શુભ પ્રભાત। {name} તરફથી આપનો દિવસ મંગળમય રહે।"
     },
     {
       "id": "cf_20261212_hindu_daily_en_in_05",
@@ -496,7 +538,10 @@
         "TE",
         "WB",
         "OTHER"
-      ]
+      ],
+      "ribbonTitle": "Jai Shani Dev",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Jai Shani Dev! Warm morning greetings from {name}. May your day be filled with peace and positivity."
     }
   ]
 }

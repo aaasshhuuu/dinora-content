@@ -1,84 +1,84 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T18:54:05.922Z",
-  "totalQuotes": 1088,
+  "updatedAt": "2026-12-12T07:40:37.139Z",
+  "totalQuotes": 36,
   "buckets": {
     "india_morning": {
       "path": "feeds/india_morning.json",
       "region": "india",
       "category": "morning",
-      "count": 116,
-      "updatedAt": "2026-12-11T18:54:05.922Z"
+      "count": 8,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "india_bhakti": {
       "path": "feeds/india_bhakti.json",
       "region": "india",
       "category": "bhakti",
-      "count": 115,
-      "updatedAt": "2026-12-11T18:54:05.922Z"
+      "count": 7,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "india_suvichar": {
       "path": "feeds/india_suvichar.json",
       "region": "india",
       "category": "suvichar",
-      "count": 106,
-      "updatedAt": "2026-12-11T18:54:05.922Z"
+      "count": 2,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "india_motivation": {
       "path": "feeds/india_motivation.json",
       "region": "india",
       "category": "motivation",
-      "count": 105,
-      "updatedAt": "2026-12-11T18:54:05.922Z"
+      "count": 1,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "india_festival": {
       "path": "feeds/india_festival.json",
       "region": "india",
       "category": "festival",
-      "count": 104,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "global_morning": {
       "path": "feeds/global_morning.json",
       "region": "global",
       "category": "morning",
-      "count": 107,
-      "updatedAt": "2026-12-11T18:54:05.922Z"
+      "count": 1,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "global_motivation": {
       "path": "feeds/global_motivation.json",
       "region": "global",
       "category": "motivation",
-      "count": 106,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "global_mindset": {
       "path": "feeds/global_mindset.json",
       "region": "global",
       "category": "mindset",
-      "count": 105,
-      "updatedAt": "2026-12-11T18:54:05.922Z"
+      "count": 1,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "global_faith": {
       "path": "feeds/global_faith.json",
       "region": "global",
       "category": "faith",
-      "count": 105,
-      "updatedAt": "2026-12-11T18:54:05.922Z"
+      "count": 1,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "mena_duas": {
       "path": "feeds/mena_duas.json",
       "region": "mena",
       "category": "duas",
-      "count": 104,
-      "updatedAt": "2026-12-11T11:40:25.504Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     },
     "india_videos": {
       "path": "feeds/india_videos.json",
       "region": "india",
       "category": "videos",
       "count": 15,
-      "updatedAt": "2026-12-11T18:54:05.922Z"
+      "updatedAt": "2026-12-12T07:40:37.139Z"
     }
   }
 }
