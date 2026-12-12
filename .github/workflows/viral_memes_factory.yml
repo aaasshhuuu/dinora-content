@@ -1,0 +1,53 @@
+name: Dinora 6-Hourly Viral Memes & Jokes Factory
+
+on:
+  schedule:
+    - cron: '0 */6 * * *' # Every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: viral-memes-factory
+  cancel-in-progress: false
+
+jobs:
+  viral-memes-factory:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout dinora-content
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ensure FFmpeg is installed
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          ffmpeg -version | head -n 2
+
+      - name: Run 6-Hourly Viral Memes & Jokes Factory
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: node scripts/memes_factory.mjs
+
+      - name: Commit & push viral memes, jokes & manifests
+        run: |
+          git config user.name "dinora-bot"
+          git config user.email "bot@dinora.app"
+          git add -A -- feeds/memes_jokes.json feeds/index.json index.json media/memes history/used_memes.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: 6-hourly live viral memes & jokes drop"
+          git pull --rebase origin main
+          git push origin main

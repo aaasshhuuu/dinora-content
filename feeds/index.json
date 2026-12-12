@@ -1,84 +1,123 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T11:59:21.670Z",
-  "totalQuotes": 122,
+  "updatedAt": "2026-12-12T12:20:31.094Z",
+  "totalQuotes": 0,
+  "worlds": {
+    "quotes": {
+      "id": "quotes",
+      "path": "dinora_feed_v1.json",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/dinora_feed_v1.json",
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
+    },
+    "poetry": {
+      "id": "poetry_shayari",
+      "path": "feeds/poetry_shayari.json",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/poetry_shayari.json",
+      "count": 0,
+      "updatedAt": "2026-12-12T12:15:00.000Z"
+    },
+    "memes": {
+      "id": "memes_jokes",
+      "path": "feeds/memes_jokes.json",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/memes_jokes.json",
+      "count": 0,
+      "updatedAt": "2026-12-12T12:15:00.000Z"
+    }
+  },
   "buckets": {
     "india_morning": {
       "path": "feeds/india_morning.json",
       "region": "india",
       "category": "morning",
-      "count": 24,
-      "updatedAt": "2026-12-12T11:59:21.670Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "india_bhakti": {
       "path": "feeds/india_bhakti.json",
       "region": "india",
       "category": "bhakti",
-      "count": 23,
-      "updatedAt": "2026-12-12T11:59:21.670Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "india_suvichar": {
       "path": "feeds/india_suvichar.json",
       "region": "india",
       "category": "suvichar",
-      "count": 10,
-      "updatedAt": "2026-12-12T11:59:21.670Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "india_motivation": {
       "path": "feeds/india_motivation.json",
       "region": "india",
       "category": "motivation",
-      "count": 9,
-      "updatedAt": "2026-12-12T11:59:21.670Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "india_festival": {
       "path": "feeds/india_festival.json",
       "region": "india",
       "category": "festival",
       "count": 0,
-      "updatedAt": "2026-12-12T07:40:37.139Z"
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "global_morning": {
       "path": "feeds/global_morning.json",
       "region": "global",
       "category": "morning",
-      "count": 3,
-      "updatedAt": "2026-12-12T11:59:21.670Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "global_motivation": {
       "path": "feeds/global_motivation.json",
       "region": "global",
       "category": "motivation",
       "count": 0,
-      "updatedAt": "2026-12-12T07:40:37.139Z"
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "global_mindset": {
       "path": "feeds/global_mindset.json",
       "region": "global",
       "category": "mindset",
-      "count": 3,
-      "updatedAt": "2026-12-12T11:59:21.670Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "global_faith": {
       "path": "feeds/global_faith.json",
       "region": "global",
       "category": "faith",
-      "count": 3,
-      "updatedAt": "2026-12-12T11:59:21.670Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "mena_duas": {
       "path": "feeds/mena_duas.json",
       "region": "mena",
       "category": "duas",
       "count": 0,
-      "updatedAt": "2026-12-12T07:40:37.139Z"
+      "updatedAt": "2026-12-12T12:20:31.094Z"
     },
     "india_videos": {
       "path": "feeds/india_videos.json",
       "region": "india",
       "category": "videos",
-      "count": 47,
-      "updatedAt": "2026-12-12T11:59:21.670Z"
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
+    },
+    "poetry_shayari": {
+      "path": "feeds/poetry_shayari.json",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/poetry_shayari.json",
+      "region": "world_poetry",
+      "category": "poetry_shayari",
+      "count": 0,
+      "updatedAt": "2026-12-12T12:15:00.000Z"
+    },
+    "memes_jokes": {
+      "path": "feeds/memes_jokes.json",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/memes_jokes.json",
+      "region": "world_memes",
+      "category": "memes_jokes",
+      "count": 0,
+      "updatedAt": "2026-12-12T12:15:00.000Z"
     }
   }
 }

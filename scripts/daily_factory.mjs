@@ -1,26 +1,34 @@
 import fs from 'node:fs/promises';
-import path from 'node:path';
 import os from 'node:os';
-import crypto from 'node:crypto';
-import { execFile } from 'node:child_process';
-import { promisify } from 'node:util';
+import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  CDN_BASE,
+  HISTORY_RETENTION_DAYS,
+  callGeminiGrounded,
+  callGeminiJson,
+  createRealAudioRotator,
+  diffDays,
+  extractOpening,
+  generateFluxImage,
+  getIstDateInfo,
+  hasFfmpeg,
+  normalizeTextKey,
+  pruneOldMediaDates,
+  purgeJsdelivr,
+  readJsonSafe,
+  renderRealAudioVideoMp4,
+  syncSuperAppManifest,
+  writeJsonPretty,
+} from './lib/shared_utils.mjs';
 
-const execFileAsync = promisify(execFile);
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(SCRIPT_DIR, '..');
-
-const CDN_BASE = 'https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/';
-const PURGE_BASE = 'https://purge.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/';
-
-const DEFAULT_GEMINI_MODEL = (process.env.GEMINI_MODEL || 'gemini-4-hydrogen').trim();
-const GEMINI_MODELS = [...new Set([DEFAULT_GEMINI_MODEL, 'gemini-3.5-flash', 'gemini-2.5-flash'])];
 
 const MAX_MAIN_FEED_ITEMS = 450;
 const MAX_SPLIT_FEED_ITEMS = 200;
 const MAX_BUCKET_ITEMS = 150;
 const MEDIA_RETENTION_DAYS = 21;
-const HISTORY_RETENTION_DAYS = 60;
 const PROMPT_HISTORY_LIMIT = 20;
 
 const VALID_TEMPLATES = new Set([
@@ -79,6 +87,73 @@ const INDIA_LANG_STATES = {
   en_in: ['MH', 'KA', 'TN', 'DL', 'GJ', 'TE', 'WB', 'OTHER'],
 };
 
+const PILLAR_TO_AUDIO = {
+  billionaire_mindset: 'billionaire',
+  legends_biography: 'biography',
+  life_reality: 'reality',
+  bhakti_daily: 'bhakti',
+  morning_festival: 'morning',
+};
+
+const LEGENDS_POOL = [
+  {
+    id: 'ratan_tata',
+    name: 'Ratan Tata',
+    region: 'india',
+    langs: ['en_in', 'hi'],
+    visualCue: 'sleek classic automobile silhouette beside rain-streaked glass window in a quiet dark Bombay architectural studio, warm amber architectural rim lighting',
+  },
+  {
+    id: 'dhirubhai_ambani',
+    name: 'Dhirubhai Ambani',
+    region: 'india',
+    langs: ['hi', 'gu'],
+    visualCue: 'vintage Indian textile spinning mill golden dust beams illuminating woven silk threads and brass ledger desk, dramatic warm chiaroscuro',
+  },
+  {
+    id: 'apj_kalam',
+    name: 'APJ Abdul Kalam',
+    region: 'india',
+    langs: ['en_in', 'hi'],
+    visualCue: 'vintage aerospace rocket engineering blueprints spread on a dark wooden desk beside a glowing warm brass desk lamp at dawn, coastal sky through window',
+  },
+  {
+    id: 'chanakya',
+    name: 'Chanakya',
+    region: 'india',
+    langs: ['hi', 'mr'],
+    visualCue: 'ancient rolled palm-leaf manuscripts and carved stone chess piece on dark slate beside a flickering brass oil lamp, moody deep shadow',
+  },
+  {
+    id: 'elon_musk',
+    name: 'Elon Musk',
+    region: 'global',
+    langs: ['en_global'],
+    visualCue: 'dramatic twilight rocket launchpad structure in desert mist under deep indigo stars, crisp minimalist dark editorial framing',
+  },
+  {
+    id: 'steve_jobs',
+    name: 'Steve Jobs',
+    region: 'global',
+    langs: ['en_global'],
+    visualCue: 'minimalist matte black and brushed aluminum geometric desk monolith under a single sharp gallery spotlight on dark stone',
+  },
+  {
+    id: 'warren_buffett',
+    name: 'Warren Buffett',
+    region: 'global',
+    langs: ['en_global'],
+    visualCue: 'quiet timeless walnut library desk with leather-bound financial ledgers and fountain pen bathed in cool Omaha winter window light',
+  },
+  {
+    id: 'marcus_aurelius',
+    name: 'Marcus Aurelius',
+    region: 'global',
+    langs: ['en_global'],
+    visualCue: 'weathered carved marble Roman column and glowing beeswax candle beside parchment journal inside a misty winter frontier tent at night',
+  },
+];
+
 const CRAFTO_VISUAL_STYLES = [
   {
     id: 'glossy_3d',
@@ -127,7 +202,6 @@ const HINDU_WEEKDAY_THEMES = {
     scenes: [
       'radiant golden Surya Dev sun rising over carved stone Ganga ghats, sacred brass kalash offering water with marigold garlands',
       'luminous amber sunbeams illuminating ancient sun-temple sandstone arches, glowing brass diya and crimson hibiscus blossoms',
-      'glowing crimson-gold dawn over tranquil sacred river waters, floating brass lamps and marigold offerings',
     ],
   },
   1: {
@@ -139,7 +213,6 @@ const HINDU_WEEKDAY_THEMES = {
     scenes: [
       'majestic snow-capped Kailash peaks under cosmic indigo twilight, luminous crescent moon glow, sacred trishul silhouette and brass diya with belpatra leaves',
       'serene stone Shiva temple courtyard in misty dawn mountains, glowing brass oil lamp, fresh bilva leaves and damru silhouette',
-      'mystical blue-indigo Himalayan moonlight over sacred Shivling sanctum niche, warm flickering diya reflections and rudraksha mala',
     ],
   },
   2: {
@@ -151,7 +224,6 @@ const HINDU_WEEKDAY_THEMES = {
     scenes: [
       'rich vermilion sindoor saffron and temple gold atmosphere, ornate hanging brass temple bells, glowing diya and floating marigold petals',
       'radiant golden-saffron temple sanctum doorway, sacred gada silhouette in warm light rays, fresh orange marigold toran and brass lamps',
-      'warm fiery amber and crimson-gold devotional temple courtyard, glowing oil lamps and sacred red hibiscus garlands',
     ],
   },
   3: {
@@ -163,7 +235,6 @@ const HINDU_WEEKDAY_THEMES = {
     scenes: [
       'royal deep maroon and antique gold temple mandap, glowing brass lamps, pink lotus blossoms and fresh green durva grass in foreground',
       'warm festive crimson-gold courtyard arch with carved brass Ganesha kalash, glowing modak thali lamp and marigold petals',
-      'luminous sandalwood-gold sanctum frame with blooming red hibiscus, fresh durva leaves and warm golden bokeh',
     ],
   },
   4: {
@@ -175,7 +246,6 @@ const HINDU_WEEKDAY_THEMES = {
     scenes: [
       'serene golden-yellow temple courtyard at dawn, blooming yellow lotus on tranquil water, glowing brass diya and sandalwood incense smoke',
       'warm turmeric-gold and ivory marble temple veranda bathed in morning sunlight, tulsi leaves in ornate brass pot and marigold flowers',
-      'peaceful golden dawn courtyard with glowing conch-shell brass lamp, yellow champa blossoms and soft sunbeams',
     ],
   },
   5: {
@@ -187,7 +257,6 @@ const HINDU_WEEKDAY_THEMES = {
     scenes: [
       'divine glowing pink lotus flowers floating on serene dark reflective water, warm golden brass oil lamps and soft crimson-saffron aura',
       'royal ruby-red and antique gold temple arch adorned with fresh pink lotus garlands, glowing diya thali and delicate golden light dust',
-      'serene golden lotus pond at twilight with glowing brass diyas, rose petals and auspicious saffron-gold radiance',
     ],
   },
   6: {
@@ -199,16 +268,21 @@ const HINDU_WEEKDAY_THEMES = {
     scenes: [
       'deep midnight sapphire and obsidian stone temple niche, warm glowing mustard-oil brass diya flame casting golden reflections under starry night sky',
       'serene deep indigo temple courtyard at dawn with sacred peepal tree silhouette, glowing brass oil lamp and calm twilight stars',
-      'majestic dark cobalt stone temple arch with warm flickering brass oil diya, sesame-flower offerings and peaceful night-dawn glow',
     ],
   },
 };
 
-const SUVICHAR_FLORAL_SCENES = [
-  'bright warm ivory-cream handmade parchment framed around outer borders with fresh pink roses, bright orange-yellow marigold garlands and soft golden morning sunbeams',
-  'luminous champagne-cream and sandalwood paper texture with delicate corner borders of mogra jasmine, crimson rose petals and warm antique gold filigree',
-  'bright sunlit cream-ivory silk card aesthetic framed along top and bottom corners by vibrant marigold flowers, rose buds and subtle golden light sparkles',
-  'warm pastel cream-gold floral parchment with delicate painted botanical vine corners, fresh orange genda phool and glowing warm sunlight',
+const BILLIONAIRE_FALLBACK_SCENES = [
+  'dark obsidian marble study desk with warm tungsten architect lamp casting crisp light across matte black notebook and espresso cup, luxury penthouse night skyline outside',
+  'minimalist matte charcoal boardroom overlooking misty city towers at blue hour, dramatic chiaroscuro light beam, understated dark luxury photography',
+  'handcrafted dark walnut chessboard in moody spotlight against deep obsidian background, crisp reflections and quiet strategic atmosphere',
+];
+
+const REALITY_FALLBACK_SCENES = [
+  'solitary wooden bench under a warm amber streetlamp in gentle evening mist, wet cobblestone reflections, quiet raw emotional realism',
+  'rain-streaked train window at twilight overlooking blurred city lights, warm clay kulhad chai cup on dark wooden ledge, atmospheric solitude',
+  'quiet misty mountain highway fading into soft slate twilight fog, dramatic negative space, raw contemplative photography',
+  'empty stone pier extending into mirror-still dark dusk lake under quiet silver-blue clouds, understated emotional stillness',
 ];
 
 const MORNING_INDIA_SCENES = [
@@ -218,17 +292,9 @@ const MORNING_INDIA_SCENES = [
   'luminous saffron-gold morning sky above tranquil temple lake, blooming water lilies, gentle mist and glowing sunrise rays',
 ];
 
-const DIL_KI_BAATEIN_SCENES = [
-  'warm emotional amber-crimson sunset glow over tranquil lotus lake, glowing floating brass diya and delicate rose petals drifting on mirror-still water',
-  'poetic rose-gold dusk sky above calm misty hills, warm glowing vintage lantern on carved stone ledge, soft twilight bokeh and serene depth',
-  'serene magenta-amber sunset clouds reflecting across calm lotus pond, gentle glowing fireflies and warm heartfelt twilight ambiance',
-  'warm golden-crimson evening twilight over peaceful riverside courtyard, softly glowing lantern, floating petals and deep atmospheric calm',
-];
-
 const MUSLIM_DAILY_SCENES_NORMAL = [
   'serene emerald green and antique gold geometric arch window overlooking calm dawn horizon, warm glowing ornate brass fanous lantern and misty morning rays',
   'peaceful turquoise-emerald marble mosque veranda at Fajr dawn, glowing golden latticework lantern, crescent sliver in tranquil sky and soft warm glow',
-  'luminous deep emerald and sapphire night-dawn courtyard arch, warm hanging brass lanterns, gentle golden sparkles and serene reflection',
 ];
 
 const MUSLIM_DAILY_SCENES_FRIDAY = [
@@ -239,149 +305,21 @@ const MUSLIM_DAILY_SCENES_FRIDAY = [
 const SIKH_DAILY_SCENES = [
   'golden marble Gurudwara dome reflection shimmering on tranquil sacred sarovar water at sunrise, warm amber-saffron dawn sky glow and soft morning mist',
   'peaceful white-and-gold marble colonnade beside serene holy sarovar at sunrise, gentle golden ripples, glowing dawn horizon and soft sunbeams',
-  'luminous golden-hour sunrise over tranquil sacred sarovar waters, warm saffron clouds reflecting off calm water and serene spiritual aura',
 ];
 
-const GLOBAL_MINIMAL_SCENES = [
-  'clean matte dark editorial photography, soft architectural shadows across dark charcoal stone and quiet misty Nordic pine silhouette at dusk',
-  'minimalist matte obsidian and dark slate abstract landscape, subtle warm dawn horizon sliver over calm dark water, generous quiet negative space',
-  'refined dark charcoal minimalist concrete wall bathed in a single soft diagonal morning light beam, understated calm magazine editorial look',
-  'quiet matte midnight-navy moody mist over distant mountain ridge, clean minimalist modern composition with calm atmospheric depth',
-  'minimalist dark espresso linen texture and warm soft table-lamp shadow gradient, ultra-clean editorial typography backdrop',
-];
-
-function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-function getIstDateInfo(now = new Date()) {
-  const dateStr = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(now);
-  const weekday = new Date(`${dateStr}T12:00:00Z`).getUTCDay();
-  const isoWeekday = weekday === 0 ? 7 : weekday;
-  const tomorrowStr = addDaysYmd(dateStr, 1);
-  return { dateStr, tomorrowStr, weekday, isoWeekday };
-}
-
-function addDaysYmd(ymd, deltaDays) {
-  const d = new Date(`${ymd}T00:00:00Z`);
-  d.setUTCDate(d.getUTCDate() + deltaDays);
-  return d.toISOString().slice(0, 10);
-}
-
-function diffDays(fromYmd, toYmd) {
-  const ms = Date.parse(`${toYmd}T00:00:00Z`) - Date.parse(`${fromYmd}T00:00:00Z`);
-  return Math.round(ms / 86400000);
-}
-
-function stripJsonFences(raw) {
-  const trimmed = String(raw || '').trim();
-  const fenced = trimmed.match(/^```(?:json)?\s*([\s\S]*?)\s*```$/i);
-  return fenced ? fenced[1].trim() : trimmed;
-}
-
-/**
- * Safely extracts a JSON object/array from grounded Gemini text (without responseMimeType).
- */
-function extractJsonFromGroundedText(rawText) {
-  const raw = String(rawText || '').trim();
-  if (!raw) return null;
-
-  // 1. Try fenced blocks first
-  const fenceRegex = /```(?:json)?\s*([\s\S]*?)\s*```/gi;
-  let match;
-  while ((match = fenceRegex.exec(raw)) !== null) {
-    try {
-      return JSON.parse(match[1].trim());
-    } catch {
-      // continue scanning
-    }
-  }
-
-  // 2. Direct parse if clean JSON
-  try {
-    return JSON.parse(raw);
-  } catch {
-    // scan balanced braces
-  }
-
-  // 3. Scan balanced JSON object/array blocks ignoring braces inside string literals
-  for (let start = 0; start < raw.length; start++) {
-    const ch = raw[start];
-    if (ch !== '{' && ch !== '[') continue;
-    const openCh = ch;
-    const closeCh = ch === '{' ? '}' : ']';
-    let depth = 0;
-    let inStr = false;
-    let escaped = false;
-    for (let i = start; i < raw.length; i++) {
-      const c = raw[i];
-      if (escaped) {
-        escaped = false;
-        continue;
-      }
-      if (c === '\\' && inStr) {
-        escaped = true;
-        continue;
-      }
-      if (c === '"') {
-        inStr = !inStr;
-        continue;
-      }
-      if (inStr) continue;
-      if (c === openCh) depth++;
-      else if (c === closeCh) {
-        depth--;
-        if (depth === 0) {
-          const candidate = raw.slice(start, i + 1);
-          try {
-            return JSON.parse(candidate);
-          } catch {
-            break;
-          }
-        }
-      }
-    }
-  }
-  return null;
-}
-
-function normalizeTextKey(text) {
-  return String(text || '').trim().toLowerCase().replace(/\s+/g, ' ');
-}
-
-function extractQuoteOpening(text, wordLimit = 6) {
-  const clean = String(text || '').trim().replace(/\s+/g, ' ');
-  if (!clean) return '';
-  const words = clean.split(' ');
-  return words.slice(0, wordLimit).join(' ');
-}
-
-function isAllowedDailyMediaUrl(url) {
+export function isAllowedDailyMediaUrl(url) {
   if (typeof url !== 'string' || !url.trim()) return false;
   const lower = url.trim().toLowerCase();
   if (lower.includes('unsplash.com') || lower.includes('pexels.com')) return false;
+  if (lower.includes('_bed.mp3')) return false;
   const isOwnRepo =
     lower.startsWith(CDN_BASE.toLowerCase()) ||
     lower.startsWith('https://raw.githubusercontent.com/aaasshhuuu/dinora-content/');
   return isOwnRepo && lower.includes('/media/daily/');
 }
 
-function isRetryableStatus(status) {
-  return status === 429 || (status >= 500 && status <= 599);
-}
-
-async function readJsonSafe(filePath, fallback) {
-  try {
-    const raw = await fs.readFile(filePath, 'utf8');
-    return JSON.parse(raw);
-  } catch {
-    return fallback;
-  }
-}
-
-async function writeJsonPretty(filePath, payload) {
-  await fs.mkdir(path.dirname(filePath), { recursive: true });
-  await fs.writeFile(filePath, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
+export function isLegacySineAudioUrl(url) {
+  return typeof url === 'string' && url.trim().toLowerCase().includes('_bed.mp3');
 }
 
 function pruneThemesHistoryEntries(entries, todayIst) {
@@ -409,18 +347,18 @@ async function loadThemesHistory(repoRoot, todayIst) {
   return { historyPath, entries: pruned, recentEntries };
 }
 
-function buildUpdatedThemesHistory({ entries, istInfo, styleChoice, slots, newQuotes, audioResults, radarEvents }) {
+function buildUpdatedThemesHistory({ entries, istInfo, styleChoice, newQuotes, radarEvents }) {
   const eventTitles = [...new Set((radarEvents || []).map((e) => String(e.title || '').trim()).filter(Boolean))];
-  const musicRagas = [...new Set((audioResults || []).map((a) => String(a.ragaUsed || '').trim()).filter(Boolean))];
-  const visualPrompts = slots.map((s) => ({
-    slotKey: s.slotKey,
-    style: styleChoice.id,
-    promptSummary: String(s.artPrompt || '').slice(0, 170),
+  const legendsUsed = [...new Set(newQuotes.filter((q) => q.pillar === 'legends_biography' && q.author).map((q) => q.author))];
+  const visualPrompts = newQuotes.map((q) => ({
+    id: q.id,
+    pillar: q.pillar,
+    promptSummary: String(q._artPrompt || '').slice(0, 170),
   }));
   const quoteOpenings = newQuotes.map((q) => ({
-    slotKey: q._slotKey || '',
+    pillar: q.pillar,
     languageCode: q.languageCode,
-    opening: extractQuoteOpening(q.text),
+    opening: extractOpening(q.text),
   }));
 
   const todayEntry = {
@@ -428,7 +366,7 @@ function buildUpdatedThemesHistory({ entries, istInfo, styleChoice, slots, newQu
     visualStyleId: styleChoice.id,
     visualStyleName: styleChoice.name,
     eventTitles,
-    musicRagas,
+    legendsUsed,
     visualPrompts,
     quoteOpenings,
   };
@@ -478,9 +416,6 @@ function normalizeRadarEvent(raw, isTomorrow = false) {
   const defaultLangs = langs.length > 0 ? [...new Set(langs)].slice(0, 4) : ['hi', 'gu', 'mr', 'en_in'];
   const stateTags = normalizeStateList(raw.stateTags);
   const category = rawType === 'vrat' && faithTag === 'hindu' ? 'bhakti' : 'festival';
-  const musicMood = ['bhakti', 'morning', 'festival'].includes(String(raw.musicMood || '').toLowerCase())
-    ? String(raw.musicMood).toLowerCase()
-    : 'festival';
   const ribbonTitleHi =
     typeof raw.ribbonTitleHi === 'string' && raw.ribbonTitleHi.trim()
       ? raw.ribbonTitleHi.trim().slice(0, 32)
@@ -497,7 +432,6 @@ function normalizeRadarEvent(raw, isTomorrow = false) {
     stateTags,
     languages: defaultLangs,
     category,
-    musicMood,
     ribbonTitleHi,
     ribbonTitleEn,
     themeNote: typeof raw.themeNote === 'string' ? raw.themeNote.trim() : title,
@@ -507,27 +441,26 @@ function normalizeRadarEvent(raw, isTomorrow = false) {
 }
 
 /**
- * Queries Gemini with Google Search grounding (WITHOUT responseMimeType: "application/json")
- * for today's and tomorrow's live India festivals, Panchang Tithi/Vrat, and trending events.
+ * Queries Gemini with Google Search grounding (WITHOUT responseMimeType)
+ * for today's and tomorrow's live India festivals & Hindu Panchang Tithi/Vrat.
  */
 async function discoverLiveEventsWithGemini(geminiKey, istInfo, activeCalendarFestivals, recentEntries) {
   const recentEventTitles = recentEntries
     .flatMap((e) => (Array.isArray(e.eventTitles) ? e.eventTitles : []))
     .slice(-15);
 
-  const radarPrompt = `You are a live Indian Cultural, Panchang, and Events Radar for ${istInfo.dateStr} (IST) and tomorrow ${istInfo.tomorrowStr} (IST).
+  const radarPrompt = `You are a live Indian Cultural, Panchang, and Festival Radar for ${istInfo.dateStr} (IST) and tomorrow ${istInfo.tomorrowStr} (IST).
 Use Google Search to verify LIVE and ACCURATE facts for India for BOTH dates:
 1. TODAY (${istInfo.dateStr}, IST):
-   - Hindu Panchang: Hindu month, Paksha, Tithi, and any major Vrat/Auspicious Day today (e.g., Ekadashi, Purnima, Amavasya, Pradosh Vrat, Sankashti Chaturthi, Navratri Day, Sawan Somwar, Mahashivratri, Janmashtami, etc. — or null if none).
+   - Hindu Panchang: Hindu month, Paksha, Tithi, and any major Vrat/Auspicious Day today (e.g., Ekadashi, Purnima, Amavasya, Pradosh Vrat, Sankashti Chaturthi, Navratri Day, Sawan Somwar, Mahashivratri, Janmashtami — or null if none).
    - All-faith & Regional State Festivals in India today (Diwali, Holi, Eid, Ramzan, Gurpurab, Uttarayan, Gudi Padwa, Chhath, Pongal, Bihu, Ugadi, Onam, Durga Puja, etc.).
-   - National Days & Major Live Trending India Events today (India Cricket / ICC / IPL big match, Independence/Republic Day, seasonal milestones, etc.).
+   - National Days & Major Live Celebrations in India today.
 2. TOMORROW (${istInfo.tomorrowStr}, IST - for Advance Wishes):
-   - Major Indian festivals, important Hindu Vrats (like Ekadashi/Purnima/Amavasya/festival), all-faith celebrations, or huge national/sports events happening tomorrow.
+   - Major Indian festivals, important Hindu Vrats, or all-faith celebrations happening tomorrow.
 
-Recent events already covered recently (avoid trivial duplicates unless today is the actual festival): ${JSON.stringify(recentEventTitles)}
+Recent events already covered recently: ${JSON.stringify(recentEventTitles)}
 
-CRITICAL OUTPUT FORMAT:
-Return ONLY one clean \`\`\`json code block matching this exact schema (no extra prose outside the code block):
+Return ONLY one clean \`\`\`json code block:
 \`\`\`json
 {
   "todayDate": "${istInfo.dateStr}",
@@ -541,74 +474,39 @@ Return ONLY one clean \`\`\`json code block matching this exact schema (no extra
   "todayEvents": [
     {
       "title": "Short Event/Vrat Name",
-      "type": "vrat|festival|national|sports_trending|seasonal",
+      "type": "vrat|festival|national|seasonal",
       "faithTag": "hindu|muslim|sikh|christian|jain|buddhist|all",
       "stateTags": ["ALL"],
       "languages": ["hi", "gu", "mr", "en_in"],
-      "ribbonTitleHi": "Short Hindi ribbon <= 22 chars e.g. एकादशी विशेष",
+      "ribbonTitleHi": "Short Hindi ribbon <= 22 chars",
       "ribbonTitleEn": "Short English ribbon",
       "themeNote": "1 concise sentence context",
-      "visualSceneHint": "Crafto artwork scene hint with NO text",
-      "musicMood": "bhakti|festival|morning"
+      "visualSceneHint": "Crafto festive artwork scene hint with NO text"
     }
   ],
   "tomorrowEvents": [
     {
       "title": "Tomorrow Festival/Event Name",
-      "type": "vrat|festival|national|sports_trending|seasonal",
+      "type": "vrat|festival|national|seasonal",
       "faithTag": "hindu|muslim|sikh|christian|jain|buddhist|all",
       "stateTags": ["ALL"],
       "languages": ["hi", "gu", "mr", "en_in"],
       "ribbonTitleHi": "अग्रिम शुभकामनाएँ",
       "ribbonTitleEn": "Advance Wishes",
       "themeNote": "1 concise sentence advance wishes context",
-      "visualSceneHint": "Crafto festive artwork scene hint with NO text",
-      "musicMood": "festival|bhakti"
+      "visualSceneHint": "Crafto festive artwork scene hint with NO text"
     }
   ]
 }
 \`\`\``;
 
-  let parsed = null;
-  for (const model of GEMINI_MODELS) {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`;
-    try {
-      const res = await fetchWithRetry(
-        endpoint,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: radarPrompt }] }],
-            tools: [{ google_search: {} }],
-            generationConfig: {
-              temperature: 0.2,
-            },
-          }),
-        },
-        `Gemini Radar [${model}]`,
-        2,
-      );
-      const data = await res.json();
-      const parts = data?.candidates?.[0]?.content?.parts || [];
-      const textParts = parts
-        .filter((p) => typeof p?.text === 'string' && !p.thought)
-        .map((p) => p.text)
-        .join('\n');
-      const rawText = textParts || parts.map((p) => p?.text || '').join('\n');
-      const extracted = extractJsonFromGroundedText(rawText);
-      if (extracted && typeof extracted === 'object') {
-        parsed = extracted;
-        console.log(`Live Events Radar succeeded with "${model}" (grounding active).`);
-        break;
-      }
-      console.warn(`Gemini Radar [${model}] returned non-JSON text; trying fallback.`);
-    } catch (err) {
-      console.warn(`Gemini Radar [${model}] failed (${String(err.message || err).slice(0, 140)}); falling back gracefully.`);
-    }
-  }
+  const { parsed } = await callGeminiGrounded({
+    geminiKey,
+    prompt: radarPrompt,
+    label: 'Daily Festival Radar',
+    temperature: 0.2,
+  });
 
-  // Merge grounded results + deterministic festivals_calendar.json fallback
   const panchang = parsed?.panchang && typeof parsed.panchang === 'object' ? parsed.panchang : null;
   const rawVrat = typeof panchang?.vratOrSpecial === 'string' ? panchang.vratOrSpecial.trim() : '';
   const vratName = rawVrat && rawVrat.toLowerCase() !== 'null' && rawVrat.toLowerCase() !== 'none' ? rawVrat : null;
@@ -637,7 +535,6 @@ Return ONLY one clean \`\`\`json code block matching this exact schema (no extra
         ribbonTitleHi: daysLeft === 1 ? 'अग्रिम शुभकामनाएँ' : cal.badge,
         ribbonTitleEn: daysLeft === 1 ? `Advance ${cal.name}` : cal.badge,
         themeNote: daysLeft === 0 ? `Today is ${cal.name}` : `${cal.name} is coming on ${cal.date}`,
-        musicMood: 'festival',
       },
       daysLeft === 1,
     );
@@ -664,7 +561,6 @@ Return ONLY one clean \`\`\`json code block matching this exact schema (no extra
           ribbonTitleHi: `${vratName.slice(0, 16)} विशेष`,
           ribbonTitleEn: `${vratName} Special`,
           themeNote: `Auspicious Hindu Panchang day: ${vratName} (${panchang?.tithi || ''})`,
-          musicMood: 'bhakti',
         },
         false,
       ),
@@ -693,615 +589,468 @@ function chooseCraftoStyleForToday(daySeed, recentEntries) {
   return pool[daySeed % pool.length];
 }
 
-function pickFreshScene(scenes, daySeed, slotIndex, recentPromptSummaries) {
-  const recentLower = (recentPromptSummaries || []).map((p) => String(p || '').toLowerCase());
-  const offset = (daySeed + slotIndex) % scenes.length;
-  for (let i = 0; i < scenes.length; i++) {
-    const candidate = scenes[(offset + i) % scenes.length];
-    const probe = candidate.slice(0, 50).toLowerCase();
-    if (!recentLower.some((r) => r.includes(probe))) {
-      return candidate;
-    }
-  }
-  return scenes[offset];
+function selectDailyLegends(daySeed, recentEntries) {
+  const recentlyUsed = new Set(
+    recentEntries.slice(-2).flatMap((e) => (Array.isArray(e?.legendsUsed) ? e.legendsUsed : [])),
+  );
+  const indiaPool = LEGENDS_POOL.filter((l) => l.region === 'india');
+  const globalPool = LEGENDS_POOL.filter((l) => l.region === 'global');
+
+  const freshIndia = indiaPool.filter((l) => !recentlyUsed.has(l.name));
+  const freshGlobal = globalPool.filter((l) => !recentlyUsed.has(l.name));
+
+  const pickIndia = freshIndia.length >= 2 ? freshIndia : indiaPool;
+  const pickGlobal = freshGlobal.length >= 2 ? freshGlobal : globalPool;
+
+  const chosen = [
+    pickIndia[daySeed % pickIndia.length],
+    pickIndia[(daySeed + 1) % pickIndia.length],
+    pickGlobal[daySeed % pickGlobal.length],
+    pickGlobal[(daySeed + 1) % pickGlobal.length],
+  ];
+  const seen = new Set();
+  return chosen.filter((l) => {
+    if (!l || seen.has(l.id)) return false;
+    seen.add(l.id);
+    return true;
+  });
 }
 
-function buildDailySlots(istInfo, radarResult, activeCalendarFestivals, recentEntries) {
+/**
+ * Builds the strict 1-to-1 quote slot specifications across Dinora's 5 high-conviction pillars.
+ * Each spec corresponds to ONE unique quote AND ONE unique bespoke Flux artwork.
+ */
+export function buildDailyQuoteSpecs(istInfo, radarResult, recentEntries) {
   const { dateStr, weekday, isoWeekday } = istInfo;
   const daySeed = Math.floor(Date.parse(`${dateStr}T00:00:00Z`) / 86400000);
   const styleChoice = chooseCraftoStyleForToday(daySeed, recentEntries);
-  const recentPromptSummaries = recentEntries.flatMap((e) =>
-    Array.isArray(e?.visualPrompts) ? e.visualPrompts.map((vp) => vp?.promptSummary || '') : [],
-  );
-
   const hinduTheme = HINDU_WEEKDAY_THEMES[weekday];
   const isFriday = weekday === 5;
   const vratSpecial = radarResult?.panchang?.vratOrSpecial || null;
   const todaySpotlight = radarResult?.todayEvents?.[0] || null;
   const tomorrowSpotlight = radarResult?.tomorrowEvents?.[0] || null;
 
-  const morningPreviewCycle = ['hi', 'gu', 'mr'];
-  const morningPreviewLang = morningPreviewCycle[daySeed % morningPreviewCycle.length];
+  const realityRegionalCycle = ['gu', 'mr', 'ur'];
+  const realityRegionalLang = realityRegionalCycle[daySeed % realityRegionalCycle.length];
+  const hinduSecondaryCycle = ['gu', 'mr', 'en_in'];
+  const hinduSecondaryLang = hinduSecondaryCycle[daySeed % hinduSecondaryCycle.length];
 
-  const globalCategoryCycle = ['mindset', 'minimal', 'gratitude', 'stoic', 'affirmations', 'morning', 'mindset'];
-  const globalThemeCat = globalCategoryCycle[weekday];
+  const specs = [];
 
-  const hinduBaseScene = pickFreshScene(hinduTheme.scenes, daySeed, 0, recentPromptSummaries);
-  const vratLockClause = vratSpecial
-    ? `, honoring auspicious ${vratSpecial} (${radarResult.panchang?.tithi || ''}) with sacred tulsi, glowing brass lamps and auspicious festive radiance`
-    : '';
-
-  const slots = [
+  // 1. PILLAR: billionaire_mindset (audio/billionaire/, voiceScriptTemplate: null)
+  const billionaireTargets = [
     {
-      slotKey: 'hindu_daily',
-      isVideo: true,
-      region: 'india',
-      regions: ['india'],
-      faithTag: 'hindu',
-      category: 'bhakti',
-      visualStyle: 'desi_classic',
-      musicMood: 'bhakti',
-      previewLang: 'hi',
-      defaultTemplateId: hinduTheme.templateId,
-      dayOfWeek: isoWeekday,
-      defaultBadge: vratSpecial ? `${hinduTheme.badgeHi}` : hinduTheme.badgeHi,
-      ribbonByLang: {
-        hi: vratSpecial ? `${vratSpecial}` : hinduTheme.badgeHi,
-        gu: vratSpecial ? `${vratSpecial}` : hinduTheme.badgeHi,
-        mr: vratSpecial ? `${vratSpecial}` : hinduTheme.badgeHi,
-        ta: hinduTheme.badgeEn,
-        en_in: vratSpecial ? `${hinduTheme.badgeEn} · ${vratSpecial}` : hinduTheme.badgeEn,
-      },
-      isFestival: Boolean(vratSpecial || (todaySpotlight && todaySpotlight.faithTag === 'hindu')),
-      baseTags: ['bhakti', hinduTheme.tag, 'video', ...(vratSpecial ? [vratSpecial.toLowerCase().replace(/\s+/g, '_')] : [])],
-      languages: ['hi', 'gu', 'mr', 'ta', 'en_in'],
-      themeLabel: `${hinduTheme.name}${vratSpecial ? ` + ${vratSpecial}` : ''} (${styleChoice.name})`,
-      artPrompt: `${styleChoice.cue} for ${hinduTheme.name}${vratLockClause}, ${hinduBaseScene}, clean uncluttered dark-scrimmed center space for quote text, smooth dark vignette at bottom for portrait frame, strictly NO text, NO letters, NO watermark.`,
+      specKey: 'billionaire_global_01',
+      languageCode: 'en_global',
+      region: 'global',
+      regions: ['global', 'west'],
+      category: 'mindset',
+      defaultTemplateId: 'midnight',
+      visualStyle: 'minimal',
+      ribbonTitle: 'Asymmetric Mindset',
+      fallbackScene: BILLIONAIRE_FALLBACK_SCENES[daySeed % BILLIONAIRE_FALLBACK_SCENES.length],
     },
     {
-      slotKey: 'suvichar_floral',
-      isVideo: false,
+      specKey: 'billionaire_india_hi_02',
+      languageCode: 'hi',
       region: 'india',
       regions: ['india'],
-      faithTag: 'all',
-      category: 'suvichar',
-      visualStyle: 'desi_classic',
-      musicMood: 'suvichar',
-      previewLang: 'hi',
-      defaultTemplateId: 'festive_gold',
-      dayOfWeek: null,
-      defaultBadge: 'आज का सुविचार',
-      ribbonByLang: {
-        hi: 'आज का सुविचार',
-        gu: 'આજનો સુવિચાર',
-        mr: 'आजचा सुविचार',
-        en_in: 'Daily Suvichar',
-      },
-      isFestival: false,
-      baseTags: ['suvichar', 'wisdom', 'floral', 'crafto'],
-      languages: ['hi', 'gu', 'mr', 'en_in'],
-      themeLabel: `Crafto Floral Suvichar (${styleChoice.name})`,
-      artPrompt: `Bright warm cream and antique gold Indian floral Crafto parchment artwork, ${pickFreshScene(SUVICHAR_FLORAL_SCENES, daySeed, 1, recentPromptSummaries)}, delicate rose and marigold floral border around outer edges only, clean uncluttered soft warm center space for quote text, strictly NO text, NO letters, NO watermark.`,
-    },
-    {
-      slotKey: 'morning_india',
-      isVideo: true,
-      region: 'india',
-      regions: ['india'],
-      faithTag: 'all',
-      category: 'morning',
-      visualStyle: 'desi_classic',
-      musicMood: 'morning',
-      previewLang: morningPreviewLang,
-      defaultTemplateId: 'sunrise_lotus',
-      dayOfWeek: null,
-      defaultBadge: 'शुभ प्रभात',
-      ribbonByLang: {
-        hi: `शुभ ${WEEKDAY_NAMES_HI[weekday]}`,
-        gu: `શુભ ${WEEKDAY_NAMES_GU[weekday]}`,
-        mr: `शुभ ${WEEKDAY_NAMES_MR[weekday]}`,
-        bn: 'শুভ সকাল',
-        en_in: `Happy ${WEEKDAY_NAMES_EN[weekday]}`,
-      },
-      isFestival: false,
-      baseTags: ['morning', 'suprabhat', 'sunrise', 'video'],
-      languages: ['hi', 'gu', 'mr', 'bn', 'en_in'],
-      themeLabel: `Indian Good Morning Suprabhat (${styleChoice.name})`,
-      artPrompt: `${styleChoice.cue}, vibrant Indian Good Morning artwork, ${pickFreshScene(MORNING_INDIA_SCENES, daySeed, 2, recentPromptSummaries)}, clean uncluttered dark-scrimmed center space for quote text, smooth dark vignette at bottom for portrait frame, strictly NO text, NO letters, NO watermark.`,
-    },
-    {
-      slotKey: 'dil_ki_baatein',
-      isVideo: false,
-      region: 'india',
-      regions: ['india'],
-      faithTag: 'all',
       category: 'motivation',
-      visualStyle: 'desi_classic',
-      musicMood: 'suvichar',
-      previewLang: 'hi',
-      defaultTemplateId: 'terracotta',
-      dayOfWeek: null,
-      defaultBadge: 'दिल की बातें',
-      ribbonByLang: {
-        hi: 'दिल की बातें',
-        ur: 'دل کی باتیں',
-        mr: 'मनातील भावना',
-        en_in: 'Heartfelt Thoughts',
-      },
-      isFestival: false,
-      baseTags: ['dil_ki_baatein', 'motivation', 'heartfelt', 'sunset'],
-      languages: ['hi', 'ur', 'mr', 'en_in'],
-      themeLabel: `Dil Ki Baatein & Warm Inspiration (${styleChoice.name})`,
-      artPrompt: `${styleChoice.cue}, warm emotional Indian sunset and lotus Crafto artwork, ${pickFreshScene(DIL_KI_BAATEIN_SCENES, daySeed, 3, recentPromptSummaries)}, clean uncluttered center space for quote text, smooth dark vignette at bottom for portrait frame, strictly NO text, NO letters, NO watermark.`,
+      defaultTemplateId: 'midnight',
+      visualStyle: 'minimal',
+      ribbonTitle: 'साम्राज्य सोच',
+      fallbackScene: BILLIONAIRE_FALLBACK_SCENES[(daySeed + 1) % BILLIONAIRE_FALLBACK_SCENES.length],
     },
     {
-      slotKey: 'muslim_daily',
-      isVideo: true,
+      specKey: 'billionaire_india_en_03',
+      languageCode: 'en_in',
       region: 'india',
       regions: ['india'],
-      faithTag: 'muslim',
-      category: 'morning',
-      visualStyle: 'desi_classic',
-      musicMood: 'islamic',
-      previewLang: 'ur',
-      defaultTemplateId: 'emerald_crescent',
-      dayOfWeek: isFriday ? 5 : null,
-      defaultBadge: isFriday ? 'जुम्मा मुबारक' : 'सब्र और दुआ',
-      ribbonByLang: isFriday
-        ? { ur: 'جمعہ مبارک', hi: 'जुम्मा मुबारक', en_in: 'Jumma Mubarak' }
-        : { ur: 'صبر اور دعا', hi: 'सब्र और दुआ', en_in: 'Sabr & Dua' },
-      isFestival: false,
-      baseTags: isFriday ? ['jummah', 'duas', 'morning', 'video'] : ['duas', 'sabr', 'morning', 'video'],
-      languages: ['ur', 'hi', 'en_in'],
-      themeLabel: isFriday ? 'Jumma Mubarak & Friday Blessing' : 'Morning Dua, Sabr & Shukr',
-      artPrompt: `${styleChoice.cue}, ${pickFreshScene(isFriday ? MUSLIM_DAILY_SCENES_FRIDAY : MUSLIM_DAILY_SCENES_NORMAL, daySeed, 4, recentPromptSummaries)}, clean uncluttered dark center space for quote text, smooth dark vignette at bottom for portrait frame, strictly NO text, NO calligraphy, NO letters, NO watermark.`,
-    },
-    {
-      slotKey: 'sikh_daily',
-      isVideo: true,
-      region: 'india',
-      regions: ['india'],
-      faithTag: 'sikh',
-      category: 'bhakti',
-      visualStyle: 'desi_classic',
-      musicMood: 'bhakti',
-      previewLang: 'pa',
+      category: 'motivation',
       defaultTemplateId: 'golden_horizon',
-      dayOfWeek: null,
-      defaultBadge: 'ਸਤਿਨਾਮ ਵਾਹਿਗੁਰੂ',
-      ribbonByLang: {
-        pa: 'ਸਤਿਨਾਮ ਵਾਹਿਗੁਰੂ',
-        hi: 'सतनाम वाहेगुरु',
-        en_in: 'Satnam Waheguru',
-      },
-      isFestival: false,
-      baseTags: ['sikh', 'waheguru', 'bhakti', 'video'],
-      languages: ['pa', 'hi', 'en_in'],
-      themeLabel: 'Daily Sikh Waheguru, Chardi Kala & Sarbat Da Bhala',
-      artPrompt: `${styleChoice.cue}, serene Sikh spiritual artwork, ${pickFreshScene(SIKH_DAILY_SCENES, daySeed, 5, recentPromptSummaries)}, clean uncluttered center space for quote text, smooth dark vignette at bottom for portrait frame, strictly NO text, NO letters, NO watermark.`,
+      visualStyle: 'minimal',
+      ribbonTitle: 'Builder Capital',
+      fallbackScene: BILLIONAIRE_FALLBACK_SCENES[(daySeed + 2) % BILLIONAIRE_FALLBACK_SCENES.length],
     },
   ];
+  for (const b of billionaireTargets) {
+    specs.push({
+      ...b,
+      pillar: 'billionaire_mindset',
+      audioPillar: PILLAR_TO_AUDIO.billionaire_mindset,
+      allowVoiceScript: false,
+      allowVideo: false,
+      faithTag: null,
+      dayOfWeek: null,
+      isFestival: false,
+      baseTags: ['billionaire_mindset', 'wealth', 'focus', 'discipline'],
+      promptDirective: `High-status Billionaire Mindset: deep conviction on compounding leverage, silent execution, asset ownership, strategic patience, or asymmetric bets. NO generic "wake up early and smile" clichés.`,
+    });
+  }
 
-  // Dynamically inject 1-2 extra daily slots when live festival, vrat, trending event, or tomorrow's advance event is detected
-  if (todaySpotlight) {
-    const primaryLang = todaySpotlight.languages[0] || 'hi';
-    slots.push({
-      slotKey: 'live_event_today',
-      isVideo: true,
+  // 2. PILLAR: legends_biography (audio/biography/, voiceScriptTemplate: null)
+  const dailyLegends = selectDailyLegends(daySeed, recentEntries);
+  dailyLegends.forEach((legend, idx) => {
+    const lang = legend.langs[daySeed % legend.langs.length];
+    const isGlobal = legend.region === 'global';
+    specs.push({
+      specKey: `biography_${legend.id}_${lang}`,
+      pillar: 'legends_biography',
+      audioPillar: PILLAR_TO_AUDIO.legends_biography,
+      allowVoiceScript: false,
+      allowVideo: false,
+      languageCode: lang,
+      region: legend.region,
+      regions: isGlobal ? ['global', 'west'] : ['india'],
+      category: isGlobal ? (legend.id === 'marcus_aurelius' ? 'stoic' : 'mindset') : 'motivation',
+      defaultTemplateId: isGlobal ? 'midnight' : 'golden_horizon',
+      visualStyle: 'minimal',
+      faithTag: null,
+      dayOfWeek: null,
+      isFestival: false,
+      fixedAuthor: legend.name,
+      ribbonTitle: lang === 'hi' ? 'असली मोड़' : (lang === 'gu' ? 'જીવનનો વળાંક' : 'Turning Point'),
+      fallbackScene: legend.visualCue,
+      baseTags: ['legends_biography', legend.id, 'turning_point', 'history'],
+      promptDirective: `Real Biography Turning Point of ${legend.name}: reference a real historical setback, decisive gamble, or documented turning point from ${legend.name}'s life and the hard-won lesson distilled from it.`,
+      styleBias: idx % 2 === 0 ? 'cinematic archival dramatic shadow' : 'editorial museum still-life',
+    });
+  });
+
+  // 3. PILLAR: life_reality (audio/reality/, voiceScriptTemplate: null)
+  const realityTargets = [
+    {
+      specKey: 'reality_hi_01',
+      languageCode: 'hi',
       region: 'india',
       regions: ['india'],
-      faithTag: todaySpotlight.faithTag,
-      customStateTags: todaySpotlight.stateTags,
-      category: todaySpotlight.category,
-      visualStyle: 'desi_classic',
-      musicMood: todaySpotlight.musicMood,
-      previewLang: primaryLang,
-      defaultTemplateId: todaySpotlight.faithTag === 'muslim' ? 'emerald_crescent' : 'festive_gold',
+      category: 'suvichar',
+      defaultTemplateId: 'terracotta',
+      ribbonTitle: 'कड़वा सच',
+      fallbackScene: REALITY_FALLBACK_SCENES[daySeed % REALITY_FALLBACK_SCENES.length],
+    },
+    {
+      specKey: `reality_${realityRegionalLang}_02`,
+      languageCode: realityRegionalLang,
+      region: 'india',
+      regions: ['india'],
+      category: 'suvichar',
+      defaultTemplateId: 'midnight',
+      ribbonTitle: realityRegionalLang === 'gu' ? 'જીવન સત્ય' : (realityRegionalLang === 'mr' ? 'आयुष्य सत्य' : 'تلخ حقیقت'),
+      fallbackScene: REALITY_FALLBACK_SCENES[(daySeed + 1) % REALITY_FALLBACK_SCENES.length],
+    },
+    {
+      specKey: 'reality_en_in_03',
+      languageCode: 'en_in',
+      region: 'india',
+      regions: ['india'],
+      category: 'suvichar',
+      defaultTemplateId: 'midnight',
+      ribbonTitle: 'Life Reality',
+      fallbackScene: REALITY_FALLBACK_SCENES[(daySeed + 2) % REALITY_FALLBACK_SCENES.length],
+    },
+    {
+      specKey: 'reality_en_global_04',
+      languageCode: 'en_global',
+      region: 'global',
+      regions: ['global', 'west'],
+      category: 'mindset',
+      defaultTemplateId: 'midnight',
+      ribbonTitle: 'Unfiltered Truth',
+      fallbackScene: REALITY_FALLBACK_SCENES[(daySeed + 3) % REALITY_FALLBACK_SCENES.length],
+    },
+  ];
+  for (const r of realityTargets) {
+    specs.push({
+      ...r,
+      pillar: 'life_reality',
+      audioPillar: PILLAR_TO_AUDIO.life_reality,
+      allowVoiceScript: false,
+      allowVideo: false,
+      visualStyle: 'minimal',
+      faithTag: null,
       dayOfWeek: null,
-      defaultBadge: todaySpotlight.ribbonTitleHi,
-      ribbonByLang: {
-        hi: todaySpotlight.ribbonTitleHi,
-        gu: todaySpotlight.ribbonTitleHi,
-        mr: todaySpotlight.ribbonTitleHi,
-        pa: todaySpotlight.ribbonTitleHi,
-        ur: todaySpotlight.ribbonTitleHi,
-        en_in: todaySpotlight.ribbonTitleEn,
-      },
-      isFestival: true,
-      baseTags: ['festival', 'live_event', 'video', todaySpotlight.title.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '')].filter(Boolean),
-      languages: todaySpotlight.languages,
-      themeLabel: `LIVE TODAY EVENT: ${todaySpotlight.title} — ${todaySpotlight.themeNote}`,
-      artPrompt: `${styleChoice.cue}, celebratory Indian Crafto artwork for ${todaySpotlight.title}, ${todaySpotlight.visualSceneHint || 'glowing festive brass diyas, marigold garlands, radiant celebratory sparks and auspicious temple aura'}, clean uncluttered dark-scrimmed center space for quote text, smooth dark vignette at bottom for portrait frame, strictly NO text, NO letters, NO watermark.`,
+      isFestival: false,
+      baseTags: ['life_reality', 'truth', 'self_respect', 'reflection'],
+      promptDirective: `ShareChat-grade Raw Life Reality: piercing, emotionally honest truth about how people change with time/money, quiet self-respect, silent struggle without applause, or outgrowing fake loyalty.`,
+    });
+  }
+
+  // 4. PILLAR: bhakti_daily (faith-locked Hindu/Muslim/Sikh, audio/bhakti/, voiceScriptTemplate: null)
+  const hinduBaseScene = hinduTheme.scenes[daySeed % hinduTheme.scenes.length];
+  const vratClause = vratSpecial ? ` honoring ${vratSpecial} (${radarResult?.panchang?.tithi || ''})` : '';
+  specs.push(
+    {
+      specKey: 'bhakti_hindu_hi_01',
+      pillar: 'bhakti_daily',
+      audioPillar: PILLAR_TO_AUDIO.bhakti_daily,
+      allowVoiceScript: false,
+      allowVideo: true,
+      languageCode: 'hi',
+      region: 'india',
+      regions: ['india'],
+      category: 'bhakti',
+      defaultTemplateId: hinduTheme.templateId,
+      visualStyle: 'desi_classic',
+      faithTag: 'hindu',
+      dayOfWeek: isoWeekday,
+      isFestival: Boolean(vratSpecial),
+      ribbonTitle: vratSpecial || hinduTheme.badgeHi,
+      fallbackScene: `${styleChoice.cue}, ${hinduBaseScene}${vratClause}`,
+      baseTags: ['bhakti_daily', 'bhakti', hinduTheme.tag],
+      promptDirective: `Faith-locked Hindu Bhakti for ${hinduTheme.name}${vratClause}: pure devotion, dharma, inner peace, surrender in natural Hindi.`,
+    },
+    {
+      specKey: `bhakti_hindu_${hinduSecondaryLang}_02`,
+      pillar: 'bhakti_daily',
+      audioPillar: PILLAR_TO_AUDIO.bhakti_daily,
+      allowVoiceScript: false,
+      allowVideo: true,
+      languageCode: hinduSecondaryLang,
+      region: 'india',
+      regions: ['india'],
+      category: 'bhakti',
+      defaultTemplateId: hinduTheme.templateId,
+      visualStyle: 'desi_classic',
+      faithTag: 'hindu',
+      dayOfWeek: isoWeekday,
+      isFestival: Boolean(vratSpecial),
+      ribbonTitle: hinduSecondaryLang === 'en_in' ? hinduTheme.badgeEn : (vratSpecial || hinduTheme.badgeHi),
+      fallbackScene: `${styleChoice.cue}, ${hinduTheme.scenes[(daySeed + 1) % hinduTheme.scenes.length]}${vratClause}`,
+      baseTags: ['bhakti_daily', 'bhakti', hinduTheme.tag],
+      promptDirective: `Faith-locked Hindu Bhakti for ${hinduTheme.name}${vratClause} in ${hinduSecondaryLang}: soulful devotion and grace.`,
+    },
+    {
+      specKey: 'bhakti_muslim_ur_03',
+      pillar: 'bhakti_daily',
+      audioPillar: PILLAR_TO_AUDIO.bhakti_daily,
+      allowVoiceScript: false,
+      allowVideo: true,
+      languageCode: 'ur',
+      region: 'india',
+      regions: ['india'],
+      category: 'bhakti',
+      defaultTemplateId: 'emerald_crescent',
+      visualStyle: 'desi_classic',
+      faithTag: 'muslim',
+      dayOfWeek: isFriday ? 5 : null,
+      isFestival: false,
+      ribbonTitle: isFriday ? 'جمعہ مبارک' : 'صبر اور دعا',
+      fallbackScene: `${styleChoice.cue}, ${(isFriday ? MUSLIM_DAILY_SCENES_FRIDAY : MUSLIM_DAILY_SCENES_NORMAL)[daySeed % 2]}`,
+      baseTags: ['bhakti_daily', isFriday ? 'jummah' : 'duas', 'sabr'],
+      promptDirective: isFriday
+        ? 'Faith-locked Muslim Jumma Mubarak Dua in heartfelt Urdu: blessings, forgiveness, sabr and shukr.'
+        : 'Faith-locked Muslim daily Sabr, Tawakkul & Shukr Dua in heartfelt Urdu.',
+    },
+    {
+      specKey: 'bhakti_sikh_pa_04',
+      pillar: 'bhakti_daily',
+      audioPillar: PILLAR_TO_AUDIO.bhakti_daily,
+      allowVoiceScript: false,
+      allowVideo: true,
+      languageCode: 'pa',
+      region: 'india',
+      regions: ['india'],
+      category: 'bhakti',
+      defaultTemplateId: 'golden_horizon',
+      visualStyle: 'desi_classic',
+      faithTag: 'sikh',
+      dayOfWeek: null,
+      isFestival: false,
+      ribbonTitle: 'ਸਤਿਨਾਮ ਵਾਹਿਗੁਰੂ',
+      fallbackScene: `${styleChoice.cue}, ${SIKH_DAILY_SCENES[daySeed % SIKH_DAILY_SCENES.length]}`,
+      baseTags: ['bhakti_daily', 'sikh', 'waheguru', 'chardikala'],
+      promptDirective: 'Faith-locked Sikh daily Waheguru reflection in authentic Gurmukhi Punjabi: Chardi Kala, Hukam, and Sarbat Da Bhala.',
+    },
+  );
+
+  // 5. PILLAR: morning_festival (audio/morning/, ONLY pillar with voiceScriptTemplate containing {name})
+  const morningTargets = [
+    {
+      specKey: 'morning_hi_01',
+      languageCode: 'hi',
+      ribbonTitle: `शुभ ${WEEKDAY_NAMES_HI[weekday]}`,
+      fallbackScene: `${styleChoice.cue}, ${MORNING_INDIA_SCENES[daySeed % MORNING_INDIA_SCENES.length]}`,
+    },
+    {
+      specKey: 'morning_gu_02',
+      languageCode: 'gu',
+      ribbonTitle: `શુભ ${WEEKDAY_NAMES_GU[weekday]}`,
+      fallbackScene: `${styleChoice.cue}, ${MORNING_INDIA_SCENES[(daySeed + 1) % MORNING_INDIA_SCENES.length]}`,
+    },
+    {
+      specKey: 'morning_mr_03',
+      languageCode: 'mr',
+      ribbonTitle: `शुभ ${WEEKDAY_NAMES_MR[weekday]}`,
+      fallbackScene: `${styleChoice.cue}, ${MORNING_INDIA_SCENES[(daySeed + 2) % MORNING_INDIA_SCENES.length]}`,
+    },
+    {
+      specKey: 'morning_en_in_04',
+      languageCode: 'en_in',
+      ribbonTitle: `Happy ${WEEKDAY_NAMES_EN[weekday]}`,
+      fallbackScene: `${styleChoice.cue}, ${MORNING_INDIA_SCENES[(daySeed + 3) % MORNING_INDIA_SCENES.length]}`,
+    },
+  ];
+  for (const m of morningTargets) {
+    specs.push({
+      ...m,
+      pillar: 'morning_festival',
+      audioPillar: PILLAR_TO_AUDIO.morning_festival,
+      allowVoiceScript: true,
+      allowVideo: true,
+      region: 'india',
+      regions: ['india'],
+      category: 'morning',
+      defaultTemplateId: 'sunrise_lotus',
+      visualStyle: 'desi_classic',
+      faithTag: 'all',
+      dayOfWeek: null,
+      isFestival: false,
+      baseTags: ['morning_festival', 'morning', 'suprabhat', 'sunrise'],
+      promptDirective: `Bright luminous Crafto Suprabhat Good Morning wish for ${WEEKDAY_NAMES_EN[weekday]} in natural ${m.languageCode}, radiating warmth, family blessings, and sunlit optimism. ALSO include personalized voiceScriptTemplate with literal "{name}".`,
+    });
+  }
+
+  if (todaySpotlight) {
+    const festLangs = [...new Set(['hi', todaySpotlight.languages[0] || 'en_in'])].slice(0, 2);
+    festLangs.forEach((lang, idx) => {
+      specs.push({
+        specKey: `festival_today_${lang}_${idx + 1}`,
+        pillar: 'morning_festival',
+        audioPillar: PILLAR_TO_AUDIO.morning_festival,
+        allowVoiceScript: true,
+        allowVideo: true,
+        languageCode: lang,
+        region: 'india',
+        regions: ['india'],
+        category: todaySpotlight.category || 'festival',
+        defaultTemplateId: todaySpotlight.faithTag === 'muslim' ? 'emerald_crescent' : 'festive_gold',
+        visualStyle: 'desi_classic',
+        faithTag: todaySpotlight.faithTag || 'all',
+        customStateTags: todaySpotlight.stateTags,
+        dayOfWeek: null,
+        isFestival: true,
+        ribbonTitle: lang === 'en_in' ? todaySpotlight.ribbonTitleEn : todaySpotlight.ribbonTitleHi,
+        fallbackScene: `${styleChoice.cue}, celebratory Indian Crafto artwork for ${todaySpotlight.title}, ${todaySpotlight.visualSceneHint || 'glowing festive brass diyas, marigold garlands and radiant celebratory sparks'}`,
+        baseTags: ['morning_festival', 'festival', 'live_event', todaySpotlight.title.toLowerCase().replace(/[^a-z0-9]+/g, '_')],
+        promptDirective: `LIVE TODAY FESTIVAL (${todaySpotlight.title} — ${todaySpotlight.themeNote}): joyful festive greeting in ${lang}. ALSO include personalized voiceScriptTemplate with literal "{name}".`,
+      });
     });
   }
 
   if (tomorrowSpotlight && (!todaySpotlight || normalizeTextKey(tomorrowSpotlight.title) !== normalizeTextKey(todaySpotlight.title))) {
-    const primaryLang = tomorrowSpotlight.languages[0] || 'hi';
-    slots.push({
-      slotKey: 'advance_tomorrow',
-      isVideo: true,
+    const advLang = tomorrowSpotlight.languages[0] || 'hi';
+    specs.push({
+      specKey: `festival_advance_${advLang}`,
+      pillar: 'morning_festival',
+      audioPillar: PILLAR_TO_AUDIO.morning_festival,
+      allowVoiceScript: true,
+      allowVideo: true,
+      languageCode: advLang,
       region: 'india',
       regions: ['india'],
-      faithTag: tomorrowSpotlight.faithTag,
-      customStateTags: tomorrowSpotlight.stateTags,
       category: 'festival',
-      visualStyle: 'desi_classic',
-      musicMood: 'festival',
-      previewLang: primaryLang,
       defaultTemplateId: tomorrowSpotlight.faithTag === 'muslim' ? 'emerald_crescent' : 'saffron_bhakti',
+      visualStyle: 'desi_classic',
+      faithTag: tomorrowSpotlight.faithTag || 'all',
+      customStateTags: tomorrowSpotlight.stateTags,
       dayOfWeek: null,
-      defaultBadge: 'अग्रिम शुभकामनाएँ',
-      ribbonByLang: {
-        hi: tomorrowSpotlight.ribbonTitleHi || 'अग्रिम शुभकामनाएँ',
-        gu: 'અગ્રિમ શુભેચ્છાઓ',
-        mr: 'आगाऊ शुभेच्छा',
-        en_in: tomorrowSpotlight.ribbonTitleEn || 'Advance Wishes',
-      },
       isFestival: true,
-      baseTags: ['festival', 'advance_wishes', 'video', tomorrowSpotlight.title.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '')].filter(Boolean),
-      languages: tomorrowSpotlight.languages.slice(0, 3),
-      themeLabel: `TOMORROW ADVANCE WISHES: ${tomorrowSpotlight.title} (${istInfo.tomorrowStr}) — ${tomorrowSpotlight.themeNote}`,
-      artPrompt: `${styleChoice.cue}, warm celebratory Indian Crafto advance-wishes artwork for ${tomorrowSpotlight.title}, ${tomorrowSpotlight.visualSceneHint || 'luminous festive lanterns, fresh marigold and rose flowers, golden sparkles and joyful twilight horizon'}, clean uncluttered dark-scrimmed center space for quote text, smooth dark vignette at bottom for portrait frame, strictly NO text, NO letters, NO watermark.`,
+      ribbonTitle: advLang === 'en_in' ? (tomorrowSpotlight.ribbonTitleEn || 'Advance Wishes') : (tomorrowSpotlight.ribbonTitleHi || 'अग्रिम शुभकामनाएँ'),
+      fallbackScene: `${styleChoice.cue}, warm celebratory Indian Crafto advance-wishes artwork for ${tomorrowSpotlight.title}, ${tomorrowSpotlight.visualSceneHint || 'luminous festive lanterns, fresh marigold and rose flowers, golden sparkles'}`,
+      baseTags: ['morning_festival', 'festival', 'advance_wishes', tomorrowSpotlight.title.toLowerCase().replace(/[^a-z0-9]+/g, '_')],
+      promptDirective: `TOMORROW ADVANCE FESTIVAL WISHES (${tomorrowSpotlight.title} on ${istInfo.tomorrowStr}): warm anticipatory greeting in ${advLang}. ALSO include personalized voiceScriptTemplate with literal "{name}".`,
     });
   }
 
-  // Global/West minimal dark matte slot (strictly separate from India Crafto aesthetics)
-  slots.push({
-    slotKey: 'global_minimal',
-    isVideo: false,
-    region: 'global',
-    regions: ['global', 'west'],
-    faithTag: null,
-    category: globalThemeCat,
-    visualStyle: 'minimal',
-    musicMood: 'suvichar',
-    previewLang: 'en_global',
-    defaultTemplateId: 'midnight',
-    dayOfWeek: null,
-    defaultBadge: 'Daily Clarity',
-    ribbonByLang: { en_global: 'Daily Clarity' },
-    isFestival: false,
-    baseTags: ['minimal', 'mindset', 'calm'],
-    languages: ['en_global', 'en_global', 'en_global'],
-    themeLabel: `Global Minimalist Aesthetic (${globalThemeCat})`,
-    artPrompt: `${pickFreshScene(GLOBAL_MINIMAL_SCENES, daySeed, 6, recentPromptSummaries)}, refined modern magazine editorial aesthetic, quiet moody negative space, zero Indian or festive clutter, strictly NO text, NO people, NO watermark.`,
-  });
-
-  // Note: activeCalendarFestivals beyond tomorrow are still surfaced in Gemini prompt context below
-  void activeCalendarFestivals;
-  return { styleChoice, slots };
+  return { styleChoice, specs };
 }
 
-async function fetchWithRetry(url, options, label, maxAttempts = 4) {
-  let lastErr = null;
-  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    try {
-      const res = await fetch(url, options);
-      if (res.ok) return res;
-
-      const errBody = await res.text().catch(() => '');
-      lastErr = new Error(`${label} HTTP ${res.status}: ${errBody.slice(0, 260)}`);
-      if (!isRetryableStatus(res.status) || attempt === maxAttempts) {
-        throw lastErr;
-      }
-
-      const retryAfterSec = Number(res.headers.get('retry-after'));
-      const waitMs =
-        Number.isFinite(retryAfterSec) && retryAfterSec > 0
-          ? retryAfterSec * 1000
-          : 2000 * Math.pow(2, attempt - 1) + Math.floor(Math.random() * 500);
-      console.warn(`${label} returned ${res.status}; retrying in ${waitMs}ms (attempt ${attempt}/${maxAttempts})`);
-      await sleep(waitMs);
-    } catch (err) {
-      lastErr = err;
-      if (
-        attempt === maxAttempts ||
-        err.message?.includes('HTTP 400') ||
-        err.message?.includes('HTTP 401') ||
-        err.message?.includes('HTTP 403') ||
-        err.message?.includes('HTTP 404')
-      ) {
-        throw err;
-      }
-      const waitMs = 2000 * Math.pow(2, attempt - 1);
-      console.warn(`${label} failed (${err.message}); retrying in ${waitMs}ms (attempt ${attempt}/${maxAttempts})`);
-      await sleep(waitMs);
-    }
-  }
-  throw lastErr;
-}
-
-async function normalizeToJpgBuffer(rawBuf, outJpgPath) {
-  const isJpeg = rawBuf.length >= 3 && rawBuf[0] === 0xff && rawBuf[1] === 0xd8 && rawBuf[2] === 0xff;
-  if (isJpeg) {
-    await fs.writeFile(outJpgPath, rawBuf);
-    return;
-  }
-  const tmpPath = `${outJpgPath}.tmp_${crypto.randomBytes(4).toString('hex')}`;
-  await fs.writeFile(tmpPath, rawBuf);
-  try {
-    await execFileAsync('ffmpeg', ['-y', '-i', tmpPath, '-q:v', '2', outJpgPath]);
-  } finally {
-    await fs.rm(tmpPath, { force: true }).catch(() => {});
-  }
-}
-
-async function generateSlotArtwork({ cfAccountId, cfApiToken, slot, outJpgPath }) {
-  const url = `https://api.cloudflare.com/client/v4/accounts/${cfAccountId}/ai/run/@cf/black-forest-labs/flux-1-schnell`;
-  const res = await fetchWithRetry(
-    url,
-    {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${cfApiToken}`,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        prompt: slot.artPrompt,
-        steps: 4,
-      }),
-    },
-    `Cloudflare Flux [${slot.slotKey}]`,
-    3,
-  );
-
-  const contentType = (res.headers.get('content-type') || '').toLowerCase();
-  const rawBuf = Buffer.from(await res.arrayBuffer());
-
-  let imageBuffer;
-  if (contentType.includes('application/json') || (rawBuf.length > 0 && rawBuf[0] === 0x7b)) {
-    const parsed = JSON.parse(rawBuf.toString('utf8'));
-    if (parsed?.success === false) {
-      throw new Error(`Cloudflare Flux [${slot.slotKey}] failed: ${JSON.stringify(parsed.errors || parsed)}`);
-    }
-    const rawB64 = parsed?.result?.image ?? parsed?.image;
-    if (typeof rawB64 !== 'string' || !rawB64.trim()) {
-      throw new Error(`Cloudflare Flux [${slot.slotKey}] returned empty JSON image payload.`);
-    }
-    const cleanB64 = rawB64.replace(/^data:image\/[a-z0-9+.-]+;base64,/i, '').trim();
-    imageBuffer = Buffer.from(cleanB64, 'base64');
-  } else {
-    imageBuffer = rawBuf;
-  }
-
-  if (!imageBuffer || imageBuffer.length < 4096) {
-    throw new Error(`Cloudflare Flux [${slot.slotKey}] returned invalid image (${imageBuffer?.length || 0} bytes).`);
-  }
-
-  await fs.mkdir(path.dirname(outJpgPath), { recursive: true });
-  await normalizeToJpgBuffer(imageBuffer, outJpgPath);
-  const stat = await fs.stat(outJpgPath);
-  console.log(`Generated artwork ${path.relative(REPO_ROOT, outJpgPath)} (${Math.round(stat.size / 1024)} KB)`);
-}
-
-async function listCustomAudioFiles(repoRoot) {
-  const audioRoot = path.join(repoRoot, 'audio');
-  const collected = [];
-
-  async function walk(dir) {
-    let entries;
-    try {
-      entries = await fs.readdir(dir, { withFileTypes: true });
-    } catch {
-      return;
-    }
-    for (const entry of entries) {
-      const fullPath = path.join(dir, entry.name);
-      if (entry.isDirectory()) {
-        await walk(fullPath);
-      } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.mp3')) {
-        collected.push(fullPath);
-      }
-    }
-  }
-
-  await walk(audioRoot);
-  return collected.sort();
-}
-
-function buildGeminiPrompt(istInfo, slots, radarResult, activeCalendarFestivals, recentEntries) {
-  const specs = [];
-  for (const slot of slots) {
-    slot.languages.forEach((lang, idx) => {
-      if (slot.slotKey === 'global_minimal') {
-        const cats = ['mindset', 'minimal', 'gratitude'];
-        specs.push(`- slotKey="${slot.slotKey}", languageCode="en_global", category="${cats[idx % cats.length]}" (Theme: ${slot.themeLabel})`);
-      } else {
-        specs.push(`- slotKey="${slot.slotKey}", languageCode="${lang}", category="${slot.category}" (Theme: ${slot.themeLabel})`);
-      }
-    });
-  }
-
+function buildGeminiQuotesPrompt(istInfo, specs, radarResult, recentEntries) {
   const recentOpenings = recentEntries
     .flatMap((e) => (Array.isArray(e.quoteOpenings) ? e.quoteOpenings.map((qo) => `${qo.languageCode}: "${qo.opening}"`) : []))
     .slice(-45);
-  const recentScenes = recentEntries
-    .map((e) => `${e.date}: ${e.visualStyleName || ''} | Events: ${(e.eventTitles || []).join(', ') || 'none'}`)
-    .slice(-20);
 
-  const eventLines = [];
+  const specList = specs.map(
+    (s, i) =>
+      `${i + 1}. specKey="${s.specKey}" | pillar="${s.pillar}" | languageCode="${s.languageCode}" | category="${s.category}" | allowVoiceScript=${s.allowVoiceScript}${s.fixedAuthor ? ` | author="${s.fixedAuthor}"` : ''}\n   Goal: ${s.promptDirective}`,
+  );
+
+  const contextLines = [];
   if (radarResult?.panchang?.vratOrSpecial) {
-    eventLines.push(`Today's Hindu Panchang: ${radarResult.panchang.hinduMonth || ''} ${radarResult.panchang.paksha || ''} ${radarResult.panchang.tithi || ''} — ${radarResult.panchang.vratOrSpecial}.`);
+    contextLines.push(`Hindu Panchang: ${radarResult.panchang.hinduMonth || ''} ${radarResult.panchang.paksha || ''} ${radarResult.panchang.tithi || ''} — ${radarResult.panchang.vratOrSpecial}.`);
   }
   if (radarResult?.todayEvents?.length) {
-    eventLines.push(`Live Today Events (${istInfo.dateStr}): ${radarResult.todayEvents.map((e) => e.title).join(', ')}.`);
+    contextLines.push(`Today Live Events: ${radarResult.todayEvents.map((e) => e.title).join(', ')}.`);
   }
   if (radarResult?.tomorrowEvents?.length) {
-    eventLines.push(`Tomorrow Advance Events (${istInfo.tomorrowStr}): ${radarResult.tomorrowEvents.map((e) => e.title).join(', ')}.`);
-  }
-  if (activeCalendarFestivals.length > 0) {
-    eventLines.push(`Upcoming Calendar Festivals: ${activeCalendarFestivals.map((f) => `${f.name} (${f.date})`).join(', ')}.`);
+    contextLines.push(`Tomorrow Advance Events: ${radarResult.tomorrowEvents.map((e) => e.title).join(', ')}.`);
   }
 
-  const contextHeader = eventLines.length > 0
-    ? eventLines.join('\n')
-    : `Today is IST ${istInfo.dateStr} (weekday ${WEEKDAY_NAMES_EN[istInfo.weekday]}).`;
+  return `Generate ${specs.length} high-conviction, non-cliché status quotes for Dinora (${istInfo.dateStr} IST, ${WEEKDAY_NAMES_EN[istInfo.weekday]}).
+${contextLines.join('\n')}
 
-  return `Generate ${specs.length} original, culturally authentic status quotes AND spoken greeting scripts for the Dinora app.
-${contextHeader}
+ANTI-REPETITION MEMORY (DO NOT reuse these recent openings):
+${JSON.stringify(recentOpenings)}
 
-STRICT ANTI-REPETITION RULE (LAST ${recentEntries.length} DAYS MEMORY):
-DO NOT REPEAT these recent scenes, openings, or phrasings:
-Recent days: ${JSON.stringify(recentScenes)}
-Recent quote openings: ${JSON.stringify(recentOpenings)}
+STRICT OUTPUT CONTRACT:
+Return ONLY a JSON array of ${specs.length} objects matching each specKey 1-to-1:
+- "specKey": exact string from list
+- "text": razor-sharp, resonant 10–24 word quote in authentic native script:
+  - "hi": crisp Devanagari Hindi
+  - "gu": natural Gujarati
+  - "mr": natural Marathi
+  - "pa": natural Gurmukhi Punjabi
+  - "ur": natural Nastaliq Urdu
+  - "en_in": sharp Indian English
+  - "en_global": understated, authoritative Global editorial English
+  NO emojis, NO hashtags, NO wrapping quotes, NO cheap "good morning smile" filler on non-morning pillars.
+- "author": exact legend name for legends_biography (e.g. "Ratan Tata"), else null
+- "ribbonTitle": concise 2–3 word badge in that quote's language
+- "voiceScriptTemplate": ONLY when allowVoiceScript=true (morning_festival pillar), write a natural 10–18 word spoken morning/festival greeting containing literal "{name}". When allowVoiceScript=false, MUST be null.
+- "visualScene": UNIQUE 16–28 word visual art prompt specifically tailored to THIS exact quote's imagery/turning point/metaphor (strictly NO text, NO letters, NO words, NO logos in scene).
+- "tags": 2–4 lowercase English keyword tags.
 
-STRICT RULES:
-1. Return ONLY a valid JSON array with exactly ${specs.length} objects matching the requested list below 1-to-1.
-2. Every quote "text" MUST be concise, soulful, and 10 to 22 words long (fits cleanly inside a vertical 9:16 / 4:5 poster).
-3. Write idiomatic native script for Indic languages:
-   - "hi": natural Hindi (Devanagari)
-   - "gu": natural Gujarati
-   - "mr": natural Marathi
-   - "pa": natural Punjabi (Gurmukhi)
-   - "ur": natural Urdu (Nastaliq/Arabic script)
-   - "bn": natural Bengali
-   - "ta": natural Tamil
-   - "en_in": warm, culturally resonant Indian English
-   - "en_global": crisp, calm, understated Global editorial English (NO Indian references)
-4. Do NOT include emojis, hashtags, quotation marks around the whole quote, or robotic literal translations.
-5. Each JSON object MUST contain:
-   - "slotKey": string (exact value from list)
-   - "languageCode": string (exact value from list)
-   - "category": string (exact value from list)
-   - "text": string (10-22 words)
-   - "author": string or null (only include a real attribution for stoic/global quotes when 100% accurate, otherwise null)
-   - "ribbonTitle": short 2-3 word localized badge matching languageCode (e.g. "आज का सुविचार", "जय शनि देव", "शुभ प्रभात", "दिल की बातें", "जुम्मा मुबारक", "एकादशी विशेष", "अग्रिम शुभकामनाएँ", "Daily Clarity")
-   - "voiceScriptTemplate": natural spoken greeting (10-18 words) in the EXACT matching languageCode containing literal "{name}" placeholder for on-device personalization (e.g. "शनिवार की इस पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।")
-   - "genericVoiceScript": the same spoken greeting naturally phrased WITHOUT "{name}" and with fluent grammar (for feed video preview audio)
-   - "tags": array of 2-4 lowercase English keyword tags
-
-REQUESTED ITEMS:
-${specs.join('\n')}`;
+SPECS:
+${specList.join('\n')}`;
 }
 
-async function generateQuotesWithGemini(geminiKey, istInfo, slots, radarResult, activeCalendarFestivals, recentEntries) {
-  const prompt = buildGeminiPrompt(istInfo, slots, radarResult, activeCalendarFestivals, recentEntries);
-  let lastErr = null;
-
-  for (const model of GEMINI_MODELS) {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`;
-    for (let attempt = 1; attempt <= 4; attempt++) {
-      try {
-        const res = await fetchWithRetry(
-          endpoint,
-          {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              contents: [{ parts: [{ text: prompt }] }],
-              generationConfig: {
-                responseMimeType: 'application/json',
-                temperature: 0.88,
-              },
-            }),
-          },
-          `Gemini [${model}]`,
-          1,
-        );
-
-        const data = await res.json();
-        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-        if (!rawText) throw new Error(`Gemini [${model}] returned empty candidate text.`);
-        const parsed = JSON.parse(stripJsonFences(rawText));
-        const items = Array.isArray(parsed)
-          ? parsed
-          : Array.isArray(parsed?.quotes)
-          ? parsed.quotes
-          : Array.isArray(parsed?.items)
-          ? parsed.items
-          : null;
-        if (!items || items.length === 0) {
-          throw new Error(`Gemini [${model}] returned empty array.`);
-        }
-        const validTextCount = items.filter(
-          (item) => typeof item?.text === 'string' && item.text.trim().length >= 15,
-        ).length;
-        if (validTextCount === 0) {
-          throw new Error(`Gemini [${model}] returned no valid quote texts.`);
-        }
-        console.log(`Generated ${items.length} quotes (${validTextCount} non-empty) using Gemini model "${model}".`);
-        return items;
-      } catch (err) {
-        lastErr = err;
-        const msg = err.message || '';
-        const isNotFound = msg.includes('HTTP 404') || msg.includes('HTTP 400');
-        if (isNotFound) {
-          console.warn(`Gemini model "${model}" unavailable (${msg.slice(0, 120)}); trying next fallback model.`);
-          break;
-        }
-        if (attempt < 4) {
-          const waitMs = 2000 * Math.pow(2, attempt - 1) + Math.floor(Math.random() * 500);
-          console.warn(`Gemini [${model}] attempt ${attempt} failed: ${msg.slice(0, 160)}; retrying in ${waitMs}ms`);
-          await sleep(waitMs);
-        }
-      }
-    }
-  }
-
-  throw lastErr || new Error('Gemini API failed across all configured models.');
-}
-
-function buildVoiceScriptFallback(slot, languageCode, ribbonTitle, weekday) {
+function buildVoiceScriptFallback(languageCode, ribbonTitle, weekday) {
   const dayHi = WEEKDAY_NAMES_HI[weekday];
   const dayGu = WEEKDAY_NAMES_GU[weekday];
   const dayMr = WEEKDAY_NAMES_MR[weekday];
   const dayEn = WEEKDAY_NAMES_EN[weekday];
-  const badge = ribbonTitle || slot.defaultBadge || '';
+  const badge = ribbonTitle ? `${ribbonTitle}! ` : '';
 
   switch (languageCode) {
     case 'hi':
-      return `${badge ? `${badge}! ` : ''}${dayHi} की इस पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।`;
+      return `${badge}${dayHi} की इस पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।`;
     case 'gu':
-      return `${badge ? `${badge}! ` : ''}${dayGu}ની આ પવિત્ર સવારની આપ સૌને શુભ પ્રભાત। {name} તરફથી આપનો દિવસ મંગળમય રહે।`;
+      return `${badge}${dayGu}ની આ પવિત્ર સવારની આપ સૌને શુભ પ્રભાત। {name} તરફથી આપનો દિવસ મંગળમય રહે।`;
     case 'mr':
-      return `${badge ? `${badge}! ` : ''}${dayMr}च्या या पावन सकाळच्या सर्वांना शुभ सकाळ। {name} कडून तुमचा दिवस आनंददायी जावो।`;
-    case 'pa':
-      return `${badge ? `${badge}! ` : ''}ਅੱਜ ਦੀ ਸੁਹਾਵਣੀ ਸਵੇਰ ਦੀਆਂ ਸਾਰਿਆਂ ਨੂੰ ਸ਼ੁਭਕਾਮਨਾਵਾਂ। {name} ਵੱਲੋਂ ਤੁਹਾਡਾ ਦਿਨ ਖੁਸ਼ੀਆਂ ਭਰਿਆ ਹੋਵੇ।`;
-    case 'ur':
-      return `${badge ? `${badge}! ` : ''}اس خوبصورت صبح کی آپ سب کو دلی مبارکباد۔ {name} کی طرف سے آپ کا دن خیروبرکت والا ہو۔`;
-    case 'bn':
-      return `${badge ? `${badge}! ` : ''}এই সুন্দর সকালের শুভেচ্ছা সবাইকে। {name}-এর পক্ষ থেকে আপনার দিনটি শুভ হোক।`;
-    case 'ta':
-      return `${badge ? `${badge}! ` : ''}இந்த இனிய காலை வணக்கம் அனைவருக்கும். {name} சார்பில் உங்கள் நாள் மங்களகரமாக அமையட்டும்.`;
-    case 'en_global':
-      return `Wishing you calm focus and clarity today, warmly shared by {name}.`;
+      return `${badge}${dayMr}च्या या पावन सकाळच्या सर्वांना शुभ सकाळ। {name} कडून तुमचा दिवस आनंददायी जावो।`;
     default:
-      return `${badge ? `${badge}! ` : ''}Warm ${dayEn} greetings from {name}. May your day be filled with peace and positivity.`;
+      return `${badge}Warm ${dayEn} morning wishes from {name}. May your day shine with peace and joy.`;
   }
 }
 
-function deriveGenericPreviewGreeting(voiceScriptTemplate, rawGeneric, slot, languageCode, weekday) {
-  if (typeof rawGeneric === 'string' && rawGeneric.trim().length >= 10 && !rawGeneric.includes('{name}')) {
-    return rawGeneric.trim().replace(/\s+/g, ' ');
+function buildBespokeArtPrompt(spec, rawVisualScene) {
+  const candidate = typeof rawVisualScene === 'string' ? rawVisualScene.trim() : '';
+  const coreScene = candidate.length >= 20 ? candidate : spec.fallbackScene;
+
+  if (spec.pillar === 'billionaire_mindset') {
+    return `Luxury dark minimal editorial photography, ${coreScene}, ${spec.fallbackScene}, deep charcoal and warm amber contrast, uncluttered center space for typography, strictly NO text, NO letters, NO logos, NO watermark.`;
   }
-  const tpl = String(voiceScriptTemplate || '');
-  if (tpl.includes('{name}')) {
-    const cleaned = tpl
-      .replace(/\{name\}\s*(की तरफ से|की ओर से|तरफથી|طرفથી|कडून|वੱਲੋਂ|की तरफ से आपको|के द्वारा)\s*/gi, '')
-      .replace(/(from|by|on behalf of)\s*\{name\}[,.]?\s*/gi, '')
-      .replace(/\{name\}[- ]*এর পক্ষ থেকে\s*/g, '')
-      .replace(/\{name\}\s*சார்பில்\s*/g, '')
-      .replace(/\{name\}/g, '')
-      .replace(/\s+([।.,!?])/g, '$1')
-      .replace(/\s+/g, ' ')
-      .trim();
-    if (cleaned.length >= 12) return cleaned;
+  if (spec.pillar === 'legends_biography') {
+    return `Cinematic archival documentary photography, ${coreScene}, inspired by ${spec.fixedAuthor || 'historical turning point'} (${spec.styleBias || 'dramatic chiaroscuro'}), atmospheric negative space for quote overlay, strictly NO text, NO faces, NO letters, NO watermark.`;
   }
-  const dayHi = WEEKDAY_NAMES_HI[weekday];
-  const dayGu = WEEKDAY_NAMES_GU[weekday];
-  const dayMr = WEEKDAY_NAMES_MR[weekday];
-  const fallbacks = {
-    hi: `${dayHi} की पावन सुबह का आप सभी को शुभ प्रभात, आपका दिन मंगलमय हो।`,
-    gu: `${dayGu}ની પવિત્ર સવારની આપ સૌને શુભ પ્રભાત, આપનો દિવસ મંગળમય રહે।`,
-    mr: `${dayMr}च्या पावन सकाळच्या सर्वांना शुभ सकाळ, तुमचा दिवस आनंददायी जावो।`,
-    pa: 'ਅੱਜ ਦੀ ਪਾਵਨ ਸਵੇਰ ਦੀਆਂ ਸਾਰਿਆਂ ਨੂੰ ਸ਼ੁਭਕਾਮਨਾਵਾਂ, ਤੁਹਾਡਾ ਦਿਨ ਮੰਗਲਮਈ ਹੋਵੇ।',
-    ur: 'اس مبارک صبح کی آپ سب کو دلی مبارکباد، آپ کا دن خیروبرکت والا ہو۔',
-    en_in: `Warm ${WEEKDAY_NAMES_EN[weekday]} wishes to everyone, may your day be peaceful and blessed.`,
-  };
-  return fallbacks[languageCode] || fallbacks.hi;
+  if (spec.pillar === 'life_reality') {
+    return `Atmospheric moody realistic editorial photography, ${coreScene}, soft rain-dusk depth and rich contrast, uncluttered quiet space for typography, strictly NO text, NO letters, NO watermark.`;
+  }
+  return `${coreScene}, luminous Indian Crafto devotional-festive digital art aesthetic, clean uncluttered dark-scrimmed center space for quote text, smooth vignette at bottom, strictly NO text, NO letters, NO calligraphy, NO watermark.`;
 }
 
-function mapRawItemToDinoraQuote({ raw, slotMap, istInfo, seq, existingIds, existingTexts, recentOpeningsSet }) {
+export function mapRawSpecToQuote({ spec, raw, istInfo, seq, existingIds, existingTexts, recentOpeningsSet, musicBedUrl }) {
   if (!raw || typeof raw.text !== 'string') return null;
   const cleanText = raw.text.trim().replace(/\s+/g, ' ');
   if (cleanText.length < 15) return null;
@@ -1309,251 +1058,96 @@ function mapRawItemToDinoraQuote({ raw, slotMap, istInfo, seq, existingIds, exis
   const normText = normalizeTextKey(cleanText);
   if (existingTexts.has(normText)) return null;
 
-  const openingKey = normalizeTextKey(extractQuoteOpening(cleanText));
+  const openingKey = normalizeTextKey(extractOpening(cleanText));
   if (openingKey && recentOpeningsSet && recentOpeningsSet.has(openingKey)) {
     console.warn(`Skipped quote with repeated recent opening: "${openingKey}"`);
     return null;
   }
 
-  const slotKey = String(raw.slotKey || '').trim();
-  const slot = slotMap.get(slotKey);
-  if (!slot) return null;
-
-  const rawLang = String(raw.languageCode || '').trim().toLowerCase().replaceAll('-', '_');
-  const languageCode = slot.region === 'global'
-    ? 'en_global'
-    : (INDIA_LANG_STATES[rawLang] ? rawLang : slot.languages[0]);
-
-  const rawCat = String(raw.category || slot.category).trim().toLowerCase();
-  const category = slot.region === 'global'
-    ? (VALID_GLOBAL_CATEGORIES.has(rawCat) ? rawCat : slot.category)
-    : (VALID_INDIA_CATEGORIES.has(rawCat) ? rawCat : slot.category);
-
-  const defaultTemplateId = VALID_TEMPLATES.has(slot.defaultTemplateId)
-    ? slot.defaultTemplateId
-    : 'parchment';
-
   const stamp = istInfo.dateStr.replaceAll('-', '');
-  let id = `cf_${stamp}_${slot.slotKey}_${languageCode}_${String(seq).padStart(2, '0')}`;
+  let id = `cf_${stamp}_${spec.specKey}_${String(seq).padStart(2, '0')}`;
   let bump = 1;
   while (existingIds.has(id)) {
-    id = `cf_${stamp}_${slot.slotKey}_${languageCode}_${String(seq).padStart(2, '0')}_${bump++}`;
+    id = `cf_${stamp}_${spec.specKey}_${String(seq).padStart(2, '0')}_${bump++}`;
   }
 
-  const jpgRelPath = `media/daily/${istInfo.dateStr}/${slot.slotKey}.jpg`;
-  const mp4RelPath = `media/daily/${istInfo.dateStr}/${slot.slotKey}.mp4`;
-  const bedRelPath = `media/daily/${istInfo.dateStr}/${slot.slotKey}_bed.mp3`;
-
-  const backgroundImageUrl = `${CDN_BASE}${jpgRelPath}`;
-  const videoUrl = slot.isVideo ? `${CDN_BASE}${mp4RelPath}` : null;
-  const musicBedUrl = `${CDN_BASE}${bedRelPath}`;
+  const defaultTemplateId = VALID_TEMPLATES.has(spec.defaultTemplateId) ? spec.defaultTemplateId : 'midnight';
+  const category =
+    spec.region === 'global'
+      ? (VALID_GLOBAL_CATEGORIES.has(spec.category) ? spec.category : 'mindset')
+      : (VALID_INDIA_CATEGORIES.has(spec.category) ? spec.category : 'motivation');
 
   const rawTags = Array.isArray(raw.tags)
     ? raw.tags.map((t) => String(t).trim().toLowerCase()).filter(Boolean)
     : [];
-  const tags = [...new Set([...slot.baseTags, ...rawTags])].slice(0, 6);
+  const tags = [...new Set([...spec.baseTags, ...rawTags])].slice(0, 6);
 
-  const author =
-    typeof raw.author === 'string' &&
-    raw.author.trim() &&
-    raw.author.trim().toLowerCase() !== 'null' &&
-    raw.author.trim().toLowerCase() !== 'unknown'
+  const author = spec.fixedAuthor
+    ? spec.fixedAuthor
+    : (typeof raw.author === 'string' &&
+      raw.author.trim() &&
+      raw.author.trim().toLowerCase() !== 'null' &&
+      raw.author.trim().toLowerCase() !== 'unknown'
       ? raw.author.trim()
-      : null;
+      : null);
 
-  const fallbackRibbon = slot.ribbonByLang?.[languageCode] || slot.defaultBadge;
-  const rawRibbon = typeof raw.ribbonTitle === 'string' ? raw.ribbonTitle.trim() : '';
-  const rawLegacyBadge = typeof raw.deityOrMoodBadge === 'string' ? raw.deityOrMoodBadge.trim() : '';
-  const ribbonTitle = rawRibbon || rawLegacyBadge || fallbackRibbon;
+  const ribbonTitle =
+    typeof raw.ribbonTitle === 'string' && raw.ribbonTitle.trim()
+      ? raw.ribbonTitle.trim().slice(0, 36)
+      : spec.ribbonTitle;
 
-  let voiceScriptTemplate =
-    typeof raw.voiceScriptTemplate === 'string' && raw.voiceScriptTemplate.trim().length >= 10
-      ? raw.voiceScriptTemplate.trim().replace(/\s+/g, ' ')
-      : buildVoiceScriptFallback(slot, languageCode, ribbonTitle, istInfo.weekday);
-
-  if (!voiceScriptTemplate.includes('{name}')) {
-    voiceScriptTemplate = buildVoiceScriptFallback(slot, languageCode, ribbonTitle, istInfo.weekday);
+  // Strict enforcement: ONLY morning_festival sets voiceScriptTemplate with {name}.
+  let voiceScriptTemplate = null;
+  if (spec.pillar === 'morning_festival' && spec.allowVoiceScript) {
+    const rawVoice = typeof raw.voiceScriptTemplate === 'string' ? raw.voiceScriptTemplate.trim().replace(/\s+/g, ' ') : '';
+    voiceScriptTemplate = rawVoice.includes('{name}') && rawVoice.length >= 10
+      ? rawVoice
+      : buildVoiceScriptFallback(spec.languageCode, ribbonTitle, istInfo.weekday);
   }
 
-  const genericPreview = deriveGenericPreviewGreeting(
-    voiceScriptTemplate,
-    raw.genericVoiceScript,
-    slot,
-    languageCode,
-    istInfo.weekday,
-  );
+  const jpgRelPath = `media/daily/${istInfo.dateStr}/${id}.jpg`;
+  const backgroundImageUrl = `${CDN_BASE}${jpgRelPath}`;
+  const artPrompt = buildBespokeArtPrompt(spec, raw.visualScene);
 
   const quote = {
     id,
+    pillar: spec.pillar,
     text: cleanText,
     ...(author ? { author } : {}),
     category,
-    languageCode,
+    languageCode: spec.languageCode,
     defaultTemplateId,
     publishDate: istInfo.dateStr,
-    ...(slot.dayOfWeek ? { dayOfWeek: slot.dayOfWeek } : {}),
-    isFestival: Boolean(slot.isFestival),
-    regions: [...slot.regions],
+    ...(spec.dayOfWeek ? { dayOfWeek: spec.dayOfWeek } : {}),
+    isFestival: Boolean(spec.isFestival),
+    regions: [...spec.regions],
     tags,
     deityOrMoodBadge: ribbonTitle,
     ribbonTitle,
-    visualStyle: slot.visualStyle,
+    visualStyle: spec.visualStyle,
     voiceScriptTemplate,
-    musicBedUrl,
+    musicBedUrl: musicBedUrl || null,
     textPlacement: 'center',
     backgroundImageUrl,
-    mediaType: slot.isVideo ? 'video' : 'image',
-    ...(videoUrl ? { videoUrl } : {}),
+    mediaType: 'image',
   };
 
-  if (slot.region === 'india') {
-    quote.faithTag = VALID_FAITH_TAGS.has(slot.faithTag) ? slot.faithTag : 'all';
-    const langStates = INDIA_LANG_STATES[languageCode] || ['OTHER'];
-    quote.stateTags = Array.isArray(slot.customStateTags) && slot.customStateTags.length > 0
-      ? [...new Set([...slot.customStateTags, ...langStates])]
-      : [...langStates];
+  if (spec.region === 'india') {
+    quote.faithTag = VALID_FAITH_TAGS.has(spec.faithTag) ? spec.faithTag : 'all';
+    const langStates = INDIA_LANG_STATES[spec.languageCode] || ['OTHER'];
+    quote.stateTags =
+      Array.isArray(spec.customStateTags) && spec.customStateTags.length > 0
+        ? [...new Set([...spec.customStateTags, ...langStates])]
+        : [...langStates];
   }
 
-  // Non-enumerable internal metadata used for audio manifest & history tracking without polluting JSON
-  Object.defineProperty(quote, '_slotKey', { value: slot.slotKey, enumerable: false });
-  Object.defineProperty(quote, '_genericPreview', { value: genericPreview, enumerable: false });
+  Object.defineProperty(quote, '_spec', { value: spec, enumerable: false });
+  Object.defineProperty(quote, '_artPrompt', { value: artPrompt, enumerable: false });
+  Object.defineProperty(quote, '_jpgRelPath', { value: jpgRelPath, enumerable: false });
 
   existingIds.add(id);
   existingTexts.add(normText);
   return quote;
-}
-
-async function runAudioEngine({ repoRoot, dateKey, slots, newQuotes, recentEntries }) {
-  const dailyDir = path.join(repoRoot, 'media', 'daily', dateKey);
-  const recentRagas = [
-    ...new Set(recentEntries.flatMap((e) => (Array.isArray(e.musicRagas) ? e.musicRagas : [])).filter(Boolean)),
-  ].slice(-8);
-
-  const quoteBySlotLang = new Map();
-  for (const q of newQuotes) {
-    const key = `${q._slotKey}:${q.languageCode}`;
-    if (!quoteBySlotLang.has(key)) quoteBySlotLang.set(key, q);
-  }
-
-  const slotJobs = slots.map((slot) => {
-    const chosenQuote =
-      quoteBySlotLang.get(`${slot.slotKey}:${slot.previewLang}`) ||
-      newQuotes.find((q) => q._slotKey === slot.slotKey) ||
-      null;
-    const spokenGreeting = chosenQuote?._genericPreview || '';
-    const langCode = chosenQuote?.languageCode || slot.previewLang || 'hi';
-    return {
-      slotKey: slot.slotKey,
-      mood: slot.musicMood || 'morning',
-      isVideo: Boolean(slot.isVideo),
-      jpgPath: path.join(dailyDir, `${slot.slotKey}.jpg`),
-      mp4Path: path.join(dailyDir, `${slot.slotKey}.mp4`),
-      bedPath: path.join(dailyDir, `${slot.slotKey}_bed.mp3`),
-      spokenGreeting,
-      languageCode: langCode,
-    };
-  });
-
-  const tmpBase = await fs.mkdtemp(path.join(os.tmpdir(), 'dinora-audio-'));
-  const manifestPath = path.join(tmpBase, 'manifest.json');
-  const resultPath = path.join(tmpBase, 'result.json');
-
-  try {
-    await fs.writeFile(
-      manifestPath,
-      JSON.stringify({ dateKey, repoRoot, recentRagas, slots: slotJobs }, null, 2),
-      'utf8',
-    );
-
-    const pyScript = path.join(SCRIPT_DIR, 'generate_daily_audio.py');
-    const pyArgs = [pyScript, '--manifest', manifestPath, '--result', resultPath];
-    let execRes;
-    try {
-      execRes = await execFileAsync('python3', pyArgs, { maxBuffer: 1024 * 1024 * 4 });
-    } catch (err) {
-      if (err?.code === 'ENOENT') {
-        execRes = await execFileAsync('python', pyArgs, { maxBuffer: 1024 * 1024 * 4 });
-      } else {
-        throw err;
-      }
-    }
-    if (execRes?.stdout) {
-      for (const line of execRes.stdout.trim().split(/\r?\n/)) {
-        if (line) console.log(line);
-      }
-    }
-    if (execRes?.stderr) {
-      for (const line of execRes.stderr.trim().split(/\r?\n/)) {
-        if (line) console.warn(`[audio-stderr] ${line}`);
-      }
-    }
-
-    const resultDoc = await readJsonSafe(resultPath, { results: [] });
-    return Array.isArray(resultDoc?.results) ? resultDoc.results : [];
-  } finally {
-    await fs.rm(tmpBase, { recursive: true, force: true }).catch(() => {});
-  }
-}
-
-function buildAudioTracksCatalog({ dateKey, audioResults, customAudioFiles, repoRoot }) {
-  const tracks = [];
-  for (const res of audioResults || []) {
-    if (!res?.bedRelPath) continue;
-    tracks.push({
-      id: `bed_${dateKey.replaceAll('-', '')}_${res.slotKey}`,
-      slotKey: res.slotKey,
-      mood: res.mood,
-      raga: res.ragaUsed,
-      titleHi: res.moodTitleHi,
-      titleEn: res.moodTitleEn,
-      label: `${res.moodTitleHi} · ${res.moodTitleEn}`,
-      url: `${CDN_BASE}${res.bedRelPath}`,
-      durationSec: res.durationSec || 10,
-      publishDate: dateKey,
-      isProcedural: true,
-    });
-  }
-
-  for (const fullPath of customAudioFiles || []) {
-    const rel = path.relative(repoRoot, fullPath).replaceAll('\\', '/');
-    const parts = rel.split('/');
-    const mood = parts.length >= 3 ? parts[1] : 'custom';
-    const baseName = path.basename(fullPath, path.extname(fullPath)).replace(/[_-]+/g, ' ').trim();
-    tracks.push({
-      id: `custom_${rel.replace(/[^a-z0-9]+/gi, '_').toLowerCase()}`,
-      mood,
-      titleHi: `कस्टम धुन · ${baseName}`,
-      titleEn: `Custom Track · ${baseName}`,
-      label: `कस्टम धुन · ${baseName}`,
-      url: `${CDN_BASE}${rel}`,
-      isProcedural: false,
-    });
-  }
-
-  return tracks;
-}
-
-async function pruneOldDailyMedia(repoRoot, todayIst) {
-  const dailyRoot = path.join(repoRoot, 'media', 'daily');
-  const prunedDates = new Set();
-  let entries;
-  try {
-    entries = await fs.readdir(dailyRoot, { withFileTypes: true });
-  } catch {
-    return prunedDates;
-  }
-
-  for (const entry of entries) {
-    if (!entry.isDirectory()) continue;
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(entry.name)) continue;
-    const ageDays = diffDays(entry.name, todayIst);
-    if (ageDays > MEDIA_RETENTION_DAYS) {
-      await fs.rm(path.join(dailyRoot, entry.name), { recursive: true, force: true });
-      prunedDates.add(entry.name);
-      console.log(`Pruned expired daily media folder: media/daily/${entry.name} (${ageDays} days old)`);
-    }
-  }
-  return prunedDates;
 }
 
 function referencesPrunedMedia(quote, prunedDates) {
@@ -1568,21 +1162,46 @@ function referencesPrunedMedia(quote, prunedDates) {
   return false;
 }
 
-function deduplicateQuotes(quotes, prunedDates) {
+/**
+ * Purges legacy items that either:
+ * 1) share a duplicate `backgroundImageUrl` (count > 1 or in global `bannedBgs`),
+ * 2) point to synthetic `_bed.mp3` sine-wave audio, or
+ * 3) violate strict 1-to-1 artwork / daily media rules.
+ */
+export function purgeAndDeduplicateQuotes(quotes, prunedDates = new Set(), bannedBgs = new Set()) {
+  const list = Array.isArray(quotes) ? quotes : [];
+  const bgToIds = new Map();
+  for (const q of list) {
+    const bg = typeof q?.backgroundImageUrl === 'string' ? q.backgroundImageUrl.trim() : '';
+    const qid = typeof q?.id === 'string' ? q.id.trim() : '';
+    if (bg && qid) {
+      if (!bgToIds.has(bg)) bgToIds.set(bg, new Set());
+      bgToIds.get(bg).add(qid);
+    }
+  }
+
   const seenIds = new Set();
   const seenTexts = new Set();
-  const result = [];
-  for (const q of quotes) {
+  const seenBgs = new Set();
+  const cleaned = [];
+
+  for (const q of list) {
     if (!q || typeof q.id !== 'string' || typeof q.text !== 'string') continue;
-    if (!isAllowedDailyMediaUrl(q.backgroundImageUrl)) continue;
+    const bg = typeof q.backgroundImageUrl === 'string' ? q.backgroundImageUrl.trim() : '';
+    if (!isAllowedDailyMediaUrl(bg)) continue;
     if (referencesPrunedMedia(q, prunedDates)) continue;
+    if (isLegacySineAudioUrl(q.musicBedUrl) || isLegacySineAudioUrl(q.videoUrl)) continue;
+    // Purge ALL legacy items sharing a duplicate backgroundImageUrl across distinct quote IDs
+    if (bannedBgs.has(bg) || (bgToIds.get(bg)?.size || 0) > 1) continue;
+
     const norm = normalizeTextKey(q.text);
-    if (!norm || seenIds.has(q.id) || seenTexts.has(norm)) continue;
+    if (!norm || seenIds.has(q.id) || seenTexts.has(norm) || seenBgs.has(bg)) continue;
     seenIds.add(q.id);
     seenTexts.add(norm);
-    result.push(q);
+    seenBgs.add(bg);
+    cleaned.push(q);
   }
-  return result;
+  return cleaned;
 }
 
 function sortNewestFirst(quotes) {
@@ -1628,7 +1247,152 @@ function resolveCategoryBucketForQuote(q) {
   return 'india_morning';
 }
 
-async function syncCategoryBuckets({ feedsDir, newQuotes, indiaVideos, prunedDates, nowIso }) {
+async function collectGlobalDuplicateBackgrounds(repoRoot, existingMainQuotes, quoteBucketIds, existingIndex) {
+  const bgToIds = new Map();
+  function scanList(list) {
+    for (const q of Array.isArray(list) ? list : []) {
+      const bg = typeof q?.backgroundImageUrl === 'string' ? q.backgroundImageUrl.trim() : '';
+      const id = typeof q?.id === 'string' ? q.id.trim() : '';
+      if (!bg || !id) continue;
+      if (!bgToIds.has(bg)) bgToIds.set(bg, new Set());
+      bgToIds.get(bg).add(id);
+    }
+  }
+  scanList(existingMainQuotes);
+  for (const bucketId of quoteBucketIds) {
+    const meta = existingIndex?.buckets?.[bucketId];
+    const relPath = meta?.path || `feeds/${bucketId}.json`;
+    const doc = await readJsonSafe(path.join(repoRoot, relPath), { quotes: [] });
+    scanList(doc?.quotes);
+  }
+  const banned = new Set();
+  for (const [bg, ids] of bgToIds.entries()) {
+    if (ids.size > 1) banned.add(bg);
+  }
+  return banned;
+}
+
+async function runLegacyPurgeOnRepo({ repoRoot, nowIso, prunedDates = new Set() }) {
+  const mainFeedPath = path.join(repoRoot, 'dinora_feed_v1.json');
+  const existingMain = await readJsonSafe(mainFeedPath, { version: 1, templates: [], quotes: [], audioTracks: [] });
+  const feedsDir = path.join(repoRoot, 'feeds');
+  const indexPath = path.join(feedsDir, 'index.json');
+  const existingIndex = await readJsonSafe(indexPath, { version: 1, buckets: {} });
+  const quoteBucketIds = new Set([
+    ...Object.keys(existingIndex?.buckets || {}).filter((k) => k !== 'poetry_shayari' && k !== 'memes_jokes'),
+    'india_videos',
+    'global_en',
+  ]);
+  const bannedBgs = await collectGlobalDuplicateBackgrounds(repoRoot, existingMain?.quotes, quoteBucketIds, existingIndex);
+
+  const purgedMainQuotes = [];
+  for (const q of purgeAndDeduplicateQuotes(existingMain?.quotes, prunedDates, bannedBgs).slice(0, MAX_MAIN_FEED_ITEMS)) {
+    const bg = q.backgroundImageUrl;
+    if (bg.startsWith(CDN_BASE)) {
+      const localPath = path.join(repoRoot, bg.slice(CDN_BASE.length));
+      try {
+        await fs.access(localPath);
+      } catch {
+        continue;
+      }
+    }
+    if (q.pillar !== 'morning_festival' && q.voiceScriptTemplate) continue;
+    purgedMainQuotes.push(q);
+  }
+
+  await writeJsonPretty(mainFeedPath, {
+    version: existingMain?.version || 1,
+    updatedAt: nowIso,
+    templates: Array.isArray(existingMain?.templates) ? existingMain.templates : [],
+    audioTracks: Array.isArray(existingMain?.audioTracks)
+      ? existingMain.audioTracks.filter((t) => !t?.isProcedural && !isLegacySineAudioUrl(t?.url || t?.audioUrl))
+      : [],
+    quotes: purgedMainQuotes,
+  });
+
+  const bucketUpdates = {};
+
+  for (const bucketId of quoteBucketIds) {
+    const meta = existingIndex?.buckets?.[bucketId];
+    const relPath = meta?.path || `feeds/${bucketId}.json`;
+    const filePath = path.join(repoRoot, relPath);
+    const doc = await readJsonSafe(filePath, {
+      version: 1,
+      bucket: bucketId,
+      region: meta?.region || 'india',
+      category: meta?.category || 'all',
+      quotes: [],
+    });
+    const cleaned = [];
+    for (const q of sortNewestFirst(purgeAndDeduplicateQuotes(doc?.quotes, prunedDates, bannedBgs)).slice(0, MAX_BUCKET_ITEMS)) {
+      const bg = q.backgroundImageUrl;
+      if (bg.startsWith(CDN_BASE)) {
+        const localPath = path.join(repoRoot, bg.slice(CDN_BASE.length));
+        try {
+          await fs.access(localPath);
+        } catch {
+          continue;
+        }
+      }
+      if (q.pillar !== 'morning_festival' && q.voiceScriptTemplate) continue;
+      cleaned.push(q);
+    }
+    await writeJsonPretty(filePath, {
+      ...doc,
+      count: cleaned.length,
+      updatedAt: nowIso,
+      quotes: cleaned,
+    });
+    if (bucketId !== 'global_en') {
+      bucketUpdates[bucketId] = {
+        path: relPath,
+        region: meta?.region || doc.region || 'india',
+        category: meta?.category || doc.category || 'all',
+        count: cleaned.length,
+        updatedAt: nowIso,
+      };
+    }
+  }
+
+  // Remove orphaned files inside media/daily/<date>/ not referenced by surviving quotes
+  const referencedRelPaths = new Set();
+  for (const q of purgedMainQuotes) {
+    for (const u of [q.backgroundImageUrl, q.videoUrl]) {
+      if (typeof u === 'string' && u.startsWith(CDN_BASE)) {
+        referencedRelPaths.add(u.slice(CDN_BASE.length));
+      }
+    }
+  }
+  const dailyMediaRoot = path.join(repoRoot, 'media', 'daily');
+  try {
+    const dateDirs = await fs.readdir(dailyMediaRoot, { withFileTypes: true });
+    for (const d of dateDirs) {
+      if (!d.isDirectory()) continue;
+      const dirPath = path.join(dailyMediaRoot, d.name);
+      const files = await fs.readdir(dirPath, { withFileTypes: true });
+      let remaining = 0;
+      for (const f of files) {
+        if (!f.isFile()) continue;
+        const rel = `media/daily/${d.name}/${f.name}`;
+        if (!referencedRelPaths.has(rel)) {
+          await fs.rm(path.join(dirPath, f.name), { force: true });
+        } else {
+          remaining++;
+        }
+      }
+      if (remaining === 0) {
+        await fs.rm(dirPath, { recursive: true, force: true });
+      }
+    }
+  } catch {
+    // ignore if no media/daily yet
+  }
+
+  await syncSuperAppManifest({ repoRoot, nowIso, bucketUpdates });
+  console.log(`Legacy purge complete: retained ${purgedMainQuotes.length} unique-art non-sine quotes.`);
+}
+
+async function syncCategoryBuckets({ repoRoot, feedsDir, newQuotes, indiaVideos, prunedDates, bannedBgs = new Set(), nowIso }) {
   const indexPath = path.join(feedsDir, 'index.json');
   const existingIndex = await readJsonSafe(indexPath, null);
   const touchedPaths = [];
@@ -1644,12 +1408,11 @@ async function syncCategoryBuckets({ feedsDir, newQuotes, indiaVideos, prunedDat
     additionsByBucket.get(bucketId).push(q);
   }
 
-  const updatedBuckets = { ...existingIndex.buckets };
-
+  const bucketUpdates = {};
   for (const [bucketId, meta] of Object.entries(existingIndex.buckets)) {
-    if (bucketId === 'india_videos') continue;
+    if (bucketId === 'india_videos' || bucketId === 'poetry_shayari' || bucketId === 'memes_jokes') continue;
     const relPath = meta?.path || `feeds/${bucketId}.json`;
-    const filePath = path.join(REPO_ROOT, relPath);
+    const filePath = path.join(repoRoot, relPath);
     const doc = await readJsonSafe(filePath, {
       version: 1,
       bucket: bucketId,
@@ -1658,27 +1421,26 @@ async function syncCategoryBuckets({ feedsDir, newQuotes, indiaVideos, prunedDat
       quotes: [],
     });
     const extra = additionsByBucket.get(bucketId) || [];
+    const existingPurged = purgeAndDeduplicateQuotes(doc.quotes, prunedDates, bannedBgs);
     const combined = sortNewestFirst(
-      deduplicateQuotes([...extra, ...(Array.isArray(doc.quotes) ? doc.quotes : [])], prunedDates),
+      purgeAndDeduplicateQuotes([...extra, ...existingPurged], prunedDates),
     ).slice(0, MAX_BUCKET_ITEMS);
 
-    if (extra.length > 0 || (Array.isArray(doc.quotes) && combined.length !== doc.quotes.length)) {
-      doc.quotes = combined;
-      doc.count = combined.length;
-      doc.updatedAt = nowIso;
-      await writeJsonPretty(filePath, doc);
-      touchedPaths.push(relPath);
-    }
+    doc.quotes = combined;
+    doc.count = combined.length;
+    doc.updatedAt = nowIso;
+    await writeJsonPretty(filePath, doc);
+    touchedPaths.push(relPath);
 
-    updatedBuckets[bucketId] = {
+    bucketUpdates[bucketId] = {
       ...meta,
       path: relPath,
       count: combined.length,
-      updatedAt: extra.length > 0 ? nowIso : (meta?.updatedAt || nowIso),
+      updatedAt: nowIso,
     };
   }
 
-  updatedBuckets.india_videos = {
+  bucketUpdates.india_videos = {
     path: 'feeds/india_videos.json',
     region: 'india',
     category: 'videos',
@@ -1686,125 +1448,116 @@ async function syncCategoryBuckets({ feedsDir, newQuotes, indiaVideos, prunedDat
     updatedAt: nowIso,
   };
 
-  let totalQuotes = 0;
-  for (const b of Object.values(updatedBuckets)) {
-    totalQuotes += Number(b?.count || 0);
-  }
-
-  await writeJsonPretty(indexPath, {
-    version: existingIndex.version || 1,
-    updatedAt: nowIso,
-    totalQuotes,
-    buckets: updatedBuckets,
-  });
-  touchedPaths.push('feeds/index.json');
+  const manifestPaths = await syncSuperAppManifest({ repoRoot, nowIso, bucketUpdates });
+  touchedPaths.push(...manifestPaths);
   return touchedPaths;
 }
 
-function runSelfTest() {
-  const groundedSample = 'Here is today\'s Panchang info:\n```json\n{"todayDate":"2026-12-12","panchang":{"tithi":"Shukla Tritiya","vratOrSpecial":"Mock Ekadashi"},"todayEvents":[{"title":"Mock Ekadashi","type":"vrat","faithTag":"hindu","stateTags":["ALL"],"languages":["hi","en_in"]}],"tomorrowEvents":[{"title":"Mock Tomorrow Festival","type":"festival","faithTag":"all","stateTags":["GJ"],"languages":["gu","hi"]}]}\n```\nSources: search.';
-  const extracted = extractJsonFromGroundedText(groundedSample);
-  if (!extracted || extracted.panchang?.vratOrSpecial !== 'Mock Ekadashi') {
-    throw new Error('Self-test failed: extractJsonFromGroundedText');
-  }
-  if (isAllowedDailyMediaUrl('https://images.unsplash.com/photo-123') !== false) {
-    throw new Error('Self-test failed: Unsplash URL must be rejected');
-  }
-  if (isAllowedDailyMediaUrl('https://pexels.com/photo-123') !== false) {
-    throw new Error('Self-test failed: Pexels URL must be rejected');
-  }
-  if (isAllowedDailyMediaUrl(`${CDN_BASE}media/daily/2026-12-12/hindu_daily.jpg`) !== true) {
-    throw new Error('Self-test failed: media/daily URL must be allowed');
-  }
-
+async function runSelfTest() {
   const istInfo = getIstDateInfo(new Date('2026-12-12T05:00:00Z'));
-  const mockEntries = [];
-  for (let i = 65; i >= 1; i--) {
-    mockEntries.push({
-      date: addDaysYmd(istInfo.dateStr, -i),
-      visualStyleId: i === 1 ? 'glossy_3d' : 'tanjore_gold',
-      visualStyleName: 'Test Style',
-      eventTitles: [],
-      musicRagas: ['Raga Bhairav'],
-      visualPrompts: [],
-      quoteOpenings: [{ slotKey: 'hindu_daily', languageCode: 'hi', opening: 'पुराना कोट ओपनिंग टेस्ट वाक्य' }],
-    });
-  }
-  const pruned = pruneThemesHistoryEntries(mockEntries, istInfo.dateStr);
-  if (pruned.length !== 60) {
-    throw new Error(`Self-test failed: expected 60 pruned entries, got ${pruned.length}`);
-  }
-  const recent20 = pruned.slice(-PROMPT_HISTORY_LIMIT);
-  if (recent20.length !== 20) {
-    throw new Error(`Self-test failed: expected 20 recent entries, got ${recent20.length}`);
-  }
-
   const radarMock = {
     panchang: { hinduMonth: 'Margashirsha', paksha: 'Shukla', tithi: 'Tritiya', vratOrSpecial: 'Mock Ekadashi' },
-    todayEvents: [normalizeRadarEvent(extracted.todayEvents[0], false)],
-    tomorrowEvents: [normalizeRadarEvent(extracted.tomorrowEvents[0], true)],
+    todayEvents: [normalizeRadarEvent({ title: 'Mock Ekadashi', type: 'vrat', faithTag: 'hindu', stateTags: ['ALL'], languages: ['hi', 'en_in'] }, false)],
+    tomorrowEvents: [normalizeRadarEvent({ title: 'Mock Tomorrow', type: 'festival', faithTag: 'all', stateTags: ['GJ'], languages: ['gu', 'hi'] }, true)],
   };
-  const { styleChoice, slots } = buildDailySlots(istInfo, radarMock, [], recent20);
-  if (styleChoice.id === 'glossy_3d') {
-    throw new Error('Self-test failed: style rotation should avoid recent glossy_3d');
+
+  const { specs } = buildDailyQuoteSpecs(istInfo, radarMock, []);
+  const pillarsPresent = new Set(specs.map((s) => s.pillar));
+  for (const req of ['billionaire_mindset', 'legends_biography', 'life_reality', 'bhakti_daily', 'morning_festival']) {
+    if (!pillarsPresent.has(req)) throw new Error(`Self-test failed: missing pillar ${req}`);
   }
-  const slotKeys = slots.map((s) => s.slotKey);
-  for (const reqKey of ['hindu_daily', 'suvichar_floral', 'morning_india', 'dil_ki_baatein', 'muslim_daily', 'sikh_daily', 'live_event_today', 'advance_tomorrow', 'global_minimal']) {
-    if (!slotKeys.includes(reqKey)) {
-      throw new Error(`Self-test failed: missing slot ${reqKey}`);
+
+  const audioRotator = await createRealAudioRotator(REPO_ROOT, istInfo.dateStr);
+  const ids = new Set();
+  const texts = new Set();
+  const mapped = [];
+  let seq = 1;
+  for (const spec of specs) {
+    const musicUrl = audioRotator.nextTrackUrl(spec.audioPillar);
+    const quote = mapRawSpecToQuote({
+      spec,
+      raw: {
+        specKey: spec.specKey,
+        text: `Test unique high-conviction quote number ${seq} for ${spec.pillar} and ${spec.languageCode} with rich depth.`,
+        author: spec.fixedAuthor || null,
+        ribbonTitle: spec.ribbonTitle,
+        voiceScriptTemplate: 'शुभ प्रभात! {name} की तरफ से मंगलकामनाएँ।',
+        visualScene: `Unique bespoke visual scene ${seq} for ${spec.specKey}`,
+        tags: ['test'],
+      },
+      istInfo,
+      seq: seq++,
+      existingIds: ids,
+      existingTexts: texts,
+      recentOpeningsSet: new Set(),
+      musicBedUrl: musicUrl,
+    });
+    if (!quote) throw new Error(`Self-test failed: quote mapping returned null for ${spec.specKey}`);
+    mapped.push(quote);
+  }
+
+  // Verify strict 1-to-1 unique artwork URLs
+  const bgUrls = mapped.map((q) => q.backgroundImageUrl);
+  if (new Set(bgUrls).size !== mapped.length) {
+    throw new Error('Self-test failed: duplicate backgroundImageUrl generated across quotes');
+  }
+
+  // Verify ONLY morning_festival has voiceScriptTemplate containing {name}, all others strictly null
+  for (const q of mapped) {
+    if (q.pillar === 'morning_festival') {
+      if (!q.voiceScriptTemplate || !q.voiceScriptTemplate.includes('{name}')) {
+        throw new Error(`Self-test failed: morning_festival quote missing {name} voiceScriptTemplate`);
+      }
+    } else if (q.voiceScriptTemplate !== null) {
+      throw new Error(`Self-test failed: non-morning pillar ${q.pillar} must have voiceScriptTemplate: null`);
     }
   }
 
-  const slotMap = new Map(slots.map((s) => [s.slotKey, s]));
-  const ids = new Set();
-  const texts = new Set();
-  const recentOpenings = new Set();
-  const mappedIndia = mapRawItemToDinoraQuote({
-    raw: {
-      slotKey: 'hindu_daily',
-      languageCode: 'hi',
-      category: 'bhakti',
-      text: 'शनिवार की इस शुभ बेला में भगवान की भक्ति से जीवन में शांति और सुख बरसे।',
-      ribbonTitle: 'जय शनि देव',
-      voiceScriptTemplate: 'शनिवार की पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।',
-      tags: ['bhakti', 'shani'],
-    },
-    slotMap,
-    istInfo,
-    seq: 1,
-    existingIds: ids,
-    existingTexts: texts,
-    recentOpeningsSet: recentOpenings,
-  });
-  if (!mappedIndia || mappedIndia.visualStyle !== 'desi_classic' || !mappedIndia.voiceScriptTemplate.includes('{name}') || !mappedIndia.musicBedUrl.endsWith('_bed.mp3') || !mappedIndia.ribbonTitle) {
-    throw new Error('Self-test failed: mappedIndia missing required Crafto/Audio fields');
+  // Verify legacy duplicate + _bed.mp3 purge
+  const legacyItems = [
+    { ...mapped[0], id: 'leg_dup_1', backgroundImageUrl: `${CDN_BASE}media/daily/2026-12-12/shared.jpg` },
+    { ...mapped[1], id: 'leg_dup_2', backgroundImageUrl: `${CDN_BASE}media/daily/2026-12-12/shared.jpg` },
+    { ...mapped[2], id: 'leg_bed', backgroundImageUrl: `${CDN_BASE}media/daily/2026-12-12/unique_bed.jpg`, musicBedUrl: `${CDN_BASE}media/daily/2026-12-12/hindu_daily_bed.mp3` },
+    mapped[3],
+  ];
+  const purged = purgeAndDeduplicateQuotes(legacyItems);
+  if (purged.length !== 1 || purged[0].id !== mapped[3].id) {
+    throw new Error(`Self-test failed: expected only 1 valid item after purging duplicates and _bed.mp3, got ${purged.length}`);
   }
 
-  const mappedGlobal = mapRawItemToDinoraQuote({
-    raw: {
-      slotKey: 'global_minimal',
-      languageCode: 'en_global',
-      category: 'mindset',
-      text: 'Quiet mornings allow your deepest intentions to rise above everyday noise with effortless grace.',
-      tags: ['mindset', 'calm'],
-    },
-    slotMap,
-    istInfo,
-    seq: 2,
-    existingIds: ids,
-    existingTexts: texts,
-    recentOpeningsSet: recentOpenings,
-  });
-  if (!mappedGlobal || mappedGlobal.visualStyle !== 'minimal' || !mappedGlobal.voiceScriptTemplate.includes('{name}') || !mappedGlobal.musicBedUrl.endsWith('global_minimal_bed.mp3')) {
-    throw new Error('Self-test failed: mappedGlobal missing required fields');
+  // Verify empty audio dir -> musicBedUrl: null, and >=2 real MP3s -> no consecutive duplicate song
+  const tmpAudioRoot = await fs.mkdtemp(path.join(os.tmpdir(), 'dinora-audio-test-'));
+  try {
+    await fs.mkdir(path.join(tmpAudioRoot, 'audio', 'billionaire'), { recursive: true });
+    await fs.mkdir(path.join(tmpAudioRoot, 'audio', 'morning'), { recursive: true });
+    await fs.writeFile(path.join(tmpAudioRoot, 'audio', 'billionaire', 'track_a.mp3'), Buffer.alloc(2048, 1));
+    await fs.writeFile(path.join(tmpAudioRoot, 'audio', 'billionaire', 'track_b.mp3'), Buffer.alloc(2048, 2));
+    await fs.writeFile(path.join(tmpAudioRoot, 'audio', 'billionaire', 'ignored_bed.mp3'), Buffer.alloc(2048, 3));
+    const rotator = await createRealAudioRotator(tmpAudioRoot, '2026-12-12');
+    const b1 = rotator.nextTrackUrl('billionaire');
+    const b2 = rotator.nextTrackUrl('billionaire');
+    const b3 = rotator.nextTrackUrl('billionaire');
+    if (!b1 || !b2 || b1 === b2 || b2 === b3 || b1.includes('_bed.mp3') || b2.includes('_bed.mp3')) {
+      throw new Error('Self-test failed: real MP3 rotation failed to avoid consecutive duplicates or skip _bed.mp3');
+    }
+    if (rotator.nextTrackUrl('morning') !== null) {
+      throw new Error('Self-test failed: empty audio/morning/ must return null');
+    }
+  } finally {
+    await fs.rm(tmpAudioRoot, { recursive: true, force: true });
   }
 
-  console.log(`Self-test passed: ${slots.length} slots (including live_event_today & advance_tomorrow), 60-day history pruning, 20-entry slicing, Unsplash filter, and all required schema fields verified.`);
+  console.log(`daily_factory self-test passed: ${mapped.length} 1-to-1 quotes across 5 pillars, strict voiceScriptTemplate gating, real-MP3 rotation & empty-folder null check, and legacy duplicate/_bed.mp3 purge verified.`);
 }
 
 async function main() {
   if (process.argv.includes('--self-test')) {
-    runSelfTest();
+    await runSelfTest();
+    return;
+  }
+
+  if (process.argv.includes('--purge-legacy')) {
+    await runLegacyPurgeOnRepo({ repoRoot: REPO_ROOT, nowIso: new Date().toISOString() });
     return;
   }
 
@@ -1820,7 +1573,6 @@ async function main() {
   const dailyDir = path.join(REPO_ROOT, 'media', 'daily', istInfo.dateStr);
   await fs.mkdir(dailyDir, { recursive: true });
 
-  // Task 1: Load 60-day anti-repetition memory
   const { historyPath, entries: historyEntries, recentEntries } = await loadThemesHistory(REPO_ROOT, istInfo.dateStr);
   const recentOpeningsSet = new Set(
     recentEntries.flatMap((e) =>
@@ -1828,99 +1580,119 @@ async function main() {
     ),
   );
 
-  // Task 2: Live Festivals, Panchang & Future Events Radar
   const activeCalendarFestivals = await loadActiveCalendarFestivals(istInfo.dateStr);
   const radarResult = await discoverLiveEventsWithGemini(geminiKey, istInfo, activeCalendarFestivals, recentEntries);
+  const { styleChoice, specs } = buildDailyQuoteSpecs(istInfo, radarResult, recentEntries);
 
-  // Task 3: Build daily rotated & category-locked Crafto slots
-  const { styleChoice, slots } = buildDailySlots(istInfo, radarResult, activeCalendarFestivals, recentEntries);
-  const slotMap = new Map(slots.map((s) => [s.slotKey, s]));
-  const customAudioFiles = await listCustomAudioFiles(REPO_ROOT);
-
+  const audioRotator = await createRealAudioRotator(REPO_ROOT, istInfo.dateStr);
   console.log(
-    `=== Dinora Autonomous Crafto & Audio Factory | IST ${istInfo.dateStr} (tomorrow=${istInfo.tomorrowStr}, style=${styleChoice.name}, slots=${slots.length}) ===`,
+    `=== Dinora Daily Quotes Factory | IST ${istInfo.dateStr} | specs=${specs.length} | audio=${JSON.stringify(audioRotator.summaryCounts())} ===`,
   );
-  if (radarResult.todayEvents.length > 0 || radarResult.tomorrowEvents.length > 0) {
-    console.log(
-      `Radar events -> today: [${radarResult.todayEvents.map((e) => e.title).join(', ')}], tomorrow: [${radarResult.tomorrowEvents.map((e) => e.title).join(', ')}]`,
-    );
-  }
 
-  // Generate Flux artwork for all slots
-  for (const slot of slots) {
-    const jpgPath = path.join(dailyDir, `${slot.slotKey}.jpg`);
-    await generateSlotArtwork({ cfAccountId, cfApiToken, slot, outJpgPath: jpgPath });
-  }
-
-  // Generate quotes + localized ribbonTitle + voiceScriptTemplate + genericVoiceScript
-  const rawQuotes = await generateQuotesWithGemini(
+  const { parsed: rawPayload } = await callGeminiJson({
     geminiKey,
-    istInfo,
-    slots,
-    radarResult,
-    activeCalendarFestivals,
-    recentEntries,
-  );
+    prompt: buildGeminiQuotesPrompt(istInfo, specs, radarResult, recentEntries),
+    label: 'Daily Quotes Generator',
+    temperature: 0.88,
+  });
 
-  const prunedDates = await pruneOldDailyMedia(REPO_ROOT, istInfo.dateStr);
+  const rawItems = Array.isArray(rawPayload)
+    ? rawPayload
+    : Array.isArray(rawPayload?.quotes)
+    ? rawPayload.quotes
+    : Array.isArray(rawPayload?.items)
+    ? rawPayload.items
+    : [];
+  if (rawItems.length === 0) {
+    throw new Error('Gemini returned zero quotes.');
+  }
 
+  const prunedDates = await pruneOldMediaDates(REPO_ROOT, 'daily', istInfo.dateStr, MEDIA_RETENTION_DAYS);
   const mainFeedPath = path.join(REPO_ROOT, 'dinora_feed_v1.json');
   const existingMain = await readJsonSafe(mainFeedPath, { version: 1, templates: [], quotes: [] });
-  const existingQuotesRaw = Array.isArray(existingMain?.quotes) ? existingMain.quotes : [];
 
-  const existingIds = new Set();
-  const existingTexts = new Set();
-  for (const q of existingQuotesRaw) {
-    if (!isAllowedDailyMediaUrl(q?.backgroundImageUrl)) continue;
-    if (q?.id) existingIds.add(q.id);
-    if (q?.text && q.publishDate !== istInfo.dateStr) {
-      existingTexts.add(normalizeTextKey(q.text));
-    }
+  const feedsDir = path.join(REPO_ROOT, 'feeds');
+  const indexDocForBg = await readJsonSafe(path.join(feedsDir, 'index.json'), { buckets: {} });
+  const quoteBucketIds = new Set([
+    ...Object.keys(indexDocForBg?.buckets || {}).filter((k) => k !== 'poetry_shayari' && k !== 'memes_jokes'),
+    'india_videos',
+    'global_en',
+  ]);
+  const bannedBgs = await collectGlobalDuplicateBackgrounds(REPO_ROOT, existingMain?.quotes, quoteBucketIds, indexDocForBg);
+  const existingPurged = purgeAndDeduplicateQuotes(existingMain?.quotes, prunedDates, bannedBgs);
+
+  const existingIds = new Set(existingPurged.map((q) => q.id));
+  const existingTexts = new Set(
+    existingPurged.filter((q) => q.publishDate !== istInfo.dateStr).map((q) => normalizeTextKey(q.text)),
+  );
+
+  const rawBySpecKey = new Map();
+  for (const item of rawItems) {
+    const k = String(item?.specKey || '').trim();
+    if (k && !rawBySpecKey.has(k)) rawBySpecKey.set(k, item);
   }
 
   const newQuotes = [];
   let seq = 1;
-  for (const raw of rawQuotes) {
-    const mapped = mapRawItemToDinoraQuote({
+  const ffmpegAvailable = await hasFfmpeg();
+
+  for (const spec of specs) {
+    const raw = rawBySpecKey.get(spec.specKey) || rawItems[seq - 1];
+    const track = audioRotator.nextTrack(spec.audioPillar);
+    const candidate = mapRawSpecToQuote({
+      spec,
       raw,
-      slotMap,
       istInfo,
       seq,
       existingIds,
       existingTexts,
       recentOpeningsSet,
+      musicBedUrl: track ? track.url : null,
     });
-    if (mapped) {
-      newQuotes.push(mapped);
-      seq++;
+    if (!candidate) continue;
+
+    // Strict 1-to-1 bespoke Flux artwork generation per individual quote
+    const jpgPath = path.join(REPO_ROOT, candidate._jpgRelPath);
+    await generateFluxImage({
+      cfAccountId,
+      cfApiToken,
+      prompt: candidate._artPrompt,
+      outJpgPath: jpgPath,
+      label: `Flux [${candidate.id}]`,
+      repoRoot: REPO_ROOT,
+    });
+
+    // Optional real-audio 9:16 MP4 reel ONLY when a real MP3 track exists & FFmpeg is installed
+    if (spec.allowVideo && track && ffmpegAvailable) {
+      const mp4RelPath = `media/daily/${istInfo.dateStr}/${candidate.id}.mp4`;
+      const mp4Ok = await renderRealAudioVideoMp4({
+        jpgPath,
+        mp3LocalPath: track.localPath,
+        outMp4Path: path.join(REPO_ROOT, mp4RelPath),
+      }).catch((err) => {
+        console.warn(`Video render skipped for ${candidate.id}: ${err.message}`);
+        return false;
+      });
+      if (mp4Ok) {
+        candidate.mediaType = 'video';
+        candidate.videoUrl = `${CDN_BASE}${mp4RelPath}`;
+      }
     }
+
+    newQuotes.push(candidate);
+    seq++;
   }
 
   if (newQuotes.length === 0) {
-    throw new Error('Zero valid quotes were produced after schema validation.');
+    throw new Error('Zero valid quotes survived validation & artwork generation.');
   }
 
-  // Task 4: Generate procedural mood music beds + neural voiceovers + 9:16 animated MP4s
-  const audioResults = await runAudioEngine({
-    repoRoot: REPO_ROOT,
-    dateKey: istInfo.dateStr,
-    slots,
-    newQuotes,
-    recentEntries,
-  });
+  const mergedMainQuotes = sortNewestFirst(
+    purgeAndDeduplicateQuotes([...newQuotes, ...existingPurged], prunedDates),
+  ).slice(0, MAX_MAIN_FEED_ITEMS);
 
-  const audioTracks = buildAudioTracksCatalog({
-    dateKey: istInfo.dateStr,
-    audioResults,
-    customAudioFiles,
-    repoRoot: REPO_ROOT,
-  });
-
-  const mergedMainQuotes = deduplicateQuotes([...newQuotes, ...existingQuotesRaw], prunedDates).slice(
-    0,
-    MAX_MAIN_FEED_ITEMS,
-  );
   const nowIso = new Date().toISOString();
+  const audioTracks = audioRotator.listCatalogTracks();
 
   await writeJsonPretty(mainFeedPath, {
     version: existingMain?.version || 1,
@@ -1930,14 +1702,13 @@ async function main() {
     quotes: mergedMainQuotes,
   });
 
-  const feedsDir = path.join(REPO_ROOT, 'feeds');
   const indiaVideosPath = path.join(feedsDir, 'india_videos.json');
   const existingIndiaVideosDoc = await readJsonSafe(indiaVideosPath, { quotes: [] });
   const indiaVideos = sortNewestFirst(
-    deduplicateQuotes(
+    purgeAndDeduplicateQuotes(
       [
         ...newQuotes.filter(isIndiaVideoQuote),
-        ...(Array.isArray(existingIndiaVideosDoc?.quotes) ? existingIndiaVideosDoc.quotes : []),
+        ...purgeAndDeduplicateQuotes(existingIndiaVideosDoc?.quotes, prunedDates, bannedBgs),
         ...mergedMainQuotes.filter(isIndiaVideoQuote),
       ],
       prunedDates,
@@ -1957,10 +1728,10 @@ async function main() {
   const globalEnPath = path.join(feedsDir, 'global_en.json');
   const existingGlobalEnDoc = await readJsonSafe(globalEnPath, { quotes: [] });
   const globalEn = sortNewestFirst(
-    deduplicateQuotes(
+    purgeAndDeduplicateQuotes(
       [
         ...newQuotes.filter(isCleanGlobalQuote),
-        ...(Array.isArray(existingGlobalEnDoc?.quotes) ? existingGlobalEnDoc.quotes : []),
+        ...purgeAndDeduplicateQuotes(existingGlobalEnDoc?.quotes, prunedDates, bannedBgs),
         ...mergedMainQuotes.filter(isCleanGlobalQuote),
       ],
       prunedDates,
@@ -1978,35 +1749,33 @@ async function main() {
   });
 
   const bucketUpdates = await syncCategoryBuckets({
+    repoRoot: REPO_ROOT,
     feedsDir,
     newQuotes,
     indiaVideos,
     prunedDates,
+    bannedBgs,
     nowIso,
   });
 
-  // Update 60-day history memory
   const updatedHistory = buildUpdatedThemesHistory({
     entries: historyEntries,
     istInfo,
     styleChoice,
-    slots,
     newQuotes,
-    audioResults,
     radarEvents: [...radarResult.todayEvents, ...radarResult.tomorrowEvents],
   });
   await writeJsonPretty(historyPath, updatedHistory);
 
-  const purgePaths = [
+  await purgeJsdelivr([
     'dinora_feed_v1.json',
     'feeds/india_videos.json',
     'feeds/global_en.json',
     ...bucketUpdates,
-  ];
-  await Promise.all(purgePaths.map((p) => fetch(`${PURGE_BASE}${p}`).catch(() => {})));
+  ]);
 
   console.log(
-    `Completed ${istInfo.dateStr}: added ${newQuotes.length} quotes (${newQuotes.filter((q) => q.mediaType === 'video').length} videos), ${audioTracks.length} audio tracks. Main feed: ${mergedMainQuotes.length}, india_videos: ${indiaVideos.length}, global_en: ${globalEn.length}, history days: ${updatedHistory.entries.length}.`,
+    `Completed ${istInfo.dateStr}: generated ${newQuotes.length} 1-to-1 quote+artwork items (${newQuotes.filter((q) => q.mediaType === 'video').length} real-audio videos). Main=${mergedMainQuotes.length}, global_en=${globalEn.length}, india_videos=${indiaVideos.length}.`,
   );
 }
 

@@ -1,4 +1,4 @@
-name: Dinora Daily Crafto Content Factory
+name: Dinora Daily Content & Poetry Factory
 
 on:
   schedule:
@@ -24,37 +24,37 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Setup Python 3
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Ensure FFmpeg & Python TTS dependencies are installed
+      - name: Ensure FFmpeg is installed
         run: |
           if ! command -v ffmpeg >/dev/null 2>&1; then
             sudo apt-get update
             sudo apt-get install -y ffmpeg
           fi
           ffmpeg -version | head -n 2
-          python3 -m pip install --quiet --upgrade pip
-          pip install --quiet edge-tts gTTS
 
-      - name: Run Daily Crafto Content Factory
+      - name: Run Daily Quotes Factory (5 Pillars + 1-to-1 Flux Art)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: node scripts/daily_factory.mjs
 
-      - name: Commit & push daily media and feeds
+      - name: Run Daily Poetry & Shayari Engine
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: node scripts/poetry_factory.mjs
+
+      - name: Commit & push daily quotes, poetry, media and feeds
         run: |
           git config user.name "dinora-bot"
           git config user.email "bot@dinora.app"
-          git add -A -- dinora_feed_v1.json feeds media history
+          git add -A -- dinora_feed_v1.json index.json feeds media history
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore: daily Crafto artworks, 9:16 videos, audio & quotes"
+          git commit -m "chore: daily 1-to-1 quotes, poetry & shayari drop"
           git pull --rebase origin main
           git push origin main

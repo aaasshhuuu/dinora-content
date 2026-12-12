@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-12T12:20:31.094Z",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/",
+  "worlds": {
+    "quotes": {
+      "id": "quotes",
+      "path": "dinora_feed_v1.json",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/dinora_feed_v1.json",
+      "count": 0,
+      "updatedAt": "2026-12-12T12:20:31.094Z"
+    },
+    "poetry": {
+      "id": "poetry_shayari",
+      "path": "feeds/poetry_shayari.json",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/poetry_shayari.json",
+      "count": 0,
+      "updatedAt": "2026-12-12T12:15:00.000Z"
+    },
+    "memes": {
+      "id": "memes_jokes",
+      "path": "feeds/memes_jokes.json",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/memes_jokes.json",
+      "count": 0,
+      "updatedAt": "2026-12-12T12:15:00.000Z"
+    }
+  },
+  "feeds": {
+    "mainQuotes": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/dinora_feed_v1.json",
+    "quotesIndex": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/index.json",
+    "poetryShayari": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/poetry_shayari.json",
+    "memesJokes": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/memes_jokes.json",
+    "indiaVideos": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/india_videos.json",
+    "globalEn": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/global_en.json"
+  }
+}
