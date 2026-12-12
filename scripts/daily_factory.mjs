@@ -18,6 +18,8 @@ import {
   purgeJsdelivr,
   readJsonSafe,
   renderRealAudioVideoMp4,
+  runWithConcurrency,
+  startTimer,
   syncSuperAppManifest,
   writeJsonPretty,
 } from './lib/shared_utils.mjs';
@@ -1617,6 +1619,7 @@ async function main() {
   if (!cfApiToken) throw new Error('Missing required environment variable: CF_API_TOKEN');
   if (!geminiKey) throw new Error('Missing required environment variable: GEMINI_API_KEY');
 
+  const endTotalTimer = startTimer('daily_factory_total');
   const istInfo = getIstDateInfo();
   const dailyDir = path.join(REPO_ROOT, 'media', 'daily', istInfo.dateStr);
   await fs.mkdir(dailyDir, { recursive: true });
@@ -1629,7 +1632,9 @@ async function main() {
   );
 
   const activeCalendarFestivals = await loadActiveCalendarFestivals(istInfo.dateStr);
+  const endRadarTimer = startTimer('daily_gemini_radar');
   const radarResult = await discoverLiveEventsWithGemini(geminiKey, istInfo, activeCalendarFestivals, recentEntries);
+  endRadarTimer();
   const { styleChoice, specs } = buildDailyQuoteSpecs(istInfo, radarResult, recentEntries);
 
   const dailyAudioPillars = ['billionaire', 'biography', 'reality', 'bhakti', 'morning'];
@@ -1640,19 +1645,35 @@ async function main() {
 
   console.log(`=== Dinora Daily Quotes Factory | IST ${istInfo.dateStr} | specs=${specs.length} ===`);
 
-  const { parsed: rawPayload } = await callGeminiJson({
-    geminiKey,
-    prompt: buildGeminiQuotesPrompt(istInfo, specs, radarResult, recentEntries),
-    label: 'Daily Quotes Generator',
-    temperature: 0.88,
-  });
-
-  const audioRotator = await createRealAudioRotator(REPO_ROOT, istInfo.dateStr, {
-    dateKey: istInfo.dateStr,
-    moodCounts,
-    autoFetch: true,
-    durationSec: 15,
-  });
+  const [{ parsed: rawPayload }, audioRotator] = await Promise.all([
+    (async () => {
+      const endQuotesTimer = startTimer('daily_gemini_quotes');
+      try {
+        return await callGeminiJson({
+          geminiKey,
+          prompt: buildGeminiQuotesPrompt(istInfo, specs, radarResult, recentEntries),
+          label: 'Daily Quotes Generator',
+          temperature: 0.88,
+        });
+      } finally {
+        endQuotesTimer();
+      }
+    })(),
+    (async () => {
+      const endAudioTimer = startTimer('daily_cc0_audio_fetch');
+      try {
+        return await createRealAudioRotator(REPO_ROOT, istInfo.dateStr, {
+          dateKey: istInfo.dateStr,
+          moodCounts,
+          maxFetchPerMood: 3,
+          autoFetch: true,
+          durationSec: 15,
+        });
+      } finally {
+        endAudioTimer();
+      }
+    })(),
+  ]);
   console.log(`Daily CC0 audio pool ready: ${JSON.stringify(audioRotator.summaryCounts())}`);
 
   const rawItems = Array.isArray(rawPayload)
@@ -1691,9 +1712,8 @@ async function main() {
     if (k && !rawBySpecKey.has(k)) rawBySpecKey.set(k, item);
   }
 
-  const newQuotes = [];
+  const candidates = [];
   let seq = 1;
-  const ffmpegAvailable = await hasFfmpeg();
 
   for (const spec of specs) {
     const raw = rawBySpecKey.get(spec.specKey) || rawItems[seq - 1];
@@ -1709,25 +1729,49 @@ async function main() {
       musicBedUrl: track ? track.url : null,
     });
     if (!candidate) continue;
+    Object.defineProperty(candidate, '_track', { value: track, enumerable: false });
+    candidates.push(candidate);
+    seq++;
+  }
 
-    // Strict 1-to-1 bespoke Flux artwork generation per individual quote
+  const endFluxTimer = startTimer('daily_flux_images');
+  const artResults = await runWithConcurrency(candidates, 3, async (candidate) => {
     const jpgPath = path.join(REPO_ROOT, candidate._jpgRelPath);
-    await generateFluxImage({
-      cfAccountId,
-      cfApiToken,
-      prompt: candidate._artPrompt,
-      outJpgPath: jpgPath,
-      label: `Flux [${candidate.id}]`,
-      repoRoot: REPO_ROOT,
-    });
+    try {
+      await generateFluxImage({
+        cfAccountId,
+        cfApiToken,
+        prompt: candidate._artPrompt,
+        outJpgPath: jpgPath,
+        label: `Flux [${candidate.id}]`,
+        repoRoot: REPO_ROOT,
+      });
+      return { candidate, jpgPath, ok: true };
+    } catch (err) {
+      console.warn(`Flux artwork skipped for ${candidate.id}: ${err.message}`);
+      return { candidate, jpgPath, ok: false };
+    }
+  });
+  endFluxTimer();
 
-    // Optional real-audio 9:16 MP4 reel ONLY when a real MP3 track exists & FFmpeg is installed
-    if (spec.allowVideo && track && ffmpegAvailable) {
+  const readyArt = artResults.filter((r) => r.ok);
+  if (readyArt.length === 0) {
+    throw new Error('Zero valid quotes survived validation & artwork generation.');
+  }
+
+  const ffmpegAvailable = await hasFfmpeg();
+  const videoTargets = ffmpegAvailable
+    ? readyArt.filter(({ candidate }) => candidate._spec?.allowVideo && candidate._track?.localPath)
+    : [];
+  if (videoTargets.length > 0) {
+    const endVideoTimer = startTimer('daily_ffmpeg_videos');
+    await runWithConcurrency(videoTargets, 2, async ({ candidate, jpgPath }) => {
       const mp4RelPath = `media/daily/${istInfo.dateStr}/${candidate.id}.mp4`;
       const mp4Ok = await renderRealAudioVideoMp4({
         jpgPath,
-        mp3LocalPath: track.localPath,
+        mp3LocalPath: candidate._track.localPath,
         outMp4Path: path.join(REPO_ROOT, mp4RelPath),
+        durationSec: 8,
       }).catch((err) => {
         console.warn(`Video render skipped for ${candidate.id}: ${err.message}`);
         return false;
@@ -1736,15 +1780,12 @@ async function main() {
         candidate.mediaType = 'video';
         candidate.videoUrl = `${CDN_BASE}${mp4RelPath}`;
       }
-    }
-
-    newQuotes.push(candidate);
-    seq++;
+    });
+    endVideoTimer();
   }
 
-  if (newQuotes.length === 0) {
-    throw new Error('Zero valid quotes survived validation & artwork generation.');
-  }
+  const newQuotes = readyArt.map((r) => r.candidate);
+  const endSyncTimer = startTimer('daily_manifest_sync');
 
   const mergedMainQuotes = sortNewestFirst(
     purgeAndDeduplicateQuotes([...newQuotes, ...existingPurged], prunedDates),
@@ -1832,6 +1873,8 @@ async function main() {
     'feeds/global_en.json',
     ...bucketUpdates,
   ]);
+  endSyncTimer();
+  endTotalTimer();
 
   console.log(
     `Completed ${istInfo.dateStr}: generated ${newQuotes.length} 1-to-1 quote+artwork items (${newQuotes.filter((q) => q.mediaType === 'video').length} real-audio videos). Main=${mergedMainQuotes.length}, global_en=${globalEn.length}, india_videos=${indiaVideos.length}.`,

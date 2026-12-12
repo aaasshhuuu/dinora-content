@@ -17,6 +17,8 @@ import {
   normalizeTextKey,
   purgeJsdelivr,
   readJsonSafe,
+  runWithConcurrency,
+  startTimer,
   syncSuperAppManifest,
   writeJsonPretty,
 } from './lib/shared_utils.mjs';
@@ -537,6 +539,7 @@ async function main() {
   if (!cfApiToken) throw new Error('Missing required environment variable: CF_API_TOKEN');
   if (!geminiKey) throw new Error('Missing required environment variable: GEMINI_API_KEY');
 
+  const endTotalTimer = startTimer('poetry_factory_total');
   const istInfo = getIstDateInfo();
   const feedPath = path.join(REPO_ROOT, 'feeds', 'poetry_shayari.json');
   const existingDoc = await readJsonSafe(feedPath, { version: 1, items: [] });
@@ -557,25 +560,41 @@ async function main() {
     `=== Dinora Poetry & Shayari Engine | IST ${istInfo.dateStr} | classics=${classicSpecs.length}, modern=${modernSpecs.length} ===`,
   );
 
-  const { parsed: rawPayload } = await callGeminiJson({
-    geminiKey,
-    prompt: buildModernPoetryPrompt(istInfo, modernSpecs, historyEntries),
-    label: 'Poetry & Shayari Generator',
-    temperature: 0.9,
-  });
-
   const moodCounts = { poetry: 0, reality: 0 };
   for (const s of [...classicSpecs, ...modernSpecs]) {
     const mood = getAudioMoodForPoetryCategory(s.poetryCategory);
     moodCounts[mood] = (moodCounts[mood] || 0) + 1;
   }
 
-  const audioRotator = await createRealAudioRotator(REPO_ROOT, `${istInfo.dateStr}:poetry`, {
-    dateKey: istInfo.dateStr,
-    moodCounts,
-    autoFetch: true,
-    durationSec: 15,
-  });
+  const [{ parsed: rawPayload }, audioRotator] = await Promise.all([
+    (async () => {
+      const endGeminiTimer = startTimer('poetry_gemini_generation');
+      try {
+        return await callGeminiJson({
+          geminiKey,
+          prompt: buildModernPoetryPrompt(istInfo, modernSpecs, historyEntries),
+          label: 'Poetry & Shayari Generator',
+          temperature: 0.9,
+        });
+      } finally {
+        endGeminiTimer();
+      }
+    })(),
+    (async () => {
+      const endAudioTimer = startTimer('poetry_cc0_audio_fetch');
+      try {
+        return await createRealAudioRotator(REPO_ROOT, `${istInfo.dateStr}:poetry`, {
+          dateKey: istInfo.dateStr,
+          moodCounts,
+          maxFetchPerMood: 3,
+          autoFetch: true,
+          durationSec: 15,
+        });
+      } finally {
+        endAudioTimer();
+      }
+    })(),
+  ]);
   console.log(`Poetry CC0 audio pool ready: ${JSON.stringify(audioRotator.summaryCounts())}`);
 
   const rawList = Array.isArray(rawPayload)
@@ -591,7 +610,7 @@ async function main() {
     if (k && !rawByKey.has(k)) rawByKey.set(k, r);
   }
 
-  const newItems = [];
+  const candidates = [];
   let seq = 1;
 
   for (const c of classicSpecs) {
@@ -607,16 +626,7 @@ async function main() {
       musicBedUrl: audioRotator.nextTrackUrl(mood, fallbackMood),
       isClassic: true,
     });
-    if (!item) continue;
-    await generateFluxImage({
-      cfAccountId,
-      cfApiToken,
-      prompt: item._artPrompt,
-      outJpgPath: path.join(REPO_ROOT, item._jpgRelPath),
-      label: `Flux Poetry [${item.id}]`,
-      repoRoot: REPO_ROOT,
-    });
-    newItems.push(item);
+    if (item) candidates.push(item);
   }
 
   for (let i = 0; i < modernSpecs.length; i++) {
@@ -636,21 +646,34 @@ async function main() {
     });
     if (!candidate) continue;
     if (usedHashes.has(hashText(candidate.text))) continue;
-
-    await generateFluxImage({
-      cfAccountId,
-      cfApiToken,
-      prompt: candidate._artPrompt,
-      outJpgPath: path.join(REPO_ROOT, candidate._jpgRelPath),
-      label: `Flux Poetry [${candidate.id}]`,
-      repoRoot: REPO_ROOT,
-    });
-    newItems.push(candidate);
+    candidates.push(candidate);
   }
 
+  const endFluxTimer = startTimer('poetry_flux_images');
+  const artResults = await runWithConcurrency(candidates, 3, async (item) => {
+    try {
+      await generateFluxImage({
+        cfAccountId,
+        cfApiToken,
+        prompt: item._artPrompt,
+        outJpgPath: path.join(REPO_ROOT, item._jpgRelPath),
+        label: `Flux Poetry [${item.id}]`,
+        repoRoot: REPO_ROOT,
+      });
+      return item;
+    } catch (err) {
+      console.warn(`Flux poetry artwork skipped for ${item.id}: ${err.message}`);
+      return null;
+    }
+  });
+  endFluxTimer();
+
+  const newItems = artResults.filter(Boolean);
   if (newItems.length === 0) {
     throw new Error('Zero valid poetry items were generated.');
   }
+
+  const endSyncTimer = startTimer('poetry_manifest_sync');
 
   const nowIso = new Date().toISOString();
   const merged = deduplicatePoetry([...newItems, ...existingItems]).slice(0, MAX_POETRY_ITEMS);
@@ -703,6 +726,8 @@ async function main() {
   });
 
   await purgeJsdelivr(['feeds/poetry_shayari.json', ...manifestPaths]);
+  endSyncTimer();
+  endTotalTimer();
   console.log(`Completed poetry_factory (${istInfo.dateStr}): added ${newItems.length} items, total curated=${merged.length}.`);
 }
 

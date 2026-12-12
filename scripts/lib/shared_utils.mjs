@@ -46,6 +46,35 @@ export function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+export function startTimer(stage) {
+  const startedAt = Date.now();
+  return () => {
+    const elapsedSec = ((Date.now() - startedAt) / 1000).toFixed(1);
+    console.log(`[timer] ${stage} took ${elapsedSec}s`);
+  };
+}
+
+/**
+ * Runs async `fn(item, index)` across `items` with bounded concurrency while preserving output order.
+ */
+export async function runWithConcurrency(items, limit, fn) {
+  const list = Array.isArray(items) ? items : Array.from(items || []);
+  if (list.length === 0) return [];
+  const concurrency = Math.max(1, Math.min(Math.floor(Number(limit) || 1), list.length));
+  const results = new Array(list.length);
+  let nextIndex = 0;
+
+  async function worker() {
+    while (nextIndex < list.length) {
+      const idx = nextIndex++;
+      results[idx] = await fn(list[idx], idx);
+    }
+  }
+
+  await Promise.all(Array.from({ length: concurrency }, () => worker()));
+  return results;
+}
+
 export function addDaysYmd(ymd, deltaDays) {
   const d = new Date(`${ymd}T00:00:00Z`);
   d.setUTCDate(d.getUTCDate() + deltaDays);
@@ -197,11 +226,13 @@ export async function writeJsonPretty(filePath, payload) {
   await fs.writeFile(filePath, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
 }
 
-export async function fetchWithRetry(url, options, label, maxAttempts = 4) {
+export async function fetchWithRetry(url, options = {}, label, maxAttempts = 4) {
+  const { timeoutMs = 30000, ...fetchOptions } = options || {};
   let lastErr = null;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
-      const res = await fetch(url, options);
+      const signal = fetchOptions.signal || AbortSignal.timeout(timeoutMs);
+      const res = await fetch(url, { ...fetchOptions, signal });
       if (res.ok) return res;
 
       const errBody = await res.text().catch(() => '');
@@ -256,6 +287,7 @@ export async function callGeminiGrounded({
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
+          timeoutMs: 30000,
           body: JSON.stringify({
             contents: [{ parts: [{ text: prompt }] }],
             tools: [{ google_search: {} }],
@@ -307,6 +339,7 @@ export async function callGeminiJson({
           {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
+            timeoutMs: 30000,
             body: JSON.stringify({
               contents: [{ parts: [{ text: prompt }] }],
               generationConfig: {
@@ -357,7 +390,7 @@ let cachedFfmpegAvailable = null;
 export async function hasFfmpeg() {
   if (cachedFfmpegAvailable !== null) return cachedFfmpegAvailable;
   try {
-    await execFileAsync('ffmpeg', ['-version'], { timeout: 5000 });
+    await execFileAsync('ffmpeg', ['-version'], { timeout: 45000 });
     cachedFfmpegAvailable = true;
   } catch {
     cachedFfmpegAvailable = false;
@@ -374,7 +407,7 @@ export async function normalizeToJpgBuffer(rawBuf, outJpgPath) {
   const tmpPath = `${outJpgPath}.tmp_${crypto.randomBytes(4).toString('hex')}`;
   await fs.writeFile(tmpPath, rawBuf);
   try {
-    await execFileAsync('ffmpeg', ['-y', '-i', tmpPath, '-q:v', '2', outJpgPath]);
+    await execFileAsync('ffmpeg', ['-y', '-i', tmpPath, '-q:v', '2', outJpgPath], { timeout: 45000 });
   } finally {
     await fs.rm(tmpPath, { force: true }).catch(() => {});
   }
@@ -400,6 +433,7 @@ export async function generateFluxImage({
         Authorization: `Bearer ${cfApiToken}`,
         'Content-Type': 'application/json',
       },
+      timeoutMs: 30000,
       body: JSON.stringify({
         prompt,
         steps: 4,
@@ -574,10 +608,11 @@ export async function createRealAudioRotator(repoRoot, seedKey = 'default', opti
           ? Object.entries(moodCounts)
           : Object.keys(AUDIO_PILLAR_DIRS).map((k) => [k, 1]);
 
-      let historyChanged = false;
+      const maxPerMood = Math.max(1, Math.min(3, Number(options.maxFetchPerMood) || 3));
+      const fetchJobs = [];
       for (const [pillarKey, requestedCount] of targetCounts) {
         if (!AUDIO_PILLAR_DIRS[pillarKey]) continue;
-        const neededTotal = Math.max(0, Number(requestedCount) || 0);
+        const neededTotal = Math.min(maxPerMood, Math.max(0, Number(requestedCount) || 0));
         const existingCount = (pools[pillarKey] || []).length;
         const toFetch = Math.max(0, neededTotal - existingCount);
         if (toFetch === 0) continue;
@@ -585,40 +620,48 @@ export async function createRealAudioRotator(repoRoot, seedKey = 'default', opti
         let nextIdx = await getNextDailyAudioIndex(dailyDir, pillarKey);
         for (let i = 0; i < toFetch; i++) {
           const outMp3Path = path.join(dailyDir, `audio_${pillarKey}_${nextIdx++}.mp3`);
-          try {
-            const clip = await fetchMusicFn({
-              mood: pillarKey,
-              outMp3Path,
-              durationSec,
-              usedAudioSet,
-              repoRoot,
-            });
-            if (clip?.localPath) {
-              const relPath = path.relative(repoRoot, clip.localPath).replaceAll('\\', '/');
-              const cdnUrl = clip.cdnUrl || `${CDN_BASE}${relPath}`;
-              pools[pillarKey].push({
-                localPath: clip.localPath,
-                relPath,
-                url: cdnUrl,
-                baseName: path.basename(clip.localPath, path.extname(clip.localPath)),
-                title: clip.title || `${pillarKey} CC0 Track`,
-                mood: pillarKey,
-                license: clip.license || 'cc0',
-                origin: clip.origin || 'openverse',
-                sourceUrl: clip.sourceUrl || null,
-                durationSec: clip.durationSec || durationSec,
-                isDailyFetched: true,
-              });
-              historyChanged = true;
-              console.log(
-                `Fetched CC0 audio [${pillarKey}] -> ${relPath} (${clip.origin}, ${clip.license}, "${clip.title}")`,
-              );
-            }
-          } catch (err) {
-            console.warn(`CC0 audio fetch skipped for mood "${pillarKey}" #${i + 1}: ${err.message}`);
-          }
+          fetchJobs.push({ pillarKey, seqIndex: i + 1, outMp3Path });
         }
       }
+
+      const inFlightUrls = new Set();
+      let historyChanged = false;
+      await runWithConcurrency(fetchJobs, 3, async (job) => {
+        const { pillarKey, seqIndex, outMp3Path } = job;
+        try {
+          const clip = await fetchMusicFn({
+            mood: pillarKey,
+            outMp3Path,
+            durationSec,
+            usedAudioSet,
+            excludedUrls: inFlightUrls,
+            repoRoot,
+          });
+          if (clip?.localPath) {
+            const relPath = path.relative(repoRoot, clip.localPath).replaceAll('\\', '/');
+            const cdnUrl = clip.cdnUrl || `${CDN_BASE}${relPath}`;
+            pools[pillarKey].push({
+              localPath: clip.localPath,
+              relPath,
+              url: cdnUrl,
+              baseName: path.basename(clip.localPath, path.extname(clip.localPath)),
+              title: clip.title || `${pillarKey} CC0 Track`,
+              mood: pillarKey,
+              license: clip.license || 'cc0',
+              origin: clip.origin || 'openverse',
+              sourceUrl: clip.sourceUrl || null,
+              durationSec: clip.durationSec || durationSec,
+              isDailyFetched: true,
+            });
+            historyChanged = true;
+            console.log(
+              `Fetched CC0 audio [${pillarKey}] -> ${relPath} (${clip.origin}, ${clip.license}, "${clip.title}")`,
+            );
+          }
+        } catch (err) {
+          console.warn(`CC0 audio fetch skipped for mood "${pillarKey}" #${seqIndex}: ${err.message}`);
+        }
+      });
 
       if (historyChanged) {
         await saveHistoryFn(usedAudioSet, repoRoot);
@@ -650,11 +693,22 @@ export async function createRealAudioRotator(repoRoot, seedKey = 'default', opti
     }
 
     let idx = cursors[activeKey] % pool.length;
+    let found = false;
     for (let tries = 0; tries < pool.length; tries++) {
       const candidate = pool[(idx + tries) % pool.length];
       if (candidate.url !== globalLastUrl && candidate.url !== pillarLastUrl[activeKey]) {
         idx = (idx + tries) % pool.length;
+        found = true;
         break;
+      }
+    }
+    if (!found) {
+      for (let tries = 0; tries < pool.length; tries++) {
+        const candidate = pool[(idx + tries) % pool.length];
+        if (candidate.url !== globalLastUrl) {
+          idx = (idx + tries) % pool.length;
+          break;
+        }
       }
     }
 
@@ -720,63 +774,72 @@ export async function createRealAudioRotator(repoRoot, seedKey = 'default', opti
 }
 
 /**
- * Renders a 9:16 ambient motion MP4 ONLY when a real `.mp3` track and FFmpeg exist.
+ * Renders a fast 720x1280 24fps 9:16 ambient motion MP4 ONLY when a real `.mp3` track and FFmpeg exist.
  * Never generates synthetic audio.
  */
 export async function renderRealAudioVideoMp4({
   jpgPath,
   mp3LocalPath,
   outMp4Path,
-  durationSec = 9,
+  durationSec = 8,
 }) {
   if (!mp3LocalPath || !(await hasFfmpeg())) return false;
   await fs.mkdir(path.dirname(outMp4Path), { recursive: true });
-  const frames = Math.round(durationSec * 30);
+  const rawDur = Number(durationSec);
+  const clampedDurationSec = Math.min(10, Math.max(8, Number.isFinite(rawDur) && rawDur > 0 ? rawDur : 8));
+  const fps = 24;
+  const frames = Math.round(clampedDurationSec * fps);
   const vf = [
-    'scale=1440:2560:force_original_aspect_ratio=increase',
-    'crop=1440:2560',
-    `zoompan=z='min(zoom+0.00045,1.08)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${frames}:s=720x1280:fps=30`,
+    'scale=864:1536:force_original_aspect_ratio=increase',
+    'crop=864:1536',
+    `zoompan=z='min(zoom+0.00055,1.08)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${frames}:s=720x1280:fps=${fps}`,
     'fade=t=in:st=0:d=0.5',
-    `fade=t=out:st=${(durationSec - 0.6).toFixed(2)}:d=0.6`,
+    `fade=t=out:st=${(clampedDurationSec - 0.6).toFixed(2)}:d=0.6`,
     'format=yuv420p',
   ].join(',');
-  const af = `volume=0.88,afade=t=in:st=0:d=0.4,afade=t=out:st=${(durationSec - 0.8).toFixed(2)}:d=0.8`;
+  const af = `volume=0.88,afade=t=in:st=0:d=0.4,afade=t=out:st=${(clampedDurationSec - 0.8).toFixed(2)}:d=0.8`;
 
-  await execFileAsync('ffmpeg', [
-    '-y',
-    '-i',
-    jpgPath,
-    '-stream_loop',
-    '-1',
-    '-i',
-    mp3LocalPath,
-    '-vf',
-    vf,
-    '-af',
-    af,
-    '-map',
-    '0:v:0',
-    '-map',
-    '1:a:0',
-    '-c:v',
-    'libx264',
-    '-preset',
-    'medium',
-    '-crf',
-    '24',
-    '-pix_fmt',
-    'yuv420p',
-    '-c:a',
-    'aac',
-    '-b:a',
-    '128k',
-    '-t',
-    durationSec.toFixed(2),
-    '-shortest',
-    '-movflags',
-    '+faststart',
-    outMp4Path,
-  ]);
+  await execFileAsync(
+    'ffmpeg',
+    [
+      '-y',
+      '-i',
+      jpgPath,
+      '-stream_loop',
+      '-1',
+      '-i',
+      mp3LocalPath,
+      '-vf',
+      vf,
+      '-af',
+      af,
+      '-map',
+      '0:v:0',
+      '-map',
+      '1:a:0',
+      '-c:v',
+      'libx264',
+      '-preset',
+      'veryfast',
+      '-crf',
+      '24',
+      '-threads',
+      '2',
+      '-pix_fmt',
+      'yuv420p',
+      '-c:a',
+      'aac',
+      '-b:a',
+      '128k',
+      '-t',
+      clampedDurationSec.toFixed(2),
+      '-shortest',
+      '-movflags',
+      '+faststart',
+      outMp4Path,
+    ],
+    { timeout: 45000 },
+  );
   return true;
 }
 
@@ -908,5 +971,7 @@ export async function syncSuperAppManifest({ repoRoot, nowIso, bucketUpdates = {
 
 export async function purgeJsdelivr(paths) {
   const unique = [...new Set(paths.filter(Boolean))];
-  await Promise.all(unique.map((p) => fetch(`${PURGE_BASE}${p}`).catch(() => {})));
+  await Promise.all(
+    unique.map((p) => fetch(`${PURGE_BASE}${p}`, { signal: AbortSignal.timeout(10000) }).catch(() => {})),
+  );
 }

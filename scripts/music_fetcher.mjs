@@ -72,10 +72,28 @@ const AUDIO_EXT_RX = /\.(mp3|ogg|wav)(\?.*)?$/i;
 const NON_MUSIC_CATEGORIES = new Set(['podcast', 'audiobook', 'sound_effect', 'news', 'pronunciation']);
 const NON_MUSIC_RX = /\b(speech|talk|talking|spoken|podcast|interview|narration|narrator|audiobook|lecture|sermon|monologue|dialogue|voiceover|beep|beeps|click|clicks|explosion|explosions|scream|screaming|screams|sfx|sound\s*effects?|foley|gunshot|siren|alarm|ringtone|notification|cough|sneeze|snore|applause|footsteps|doorbell|typing|static)\b/i;
 
+const FETCH_TIMEOUT_MS = 12000;
+const MAX_AUDIO_DOWNLOAD_BYTES = 10 * 1024 * 1024;
+const MAX_CLIP_ATTEMPTS_PER_SOURCE = 3;
+const FFPROBE_TIMEOUT_MS = 45000;
+const AUDIO_MASTER_TIMEOUT_MS = 30000;
+
 const openversePageCache = new Map();
+let openverseCooldownUntil = 0;
 let cachedSoundSafariTree = null;
 let soundSafariTreePromise = null;
 let moodCallCounter = 0;
+
+function isWavUrl(url) {
+  return /\.wav(\?.*)?$/i.test(String(url || ''));
+}
+
+function getAudioExtRank(url) {
+  const clean = String(url || '').toLowerCase();
+  if (/\.mp3(\?.*)?$/.test(clean)) return 0;
+  if (/\.ogg(\?.*)?$/.test(clean)) return 1;
+  return 2;
+}
 
 function normalizeMood(mood) {
   const key = String(mood || '').trim().toLowerCase();
@@ -190,30 +208,39 @@ async function fetchOpenversePage(query, page) {
   }
 
   const endpoint = `https://api.openverse.org/v1/audio/?q=${encodeURIComponent(query)}&license=cc0,pdm&page_size=20&page=${page}`;
-  const res = await fetch(endpoint, {
-    headers: {
-      'User-Agent': OPENVERSE_USER_AGENT,
-      Accept: 'application/json',
-    },
-    signal: AbortSignal.timeout(15000),
-  });
+  const reqPromise = (async () => {
+    const res = await fetch(endpoint, {
+      headers: {
+        'User-Agent': OPENVERSE_USER_AGENT,
+        Accept: 'application/json',
+      },
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+    });
 
-  if (res.status === 429) {
-    const err = new Error('Openverse API rate-limited (HTTP 429)');
-    err.isRateLimit = true;
+    if (res.status === 429) {
+      openverseCooldownUntil = Date.now() + 120000;
+      const err = new Error('Openverse API rate-limited (HTTP 429)');
+      err.isRateLimit = true;
+      throw err;
+    }
+    if (!res.ok) {
+      throw new Error(`Openverse API HTTP ${res.status}`);
+    }
+
+    const data = await res.json();
+    return {
+      pageCount: Number(data?.page_count) || 1,
+      results: Array.isArray(data?.results) ? data.results : [],
+    };
+  })();
+
+  openversePageCache.set(cacheKey, reqPromise);
+  try {
+    return await reqPromise;
+  } catch (err) {
+    openversePageCache.delete(cacheKey);
     throw err;
   }
-  if (!res.ok) {
-    throw new Error(`Openverse API HTTP ${res.status}`);
-  }
-
-  const data = await res.json();
-  const normalized = {
-    pageCount: Number(data?.page_count) || 1,
-    results: Array.isArray(data?.results) ? data.results : [],
-  };
-  openversePageCache.set(cacheKey, normalized);
-  return normalized;
 }
 
 function scoreMoodMatch(text, mood) {
@@ -227,10 +254,14 @@ function scoreMoodMatch(text, mood) {
 }
 
 async function collectOpenverseCandidates({ mood, usedAudioSet, excludedUrls, daySeed, rotationOffset }) {
+  if (Date.now() < openverseCooldownUntil) {
+    return [];
+  }
   const queries = MOOD_QUERY_MATRIX[mood] || MOOD_QUERY_MATRIX.reality;
   const startQ = (daySeed + rotationOffset) % queries.length;
   const candidates = [];
   const seenUrls = new Set();
+  let compressedCount = 0;
 
   for (let qi = 0; qi < queries.length; qi++) {
     const query = queries[(startQ + qi) % queries.length];
@@ -244,6 +275,7 @@ async function collectOpenverseCandidates({ mood, usedAudioSet, excludedUrls, da
     let maxKnownPages = 3;
     for (const page of pagesToTry) {
       if (page > maxKnownPages) continue;
+      if (Date.now() < openverseCooldownUntil) return candidates;
       try {
         const pageData = await fetchOpenversePage(query, page);
         maxKnownPages = Math.min(3, Math.max(1, pageData.pageCount || 1));
@@ -256,6 +288,7 @@ async function collectOpenverseCandidates({ mood, usedAudioSet, excludedUrls, da
           const tagsText = Array.isArray(item.tags)
             ? item.tags.map((t) => (typeof t === 'string' ? t : t?.name || '')).join(' ')
             : '';
+          if (!isWavUrl(url)) compressedCount++;
           candidates.push({
             sourceUrl: url,
             title: cleanTrackTitle(item.title, `${mood} instrumental`),
@@ -265,24 +298,28 @@ async function collectOpenverseCandidates({ mood, usedAudioSet, excludedUrls, da
             durationMs: Number(item.duration) || null,
             queryUsed: query,
             _score: scoreMoodMatch(`${item.title || ''} ${tagsText}`, mood),
+            _extRank: getAudioExtRank(url),
             _tie: stableScoreHex(`${daySeed}:${mood}:${rotationOffset}:${url}`),
           });
         }
-        // Stop early once we have plenty of fresh unused matches from the rotated query
-        if (candidates.length >= 6) break;
+        if (compressedCount >= 4 || candidates.length >= 8) break;
       } catch (err) {
         if (err?.isRateLimit) {
           console.warn(`Openverse rate-limited on "${query}"; switching to SoundSafari fallback.`);
-          return candidates;
+          break;
         }
         console.warn(`Openverse query "${query}" page ${page} skipped: ${err.message}`);
       }
     }
-    if (candidates.length >= 6) break;
+    if (Date.now() < openverseCooldownUntil || compressedCount >= 4 || candidates.length >= 8) break;
   }
 
   candidates.sort((a, b) => {
+    const aWav = isWavUrl(a.sourceUrl) ? 1 : 0;
+    const bWav = isWavUrl(b.sourceUrl) ? 1 : 0;
+    if (aWav !== bWav) return aWav - bWav;
     if (b._score !== a._score) return b._score - a._score;
+    if (a._extRank !== b._extRank) return a._extRank - b._extRank;
     return a._tie.localeCompare(b._tie);
   });
   return candidates;
@@ -304,7 +341,7 @@ async function fetchSoundSafariTreeOnce() {
 
     const res = await fetch(SOUNDSAFARI_TREE_URL, {
       headers,
-      signal: AbortSignal.timeout(25000),
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
     });
     if (!res.ok) {
       throw new Error(`SoundSafari GitHub tree HTTP ${res.status}`);
@@ -365,6 +402,7 @@ async function collectSoundSafariCandidates({ mood, usedAudioSet, excludedUrls, 
       durationMs: null,
       repoPath: item.path,
       _score: kwScore + (isCleanLib ? 3 : 0),
+      _extRank: getAudioExtRank(item.rawUrl),
       _tie: stableScoreHex(`${daySeed}:${mood}:${rotationOffset}:${item.path}`),
     };
     if (kwScore > 0) keywordMatched.push(candidate);
@@ -372,14 +410,24 @@ async function collectSoundSafariCandidates({ mood, usedAudioSet, excludedUrls, 
     else otherPoolFallback.push(candidate);
   }
 
-  const sortByScoreThenTie = (list) =>
-    list.sort((a, b) => (b._score !== a._score ? b._score - a._score : a._tie.localeCompare(b._tie)));
+  const sortByFormatScoreTie = (list) =>
+    list.sort((a, b) => {
+      const aWav = isWavUrl(a.sourceUrl) ? 1 : 0;
+      const bWav = isWavUrl(b.sourceUrl) ? 1 : 0;
+      if (aWav !== bWav) return aWav - bWav;
+      if (b._score !== a._score) return b._score - a._score;
+      if (a._extRank !== b._extRank) return a._extRank - b._extRank;
+      return a._tie.localeCompare(b._tie);
+    });
 
-  sortByScoreThenTie(keywordMatched);
-  sortByScoreThenTie(cleanPoolFallback);
-  sortByScoreThenTie(otherPoolFallback);
+  sortByFormatScoreTie(keywordMatched);
+  sortByFormatScoreTie(cleanPoolFallback);
+  sortByFormatScoreTie(otherPoolFallback);
 
-  return [...keywordMatched, ...cleanPoolFallback, ...otherPoolFallback];
+  const ordered = [...keywordMatched, ...cleanPoolFallback, ...otherPoolFallback];
+  const compressed = ordered.filter((c) => !isWavUrl(c.sourceUrl));
+  const wavOnly = ordered.filter((c) => isWavUrl(c.sourceUrl));
+  return [...compressed, ...wavOnly];
 }
 
 async function probeAudioDurationSec(filePath) {
@@ -387,7 +435,7 @@ async function probeAudioDurationSec(filePath) {
     const { stdout } = await execFileAsync(
       'ffprobe',
       ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', filePath],
-      { timeout: 15000 },
+      { timeout: FFPROBE_TIMEOUT_MS },
     );
     const parsed = Number.parseFloat(String(stdout || '').trim());
     if (Number.isFinite(parsed) && parsed > 0) return parsed;
@@ -402,13 +450,49 @@ async function probeAudioDurationSec(filePath) {
   const { stdout } = await execFileAsync(
     'ffprobe',
     ['-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=duration', '-of', 'default=noprint_wrappers=1:nokey=1', filePath],
-    { timeout: 15000 },
+    { timeout: FFPROBE_TIMEOUT_MS },
   );
   const parsedStream = Number.parseFloat(String(stdout || '').trim());
   if (!Number.isFinite(parsedStream) || parsedStream <= 0) {
     throw new Error('ffprobe could not determine valid audio duration');
   }
   return parsedStream;
+}
+
+async function readResponseBufferWithLimit(res, maxBytes) {
+  const contentLength = Number(res.headers.get('content-length'));
+  if (Number.isFinite(contentLength) && contentLength > maxBytes) {
+    await res.body?.cancel?.().catch(() => {});
+    throw new Error(`Audio file exceeds 10 MB limit (Content-Length=${(contentLength / (1024 * 1024)).toFixed(1)} MB)`);
+  }
+
+  if (!res.body || typeof res.body.getReader !== 'function') {
+    const arr = new Uint8Array(await res.arrayBuffer());
+    if (arr.byteLength > maxBytes) {
+      throw new Error(`Audio download exceeds 10 MB limit (${(arr.byteLength / (1024 * 1024)).toFixed(1)} MB)`);
+    }
+    return Buffer.from(arr);
+  }
+
+  const reader = res.body.getReader();
+  const chunks = [];
+  let totalBytes = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (!value) continue;
+      totalBytes += value.byteLength;
+      if (totalBytes > maxBytes) {
+        await reader.cancel('Exceeds 10 MB limit').catch(() => {});
+        throw new Error(`Audio stream exceeds 10 MB limit (${(totalBytes / (1024 * 1024)).toFixed(1)} MB)`);
+      }
+      chunks.push(value);
+    }
+  } finally {
+    reader.releaseLock();
+  }
+  return Buffer.concat(chunks, totalBytes);
 }
 
 async function downloadAndMasterClip({ candidate, outMp3Path, durationSec }) {
@@ -419,12 +503,12 @@ async function downloadAndMasterClip({ candidate, outMp3Path, durationSec }) {
   try {
     const res = await fetch(candidate.sourceUrl, {
       headers: { 'User-Agent': OPENVERSE_USER_AGENT },
-      signal: AbortSignal.timeout(30000),
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
     });
     if (!res.ok) {
       throw new Error(`Audio download HTTP ${res.status} for ${candidate.sourceUrl}`);
     }
-    const buf = Buffer.from(await res.arrayBuffer());
+    const buf = await readResponseBufferWithLimit(res, MAX_AUDIO_DOWNLOAD_BYTES);
     if (buf.length < 4096) {
       throw new Error(`Audio download too small (${buf.length} bytes)`);
     }
@@ -449,7 +533,7 @@ async function downloadAndMasterClip({ candidate, outMp3Path, durationSec }) {
     const fadeOutStart = Math.max(0, clipSec - fadeOutDur);
 
     const af = [
-      'loudnorm=I=-16:TP=-1.5:LRA=11',
+      'dynaudnorm=f=150:g=15',
       `afade=t=in:st=0:d=${fadeInDur.toFixed(2)}`,
       `afade=t=out:st=${fadeOutStart.toFixed(2)}:d=${fadeOutDur.toFixed(2)}`,
     ].join(',');
@@ -474,11 +558,13 @@ async function downloadAndMasterClip({ candidate, outMp3Path, durationSec }) {
         '2',
         '-b:a',
         '96k',
+        '-threads',
+        '2',
         '-c:a',
         'libmp3lame',
         outMp3Path,
       ],
-      { timeout: 60000 },
+      { timeout: AUDIO_MASTER_TIMEOUT_MS },
     );
 
     const st = await fs.stat(outMp3Path);
@@ -551,6 +637,7 @@ export async function fetchFreshMusicClip({
   outMp3Path,
   durationSec = 15,
   usedAudioSet = new Set(),
+  excludedUrls = null,
   repoRoot = DEFAULT_REPO_ROOT,
 } = {}) {
   if (!outMp3Path) {
@@ -560,7 +647,7 @@ export async function fetchFreshMusicClip({
   const clipDuration = Number.isFinite(Number(durationSec)) && Number(durationSec) > 0 ? Number(durationSec) : 15;
   const daySeed = getDailySeed();
   const rotationOffset = moodCallCounter++;
-  const attemptedUrls = new Set();
+  const attemptedUrls = excludedUrls instanceof Set ? excludedUrls : new Set();
 
   const openverseList = await collectOpenverseCandidates({
     mood: normalizedMood,
@@ -574,9 +661,12 @@ export async function fetchFreshMusicClip({
   });
 
   const tryCandidates = async (candidates) => {
-    for (const candidate of candidates.slice(0, 8)) {
-      if (attemptedUrls.has(candidate.sourceUrl)) continue;
+    let attempts = 0;
+    for (const candidate of candidates) {
+      if (attempts >= MAX_CLIP_ATTEMPTS_PER_SOURCE) break;
+      if (usedAudioSet?.has(candidate.sourceUrl) || attemptedUrls.has(candidate.sourceUrl)) continue;
       attemptedUrls.add(candidate.sourceUrl);
+      attempts++;
       try {
         const actualDurationSec = await downloadAndMasterClip({
           candidate,

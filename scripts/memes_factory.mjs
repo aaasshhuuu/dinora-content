@@ -15,6 +15,8 @@ import {
   pruneOldMediaDates,
   purgeJsdelivr,
   readJsonSafe,
+  runWithConcurrency,
+  startTimer,
   syncSuperAppManifest,
   writeJsonPretty,
 } from './lib/shared_utils.mjs';
@@ -446,6 +448,7 @@ async function main() {
   if (!cfApiToken) throw new Error('Missing required environment variable: CF_API_TOKEN');
   if (!geminiKey) throw new Error('Missing required environment variable: GEMINI_API_KEY');
 
+  const endTotalTimer = startTimer('memes_factory_total');
   const istInfo = getIstDateInfo();
   const prunedDates = await pruneOldMediaDates(REPO_ROOT, 'memes', istInfo.dateStr, MEME_MEDIA_RETENTION_DAYS);
 
@@ -462,15 +465,19 @@ async function main() {
 
   console.log(`=== Dinora 6-Hourly Viral Memes & Jokes Factory | IST ${istInfo.dateStr} slot=${istInfo.istSlot} ===`);
 
+  const endTrendsTimer = startTimer('memes_gemini_trends');
   const trends = await discoverViralTrendsWithGemini(geminiKey, istInfo, historyEntries);
+  endTrendsTimer();
   const specs = buildComedySpecs(istInfo);
 
+  const endComedyTimer = startTimer('memes_gemini_comedy');
   const { parsed: rawPayload } = await callGeminiJson({
     geminiKey,
     prompt: buildComedyPrompt(istInfo, specs, trends, historyEntries),
     label: 'Viral Memes & Jokes Writer',
     temperature: 0.92,
   });
+  endComedyTimer();
 
   const rawList = Array.isArray(rawPayload)
     ? rawPayload
@@ -484,7 +491,7 @@ async function main() {
   }
 
   const nowIso = new Date().toISOString();
-  const newItems = [];
+  const candidates = [];
   let seq = 1;
 
   for (let i = 0; i < specs.length; i++) {
@@ -499,9 +506,14 @@ async function main() {
       existingIds,
       existingHashes,
     });
-    if (!item) continue;
+    if (item) candidates.push(item);
+  }
 
-    if (item.format === 'meme') {
+  const endFluxTimer = startTimer('memes_flux_images');
+  const memeCandidates = candidates.filter((item) => item.format === 'meme');
+  const failedMemeIds = new Set();
+  await runWithConcurrency(memeCandidates, 3, async (item) => {
+    try {
       await generateFluxImage({
         cfAccountId,
         cfApiToken,
@@ -510,13 +522,19 @@ async function main() {
         label: `Flux Meme [${item.id}]`,
         repoRoot: REPO_ROOT,
       });
+    } catch (err) {
+      console.warn(`Flux meme artwork skipped for ${item.id}: ${err.message}`);
+      failedMemeIds.add(item.id);
     }
-    newItems.push(item);
-  }
+  });
+  endFluxTimer();
 
+  const newItems = candidates.filter((item) => !failedMemeIds.has(item.id));
   if (newItems.length === 0) {
     throw new Error('Zero valid memes/jokes were generated after safety & deduplication checks.');
   }
+
+  const endSyncTimer = startTimer('memes_manifest_sync');
 
   // Prepend newest viral drops at the top, keep up to 300 freshest items
   const merged = deduplicateMemesAndJokes([...newItems, ...existingItems], prunedDates).slice(0, MAX_MEMES_ITEMS);
@@ -566,6 +584,8 @@ async function main() {
   });
 
   await purgeJsdelivr(['feeds/memes_jokes.json', ...manifestPaths]);
+  endSyncTimer();
+  endTotalTimer();
   console.log(
     `Completed memes_factory (${istInfo.dateStr} ${istInfo.istSlot}:00 IST): added ${newItems.length} (${newItems.filter((i) => i.format === 'meme').length} memes, ${newItems.filter((i) => i.format === 'joke').length} jokes). Total=${merged.length}.`,
   );

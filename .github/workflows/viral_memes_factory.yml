@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: viral-memes-factory
+  group: dinora-content-main-push
   cancel-in-progress: false
 
 jobs:
@@ -43,11 +43,78 @@ jobs:
         run: |
           git config user.name "dinora-bot"
           git config user.email "bot@dinora.app"
+          node scripts/rebuild_index.mjs
           git add -A -- feeds/memes_jokes.json feeds/index.json index.json media/memes history/used_memes.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0
           fi
           git commit -m "chore: 6-hourly live viral memes & jokes drop"
-          git pull --rebase origin main
-          git push origin main
+
+          resolve_rebase_conflicts() {
+            local step=0
+            while [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; do
+              step=$((step + 1))
+              if [ "$step" -gt 10 ]; then
+                echo "Exceeded max rebase conflict resolution steps."
+                git rebase --abort || true
+                return 1
+              fi
+              local unmerged
+              unmerged=$(git diff --name-only --diff-filter=U || true)
+              if [ -n "$unmerged" ]; then
+                while IFS= read -r file; do
+                  [ -z "$file" ] && continue
+                  if [ "$file" != "index.json" ] && [ "$file" != "feeds/index.json" ]; then
+                    echo "Unresolvable rebase conflict in non-index file: $file"
+                    git rebase --abort || true
+                    return 1
+                  fi
+                done <<< "$unmerged"
+                node scripts/rebuild_index.mjs
+                git add index.json feeds/index.json
+              fi
+              if git diff --cached --quiet; then
+                git rebase --skip || { git rebase --abort || true; return 1; }
+              elif ! git -c core.editor=true rebase --continue; then
+                if [ -z "$(git diff --name-only --diff-filter=U || true)" ]; then
+                  git rebase --abort || true
+                  return 1
+                fi
+              fi
+            done
+            return 0
+          }
+
+          for attempt in 1 2 3; do
+            if ! git pull --rebase origin main; then
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                resolve_rebase_conflicts
+              else
+                echo "git pull --rebase failed before rebase started (attempt $attempt/3)."
+                if [ "$attempt" -eq 3 ]; then
+                  exit 1
+                fi
+                sleep 2
+                continue
+              fi
+            fi
+
+            node scripts/rebuild_index.mjs
+            if ! git diff --quiet -- index.json feeds/index.json; then
+              git add index.json feeds/index.json
+              if [ "$(git rev-list --count origin/main..HEAD)" -gt 0 ]; then
+                git commit --amend --no-edit
+              else
+                git commit -m "chore: rebuild deterministic feed indexes"
+              fi
+            fi
+
+            if git push origin main; then
+              exit 0
+            fi
+            echo "git push failed (attempt $attempt/3); retrying..."
+            sleep 2
+          done
+          echo "Failed to push to origin/main after 3 attempts."
+          exit 1
