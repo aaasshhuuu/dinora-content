@@ -3,6 +3,11 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import {
+  fetchFreshMusicClip,
+  loadUsedAudioHistory,
+  saveUsedAudioHistory,
+} from '../music_fetcher.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -491,19 +496,138 @@ export async function scanRealAudioFolder(repoRoot, pillarFolderRel) {
   return found.sort((a, b) => a.relPath.localeCompare(b.relPath));
 }
 
+function formatDurationLabel(durationSec = 15) {
+  const total = Math.max(1, Math.round(Number(durationSec) || 15));
+  const mins = Math.floor(total / 60);
+  const secs = String(total % 60).padStart(2, '0');
+  return `${mins}:${secs}`;
+}
+
+async function getNextDailyAudioIndex(dailyDir, mood) {
+  let entries;
+  try {
+    entries = await fs.readdir(dailyDir, { withFileTypes: true });
+  } catch {
+    return 1;
+  }
+  const rx = new RegExp(`^audio_${mood}_(\\d+)\\.mp3$`, 'i');
+  let maxIdx = 0;
+  for (const entry of entries) {
+    if (!entry.isFile()) continue;
+    const m = entry.name.match(rx);
+    if (m) {
+      const n = Number(m[1]);
+      if (Number.isFinite(n) && n > maxIdx) maxIdx = n;
+    }
+  }
+  return maxIdx + 1;
+}
+
 /**
  * Creates a category-locked real `.mp3` rotator.
- * Guarantees consecutive cards never share the same song when >= 2 tracks are available,
- * and returns `null` when the pillar folder (and optional fallback) is empty.
+ * Supports manual files in `audio/<mood>/*.mp3` AND auto-fetches unlimited CC0 Public Domain
+ * clips via `fetchFreshMusicClip` into `media/daily/<dateKey>/audio_<mood>_<idx>.mp3`
+ * whenever `options.autoFetch` is enabled and a mood folder is empty or needs more tracks.
  */
-export async function createRealAudioRotator(repoRoot, seedKey = 'default') {
+export async function createRealAudioRotator(repoRoot, seedKey = 'default', options = {}) {
+  const {
+    autoFetch = false,
+    dateKey = getIstDateInfo().dateStr,
+    moodCounts = null,
+    durationSec = 15,
+    fetchMusicFn = fetchFreshMusicClip,
+    loadHistoryFn = loadUsedAudioHistory,
+    saveHistoryFn = saveUsedAudioHistory,
+    checkFfmpeg = true,
+  } = options || {};
+
   const pools = {};
   const cursors = {};
 
   for (const [pillarKey, relDir] of Object.entries(AUDIO_PILLAR_DIRS)) {
-    const rawTracks = await scanRealAudioFolder(repoRoot, relDir);
-    pools[pillarKey] = deterministicShuffle(rawTracks, `${seedKey}:${pillarKey}`);
+    const rawTracks = (await scanRealAudioFolder(repoRoot, relDir)).map((t) => ({
+      ...t,
+      title: t.baseName.replace(/[_-]+/g, ' ').trim(),
+      mood: pillarKey,
+      license: 'local',
+      origin: 'local',
+      durationSec: 30,
+      isDailyFetched: false,
+    }));
+    pools[pillarKey] = rawTracks;
     cursors[pillarKey] = 0;
+  }
+
+  if (autoFetch) {
+    const ffmpegReady = checkFfmpeg ? await hasFfmpeg() : true;
+    if (!ffmpegReady) {
+      console.warn('Skipping automatic CC0 audio fetch: ffmpeg/ffprobe is not installed in PATH.');
+    } else {
+      const usedAudioSet = options.usedAudioSet instanceof Set
+        ? options.usedAudioSet
+        : await loadHistoryFn(repoRoot);
+      const dailyDir = path.join(repoRoot, 'media', 'daily', dateKey);
+      await fs.mkdir(dailyDir, { recursive: true });
+
+      const targetCounts =
+        moodCounts && typeof moodCounts === 'object'
+          ? Object.entries(moodCounts)
+          : Object.keys(AUDIO_PILLAR_DIRS).map((k) => [k, 1]);
+
+      let historyChanged = false;
+      for (const [pillarKey, requestedCount] of targetCounts) {
+        if (!AUDIO_PILLAR_DIRS[pillarKey]) continue;
+        const neededTotal = Math.max(0, Number(requestedCount) || 0);
+        const existingCount = (pools[pillarKey] || []).length;
+        const toFetch = Math.max(0, neededTotal - existingCount);
+        if (toFetch === 0) continue;
+
+        let nextIdx = await getNextDailyAudioIndex(dailyDir, pillarKey);
+        for (let i = 0; i < toFetch; i++) {
+          const outMp3Path = path.join(dailyDir, `audio_${pillarKey}_${nextIdx++}.mp3`);
+          try {
+            const clip = await fetchMusicFn({
+              mood: pillarKey,
+              outMp3Path,
+              durationSec,
+              usedAudioSet,
+              repoRoot,
+            });
+            if (clip?.localPath) {
+              const relPath = path.relative(repoRoot, clip.localPath).replaceAll('\\', '/');
+              const cdnUrl = clip.cdnUrl || `${CDN_BASE}${relPath}`;
+              pools[pillarKey].push({
+                localPath: clip.localPath,
+                relPath,
+                url: cdnUrl,
+                baseName: path.basename(clip.localPath, path.extname(clip.localPath)),
+                title: clip.title || `${pillarKey} CC0 Track`,
+                mood: pillarKey,
+                license: clip.license || 'cc0',
+                origin: clip.origin || 'openverse',
+                sourceUrl: clip.sourceUrl || null,
+                durationSec: clip.durationSec || durationSec,
+                isDailyFetched: true,
+              });
+              historyChanged = true;
+              console.log(
+                `Fetched CC0 audio [${pillarKey}] -> ${relPath} (${clip.origin}, ${clip.license}, "${clip.title}")`,
+              );
+            }
+          } catch (err) {
+            console.warn(`CC0 audio fetch skipped for mood "${pillarKey}" #${i + 1}: ${err.message}`);
+          }
+        }
+      }
+
+      if (historyChanged) {
+        await saveHistoryFn(usedAudioSet, repoRoot);
+      }
+    }
+  }
+
+  for (const pillarKey of Object.keys(AUDIO_PILLAR_DIRS)) {
+    pools[pillarKey] = deterministicShuffle(pools[pillarKey] || [], `${seedKey}:${pillarKey}`);
   }
 
   let globalLastUrl = null;
@@ -545,22 +669,33 @@ export async function createRealAudioRotator(repoRoot, seedKey = 'default') {
     return nextTrack(pillarKey, fallbackPillarKey)?.url || null;
   }
 
-  function listCatalogTracks() {
+  function listCatalogTracks(filterPillars = null) {
+    const allowed = Array.isArray(filterPillars) ? new Set(filterPillars) : null;
     const catalog = [];
     for (const [pillarKey, pool] of Object.entries(pools)) {
+      if (allowed && !allowed.has(pillarKey)) continue;
       const meta = AUDIO_CATALOG_META[pillarKey] || { category: 'all', titlePrefix: 'Dinora Audio' };
       for (const track of pool) {
-        const cleanTitle = track.baseName.replace(/[_-]+/g, ' ').trim();
+        const cleanTitle = (track.title || track.baseName || '').replace(/[_-]+/g, ' ').trim();
+        const originLabel =
+          track.origin === 'openverse'
+            ? 'Openverse CC0'
+            : track.origin === 'soundsafari'
+            ? 'SoundSafari CC0'
+            : `Real ${pillarKey} instrumental`;
         catalog.push({
           id: `real_${pillarKey}_${track.relPath.replace(/[^a-z0-9]+/gi, '_').toLowerCase()}`,
           pillar: pillarKey,
+          mood: pillarKey,
           category: meta.category,
           title: `${meta.titlePrefix} · ${cleanTitle}`,
-          subtitle: `Real ${pillarKey} instrumental`,
+          subtitle: `${originLabel} · ${String(track.license || 'cc0').toUpperCase()}`,
           audioUrl: track.url,
           url: track.url,
           languageCode: 'hi',
-          durationLabel: '0:30',
+          durationLabel: formatDurationLabel(track.durationSec || 15),
+          license: track.license || 'cc0',
+          origin: track.origin || 'local',
           isProcedural: false,
         });
       }
@@ -605,7 +740,7 @@ export async function renderRealAudioVideoMp4({
     `fade=t=out:st=${(durationSec - 0.6).toFixed(2)}:d=0.6`,
     'format=yuv420p',
   ].join(',');
-  const af = `afade=t=in:st=0:d=0.4,afade=t=out:st=${(durationSec - 0.8).toFixed(2)}:d=0.8`;
+  const af = `volume=0.88,afade=t=in:st=0:d=0.4,afade=t=out:st=${(durationSec - 0.8).toFixed(2)}:d=0.8`;
 
   await execFileAsync('ffmpeg', [
     '-y',

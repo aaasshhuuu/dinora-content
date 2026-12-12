@@ -60,6 +60,21 @@ const POETRY_TEMPLATE_BY_CAT = {
   english_poetry: 'midnight',
 };
 
+const POETRY_AUDIO_MOOD_BY_CAT = {
+  broken_heart: 'poetry',
+  ishq: 'poetry',
+  classic_legends: 'poetry',
+  english_poetry: 'poetry',
+  zindagi: 'reality',
+  tanhaai: 'reality',
+  attitude: 'reality',
+  dosti: 'reality',
+};
+
+function getAudioMoodForPoetryCategory(cat) {
+  return POETRY_AUDIO_MOOD_BY_CAT[cat] || 'poetry';
+}
+
 const PEN_NAMES_BY_LANG = {
   hi: ['~ ज़िया', '~ साया', '~ नूर', '~ कशिश', 'Dinora Mehfil'],
   ur: ['~ شبِ غم', '~ مہر', '~ آرزو', '~ سکون', 'Dinora Mehfil'],
@@ -317,6 +332,20 @@ function deduplicatePoetry(items) {
   return result;
 }
 
+async function sanitizeExistingPoetryAudioUrls(repoRoot, items) {
+  const dailyPrefix = `${CDN_BASE}media/daily/`;
+  for (const item of items) {
+    const url = item?.musicBedUrl;
+    if (typeof url !== 'string' || !url.startsWith(dailyPrefix)) continue;
+    const relPath = url.slice(CDN_BASE.length);
+    try {
+      await fs.access(path.join(repoRoot, relPath));
+    } catch {
+      item.musicBedUrl = null;
+    }
+  }
+}
+
 async function pruneUnusedPoetryMedia(repoRoot, keptItems, todayIst) {
   const keptRelPaths = new Set();
   for (const it of keptItems) {
@@ -392,6 +421,41 @@ async function runSelfTest() {
     const u2 = rotatorFallback.nextTrackUrl('poetry', 'reality');
     if (!u1 || !u2 || u1 === u2 || !u1.includes('audio/reality/')) {
       throw new Error('Self-test failed: poetry -> reality audio fallback rotation failed');
+    }
+
+    let mockSeq = 1;
+    const autoPoetryRotator = await createRealAudioRotator(tmpDir, istInfo.dateStr, {
+      autoFetch: true,
+      dateKey: istInfo.dateStr,
+      moodCounts: { poetry: 2, reality: 2 },
+      checkFfmpeg: false,
+      fetchMusicFn: async ({ mood, outMp3Path, usedAudioSet, repoRoot }) => {
+        await fs.mkdir(path.dirname(outMp3Path), { recursive: true });
+        await fs.writeFile(outMp3Path, Buffer.alloc(2048, mockSeq));
+        const sourceUrl = `https://example.org/cc0_${mood}_${mockSeq}.mp3`;
+        usedAudioSet.add(sourceUrl);
+        const rel = path.relative(repoRoot, outMp3Path).replaceAll('\\', '/');
+        return {
+          localPath: outMp3Path,
+          cdnUrl: `${CDN_BASE}${rel}`,
+          title: `Mock ${mood} ${mockSeq++}`,
+          mood,
+          license: 'cc0',
+          origin: 'openverse',
+          sourceUrl,
+          durationSec: 15,
+        };
+      },
+    });
+    const p1 = autoPoetryRotator.nextTrackUrl('poetry', 'reality');
+    const p2 = autoPoetryRotator.nextTrackUrl('poetry', 'reality');
+    const r1 = autoPoetryRotator.nextTrackUrl('reality', 'poetry');
+    if (!p1 || !p2 || !r1 || p1 === p2 || p2 === r1) {
+      throw new Error('Self-test failed: poetry autoFetch failed to yield distinct consecutive tracks');
+    }
+    const poetryCatalog = autoPoetryRotator.listCatalogTracks(['poetry', 'reality']);
+    if (poetryCatalog.length < 4 || poetryCatalog.some((t) => t.isProcedural)) {
+      throw new Error('Self-test failed: poetry audioTracks catalog invalid');
     }
   } finally {
     await fs.rm(tmpDir, { recursive: true, force: true });
@@ -477,6 +541,7 @@ async function main() {
   const feedPath = path.join(REPO_ROOT, 'feeds', 'poetry_shayari.json');
   const existingDoc = await readJsonSafe(feedPath, { version: 1, items: [] });
   const existingItems = deduplicatePoetry(existingDoc?.items);
+  await sanitizeExistingPoetryAudioUrls(REPO_ROOT, existingItems);
 
   const { historyPath, entries: historyEntries } = await loadPoetryHistory(REPO_ROOT, istInfo.dateStr);
   const usedHashes = new Set(
@@ -485,7 +550,6 @@ async function main() {
   const existingIds = new Set(existingItems.map((i) => i.id));
   const existingTexts = new Set(existingItems.map((i) => normalizeTextKey(i.text)));
 
-  const audioRotator = await createRealAudioRotator(REPO_ROOT, `${istInfo.dateStr}:poetry`);
   const modernSpecs = buildModernPoetrySpecs(istInfo);
   const classicSpecs = selectDailyClassics(istInfo, historyEntries, existingTexts);
 
@@ -499,6 +563,20 @@ async function main() {
     label: 'Poetry & Shayari Generator',
     temperature: 0.9,
   });
+
+  const moodCounts = { poetry: 0, reality: 0 };
+  for (const s of [...classicSpecs, ...modernSpecs]) {
+    const mood = getAudioMoodForPoetryCategory(s.poetryCategory);
+    moodCounts[mood] = (moodCounts[mood] || 0) + 1;
+  }
+
+  const audioRotator = await createRealAudioRotator(REPO_ROOT, `${istInfo.dateStr}:poetry`, {
+    dateKey: istInfo.dateStr,
+    moodCounts,
+    autoFetch: true,
+    durationSec: 15,
+  });
+  console.log(`Poetry CC0 audio pool ready: ${JSON.stringify(audioRotator.summaryCounts())}`);
 
   const rawList = Array.isArray(rawPayload)
     ? rawPayload
@@ -517,6 +595,8 @@ async function main() {
   let seq = 1;
 
   for (const c of classicSpecs) {
+    const mood = getAudioMoodForPoetryCategory(c.poetryCategory);
+    const fallbackMood = mood === 'poetry' ? 'reality' : 'poetry';
     const item = buildPoetryItem({
       spec: c,
       raw: null,
@@ -524,7 +604,7 @@ async function main() {
       seq: seq++,
       existingIds,
       existingTexts,
-      musicBedUrl: audioRotator.nextTrackUrl('poetry', 'reality'),
+      musicBedUrl: audioRotator.nextTrackUrl(mood, fallbackMood),
       isClassic: true,
     });
     if (!item) continue;
@@ -542,6 +622,8 @@ async function main() {
   for (let i = 0; i < modernSpecs.length; i++) {
     const spec = modernSpecs[i];
     const raw = rawByKey.get(spec.specKey) || rawList[i];
+    const mood = getAudioMoodForPoetryCategory(spec.poetryCategory);
+    const fallbackMood = mood === 'poetry' ? 'reality' : 'poetry';
     const candidate = buildPoetryItem({
       spec,
       raw,
@@ -549,7 +631,7 @@ async function main() {
       seq: seq++,
       existingIds,
       existingTexts,
-      musicBedUrl: audioRotator.nextTrackUrl('poetry', 'reality'),
+      musicBedUrl: audioRotator.nextTrackUrl(mood, fallbackMood),
       isClassic: false,
     });
     if (!candidate) continue;
@@ -572,6 +654,7 @@ async function main() {
 
   const nowIso = new Date().toISOString();
   const merged = deduplicatePoetry([...newItems, ...existingItems]).slice(0, MAX_POETRY_ITEMS);
+  const audioTracks = audioRotator.listCatalogTracks(['poetry', 'reality']);
 
   await writeJsonPretty(feedPath, {
     version: 1,
@@ -581,6 +664,7 @@ async function main() {
     updatedAt: nowIso,
     categories: POETRY_CATEGORIES,
     languages: POETRY_LANGUAGES,
+    audioTracks,
     items: merged,
   });
 

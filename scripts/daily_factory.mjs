@@ -1354,14 +1354,27 @@ async function runLegacyPurgeOnRepo({ repoRoot, nowIso, prunedDates = new Set() 
     }
   }
 
-  // Remove orphaned files inside media/daily/<date>/ not referenced by surviving quotes
+  // Remove orphaned files inside media/daily/<date>/ not referenced by surviving quotes, audioTracks, or poetry
   const referencedRelPaths = new Set();
-  for (const q of purgedMainQuotes) {
-    for (const u of [q.backgroundImageUrl, q.videoUrl]) {
-      if (typeof u === 'string' && u.startsWith(CDN_BASE)) {
-        referencedRelPaths.add(u.slice(CDN_BASE.length));
-      }
+  const addRefUrl = (u) => {
+    if (typeof u === 'string' && u.startsWith(CDN_BASE)) {
+      referencedRelPaths.add(u.slice(CDN_BASE.length));
     }
+  };
+  for (const q of purgedMainQuotes) {
+    addRefUrl(q.backgroundImageUrl);
+    addRefUrl(q.videoUrl);
+    addRefUrl(q.musicBedUrl);
+  }
+  for (const t of Array.isArray(existingMain?.audioTracks) ? existingMain.audioTracks : []) {
+    addRefUrl(t?.audioUrl || t?.url);
+  }
+  const poetryDoc = await readJsonSafe(path.join(feedsDir, 'poetry_shayari.json'), { items: [], audioTracks: [] });
+  for (const p of Array.isArray(poetryDoc?.items) ? poetryDoc.items : []) {
+    addRefUrl(p?.musicBedUrl);
+  }
+  for (const t of Array.isArray(poetryDoc?.audioTracks) ? poetryDoc.audioTracks : []) {
+    addRefUrl(t?.audioUrl || t?.url);
   }
   const dailyMediaRoot = path.join(repoRoot, 'media', 'daily');
   try {
@@ -1525,7 +1538,8 @@ async function runSelfTest() {
     throw new Error(`Self-test failed: expected only 1 valid item after purging duplicates and _bed.mp3, got ${purged.length}`);
   }
 
-  // Verify empty audio dir -> musicBedUrl: null, and >=2 real MP3s -> no consecutive duplicate song
+  // Verify empty audio dir -> musicBedUrl: null when autoFetch=false, >=2 real MP3s -> no consecutive duplicate song,
+  // and autoFetch=true -> fetches distinct daily CC0 clips into media/daily/<dateKey>/audio_<mood>_<idx>.mp3
   const tmpAudioRoot = await fs.mkdtemp(path.join(os.tmpdir(), 'dinora-audio-test-'));
   try {
     await fs.mkdir(path.join(tmpAudioRoot, 'audio', 'billionaire'), { recursive: true });
@@ -1541,7 +1555,41 @@ async function runSelfTest() {
       throw new Error('Self-test failed: real MP3 rotation failed to avoid consecutive duplicates or skip _bed.mp3');
     }
     if (rotator.nextTrackUrl('morning') !== null) {
-      throw new Error('Self-test failed: empty audio/morning/ must return null');
+      throw new Error('Self-test failed: empty audio/morning/ with autoFetch=false must return null');
+    }
+
+    let mockSeq = 1;
+    const autoRotator = await createRealAudioRotator(tmpAudioRoot, '2026-12-12', {
+      autoFetch: true,
+      dateKey: '2026-12-12',
+      moodCounts: { morning: 2 },
+      checkFfmpeg: false,
+      fetchMusicFn: async ({ mood, outMp3Path, usedAudioSet, repoRoot }) => {
+        await fs.mkdir(path.dirname(outMp3Path), { recursive: true });
+        await fs.writeFile(outMp3Path, Buffer.alloc(2048, mockSeq));
+        const sourceUrl = `https://example.org/cc0_${mood}_${mockSeq}.mp3`;
+        usedAudioSet.add(sourceUrl);
+        const rel = path.relative(repoRoot, outMp3Path).replaceAll('\\', '/');
+        return {
+          localPath: outMp3Path,
+          cdnUrl: `${CDN_BASE}${rel}`,
+          title: `Mock Sunrise ${mockSeq++}`,
+          mood,
+          license: 'cc0',
+          origin: 'openverse',
+          sourceUrl,
+          durationSec: 15,
+        };
+      },
+    });
+    const m1 = autoRotator.nextTrackUrl('morning');
+    const m2 = autoRotator.nextTrackUrl('morning');
+    if (!m1 || !m2 || m1 === m2 || !m1.includes('media/daily/2026-12-12/audio_morning_')) {
+      throw new Error('Self-test failed: autoFetch morning clips did not generate distinct daily CDN URLs');
+    }
+    const morningCatalog = autoRotator.listCatalogTracks(['morning']);
+    if (morningCatalog.length !== 2 || morningCatalog.some((t) => t.isProcedural)) {
+      throw new Error('Self-test failed: autoFetch audioTracks catalog invalid');
     }
   } finally {
     await fs.rm(tmpAudioRoot, { recursive: true, force: true });
@@ -1584,10 +1632,13 @@ async function main() {
   const radarResult = await discoverLiveEventsWithGemini(geminiKey, istInfo, activeCalendarFestivals, recentEntries);
   const { styleChoice, specs } = buildDailyQuoteSpecs(istInfo, radarResult, recentEntries);
 
-  const audioRotator = await createRealAudioRotator(REPO_ROOT, istInfo.dateStr);
-  console.log(
-    `=== Dinora Daily Quotes Factory | IST ${istInfo.dateStr} | specs=${specs.length} | audio=${JSON.stringify(audioRotator.summaryCounts())} ===`,
-  );
+  const dailyAudioPillars = ['billionaire', 'biography', 'reality', 'bhakti', 'morning'];
+  const moodCounts = {};
+  for (const s of specs) {
+    moodCounts[s.audioPillar] = (moodCounts[s.audioPillar] || 0) + 1;
+  }
+
+  console.log(`=== Dinora Daily Quotes Factory | IST ${istInfo.dateStr} | specs=${specs.length} ===`);
 
   const { parsed: rawPayload } = await callGeminiJson({
     geminiKey,
@@ -1595,6 +1646,14 @@ async function main() {
     label: 'Daily Quotes Generator',
     temperature: 0.88,
   });
+
+  const audioRotator = await createRealAudioRotator(REPO_ROOT, istInfo.dateStr, {
+    dateKey: istInfo.dateStr,
+    moodCounts,
+    autoFetch: true,
+    durationSec: 15,
+  });
+  console.log(`Daily CC0 audio pool ready: ${JSON.stringify(audioRotator.summaryCounts())}`);
 
   const rawItems = Array.isArray(rawPayload)
     ? rawPayload
@@ -1692,7 +1751,7 @@ async function main() {
   ).slice(0, MAX_MAIN_FEED_ITEMS);
 
   const nowIso = new Date().toISOString();
-  const audioTracks = audioRotator.listCatalogTracks();
+  const audioTracks = audioRotator.listCatalogTracks(dailyAudioPillars);
 
   await writeJsonPretty(mainFeedPath, {
     version: existingMain?.version || 1,
