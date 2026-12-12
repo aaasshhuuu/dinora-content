@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T12:46:49.053Z",
+  "updatedAt": "2026-12-12T13:56:47.721Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/",
   "worlds": {
     "quotes": {
       "id": "quotes",
       "path": "dinora_feed_v1.json",
       "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/dinora_feed_v1.json",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "count": 19,
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "poetry": {
       "id": "poetry_shayari",
       "path": "feeds/poetry_shayari.json",
       "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/poetry_shayari.json",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:15:00.000Z"
+      "count": 12,
+      "updatedAt": "2026-12-12T13:56:47.721Z"
     },
     "memes": {
       "id": "memes_jokes",

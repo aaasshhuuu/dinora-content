@@ -3,7 +3,159 @@
   "bucket": "india_bhakti",
   "region": "india",
   "category": "bhakti",
-  "count": 0,
-  "updatedAt": "2026-12-12T12:20:31.094Z",
-  "quotes": []
+  "count": 4,
+  "updatedAt": "2026-12-12T13:54:49.846Z",
+  "quotes": [
+    {
+      "id": "cf_20261212_bhakti_sikh_pa_04_15",
+      "pillar": "bhakti_daily",
+      "text": "ਵਾਹਿਗੁਰੂ ਜੀ ਦੇ ਭਾਣੇ ਵਿੱਚ ਰਹਿ ਕੇ ਹੀ ਮਨ ਨੂੰ ਸੱਚੀ ਸ਼ਾਂਤੀ ਅਤੇ ਚੜ੍ਹਦੀ ਕਲਾ ਦੀ ਪ੍ਰਾਪਤੀ ਹੁੰਦੀ ਹੈ।",
+      "category": "bhakti",
+      "languageCode": "pa",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti_daily",
+        "sikh",
+        "waheguru",
+        "chardikala",
+        "gurbani",
+        "punjabi"
+      ],
+      "deityOrMoodBadge": "ਚੜ੍ਹਦੀ ਕਲਾ",
+      "ribbonTitle": "ਚੜ੍ਹਦੀ ਕਲਾ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_bhakti_2.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_bhakti_sikh_pa_04_15.jpg",
+      "mediaType": "video",
+      "faithTag": "sikh",
+      "stateTags": [
+        "PB",
+        "HR",
+        "DL",
+        "HP"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_bhakti_sikh_pa_04_15.mp4"
+    },
+    {
+      "id": "cf_20261212_bhakti_muslim_ur_03_14",
+      "pillar": "bhakti_daily",
+      "text": "صبر اور توکل سے ہر مشکل آسان ہو جاتی ہے، اللہ پر پورا ایمان انسان کو اطمینانِ قلب عطا کرتا ہے۔",
+      "category": "bhakti",
+      "languageCode": "ur",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti_daily",
+        "duas",
+        "sabr",
+        "tawakkul",
+        "urdu"
+      ],
+      "deityOrMoodBadge": "توکل و صبر",
+      "ribbonTitle": "توکل و صبر",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_bhakti_2.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_bhakti_muslim_ur_03_14.jpg",
+      "mediaType": "video",
+      "faithTag": "muslim",
+      "stateTags": [
+        "UP",
+        "DL",
+        "TE",
+        "JK",
+        "MH"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_bhakti_muslim_ur_03_14.mp4"
+    },
+    {
+      "id": "cf_20261212_bhakti_hindu_hi_01_12",
+      "pillar": "bhakti_daily",
+      "text": "शनिवार के पावन अवसर पर संकटमोचन हनुमान और शनिदेव के चरणों में ध्यान लगाने से हर बाधा दूर होती है।",
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti_daily",
+        "bhakti",
+        "shani",
+        "shaniwar",
+        "hanuman"
+      ],
+      "deityOrMoodBadge": "शनिवार भक्ति",
+      "ribbonTitle": "शनिवार भक्ति",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_bhakti_2.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_bhakti_hindu_hi_01_12.jpg",
+      "mediaType": "video",
+      "faithTag": "hindu",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_bhakti_hindu_hi_01_12.mp4"
+    },
+    {
+      "id": "cf_20261212_bhakti_hindu_gu_02_13",
+      "pillar": "bhakti_daily",
+      "text": "શનિવારના પવિત્ર દિવસે હનુમાનજી અને શનિદેવની કૃપાથી જીવનના તમામ કષ્ટ દૂર થાય છે અને સુખ-શાંતિ મળે છે.",
+      "category": "bhakti",
+      "languageCode": "gu",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti_daily",
+        "bhakti",
+        "shani",
+        "shaniwar",
+        "gujarati"
+      ],
+      "deityOrMoodBadge": "શનિવાર ભક્તિ",
+      "ribbonTitle": "શનિવાર ભક્તિ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_bhakti_2.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_bhakti_hindu_gu_02_13.jpg",
+      "mediaType": "video",
+      "faithTag": "hindu",
+      "stateTags": [
+        "GJ"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_bhakti_hindu_gu_02_13.mp4"
+    }
+  ]
 }

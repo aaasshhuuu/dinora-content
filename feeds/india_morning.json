@@ -3,7 +3,159 @@
   "bucket": "india_morning",
   "region": "india",
   "category": "morning",
-  "count": 0,
-  "updatedAt": "2026-12-12T12:20:31.094Z",
-  "quotes": []
+  "count": 4,
+  "updatedAt": "2026-12-12T13:54:49.846Z",
+  "quotes": [
+    {
+      "id": "cf_20261212_morning_mr_03_18",
+      "pillar": "morning_festival",
+      "text": "शनिवारच्या या प्रसन्न सकाळी तुमच्या आयुष्यात नवीन उत्साह, सुख-समृद्धी आणि ईश्वराचा आशीर्वाद लाभो हीच सदिच्छा.",
+      "category": "morning",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "saturday",
+        "marathi"
+      ],
+      "deityOrMoodBadge": "शुभ शनिवार",
+      "ribbonTitle": "शुभ शनिवार",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "शुभ शनिवार {name}! ही सुंदर सकाळ तुमच्या आयुष्यात आनंद आणि नवीन यश घेऊन येवो.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_morning_2.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_morning_mr_03_18.jpg",
+      "mediaType": "video",
+      "faithTag": "all",
+      "stateTags": [
+        "MH"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_morning_mr_03_18.mp4"
+    },
+    {
+      "id": "cf_20261212_morning_hi_01_16",
+      "pillar": "morning_festival",
+      "text": "शनिवार की यह हसीन सुबह आपके जीवन में नई ऊर्जा, अपार खुशियाँ और ईश्वर का आशीर्वाद लेकर आए।",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "saturday"
+      ],
+      "deityOrMoodBadge": "शुभ शनिवार",
+      "ribbonTitle": "शुभ शनिवार",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "शुभ शनिवार {name} जी! आपकी यह सुबह नई ऊर्जा और ढेर सारी खुशियों से भरी रहे।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_morning_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_morning_hi_01_16.jpg",
+      "mediaType": "video",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_morning_hi_01_16.mp4"
+    },
+    {
+      "id": "cf_20261212_morning_gu_02_17",
+      "pillar": "morning_festival",
+      "text": "શનિવારની આ સુંદર સવાર તમારા પરિવારમાં સુખ, શાંતિ અને નવી ઉર્જાનો સંચાર કરે એ જ અભ્યર્થના.",
+      "category": "morning",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "saturday",
+        "gujarati"
+      ],
+      "deityOrMoodBadge": "શુભ શનિવાર",
+      "ribbonTitle": "શુભ શનિવાર",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "શુભ શનિવાર {name}! આ આજની સુંદર સવાર તમારા જીવનમાં ખુશીઓ અને સકારાત્મકતા લાવે.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_morning_1.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_morning_gu_02_17.jpg",
+      "mediaType": "video",
+      "faithTag": "all",
+      "stateTags": [
+        "GJ"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_morning_gu_02_17.mp4"
+    },
+    {
+      "id": "cf_20261212_morning_en_in_04_19",
+      "pillar": "morning_festival",
+      "text": "May this Saturday morning bring fresh clarity, warmth to your family, and renewed energy for your goals.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "goodmorning",
+        "saturday"
+      ],
+      "deityOrMoodBadge": "Saturday Morning",
+      "ribbonTitle": "Saturday Morning",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Good morning {name}! Wishing you a peaceful and bright Saturday filled with warmth and energy.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_morning_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_morning_en_in_04_19.jpg",
+      "mediaType": "video",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_morning_en_in_04_19.mp4"
+    }
+  ]
 }

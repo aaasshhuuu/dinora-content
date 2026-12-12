@@ -3,7 +3,123 @@
   "bucket": "india_suvichar",
   "region": "india",
   "category": "suvichar",
-  "count": 0,
-  "updatedAt": "2026-12-12T12:20:31.094Z",
-  "quotes": []
+  "count": 3,
+  "updatedAt": "2026-12-12T13:54:49.846Z",
+  "quotes": [
+    {
+      "id": "cf_20261212_reality_hi_01_08",
+      "pillar": "life_reality",
+      "text": "बुरे वक्त में जब सब साथ छोड़ देते हैं, तब इंसान को समझ आता है कि खुद का आत्मविश्वास ही असली सहारा है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "life_reality",
+        "truth",
+        "self_respect",
+        "reflection",
+        "life",
+        "reality"
+      ],
+      "deityOrMoodBadge": "जीवन सत्य",
+      "ribbonTitle": "जीवन सत्य",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_2.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_reality_hi_01_08.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_reality_gu_02_09",
+      "pillar": "life_reality",
+      "text": "સમય અને પૈસા વધતા જ માણસનો સાચો સ્વભાવ બહાર આવે છે, મોંઘા કપડાં ક્યારેય ચારિત્ર્ય છુપાવી શકતા નથી.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "life_reality",
+        "truth",
+        "self_respect",
+        "reflection",
+        "reality",
+        "character"
+      ],
+      "deityOrMoodBadge": "જીવન સત્ય",
+      "ribbonTitle": "જીવન સત્ય",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_1.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_reality_gu_02_09.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "GJ"
+      ]
+    },
+    {
+      "id": "cf_20261212_reality_en_in_03_10",
+      "pillar": "life_reality",
+      "text": "You learn who is truly loyal when you no longer serve a purpose in their daily convenience.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "life_reality",
+        "truth",
+        "self_respect",
+        "reflection",
+        "loyalty",
+        "relationships"
+      ],
+      "deityOrMoodBadge": "Deep Truth",
+      "ribbonTitle": "Deep Truth",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/cf_20261212_reality_en_in_03_10.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    }
+  ]
 }

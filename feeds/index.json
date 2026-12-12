@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T12:46:49.053Z",
-  "totalQuotes": 0,
+  "updatedAt": "2026-12-12T13:56:47.721Z",
+  "totalQuotes": 27,
   "worlds": {
     "quotes": {
       "id": "quotes",
       "path": "dinora_feed_v1.json",
       "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/dinora_feed_v1.json",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "count": 19,
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "poetry": {
       "id": "poetry_shayari",
       "path": "feeds/poetry_shayari.json",
       "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/poetry_shayari.json",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:15:00.000Z"
+      "count": 12,
+      "updatedAt": "2026-12-12T13:56:47.721Z"
     },
     "memes": {
       "id": "memes_jokes",
@@ -30,86 +30,86 @@
       "path": "feeds/india_morning.json",
       "region": "india",
       "category": "morning",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "count": 4,
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "india_bhakti": {
       "path": "feeds/india_bhakti.json",
       "region": "india",
       "category": "bhakti",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "count": 4,
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "india_suvichar": {
       "path": "feeds/india_suvichar.json",
       "region": "india",
       "category": "suvichar",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "count": 3,
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "india_motivation": {
       "path": "feeds/india_motivation.json",
       "region": "india",
       "category": "motivation",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "count": 4,
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "india_festival": {
       "path": "feeds/india_festival.json",
       "region": "india",
       "category": "festival",
       "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "global_morning": {
       "path": "feeds/global_morning.json",
       "region": "global",
       "category": "morning",
       "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "global_motivation": {
       "path": "feeds/global_motivation.json",
       "region": "global",
       "category": "motivation",
       "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "global_mindset": {
       "path": "feeds/global_mindset.json",
       "region": "global",
       "category": "mindset",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "count": 4,
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "global_faith": {
       "path": "feeds/global_faith.json",
       "region": "global",
       "category": "faith",
       "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "mena_duas": {
       "path": "feeds/mena_duas.json",
       "region": "mena",
       "category": "duas",
       "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "india_videos": {
       "path": "feeds/india_videos.json",
       "region": "india",
       "category": "videos",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:20:31.094Z"
+      "count": 8,
+      "updatedAt": "2026-12-12T13:54:49.846Z"
     },
     "poetry_shayari": {
       "path": "feeds/poetry_shayari.json",
       "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/poetry_shayari.json",
       "region": "world_poetry",
       "category": "poetry_shayari",
-      "count": 0,
-      "updatedAt": "2026-12-12T12:15:00.000Z"
+      "count": 12,
+      "updatedAt": "2026-12-12T13:56:47.721Z"
     },
     "memes_jokes": {
       "path": "feeds/memes_jokes.json",

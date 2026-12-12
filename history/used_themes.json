@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T11:59:21.681Z",
+  "updatedAt": "2026-12-12T13:54:49.858Z",
   "retentionDays": 60,
   "entries": [
     {
@@ -8,185 +8,204 @@
       "visualStyleId": "marigold_parchment",
       "visualStyleName": "Festive Marigold Floral Art",
       "eventTitles": [],
-      "musicRagas": [
-        "Raga Bhupali",
-        "Warm Reflection Pad",
-        "Sunrise Pentatonic",
-        "Hijaz Serene",
-        "Raga Shivranjani"
+      "legendsUsed": [
+        "Chanakya",
+        "Ratan Tata",
+        "Marcus Aurelius",
+        "Elon Musk"
       ],
       "visualPrompts": [
         {
-          "slotKey": "hindu_daily",
-          "style": "marigold_parchment",
-          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles for Shaniwar Devotion, deep midnight sapphire and obsidian stone te"
+          "id": "cf_20261212_billionaire_global_01_01",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A minimal dark office overlooking a quiet harbor at dawn, a glowing chess piece sitting beside an open leather notebook., dark "
         },
         {
-          "slotKey": "suvichar_floral",
-          "style": "marigold_parchment",
-          "promptSummary": "Bright warm cream and antique gold Indian floral Crafto parchment artwork, bright warm ivory-cream handmade parchment framed around outer borders with fresh pink roses, b"
+          "id": "cf_20261212_billionaire_india_hi_02_02",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A serene modern glass architectural home nestled in lush forest hills under morning mist, symbolizing silent compound growth., "
         },
         {
-          "slotKey": "morning_india",
-          "style": "marigold_parchment",
-          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles, vibrant Indian Good Morning artwork, radiant golden dawn over sere"
+          "id": "cf_20261212_billionaire_india_en_03_03",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A solitary figure standing atop a glass skyscraper viewing the sunrise over a massive cityscape, representing equity ownership."
         },
         {
-          "slotKey": "dil_ki_baatein",
-          "style": "marigold_parchment",
-          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles, warm emotional Indian sunset and lotus Crafto artwork, serene mage"
+          "id": "cf_20261212_biography_chanakya_mr_04",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, An ancient scholar writing strategic blueprints on palm leaves by candlelight in a stone monastery, surrounded by maps., inspi"
         },
         {
-          "slotKey": "muslim_daily",
-          "style": "marigold_parchment",
-          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles, peaceful turquoise-emerald marble mosque veranda at Fajr dawn, glo"
+          "id": "cf_20261212_biography_ratan_tata_hi_05",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A classic vintage industrial executive desk with blueprints of automotive engineering lit by a warm dramatic spotlight., inspi"
         },
         {
-          "slotKey": "sikh_daily",
-          "style": "marigold_parchment",
-          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles, serene Sikh spiritual artwork, luminous golden-hour sunrise over t"
+          "id": "cf_20261212_biography_marcus_aurelius_en_global_06",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A marble bust of a Roman emperor standing quietly in a courtyard illuminated by soft golden morning sunlight., inspired by Mar"
         },
         {
-          "slotKey": "global_minimal",
-          "style": "marigold_parchment",
-          "promptSummary": "clean matte dark editorial photography, soft architectural shadows across dark charcoal stone and quiet misty Nordic pine silhouette at dusk, refined modern magazine edit"
+          "id": "cf_20261212_biography_elon_musk_en_global_07",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A futuristic rocket booster illuminated on a desert launch pad under a starry twilight sky, conveying extreme ambition., inspi"
+        },
+        {
+          "id": "cf_20261212_reality_hi_01_08",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A solitary silhouette walking along a mist-covered cobblestone path lined with glowing street lamps at dusk., soft rain"
+        },
+        {
+          "id": "cf_20261212_reality_gu_02_09",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, An ancient tree with deep roots standing strong against gentle rain, symbolising enduring character over outward displa"
+        },
+        {
+          "id": "cf_20261212_reality_en_in_03_10",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, Raindrops glistening on a solitary windowpane reflecting warm ambient golden lights of a peaceful evening room., soft r"
+        },
+        {
+          "id": "cf_20261212_reality_en_global_04_11",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A calm mountain lake perfectly reflecting snow-capped peaks under a silent blue morning sky, untouched by wind., soft r"
+        },
+        {
+          "id": "cf_20261212_bhakti_hindu_hi_01_12",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A brass diya burning softly in front of traditional marigold garlands inside a serene stone temple courtyard., luminous Indian Crafto devotional-festive digital art aesth"
+        },
+        {
+          "id": "cf_20261212_bhakti_hindu_gu_02_13",
+          "pillar": "bhakti_daily",
+          "promptSummary": "Golden temple oil lamps casting a warm glow on carved stone pillars decorated with fresh saffron flowers., luminous Indian Crafto devotional-festive digital art aesthetic"
+        },
+        {
+          "id": "cf_20261212_bhakti_muslim_ur_03_14",
+          "pillar": "bhakti_daily",
+          "promptSummary": "Soft dawn light filtering through elegant arched marble windows of a peaceful mosque interior overlooking green courtyards., luminous Indian Crafto devotional-festive dig"
+        },
+        {
+          "id": "cf_20261212_bhakti_sikh_pa_04_15",
+          "pillar": "bhakti_daily",
+          "promptSummary": "Golden reflection of a majestic holy sarovar under a warm morning sky surrounded by pristine white marble structures., luminous Indian Crafto devotional-festive digital a"
+        },
+        {
+          "id": "cf_20261212_morning_hi_01_16",
+          "pillar": "morning_festival",
+          "promptSummary": "Sunbeams illuminating a peaceful home balcony adorned with blooming marigolds and a steaming cup of tea., luminous Indian Crafto devotional-festive digital art aesthetic,"
+        },
+        {
+          "id": "cf_20261212_morning_gu_02_17",
+          "pillar": "morning_festival",
+          "promptSummary": "Golden sunlight pouring over green garden leaves with morning dew droplets shimmering like diamonds in daylight., luminous Indian Crafto devotional-festive digital art ae"
+        },
+        {
+          "id": "cf_20261212_morning_mr_03_18",
+          "pillar": "morning_festival",
+          "promptSummary": "A rustic Indian courtyard lit by golden dawn sunrise, featuring fresh rangoli and a traditional brass lamp., luminous Indian Crafto devotional-festive digital art aesthet"
+        },
+        {
+          "id": "cf_20261212_morning_en_in_04_19",
+          "pillar": "morning_festival",
+          "promptSummary": "Golden rays beaming through green window blinds into a cozy sunlit room with fresh flowers on a table., luminous Indian Crafto devotional-festive digital art aesthetic, c"
         }
       ],
       "quoteOpenings": [
         {
-          "slotKey": "hindu_daily",
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_global",
+          "opening": "True wealth is built in silence"
+        },
+        {
+          "pillar": "billionaire_mindset",
           "languageCode": "hi",
-          "opening": "शनिवार की पावन सुबह सच्चे कर्म"
+          "opening": "असली संपत्ति शोर मचाने से नहीं,"
         },
         {
-          "slotKey": "hindu_daily",
-          "languageCode": "gu",
-          "opening": "શનિવારની આ પવિત્ર સવારે સત્કર્મ અને"
-        },
-        {
-          "slotKey": "hindu_daily",
-          "languageCode": "mr",
-          "opening": "शनिवारच्या या मंगल सकाळी प्रामाणिक कर्म"
-        },
-        {
-          "slotKey": "hindu_daily",
-          "languageCode": "ta",
-          "opening": "சனிக்கிழமை இந்த புனித காலையில் நேர்மையுடன் செயல்படுங்கள்,"
-        },
-        {
-          "slotKey": "hindu_daily",
+          "pillar": "billionaire_mindset",
           "languageCode": "en_in",
-          "opening": "On this sacred Saturday morning, walk"
+          "opening": "While the crowd chases luxury to"
         },
         {
-          "slotKey": "suvichar_floral",
-          "languageCode": "hi",
-          "opening": "गेंदे के फूलों की तरह जीवन"
-        },
-        {
-          "slotKey": "suvichar_floral",
-          "languageCode": "gu",
-          "opening": "ગલગોટાના ફૂલ જેવું સરળ અને મહેકતું"
-        },
-        {
-          "slotKey": "suvichar_floral",
+          "pillar": "legends_biography",
           "languageCode": "mr",
-          "opening": "झेंडूच्या फुलांसारखे साधे आणि प्रसन्न व्यक्तिमत्त्व"
+          "opening": "नंदाच्या दरबारातील अपमानानंतर चाणक्यांनी क्रोधाला शस्त्र"
         },
         {
-          "slotKey": "suvichar_floral",
-          "languageCode": "en_in",
-          "opening": "Like fresh marigold blooms at dawn,"
-        },
-        {
-          "slotKey": "morning_india",
+          "pillar": "legends_biography",
           "languageCode": "hi",
-          "opening": "सुनहरी धूप और ताजे फूलों की"
+          "opening": "फोर्ड द्वारा हुए अपमान को रतन"
         },
         {
-          "slotKey": "morning_india",
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "Amid devastating plague and betrayal, Marcus"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "Facing imminent bankruptcy in 2008, Musk"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "hi",
+          "opening": "बुरे वक्त में जब सब साथ"
+        },
+        {
+          "pillar": "life_reality",
           "languageCode": "gu",
-          "opening": "સોનેરી સવાર અને તાજા ફૂલોની સુગંધ"
+          "opening": "સમય અને પૈસા વધતા જ માણસનો"
         },
         {
-          "slotKey": "morning_india",
-          "languageCode": "mr",
-          "opening": "कोवळ्या उन्हात बहरलेल्या फुलांप्रमाणे तुमचा आजचा"
-        },
-        {
-          "slotKey": "morning_india",
-          "languageCode": "bn",
-          "opening": "সোনালি রোদ আর গাঁদা ফুলের স্নিগ্ধ"
-        },
-        {
-          "slotKey": "morning_india",
+          "pillar": "life_reality",
           "languageCode": "en_in",
-          "opening": "May the golden morning light and"
+          "opening": "You learn who is truly loyal"
         },
         {
-          "slotKey": "dil_ki_baatein",
+          "pillar": "life_reality",
+          "languageCode": "en_global",
+          "opening": "Silence and distance are often the"
+        },
+        {
+          "pillar": "bhakti_daily",
           "languageCode": "hi",
-          "opening": "हर बड़ा बदलाव एक छोटे से"
+          "opening": "शनिवार के पावन अवसर पर संकटमोचन"
         },
         {
-          "slotKey": "dil_ki_baatein",
+          "pillar": "bhakti_daily",
+          "languageCode": "gu",
+          "opening": "શનિવારના પવિત્ર દિવસે હનુમાનજી અને શનિદેવની"
+        },
+        {
+          "pillar": "bhakti_daily",
           "languageCode": "ur",
-          "opening": "اپنے حوصلوں کو کبھی کمزور نہ"
+          "opening": "صبر اور توکل سے ہر مشکل"
         },
         {
-          "slotKey": "dil_ki_baatein",
-          "languageCode": "mr",
-          "opening": "स्वतःवरचा विश्वास आणि प्रामाणिक कष्ट कधीच"
-        },
-        {
-          "slotKey": "dil_ki_baatein",
-          "languageCode": "en_in",
-          "opening": "Quiet consistency always outlasts noisy haste;"
-        },
-        {
-          "slotKey": "muslim_daily",
-          "languageCode": "ur",
-          "opening": "صبح کا آغاز شکر اور صبر"
-        },
-        {
-          "slotKey": "muslim_daily",
-          "languageCode": "hi",
-          "opening": "हर नई सुबह शुक्र और सब्र"
-        },
-        {
-          "slotKey": "muslim_daily",
-          "languageCode": "en_in",
-          "opening": "Begin this Saturday with quiet shukr"
-        },
-        {
-          "slotKey": "sikh_daily",
+          "pillar": "bhakti_daily",
           "languageCode": "pa",
-          "opening": "ਸਤਿਗੁਰੂ ਦੇ ਭਾਣੇ ਵਿੱਚ ਚੜ੍ਹਦੀ ਕਲਾ"
+          "opening": "ਵਾਹਿਗੁਰੂ ਜੀ ਦੇ ਭਾਣੇ ਵਿੱਚ ਰਹਿ"
         },
         {
-          "slotKey": "sikh_daily",
+          "pillar": "morning_festival",
           "languageCode": "hi",
-          "opening": "वाहेगुरु के सिमरन और चढ़दी कला"
+          "opening": "शनिवार की यह हसीन सुबह आपके"
         },
         {
-          "slotKey": "sikh_daily",
+          "pillar": "morning_festival",
+          "languageCode": "gu",
+          "opening": "શનિવારની આ સુંદર સવાર તમારા પરિવારમાં"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "mr",
+          "opening": "शनिवारच्या या प्रसन्न सकाळी तुमच्या आयुष्यात"
+        },
+        {
+          "pillar": "morning_festival",
           "languageCode": "en_in",
-          "opening": "Walk into this morning with Waheguru"
-        },
-        {
-          "slotKey": "global_minimal",
-          "languageCode": "en_global",
-          "opening": "Clear your attention before you fill"
-        },
-        {
-          "slotKey": "global_minimal",
-          "languageCode": "en_global",
-          "opening": "Keep less on your desk and"
-        },
-        {
-          "slotKey": "global_minimal",
-          "languageCode": "en_global",
-          "opening": "Notice the quiet gifts already beside"
+          "opening": "May this Saturday morning bring fresh"
         }
       ]
     }

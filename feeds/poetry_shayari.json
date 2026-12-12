@@ -2,8 +2,8 @@
   "version": 1,
   "bucket": "poetry_shayari",
   "category": "poetry_shayari",
-  "count": 0,
-  "updatedAt": "2026-12-12T12:15:00.000Z",
+  "count": 12,
+  "updatedAt": "2026-12-12T13:56:47.721Z",
   "categories": [
     "broken_heart",
     "ishq",
@@ -23,5 +23,404 @@
     "mr",
     "pa"
   ],
-  "items": []
+  "audioTracks": [
+    {
+      "id": "real_reality_media_daily_2026_12_12_audio_reality_6_mp3",
+      "pillar": "reality",
+      "mood": "reality",
+      "category": "suvichar",
+      "title": "Life Reflection · guitar   mellow   beat   20221122   128596",
+      "subtitle": "SoundSafari CC0 · CC0",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_6.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_6.mp3",
+      "languageCode": "hi",
+      "durationLabel": "0:15",
+      "license": "cc0",
+      "origin": "soundsafari",
+      "isProcedural": false
+    },
+    {
+      "id": "real_poetry_media_daily_2026_12_12_audio_poetry_1_mp3",
+      "pillar": "poetry",
+      "mood": "poetry",
+      "category": "poetry",
+      "title": "Mehfil Acoustic · Peaceful Simple Piano",
+      "subtitle": "Openverse CC0 · CC0",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_1.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_1.mp3",
+      "languageCode": "hi",
+      "durationLabel": "0:15",
+      "license": "cc0",
+      "origin": "openverse",
+      "isProcedural": false
+    },
+    {
+      "id": "real_poetry_media_daily_2026_12_12_audio_poetry_3_mp3",
+      "pillar": "poetry",
+      "mood": "poetry",
+      "category": "poetry",
+      "title": "Mehfil Acoustic · Emotional Piano Riff",
+      "subtitle": "Openverse CC0 · CC0",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_3.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_3.mp3",
+      "languageCode": "hi",
+      "durationLabel": "0:15",
+      "license": "cc0",
+      "origin": "openverse",
+      "isProcedural": false
+    },
+    {
+      "id": "real_poetry_media_daily_2026_12_12_audio_poetry_2_mp3",
+      "pillar": "poetry",
+      "mood": "poetry",
+      "category": "poetry",
+      "title": "Mehfil Acoustic · A Melancholic Existence",
+      "subtitle": "Openverse CC0 · CC0",
+      "audioUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_2.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_2.mp3",
+      "languageCode": "hi",
+      "durationLabel": "0:15",
+      "license": "cc0",
+      "origin": "openverse",
+      "isProcedural": false
+    }
+  ],
+  "items": [
+    {
+      "id": "po_20261212_cls_rumi_seeking_en",
+      "text": "What you seek is seeking you;\nKeep walking the silent road until the veil dissolves.",
+      "poetryCategory": "classic_legends",
+      "category": "classic_legends",
+      "languageCode": "en_global",
+      "writerName": "Rumi",
+      "author": "Rumi",
+      "isClassicLegend": true,
+      "sourceWork": "Fihi Ma Fihi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "classic_legends",
+        "en_global"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_1.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_cls_rumi_seeking_en.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_cls_ghalib_bazicha_hi",
+      "text": "बाज़ीचा-ए-अत्फ़ाल है दुनिया मेरे आगे\nहोता है शब-ओ-रोज़ तमाशा मेरे आगे",
+      "poetryCategory": "classic_legends",
+      "category": "classic_legends",
+      "languageCode": "hi",
+      "writerName": "Mirza Ghalib",
+      "author": "Mirza Ghalib",
+      "isClassicLegend": true,
+      "sourceWork": "Diwan-e-Ghalib",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "classic_legends",
+        "hi"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_3.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_cls_ghalib_bazicha_hi.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_cls_dickinson_heart",
+      "text": "If I can stop one heart from breaking,\nI shall not live in vain.",
+      "poetryCategory": "english_poetry",
+      "category": "english_poetry",
+      "languageCode": "en_global",
+      "writerName": "Emily Dickinson",
+      "author": "Emily Dickinson",
+      "isClassicLegend": true,
+      "sourceWork": "Poems (1890)",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "english_poetry",
+        "en_global"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_2.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_cls_dickinson_heart.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_tanhaai_hi_04",
+      "text": "खिड़की के बाहर बारिश ने अपनी सदा बदल ली,\nकमरे की तन्हाई ने फिर से जगह बदल ली,\nहमने तो बस ख़ामोशी से चादर ओढ़ ली थी,\nयादों ने रात के सन्नाटे में हवा बदल ली।",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "languageCode": "hi",
+      "writerName": "अमीर 'सफ़र'",
+      "author": "अमीर 'सफ़र'",
+      "isClassicLegend": false,
+      "defaultTemplateId": "monsoon_mist",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "tanhaai",
+        "hi",
+        "solitude",
+        "rain"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_6.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_tanhaai_hi_04.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_attitude_ur_05",
+      "text": "ہم اپنی راہ خود بنتے ہیں پتھر کاٹ کر یارو\nکسی کے نقشِ پا پر چل کے ہم منزل نہیں پاتے",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "languageCode": "ur",
+      "writerName": "ساحر 'عزم'",
+      "author": "ساحر 'عزم'",
+      "isClassicLegend": false,
+      "defaultTemplateId": "new_year_noir",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "attitude",
+        "ur",
+        "resilience",
+        "pride"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_6.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_attitude_ur_05.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_dosti_en_in_06",
+      "text": "Two chipped ceramic cups cooling on a monsoon terrace,\nHalf a sentence finished without either of us speaking,\nSome friendships do not ask for grand promises,\nThey simply hold the umbrella steady when the sky gives way.",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "languageCode": "en_in",
+      "writerName": "Kabir Sen",
+      "author": "Kabir Sen",
+      "isClassicLegend": false,
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "dosti",
+        "en_in",
+        "friendship",
+        "monsoon"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_6.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_dosti_en_in_06.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_broken_heart_gu_07",
+      "text": "શબ્દોની વચ્ચે જે મૌન રહી ગયું,\nએ જ તો આખરે આંસુ બની વહી ગયું,\nતૂટેલા અરીસામાં ચેહરો નથી શોધતા અમે,\nબસ એક અધૂરું સપનું પાંપણમાં રહી ગયું.",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "languageCode": "gu",
+      "writerName": "આરવ 'નિરવ'",
+      "author": "આરવ 'નિરવ'",
+      "isClassicLegend": false,
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "broken_heart",
+        "gu",
+        "heartbreak",
+        "silence"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_1.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_broken_heart_gu_07.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_ishq_mr_08",
+      "text": "तुझ्या नावाची सांज माझ्या दाराशी रेंगाळते,\nचांदण्यांच्या उजेडात तुझीच आठवण जागी राहते,\nशब्द थकतात तेव्हा मौनच सारं काही बोलून जातं,\nहृदयाच्या कोपऱ्यात तुझं अस्तित्व अखंड तेवत राहते.",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "languageCode": "mr",
+      "writerName": "सानवी 'सांज'",
+      "author": "सानवी 'सांज'",
+      "isClassicLegend": false,
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "ishq",
+        "mr",
+        "love",
+        "twilight"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_3.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_ishq_mr_08.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_zindagi_pa_09",
+      "text": "ਧੁੱਪਾਂ ਤੇ ਛਾਵਾਂ ਦੇ ਵਿਚਕਾਰ ਸਫ਼ਰ ਚਲਦਾ ਰਿਹਾ,\nਹਰ ਮੋੜ ਤੇ ਵਕਤ ਆਪਣਾ ਰੰਗ ਬਦਲਦਾ ਰਿਹਾ,\nਜ਼ਿੰਦਗੀ ਨੇ ਸਿਖਾਇਆ ਕਿ ਰੁਕਣਾ ਮੰਜ਼ਿਲ ਨਹੀਂ ਹੁੰਦੀ,\nਡਿੱਗ ਕੇ ਉੱਠਣ ਵਾਲਾ ਹੀ ਸਿਤਾਰਿਆਂ ਵਾਂਗ ਬਲਦਾ ਰਿਹਾ।",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "languageCode": "pa",
+      "writerName": "ਗੁਰਪ੍ਰੀਤ 'ਸਫ਼ਰ'",
+      "author": "ਗੁਰਪ੍ਰੀਤ 'ਸਫ਼ਰ'",
+      "isClassicLegend": false,
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "zindagi",
+        "pa",
+        "life",
+        "journey"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_6.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_zindagi_pa_09.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_english_poetry_en_global_10",
+      "text": "We measure time in half-burnt candles,\nin letters folded twice and never sent,\nand somewhere between midnight and frost,\nwe learn how quiet survival really is.",
+      "poetryCategory": "english_poetry",
+      "category": "english_poetry",
+      "languageCode": "en_global",
+      "writerName": "Eleanor Vale",
+      "author": "Eleanor Vale",
+      "isClassicLegend": false,
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "english_poetry",
+        "en_global",
+        "minimalist",
+        "winter"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_2.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_english_poetry_en_global_10.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_ishq_hi_11",
+      "text": "तुम्हारे ज़िक्र से ही शाम में संदल सी ख़ुशबू है,\nहवा के हर झोंके में कोई अनकही गुफ़्तगू है,\nइश्क़ वो नहीं जो लफ़्ज़ों की महफ़िल में शोर करे,\nये तो बंद आँखों में ठहरा हुआ एक शांत जुगनू है।",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "languageCode": "hi",
+      "writerName": "ज़ोया 'किरण'",
+      "author": "ज़ोया 'किरण'",
+      "isClassicLegend": false,
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "ishq",
+        "hi",
+        "romance",
+        "fireflies"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_poetry_1.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_ishq_hi_11.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_zindagi_ur_12",
+      "text": "شامِ حیات ڈھلتی رہی بے صدا یہاں\nہر موڑ پر ملا ہمیں اک نیا امتحاں یہاں\nپھر بھی چراغِ آرزو ہم نے بجھنے نہ دیا\nطوفان میں بھی ڈھونڈ لی اپنی جگہ یہاں",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "languageCode": "ur",
+      "writerName": "فراز 'نور'",
+      "author": "فراز 'نور'",
+      "isClassicLegend": false,
+      "defaultTemplateId": "parchment",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "zindagi",
+        "ur",
+        "life",
+        "lantern"
+      ],
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/audio_reality_6.mp3",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/poetry/2026-12-12/po_20261212_zindagi_ur_12.jpg",
+      "mediaType": "image"
+    }
+  ]
 }
