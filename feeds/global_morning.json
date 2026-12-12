@@ -3,9 +3,37 @@
   "bucket": "global_morning",
   "region": "global",
   "category": "morning",
-  "count": 1,
-  "updatedAt": "2026-12-12T07:40:37.139Z",
+  "count": 2,
+  "updatedAt": "2026-12-12T07:57:40.537Z",
   "quotes": [
+    {
+      "id": "cf_20261212_global_minimal_en_global_26",
+      "text": "Simplify what fills your hours so your mind has room to breathe, notice beauty, and rest without guilt.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "stillness",
+        "simplicity"
+      ],
+      "deityOrMoodBadge": "Quiet Living",
+      "ribbonTitle": "Quiet Living",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Wishing you a calm Saturday from {name}. Leave space for stillness today, and let simple moments feel enough.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
     {
       "id": "cf_20261212_global_minimal_en_global_20",
       "text": "Simplify your thoughts, declutter your ambitions, and find quiet contentment in the present moment as it unfolds right now.",

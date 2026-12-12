@@ -3,8 +3,8 @@
   "bucket": "india_motivation",
   "region": "india",
   "category": "motivation",
-  "count": 1,
-  "updatedAt": "2026-12-12T07:40:37.139Z",
+  "count": 5,
+  "updatedAt": "2026-12-12T07:57:40.537Z",
   "quotes": [
     {
       "id": "cf_20261212_motivation_india_en_in_18",
@@ -42,6 +42,154 @@
       "ribbonTitle": "Daily Suvichar",
       "visualStyle": "desi_classic",
       "voiceScriptTemplate": "Daily Suvichar! Warm morning greetings from {name}. May your day be filled with peace and positivity."
+    },
+    {
+      "id": "cf_20261212_dil_ki_baatein_ur_16",
+      "text": "حوصلہ بلند ہو تو اندھیری راتیں بھی گزر جاتی ہیں، بس اپنے خوابوں پر یقین اور قدموں میں ثبات رکھیں۔",
+      "category": "motivation",
+      "languageCode": "ur",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "dil_ki_baatein",
+        "motivation",
+        "heartfelt",
+        "sunset",
+        "urdu",
+        "courage"
+      ],
+      "deityOrMoodBadge": "دل کی باتیں",
+      "ribbonTitle": "دل کی باتیں",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "خوبصورت صبح کے ساتھ {name} کی طرف سے آداب۔ ہمت اور یقین کے ساتھ آج کا دن شروع کریں۔",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "DL",
+        "TE",
+        "JK",
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261212_dil_ki_baatein_mr_17",
+      "text": "मनापासून घेतलेली मेहनत कधीच वाया जात नाही, योग्य वेळ आल्यावर तिचे सुंदर फळ नक्कीच आपल्या हातात येते.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "dil_ki_baatein",
+        "motivation",
+        "heartfelt",
+        "sunset",
+        "marathi",
+        "effort"
+      ],
+      "deityOrMoodBadge": "मनापासून शब्द",
+      "ribbonTitle": "मनापासून शब्द",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "मनापासून {name} कडून तुम्हाला शुभेच्छा. स्वतःवर विश्वास ठेवा आणि आजच्या दिवसाची सुरुवात मोठ्या उत्साहाने करा.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261212_dil_ki_baatein_hi_15",
+      "text": "जो लोग खुद पर भरोसा रखकर धीरे-धीरे आगे बढ़ते हैं, वक्त एक दिन उनकी मेहनत को जरूर सलाम करता है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "dil_ki_baatein",
+        "motivation",
+        "heartfelt",
+        "sunset",
+        "hindi",
+        "selfbelief"
+      ],
+      "deityOrMoodBadge": "दिल की बातें",
+      "ribbonTitle": "दिल की बातें",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "दिल से {name} की तरफ से आपको सुप्रभात। खुद पर भरोसा रखें, आज का दिन आपके लिए खास होगा।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_dil_ki_baatein_en_in_18",
+      "text": "Never doubt how far small, sincere efforts can take you when your heart stays steady through quiet days.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "dil_ki_baatein",
+        "motivation",
+        "heartfelt",
+        "sunset",
+        "growth",
+        "perseverance"
+      ],
+      "deityOrMoodBadge": "Heartfelt Note",
+      "ribbonTitle": "Heartfelt Note",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Warm wishes from {name}. Keep trusting your quiet efforts today, because meaningful growth always begins with small steps.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T07:40:37.139Z",
+  "updatedAt": "2026-12-12T07:57:40.537Z",
   "templates": [
     {
       "id": "festive_gold",
@@ -372,7 +372,1080 @@
       "textPlacement": "bottom"
     }
   ],
+  "audioTracks": [
+    {
+      "id": "bed_20261212_hindu_daily",
+      "slotKey": "hindu_daily",
+      "mood": "bhakti",
+      "raga": "Raga Bhupali",
+      "titleHi": "भक्ति धुन (राग भूपाली)",
+      "titleEn": "Bhakti Devotional (Raga Bhupali)",
+      "label": "भक्ति धुन (राग भूपाली) · Bhakti Devotional (Raga Bhupali)",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "durationSec": 10,
+      "publishDate": "2026-12-12",
+      "isProcedural": true
+    },
+    {
+      "id": "bed_20261212_suvichar_floral",
+      "slotKey": "suvichar_floral",
+      "mood": "suvichar",
+      "raga": "Warm Reflection Pad",
+      "titleHi": "सुविचार धुन (कोमल राग)",
+      "titleEn": "Warm Reflection (Warm Reflection Pad)",
+      "label": "सुविचार धुन (कोमल राग) · Warm Reflection (Warm Reflection Pad)",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/suvichar_floral_bed.mp3",
+      "durationSec": 10,
+      "publishDate": "2026-12-12",
+      "isProcedural": true
+    },
+    {
+      "id": "bed_20261212_morning_india",
+      "slotKey": "morning_india",
+      "mood": "morning",
+      "raga": "Sunrise Pentatonic",
+      "titleHi": "सुप्रभात धुन (प्रभात पंचम)",
+      "titleEn": "Morning Sunrise (Sunrise Pentatonic)",
+      "label": "सुप्रभात धुन (प्रभात पंचम) · Morning Sunrise (Sunrise Pentatonic)",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "durationSec": 10,
+      "publishDate": "2026-12-12",
+      "isProcedural": true
+    },
+    {
+      "id": "bed_20261212_dil_ki_baatein",
+      "slotKey": "dil_ki_baatein",
+      "mood": "suvichar",
+      "raga": "Warm Reflection Pad",
+      "titleHi": "सुविचार धुन (कोमल राग)",
+      "titleEn": "Warm Reflection (Warm Reflection Pad)",
+      "label": "सुविचार धुन (कोमल राग) · Warm Reflection (Warm Reflection Pad)",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein_bed.mp3",
+      "durationSec": 10,
+      "publishDate": "2026-12-12",
+      "isProcedural": true
+    },
+    {
+      "id": "bed_20261212_muslim_daily",
+      "slotKey": "muslim_daily",
+      "mood": "islamic",
+      "raga": "Hijaz Serene",
+      "titleHi": "नूरानी दुआ धुन (नूरानी दुआ)",
+      "titleEn": "Serene Dua Ambient (Hijaz Serene)",
+      "label": "नूरानी दुआ धुन (नूरानी दुआ) · Serene Dua Ambient (Hijaz Serene)",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily_bed.mp3",
+      "durationSec": 10,
+      "publishDate": "2026-12-12",
+      "isProcedural": true
+    },
+    {
+      "id": "bed_20261212_sikh_daily",
+      "slotKey": "sikh_daily",
+      "mood": "bhakti",
+      "raga": "Raga Shivranjani",
+      "titleHi": "भक्ति धुन (राग शिवरंजनी)",
+      "titleEn": "Bhakti Devotional (Raga Shivranjani)",
+      "label": "भक्ति धुन (राग शिवरंजनी) · Bhakti Devotional (Raga Shivranjani)",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily_bed.mp3",
+      "durationSec": 10,
+      "publishDate": "2026-12-12",
+      "isProcedural": true
+    },
+    {
+      "id": "bed_20261212_global_minimal",
+      "slotKey": "global_minimal",
+      "mood": "suvichar",
+      "raga": "Warm Reflection Pad",
+      "titleHi": "सुविचार धुन (कोमल राग)",
+      "titleEn": "Warm Reflection (Warm Reflection Pad)",
+      "label": "सुविचार धुन (कोमल राग) · Warm Reflection (Warm Reflection Pad)",
+      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "durationSec": 10,
+      "publishDate": "2026-12-12",
+      "isProcedural": true
+    }
+  ],
   "quotes": [
+    {
+      "id": "cf_20261212_hindu_daily_hi_01_1",
+      "text": "शनिदेव की कृपा और सत्य के मार्ग पर चलने का धैर्य आपके जीवन के हर अंधकार को उजाले में बदल दे।",
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shaniwar",
+        "devotion",
+        "blessing"
+      ],
+      "deityOrMoodBadge": "जय शनि देव",
+      "ribbonTitle": "जय शनि देव",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "शनिवार की पावन सुबह {name} की ओर से आपको प्रणाम। प्रभु कृपा से आपका दिन मंगलमय हो।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_hindu_daily_gu_02_1",
+      "text": "શનિદેવની કૃપા અને સાચા કર્મનો સંગાથ તમારા જીવનની દરેક મુશ્કેલીને દૂર કરી અપાર શાંતિ અને સમૃદ્ધિ આપશે.",
+      "category": "bhakti",
+      "languageCode": "gu",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shaniwar",
+        "gujarati",
+        "faith"
+      ],
+      "deityOrMoodBadge": "જય શનિદેવ",
+      "ribbonTitle": "જય શનિદેવ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "શનિવારની આ પાવન સવારે {name} તરફથી આપને સુપ્રભાત. શનિદેવની કૃપાથી આપનો આજનો દિવસ શુભ રહે.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "GJ"
+      ]
+    },
+    {
+      "id": "cf_20261212_hindu_daily_mr_03_1",
+      "text": "शनिदेवांच्या कृपेने आणि प्रामाणिक कष्टाच्या बळावर तुमच्या जीवनातील प्रत्येक संकटावर मात करून यशाचा नवा मार्ग नक्कीच उजळेल.",
+      "category": "bhakti",
+      "languageCode": "mr",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shaniwar",
+        "marathi",
+        "devotion"
+      ],
+      "deityOrMoodBadge": "जय शनिदेव",
+      "ribbonTitle": "जय शनिदेव",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "शनिवारच्या या मंगल सकाळी {name} कडून तुम्हाला सप्रेम नमस्कार. शनिदेवांच्या कृपेने तुमचा आजचा दिवस सुखकर होवो.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261212_hindu_daily_ta_04_1",
+      "text": "சனி பகவானின் அருளாலும் நேர்மையான உழைப்பாலும் உங்கள் வாழ்வில் உள்ள தடைகள் அனைத்தும் நீங்கி நன்மைகளும் அமைதியும் பெருகட்டும்.",
+      "category": "bhakti",
+      "languageCode": "ta",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "saturday",
+        "tamil",
+        "blessing"
+      ],
+      "deityOrMoodBadge": "சனி பகவான் அருள்",
+      "ribbonTitle": "சனி பகவான் அருள்",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "இந்த இனிய சனிக்கிழமை காலையில் {name} சார்பாக இனிய வணக்கம். இறையருளால் உங்கள் நாள் சிறப்பாக அமையட்டும்.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "TN"
+      ]
+    },
+    {
+      "id": "cf_20261212_hindu_daily_en_in_05_1",
+      "text": "May Lord Shani bless your Saturday with steady patience, honest strength, and quiet grace to overcome every hurdle peacefully.",
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shaniwar",
+        "saturday",
+        "devotion"
+      ],
+      "deityOrMoodBadge": "Shaniwar Blessings",
+      "ribbonTitle": "Shaniwar Blessings",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Warm Saturday morning greetings from {name}. May Lord Shani bless your path with calm strength and peace.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
+    {
+      "id": "cf_20261212_suvichar_floral_hi_06",
+      "text": "फूलों की तरह खिलने के लिए कांटों के बीच भी मुस्कुराना और हर परिस्थिति में शांत रहना सीखना पड़ता है।",
+      "category": "suvichar",
+      "languageCode": "hi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "wisdom",
+        "floral",
+        "crafto",
+        "positivity"
+      ],
+      "deityOrMoodBadge": "आज का सुविचार",
+      "ribbonTitle": "आज का सुविचार",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "इस सुंदर सुबह में {name} की तरफ से आपको सुप्रभात। एक सकारात्मक विचार के साथ अपना दिन शुरू करें।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/suvichar_floral_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/suvichar_floral.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_suvichar_floral_gu_07",
+      "text": "જે વ્યક્તિ બીજાના જીવનમાં ખુશીના ફૂલ ખીલાવે છે, તેના પોતાના આંગણામાં ક્યારેય સુખ અને શાંતિની કમી નથી આવતી.",
+      "category": "suvichar",
+      "languageCode": "gu",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "wisdom",
+        "floral",
+        "crafto",
+        "gujarati",
+        "kindness"
+      ],
+      "deityOrMoodBadge": "આજનો સુવિચાર",
+      "ribbonTitle": "આજનો સુવિચાર",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "આ સુંદર સવારે {name} તરફથી આપને પ્રેમભર્યા સુપ્રભાત. આપનો આજનો દિવસ ઉત્સાહ અને આનંદથી ભરેલો રહે.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/suvichar_floral_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/suvichar_floral.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "GJ"
+      ]
+    },
+    {
+      "id": "cf_20261212_suvichar_floral_mr_08",
+      "text": "चांगले विचार आणि गोड शब्द आयुष्याच्या बागेला नेहमीच सुगंधित ठेवतात, म्हणून प्रत्येक दिवस सकारात्मक मनाने जगला पाहिजे.",
+      "category": "suvichar",
+      "languageCode": "mr",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "wisdom",
+        "floral",
+        "crafto",
+        "marathi",
+        "positivity"
+      ],
+      "deityOrMoodBadge": "आजचा सुविचार",
+      "ribbonTitle": "आजचा सुविचार",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "या सुंदर सकाळी {name} कडून तुम्हाला गोड सुप्रभात. सकारात्मक विचारांनी तुमचा आजचा दिवस आनंदी आणि यशस्वी जावो.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/suvichar_floral_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/suvichar_floral.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261212_suvichar_floral_en_in_09",
+      "text": "A gentle heart and patient mind bloom quietly in every season, spreading warmth without asking anything in return.",
+      "category": "suvichar",
+      "languageCode": "en_in",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "suvichar",
+        "wisdom",
+        "floral",
+        "crafto",
+        "thoughtful",
+        "warmth"
+      ],
+      "deityOrMoodBadge": "Daily Thought",
+      "ribbonTitle": "Daily Thought",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Sending warm morning wishes from {name}. May today bring gentle smiles and quiet peace into your life.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/suvichar_floral_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/suvichar_floral.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
+    {
+      "id": "cf_20261212_morning_india_hi_10",
+      "text": "ताजी हवा, सुनहरी धूप और अपनों की मुस्कान के साथ शुरू हुई यह सुबह आपके जीवन में नई उम्मीदें लाए।",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "happiness"
+      ],
+      "deityOrMoodBadge": "शुभ प्रभात",
+      "ribbonTitle": "शुभ प्रभात",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "इस प्यारी सुबह में {name} की ओर से आपको सुप्रभात। आपका आज का दिन खुशियों से भरा हो।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_morning_india_gu_11",
+      "text": "સવારના આછા તડકાની જેમ તમારા જીવનમાં પણ નવી આશા, ઉત્સાહ અને અપાર સુખનું અજવાળું હંમેશા ફેલાયેલું રહે.",
+      "category": "morning",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "gujarati",
+        "sunshine"
+      ],
+      "deityOrMoodBadge": "શુભ સવાર",
+      "ribbonTitle": "શુભ સવાર",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "આ તાજી સવારે {name} તરફથી આપને શુભ સવાર. ઈશ્વર કરે આપનો આજનો દિવસ ખૂબ આનંદમય રહે.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "GJ"
+      ]
+    },
+    {
+      "id": "cf_20261212_morning_india_mr_12",
+      "text": "उगवणाऱ्या सूर्यासोबत तुमच्या आयुष्यात नवी ऊर्जा, उत्तम आरोग्य आणि मनाला हवी असलेली शांतता आज नक्की नांदो.",
+      "category": "morning",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "marathi",
+        "wellness"
+      ],
+      "deityOrMoodBadge": "शुभ सकाळ",
+      "ribbonTitle": "शुभ सकाळ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "या प्रसन्न सकाळी {name} कडून तुम्हाला शुभेच्छा. तुमचा आजचा संपूर्ण दिवस आरोग्य, सुख आणि आनंदाने भरलेला असो.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261212_morning_india_bn_13",
+      "text": "শীতের মিষ্টি রোদ আর শান্ত সকালের এই আলো আপনার সারাদিনকে ভরিয়ে তুলুক আনন্দ, সুস্বাস্থ্য আর নতুন আশায়।",
+      "category": "morning",
+      "languageCode": "bn",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "bengali",
+        "winter"
+      ],
+      "deityOrMoodBadge": "শুভ সকাল",
+      "ribbonTitle": "শুভ সকাল",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "শনিবারের এই মিষ্টি সকালে {name}-এর পক্ষ থেকে জানাই শুভ সকাল। আপনার আজকের দিনটি ভীষণ আনন্দে কাটুক।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "WB",
+        "AS"
+      ]
+    },
+    {
+      "id": "cf_20261212_morning_india_en_in_14",
+      "text": "Wake up with a grateful heart, sip your morning tea slowly, and welcome this Saturday with quiet confidence.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "saturday",
+        "gratitude"
+      ],
+      "deityOrMoodBadge": "Good Morning",
+      "ribbonTitle": "Good Morning",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Good morning from {name}. Wishing you a peaceful Saturday filled with warm tea, bright smiles, and gentle progress.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
+    {
+      "id": "cf_20261212_dil_ki_baatein_hi_15",
+      "text": "जो लोग खुद पर भरोसा रखकर धीरे-धीरे आगे बढ़ते हैं, वक्त एक दिन उनकी मेहनत को जरूर सलाम करता है।",
+      "category": "motivation",
+      "languageCode": "hi",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "dil_ki_baatein",
+        "motivation",
+        "heartfelt",
+        "sunset",
+        "hindi",
+        "selfbelief"
+      ],
+      "deityOrMoodBadge": "दिल की बातें",
+      "ribbonTitle": "दिल की बातें",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "दिल से {name} की तरफ से आपको सुप्रभात। खुद पर भरोसा रखें, आज का दिन आपके लिए खास होगा।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_dil_ki_baatein_ur_16",
+      "text": "حوصلہ بلند ہو تو اندھیری راتیں بھی گزر جاتی ہیں، بس اپنے خوابوں پر یقین اور قدموں میں ثبات رکھیں۔",
+      "category": "motivation",
+      "languageCode": "ur",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "dil_ki_baatein",
+        "motivation",
+        "heartfelt",
+        "sunset",
+        "urdu",
+        "courage"
+      ],
+      "deityOrMoodBadge": "دل کی باتیں",
+      "ribbonTitle": "دل کی باتیں",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "خوبصورت صبح کے ساتھ {name} کی طرف سے آداب۔ ہمت اور یقین کے ساتھ آج کا دن شروع کریں۔",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "DL",
+        "TE",
+        "JK",
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261212_dil_ki_baatein_mr_17",
+      "text": "मनापासून घेतलेली मेहनत कधीच वाया जात नाही, योग्य वेळ आल्यावर तिचे सुंदर फळ नक्कीच आपल्या हातात येते.",
+      "category": "motivation",
+      "languageCode": "mr",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "dil_ki_baatein",
+        "motivation",
+        "heartfelt",
+        "sunset",
+        "marathi",
+        "effort"
+      ],
+      "deityOrMoodBadge": "मनापासून शब्द",
+      "ribbonTitle": "मनापासून शब्द",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "मनापासून {name} कडून तुम्हाला शुभेच्छा. स्वतःवर विश्वास ठेवा आणि आजच्या दिवसाची सुरुवात मोठ्या उत्साहाने करा.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261212_dil_ki_baatein_en_in_18",
+      "text": "Never doubt how far small, sincere efforts can take you when your heart stays steady through quiet days.",
+      "category": "motivation",
+      "languageCode": "en_in",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "dil_ki_baatein",
+        "motivation",
+        "heartfelt",
+        "sunset",
+        "growth",
+        "perseverance"
+      ],
+      "deityOrMoodBadge": "Heartfelt Note",
+      "ribbonTitle": "Heartfelt Note",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Warm wishes from {name}. Keep trusting your quiet efforts today, because meaningful growth always begins with small steps.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/dil_ki_baatein.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
+    {
+      "id": "cf_20261212_muslim_daily_ur_19",
+      "text": "ہر صبح اللہ کے شکر سے شروع کریں، کیونکہ صبر اور شکر ہی دل کو حقیقی سکون عطا کرتے ہیں۔",
+      "category": "morning",
+      "languageCode": "ur",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "duas",
+        "sabr",
+        "morning",
+        "video",
+        "dua",
+        "shukr"
+      ],
+      "deityOrMoodBadge": "صبح کی دعا",
+      "ribbonTitle": "صبح کی دعا",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "السلام علیکم، {name} کی طرف سے صبح بخیر۔ اللہ آپ کے دن میں برکت، صبر اور شکر عطا فرمائے۔",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.mp4",
+      "faithTag": "muslim",
+      "stateTags": [
+        "UP",
+        "DL",
+        "TE",
+        "JK",
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261212_muslim_daily_hi_20",
+      "text": "सुबह की पहली दुआ में शुक्र और सब्र मांगिए, क्योंकि खुदा की रहमत हर मुश्किल रास्ते को आसान बनाती है।",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "duas",
+        "sabr",
+        "morning",
+        "video",
+        "dua",
+        "peace"
+      ],
+      "deityOrMoodBadge": "सुबह की दुआ",
+      "ribbonTitle": "सुबह की दुआ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "अस्सलामु अलैकुम, {name} की तरफ से सुप्रभात। दुआ है कि आज का दिन आपके लिए रहमत और सुकून लाए।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.mp4",
+      "faithTag": "muslim",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_muslim_daily_en_in_21",
+      "text": "Begin this morning with heartfelt shukr and calm sabr, trusting that quiet prayers open doors you cannot yet see.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "duas",
+        "sabr",
+        "morning",
+        "video",
+        "dua",
+        "barakah"
+      ],
+      "deityOrMoodBadge": "Morning Dua",
+      "ribbonTitle": "Morning Dua",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Assalamu Alaikum and warm morning greetings from {name}. May Allah bless your day with barakah, patience, and peace.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.mp4",
+      "faithTag": "muslim",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
+    {
+      "id": "cf_20261212_sikh_daily_pa_22",
+      "text": "ਵਾਹਿਗੁਰੂ ਦਾ ਸ਼ੁਕਰਾਨਾ ਕਰਕੇ ਦਿਨ ਦੀ ਸ਼ੁਰੂਆਤ ਕਰੋ, ਚੜ੍ਹਦੀ ਕਲਾ ਅਤੇ ਸਰਬੱਤ ਦਾ ਭਲਾ ਹਰ ਰਾਹ ਰੌਸ਼ਨ ਕਰਦਾ ਹੈ।",
+      "category": "bhakti",
+      "languageCode": "pa",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sikh",
+        "waheguru",
+        "bhakti",
+        "video",
+        "chardikala",
+        "punjabi"
+      ],
+      "deityOrMoodBadge": "ਚੜ੍ਹਦੀ ਕਲਾ",
+      "ribbonTitle": "ਚੜ੍ਹਦੀ ਕਲਾ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, {name} ਵੱਲੋਂ ਤੁਹਾਨੂੰ ਸਵੇਰ ਦੀਆਂ ਸ਼ੁਭਕਾਮਨਾਵਾਂ। ਵਾਹਿਗੁਰੂ ਤੁਹਾਨੂੰ ਸਦਾ ਚੜ੍ਹਦੀ ਕਲਾ ਵਿੱਚ ਰੱਖਣ।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.mp4",
+      "faithTag": "sikh",
+      "stateTags": [
+        "PB",
+        "HR",
+        "DL",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_sikh_daily_hi_23",
+      "text": "वाहेगुरु के नाम और सरबत दा भला की भावना से जुड़ा मन हर परिस्थिति में चढ़दी कला में रहता है।",
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sikh",
+        "waheguru",
+        "bhakti",
+        "video",
+        "chardikala",
+        "simran"
+      ],
+      "deityOrMoodBadge": "वाहेगुरु सिमरन",
+      "ribbonTitle": "वाहेगुरु सिमरन",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "सत श्री अकाल, {name} की तरफ से सुप्रभात। वाहेगुरु की कृपा से आप सदा चढ़दी कला में रहें।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.mp4",
+      "faithTag": "sikh",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_sikh_daily_en_in_24",
+      "text": "Walk through today in Chardi Kala with Waheguru in your heart and selfless wishes for everyone around you.",
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sikh",
+        "waheguru",
+        "bhakti",
+        "video",
+        "chardikala",
+        "blessing"
+      ],
+      "deityOrMoodBadge": "Chardi Kala",
+      "ribbonTitle": "Chardi Kala",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Sat Sri Akal from {name}. May Waheguru bless your Saturday with enduring peace and Chardi Kala.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.mp4",
+      "faithTag": "sikh",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
+    {
+      "id": "cf_20261212_global_minimal_en_global_25",
+      "text": "Protect your attention from unnecessary noise today; clarity arrives naturally when you give one task your full presence.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "clarity",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Daily Clarity",
+      "ribbonTitle": "Daily Clarity",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Good morning from {name}. Take a slow breath today, protect your focus, and move forward with quiet clarity.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "cf_20261212_global_minimal_en_global_26",
+      "text": "Simplify what fills your hours so your mind has room to breathe, notice beauty, and rest without guilt.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "stillness",
+        "simplicity"
+      ],
+      "deityOrMoodBadge": "Quiet Living",
+      "ribbonTitle": "Quiet Living",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Wishing you a calm Saturday from {name}. Leave space for stillness today, and let simple moments feel enough.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "cf_20261212_global_minimal_en_global_27",
+      "text": "Notice the quiet gifts already waiting in your ordinary morning, because gratitude turns modest hours into enough.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "gratitude",
+        "mindfulness",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Gentle Gratitude",
+      "ribbonTitle": "Gentle Gratitude",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Warm Saturday greetings from {name}. Pause to appreciate what is already steady and kind in your life today.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
     {
       "id": "cf_20261212_hindu_daily_hi_01",
       "text": "शनिदेव की कृपा से जीवन के सभी कष्ट दूर हों, कर्मों में सच्चाई और मन में अटूट निष्ठा बनी रहे।",
@@ -1096,6 +2169,5 @@
       "visualStyle": "minimal",
       "voiceScriptTemplate": "Wishing you calm focus and clarity today, warmly shared by {name}."
     }
-  ],
-  "audioTracks": []
+  ]
 }

@@ -1,120 +1,192 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T07:40:37.139Z",
+  "updatedAt": "2026-12-12T07:57:40.547Z",
   "retentionDays": 60,
   "entries": [
     {
       "date": "2026-12-12",
-      "visualStyleId": "glossy_3d",
-      "visualStyleName": "Glossy 3D Devotional Art",
+      "visualStyleId": "marigold_parchment",
+      "visualStyleName": "Festive Marigold Floral Art",
       "eventTitles": [],
-      "musicRagas": [],
-      "visualPrompts": [],
+      "musicRagas": [
+        "Raga Bhupali",
+        "Warm Reflection Pad",
+        "Sunrise Pentatonic",
+        "Hijaz Serene",
+        "Raga Shivranjani"
+      ],
+      "visualPrompts": [
+        {
+          "slotKey": "hindu_daily",
+          "style": "marigold_parchment",
+          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles for Shaniwar Devotion, deep midnight sapphire and obsidian stone te"
+        },
+        {
+          "slotKey": "suvichar_floral",
+          "style": "marigold_parchment",
+          "promptSummary": "Bright warm cream and antique gold Indian floral Crafto parchment artwork, bright warm ivory-cream handmade parchment framed around outer borders with fresh pink roses, b"
+        },
+        {
+          "slotKey": "morning_india",
+          "style": "marigold_parchment",
+          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles, vibrant Indian Good Morning artwork, radiant golden dawn over sere"
+        },
+        {
+          "slotKey": "dil_ki_baatein",
+          "style": "marigold_parchment",
+          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles, warm emotional Indian sunset and lotus Crafto artwork, serene mage"
+        },
+        {
+          "slotKey": "muslim_daily",
+          "style": "marigold_parchment",
+          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles, peaceful turquoise-emerald marble mosque veranda at Fajr dawn, glo"
+        },
+        {
+          "slotKey": "sikh_daily",
+          "style": "marigold_parchment",
+          "promptSummary": "festive marigold and rose-petal floral frame with warm brass accents and luminous golden dawn sparkles, serene Sikh spiritual artwork, luminous golden-hour sunrise over t"
+        },
+        {
+          "slotKey": "global_minimal",
+          "style": "marigold_parchment",
+          "promptSummary": "clean matte dark editorial photography, soft architectural shadows across dark charcoal stone and quiet misty Nordic pine silhouette at dusk, refined modern magazine edit"
+        }
+      ],
       "quoteOpenings": [
         {
           "slotKey": "hindu_daily",
           "languageCode": "hi",
-          "opening": "शनिदेव की कृपा से जीवन के"
+          "opening": "शनिदेव की कृपा और सत्य के"
         },
         {
           "slotKey": "hindu_daily",
           "languageCode": "gu",
-          "opening": "શનિદેવના આશીર્વાદથી જીવનના સઘળા દુઃખો દૂર"
+          "opening": "શનિદેવની કૃપા અને સાચા કર્મનો સંગાથ"
         },
         {
           "slotKey": "hindu_daily",
           "languageCode": "mr",
-          "opening": "शनिदेवाच्या कृपेने आयुष्यातील सर्व संकटे दूर"
+          "opening": "शनिदेवांच्या कृपेने आणि प्रामाणिक कष्टाच्या बळावर"
         },
         {
           "slotKey": "hindu_daily",
           "languageCode": "ta",
-          "opening": "சனி பகவானின் அருளால் உங்கள் வாழ்வில் உள்ள"
+          "opening": "சனி பகவானின் அருளாலும் நேர்மையான உழைப்பாலும் உங்கள்"
         },
         {
           "slotKey": "hindu_daily",
           "languageCode": "en_in",
-          "opening": "May Lord Shani bless your life"
+          "opening": "May Lord Shani bless your Saturday"
         },
         {
-          "slotKey": "muslim_daily",
-          "languageCode": "ur",
-          "opening": "اے اللہ! اس نئی صبح کو"
-        },
-        {
-          "slotKey": "muslim_daily",
+          "slotKey": "suvichar_floral",
           "languageCode": "hi",
-          "opening": "ऐ अल्लाह, इस सुबह हमारे दिलों"
+          "opening": "फूलों की तरह खिलने के लिए"
         },
         {
-          "slotKey": "muslim_daily",
+          "slotKey": "suvichar_floral",
+          "languageCode": "gu",
+          "opening": "જે વ્યક્તિ બીજાના જીવનમાં ખુશીના ફૂલ"
+        },
+        {
+          "slotKey": "suvichar_floral",
+          "languageCode": "mr",
+          "opening": "चांगले विचार आणि गोड शब्द आयुष्याच्या"
+        },
+        {
+          "slotKey": "suvichar_floral",
           "languageCode": "en_in",
-          "opening": "May Allah fill your morning with"
-        },
-        {
-          "slotKey": "sikh_daily",
-          "languageCode": "pa",
-          "opening": "ਵਾਹਿਗੁਰੂ ਜੀ ਦੀ ਕਿਰਪਾ ਨਾਲ ਹਰ"
-        },
-        {
-          "slotKey": "sikh_daily",
-          "languageCode": "en_in",
-          "opening": "May Waheguru bless your heart with"
+          "opening": "A gentle heart and patient mind"
         },
         {
           "slotKey": "morning_india",
           "languageCode": "hi",
-          "opening": "नए दिन की पहली किरण आपके"
+          "opening": "ताजी हवा, सुनहरी धूप और अपनों"
         },
         {
           "slotKey": "morning_india",
           "languageCode": "gu",
-          "opening": "આ નવી સવાર આપના જીવનમાં સકારાત્મક"
+          "opening": "સવારના આછા તડકાની જેમ તમારા જીવનમાં"
         },
         {
           "slotKey": "morning_india",
           "languageCode": "mr",
-          "opening": "नव्या दिवसाची नवी पहाट तुमच्या आयुष्यात"
+          "opening": "उगवणाऱ्या सूर्यासोबत तुमच्या आयुष्यात नवी ऊर्जा,"
         },
         {
           "slotKey": "morning_india",
           "languageCode": "bn",
-          "opening": "নতুন ভোরের আলো আপনার জীবনে নিয়ে"
+          "opening": "শীতের মিষ্টি রোদ আর শান্ত সকালের"
         },
         {
           "slotKey": "morning_india",
-          "languageCode": "ta",
-          "opening": "இந்த புதிய காலை பொழுது உங்கள் வாழ்க்கையில்"
-        },
-        {
-          "slotKey": "motivation_india",
-          "languageCode": "hi",
-          "opening": "सफलता किसी संयोग से नहीं, बल्कि"
-        },
-        {
-          "slotKey": "motivation_india",
-          "languageCode": "gu",
-          "opening": "સંઘર્ષથી ક્યારેય ગભરાશો નહીં, કારણ કે"
-        },
-        {
-          "slotKey": "motivation_india",
           "languageCode": "en_in",
-          "opening": "True strength lies not in never"
+          "opening": "Wake up with a grateful heart,"
+        },
+        {
+          "slotKey": "dil_ki_baatein",
+          "languageCode": "hi",
+          "opening": "जो लोग खुद पर भरोसा रखकर"
+        },
+        {
+          "slotKey": "dil_ki_baatein",
+          "languageCode": "ur",
+          "opening": "حوصلہ بلند ہو تو اندھیری راتیں"
+        },
+        {
+          "slotKey": "dil_ki_baatein",
+          "languageCode": "mr",
+          "opening": "मनापासून घेतलेली मेहनत कधीच वाया जात"
+        },
+        {
+          "slotKey": "dil_ki_baatein",
+          "languageCode": "en_in",
+          "opening": "Never doubt how far small, sincere"
+        },
+        {
+          "slotKey": "muslim_daily",
+          "languageCode": "ur",
+          "opening": "ہر صبح اللہ کے شکر سے"
+        },
+        {
+          "slotKey": "muslim_daily",
+          "languageCode": "hi",
+          "opening": "सुबह की पहली दुआ में शुक्र"
+        },
+        {
+          "slotKey": "muslim_daily",
+          "languageCode": "en_in",
+          "opening": "Begin this morning with heartfelt shukr"
+        },
+        {
+          "slotKey": "sikh_daily",
+          "languageCode": "pa",
+          "opening": "ਵਾਹਿਗੁਰੂ ਦਾ ਸ਼ੁਕਰਾਨਾ ਕਰਕੇ ਦਿਨ ਦੀ"
+        },
+        {
+          "slotKey": "sikh_daily",
+          "languageCode": "hi",
+          "opening": "वाहेगुरु के नाम और सरबत दा"
+        },
+        {
+          "slotKey": "sikh_daily",
+          "languageCode": "en_in",
+          "opening": "Walk through today in Chardi Kala"
         },
         {
           "slotKey": "global_minimal",
           "languageCode": "en_global",
-          "opening": "Peace comes when you stop expecting"
+          "opening": "Protect your attention from unnecessary noise"
         },
         {
           "slotKey": "global_minimal",
           "languageCode": "en_global",
-          "opening": "Simplify your thoughts, declutter your ambitions,"
+          "opening": "Simplify what fills your hours so"
         },
         {
           "slotKey": "global_minimal",
           "languageCode": "en_global",
-          "opening": "Gratitude is the quiet awareness that"
+          "opening": "Notice the quiet gifts already waiting"
         }
       ]
     }

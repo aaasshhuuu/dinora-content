@@ -3,9 +3,38 @@
   "bucket": "global_faith",
   "region": "global",
   "category": "faith",
-  "count": 1,
-  "updatedAt": "2026-12-12T07:40:37.139Z",
+  "count": 2,
+  "updatedAt": "2026-12-12T07:57:40.537Z",
   "quotes": [
+    {
+      "id": "cf_20261212_global_minimal_en_global_27",
+      "text": "Notice the quiet gifts already waiting in your ordinary morning, because gratitude turns modest hours into enough.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "gratitude",
+        "mindfulness",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Gentle Gratitude",
+      "ribbonTitle": "Gentle Gratitude",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Warm Saturday greetings from {name}. Pause to appreciate what is already steady and kind in your life today.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
     {
       "id": "cf_20261212_global_minimal_en_global_21",
       "text": "Gratitude is the quiet awareness that every ordinary breath holds a silent, remarkable gift waiting to be noticed today.",

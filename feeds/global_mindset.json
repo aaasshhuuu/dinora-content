@@ -3,9 +3,37 @@
   "bucket": "global_mindset",
   "region": "global",
   "category": "mindset",
-  "count": 1,
-  "updatedAt": "2026-12-12T07:40:37.139Z",
+  "count": 2,
+  "updatedAt": "2026-12-12T07:57:40.537Z",
   "quotes": [
+    {
+      "id": "cf_20261212_global_minimal_en_global_25",
+      "text": "Protect your attention from unnecessary noise today; clarity arrives naturally when you give one task your full presence.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "clarity",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Daily Clarity",
+      "ribbonTitle": "Daily Clarity",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Good morning from {name}. Take a slow breath today, protect your focus, and move forward with quiet clarity.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
     {
       "id": "cf_20261212_global_minimal_en_global_19",
       "text": "Peace comes when you stop expecting the outer world to quiet down before you allow yourself to settle within.",
