@@ -3,9 +3,38 @@
   "bucket": "global_en",
   "region": "global",
   "category": "all",
-  "count": 6,
-  "updatedAt": "2026-12-12T07:57:40.537Z",
+  "count": 9,
+  "updatedAt": "2026-12-12T11:59:21.670Z",
   "quotes": [
+    {
+      "id": "cf_20261212_global_minimal_en_global_27_1",
+      "text": "Notice the quiet gifts already beside you this morning; gratitude transforms simple routines into a fuller life.",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "gratitude",
+        "mindfulness",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Simple Gratitude",
+      "ribbonTitle": "Simple Gratitude",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Pause to appreciate one small good thing today, {name} sends calm wishes for your Saturday.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
     {
       "id": "cf_20261212_global_minimal_en_global_27",
       "text": "Notice the quiet gifts already waiting in your ordinary morning, because gratitude turns modest hours into enough.",
@@ -36,6 +65,34 @@
       "mediaType": "image"
     },
     {
+      "id": "cf_20261212_global_minimal_en_global_26_1",
+      "text": "Keep less on your desk and less in your mind; simplicity creates room for what truly matters.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "simplicity",
+        "editorial"
+      ],
+      "deityOrMoodBadge": "Quiet Living",
+      "ribbonTitle": "Quiet Living",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Stepping into a quiet Saturday morning, {name} wishes you space to breathe and move with ease.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
+    {
       "id": "cf_20261212_global_minimal_en_global_26",
       "text": "Simplify what fills your hours so your mind has room to breathe, notice beauty, and rest without guilt.",
       "category": "minimal",
@@ -58,6 +115,34 @@
       "ribbonTitle": "Quiet Living",
       "visualStyle": "minimal",
       "voiceScriptTemplate": "Wishing you a calm Saturday from {name}. Leave space for stillness today, and let simple moments feel enough.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "cf_20261212_global_minimal_en_global_25_1",
+      "text": "Clear your attention before you fill your calendar, because calm focus turns ordinary hours into meaningful work.",
+      "category": "mindset",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "clarity",
+        "focus"
+      ],
+      "deityOrMoodBadge": "Daily Clarity",
+      "ribbonTitle": "Daily Clarity",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Take a slow breath as Saturday begins, {name} hopes your mind stays clear and unhurried today.",
       "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
       "textPlacement": "center",
       "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",

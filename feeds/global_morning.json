@@ -3,9 +3,37 @@
   "bucket": "global_morning",
   "region": "global",
   "category": "morning",
-  "count": 2,
-  "updatedAt": "2026-12-12T07:57:40.537Z",
+  "count": 3,
+  "updatedAt": "2026-12-12T11:59:21.670Z",
   "quotes": [
+    {
+      "id": "cf_20261212_global_minimal_en_global_26_1",
+      "text": "Keep less on your desk and less in your mind; simplicity creates room for what truly matters.",
+      "category": "minimal",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "minimal",
+        "mindset",
+        "calm",
+        "simplicity",
+        "editorial"
+      ],
+      "deityOrMoodBadge": "Quiet Living",
+      "ribbonTitle": "Quiet Living",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": "Stepping into a quiet Saturday morning, {name} wishes you space to breathe and move with ease.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/global_minimal.jpg",
+      "mediaType": "image"
+    },
     {
       "id": "cf_20261212_global_minimal_en_global_26",
       "text": "Simplify what fills your hours so your mind has room to breathe, notice beauty, and rest without guilt.",

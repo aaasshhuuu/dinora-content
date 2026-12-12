@@ -3,9 +3,45 @@
   "bucket": "india_bhakti",
   "region": "india",
   "category": "bhakti",
-  "count": 15,
-  "updatedAt": "2026-12-12T07:57:40.537Z",
+  "count": 23,
+  "updatedAt": "2026-12-12T11:59:21.670Z",
   "quotes": [
+    {
+      "id": "cf_20261212_sikh_daily_pa_22_1",
+      "text": "ਸਤਿਗੁਰੂ ਦੇ ਭਾਣੇ ਵਿੱਚ ਚੜ੍ਹਦੀ ਕਲਾ ਨਾਲ ਅੱਗੇ ਵਧੋ, ਵਾਹਿਗੁਰੂ ਹਰ ਘਰ ਵਿੱਚ ਸੁੱਖ ਅਤੇ ਸਰਬੱਤ ਦਾ ਭਲਾ ਬਖਸ਼ਣ।",
+      "category": "bhakti",
+      "languageCode": "pa",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sikh",
+        "waheguru",
+        "bhakti",
+        "video",
+        "chardikala",
+        "punjabi"
+      ],
+      "deityOrMoodBadge": "ਸਤਿਨਾਮ ਵਾਹਿਗੁਰੂ",
+      "ribbonTitle": "ਸਤਿਨਾਮ ਵਾਹਿਗੁਰੂ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "ਸਵੇਰ ਦੀ ਪਵਿੱਤਰ ਫਤਿਹ ਪ੍ਰਵਾਨ ਕਰੋ, {name} ਵੱਲੋਂ ਅਰਦਾਸ ਹੈ ਕਿ ਵਾਹਿਗੁਰੂ ਤੁਹਾਨੂੰ ਹਮੇਸ਼ਾ ਚੜ੍ਹਦੀ ਕਲਾ ਬਖਸ਼ਣ।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.mp4",
+      "faithTag": "sikh",
+      "stateTags": [
+        "PB",
+        "HR",
+        "DL",
+        "HP"
+      ]
+    },
     {
       "id": "cf_20261212_sikh_daily_pa_22",
       "text": "ਵਾਹਿਗੁਰੂ ਦਾ ਸ਼ੁਕਰਾਨਾ ਕਰਕੇ ਦਿਨ ਦੀ ਸ਼ੁਰੂਆਤ ਕਰੋ, ਚੜ੍ਹਦੀ ਕਲਾ ਅਤੇ ਸਰਬੱਤ ਦਾ ਭਲਾ ਹਰ ਰਾਹ ਰੌਸ਼ਨ ਕਰਦਾ ਹੈ।",
@@ -78,6 +114,48 @@
       "voiceScriptTemplate": "ਸਤਿਨਾਮੁ ਵਾਹਿਗੁਰੂ! ਅੱਜ ਦੀ ਸੁਹਾਵਣੀ ਸਵੇਰ ਦੀਆਂ ਸਾਰਿਆਂ ਨੂੰ ਸ਼ੁਭਕਾਮਨਾਵਾਂ। {name} ਵੱਲੋਂ ਤੁਹਾਡਾ ਦਿਨ ਖੁਸ਼ੀਆਂ ਭਰਿਆ ਹੋਵੇ।"
     },
     {
+      "id": "cf_20261212_sikh_daily_hi_23_1",
+      "text": "वाहेगुरु के सिमरन और चढ़दी कला के साथ दिन शुरू करें, सच्ची सेवा और प्रेम से हर मन रोशन होता है।",
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sikh",
+        "waheguru",
+        "bhakti",
+        "video",
+        "seva",
+        "chardikala"
+      ],
+      "deityOrMoodBadge": "वाहेगुरु जी",
+      "ribbonTitle": "वाहेगुरु जी",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "सुबह की प्यार भरी फतेह, {name} की ओर से वाहेगुरु जी आप पर सदा मेहर रखें।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.mp4",
+      "faithTag": "sikh",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
       "id": "cf_20261212_sikh_daily_hi_23",
       "text": "वाहेगुरु के नाम और सरबत दा भला की भावना से जुड़ा मन हर परिस्थिति में चढ़दी कला में रहता है।",
       "category": "bhakti",
@@ -117,6 +195,46 @@
         "CG",
         "UK",
         "HP"
+      ]
+    },
+    {
+      "id": "cf_20261212_sikh_daily_en_in_24_1",
+      "text": "Walk into this morning with Waheguru in your heart and Chardi Kala in spirit, wishing Sarbat Da Bhala for all.",
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "sikh",
+        "waheguru",
+        "bhakti",
+        "video",
+        "chardikala",
+        "sarbatdabhala"
+      ],
+      "deityOrMoodBadge": "Chardi Kala",
+      "ribbonTitle": "Chardi Kala",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Warm morning greetings of Chardi Kala to you, {name} prays Waheguru blesses your family with peace today.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/sikh_daily.mp4",
+      "faithTag": "sikh",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
       ]
     },
     {
@@ -199,6 +317,40 @@
       "voiceScriptTemplate": "Satnam Waheguru! Warm morning greetings from {name}. May your day be filled with peace and positivity."
     },
     {
+      "id": "cf_20261212_hindu_daily_ta_04_2",
+      "text": "சனிக்கிழமை இந்த புனித காலையில் நேர்மையுடன் செயல்படுங்கள், சனி பகவான் மற்றும் ஆஞ்சநேயர் அருளால் எல்லா தடைகளும் விலகி நன்மை பிறக்கும்.",
+      "category": "bhakti",
+      "languageCode": "ta",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "saturday",
+        "tamil",
+        "blessings"
+      ],
+      "deityOrMoodBadge": "சனி பகவான் அருள்",
+      "ribbonTitle": "சனி பகவான் அருள்",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "சனிக்கிழமை இனிய காலை வணக்கம், {name} சார்பாக சனி பகவான் அருள் உங்கள் வாழ்வில் என்றும் நிலைத்திருக்கட்டும்.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "TN"
+      ]
+    },
+    {
       "id": "cf_20261212_hindu_daily_ta_04_1",
       "text": "சனி பகவானின் அருளாலும் நேர்மையான உழைப்பாலும் உங்கள் வாழ்வில் உள்ள தடைகள் அனைத்தும் நீங்கி நன்மைகளும் அமைதியும் பெருகட்டும்.",
       "category": "bhakti",
@@ -263,6 +415,40 @@
       "ribbonTitle": "ஜெய் சனீஸ்வரர்",
       "visualStyle": "desi_classic",
       "voiceScriptTemplate": "ஜெய் சனீஸ்வரர்! இந்த இனிய காலை வணக்கம் அனைவருக்கும். {name} சார்பில் உங்கள் நாள் மங்களகரமாக அமையட்டும்."
+    },
+    {
+      "id": "cf_20261212_hindu_daily_mr_03_2",
+      "text": "शनिवारच्या या मंगल सकाळी प्रामाणिक कर्म करा, मारुतीराया आणि शनिदेवांच्या कृपेने जीवनातील सर्व संकटे नक्की दूर होतील.",
+      "category": "bhakti",
+      "languageCode": "mr",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shaniwar",
+        "marathi",
+        "devotion"
+      ],
+      "deityOrMoodBadge": "शनिवार विशेष",
+      "ribbonTitle": "शनिवार विशेष",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "शनिवारच्या मंगल सकाळचा नमस्कार, {name} कडून तुमच्यावर शनिदेव आणि हनुमानाची कृपा सदैव अशीच राहो.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "MH"
+      ]
     },
     {
       "id": "cf_20261212_hindu_daily_mr_03_1",
@@ -330,6 +516,49 @@
       "ribbonTitle": "जय शनिदेव",
       "visualStyle": "desi_classic",
       "voiceScriptTemplate": "जय शनिदेव! आजच्या या पावन सकाळच्या सर्वांना शुभ सकाळ। {name} कडून तुमचा दिवस आनंददायी जावो।"
+    },
+    {
+      "id": "cf_20261212_hindu_daily_hi_01_2",
+      "text": "शनिवार की पावन सुबह सच्चे कर्म करें, शनि देव और बजरंगबली की कृपा से हर संकट टलता है।",
+      "category": "bhakti",
+      "languageCode": "hi",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shaniwar",
+        "devotion",
+        "morning"
+      ],
+      "deityOrMoodBadge": "जय शनि देव",
+      "ribbonTitle": "जय शनि देव",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "शनिवार की सुबह का प्रणाम, {name} की ओर से आप पर शनि देव की कृपा बनी रहे।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
     },
     {
       "id": "cf_20261212_hindu_daily_hi_01_1",
@@ -416,6 +645,40 @@
       "voiceScriptTemplate": "जय शनिदेव! आज की इस पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।"
     },
     {
+      "id": "cf_20261212_hindu_daily_gu_02_2",
+      "text": "શનિવારની આ પવિત્ર સવારે સત્કર્મ અને ધીરજ રાખો, હનુમાનજી અને શનિદેવની કૃપાથી જીવનના દરેક વિઘ્ન દૂર થશે.",
+      "category": "bhakti",
+      "languageCode": "gu",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shaniwar",
+        "gujarati",
+        "blessings"
+      ],
+      "deityOrMoodBadge": "જય શનિદેવ",
+      "ribbonTitle": "જય શનિદેવ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "શનિવારની પવિત્ર સવારના શુભ પ્રભાત, {name} તરફથી તમારા પર શનિદેવ અને હનુમાનજીની કૃપા સદા બની રહે.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "GJ"
+      ]
+    },
+    {
       "id": "cf_20261212_hindu_daily_gu_02_1",
       "text": "શનિદેવની કૃપા અને સાચા કર્મનો સંગાથ તમારા જીવનની દરેક મુશ્કેલીને દૂર કરી અપાર શાંતિ અને સમૃદ્ધિ આપશે.",
       "category": "bhakti",
@@ -480,6 +743,47 @@
       "ribbonTitle": "જય શનિદેવ",
       "visualStyle": "desi_classic",
       "voiceScriptTemplate": "જય શનિદેવ! આજની આ પવિત્ર સવારની આપ સૌને શુભ પ્રભાત। {name} તરફથી આપનો દિવસ મંગળમય રહે।"
+    },
+    {
+      "id": "cf_20261212_hindu_daily_en_in_05_2",
+      "text": "On this sacred Saturday morning, walk with honesty and patience, for Shani Dev always blesses steady effort and pure hearts.",
+      "category": "bhakti",
+      "languageCode": "en_in",
+      "defaultTemplateId": "shiva_kailash",
+      "publishDate": "2026-12-12",
+      "dayOfWeek": 6,
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "bhakti",
+        "shani",
+        "video",
+        "shaniwar",
+        "devotion",
+        "morning"
+      ],
+      "deityOrMoodBadge": "Jai Shani Dev",
+      "ribbonTitle": "Jai Shani Dev",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Warm Saturday morning blessings to you, may Shani Dev guide your steps today, from {name}.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/hindu_daily.mp4",
+      "faithTag": "hindu",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
     },
     {
       "id": "cf_20261212_hindu_daily_en_in_05_1",

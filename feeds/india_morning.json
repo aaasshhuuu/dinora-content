@@ -3,9 +3,46 @@
   "bucket": "india_morning",
   "region": "india",
   "category": "morning",
-  "count": 16,
-  "updatedAt": "2026-12-12T07:57:40.537Z",
+  "count": 24,
+  "updatedAt": "2026-12-12T11:59:21.670Z",
   "quotes": [
+    {
+      "id": "cf_20261212_muslim_daily_ur_19_1",
+      "text": "صبح کا آغاز شکر اور صبر سے کریں، اللہ کی رحمت ہر مشکل کو آسانی اور سکون میں بدل دیتی ہے۔",
+      "category": "morning",
+      "languageCode": "ur",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "duas",
+        "sabr",
+        "morning",
+        "video",
+        "dua",
+        "shukr"
+      ],
+      "deityOrMoodBadge": "صبح کی دعا",
+      "ribbonTitle": "صبح کی دعا",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "اس خوبصورت صبح کا سلام، {name} کی طرف سے آپ کے لیے سکون اور برکت کی دعا۔",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.mp4",
+      "faithTag": "muslim",
+      "stateTags": [
+        "UP",
+        "DL",
+        "TE",
+        "JK",
+        "MH"
+      ]
+    },
     {
       "id": "cf_20261212_muslim_daily_ur_19",
       "text": "ہر صبح اللہ کے شکر سے شروع کریں، کیونکہ صبر اور شکر ہی دل کو حقیقی سکون عطا کرتے ہیں۔",
@@ -78,6 +115,48 @@
       "ribbonTitle": "صبح بخیر",
       "visualStyle": "desi_classic",
       "voiceScriptTemplate": "صبح بخیر! اس خوبصورت صبح کی آپ سب کو دلی مبارکباد۔ {name} کی طرف سے آپ کا دن خیروبرکت والا ہو۔"
+    },
+    {
+      "id": "cf_20261212_muslim_daily_hi_20_1",
+      "text": "हर नई सुबह शुक्र और सब्र का पैगाम लाती है, अल्लाह पर भरोसा रखें तो हर राह में सुकून मिलता है।",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "duas",
+        "sabr",
+        "morning",
+        "video",
+        "dua",
+        "shukr"
+      ],
+      "deityOrMoodBadge": "सुबह की दुआ",
+      "ribbonTitle": "सुबह की दुआ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "इस खूबसूरत सुबह का सलाम कुबूल करें, {name} की तरफ से आपको बरकत और सुकून की दुआ।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.mp4",
+      "faithTag": "muslim",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
     },
     {
       "id": "cf_20261212_muslim_daily_hi_20",
@@ -161,6 +240,46 @@
       "ribbonTitle": "दुआ और सब्र",
       "visualStyle": "desi_classic",
       "voiceScriptTemplate": "दुआ और सब्र! आज की इस पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।"
+    },
+    {
+      "id": "cf_20261212_muslim_daily_en_in_21_1",
+      "text": "Begin this Saturday with quiet shukr and patient sabr, trusting that divine mercy always guides sincere hearts toward peace.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "emerald_crescent",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "duas",
+        "sabr",
+        "morning",
+        "video",
+        "dua",
+        "shukr"
+      ],
+      "deityOrMoodBadge": "Morning Dua",
+      "ribbonTitle": "Morning Dua",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Assalamu Alaikum and a peaceful morning to you, {name} prays your Saturday brings barakah and calm.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/muslim_daily.mp4",
+      "faithTag": "muslim",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
     },
     {
       "id": "cf_20261212_muslim_daily_en_in_21",
@@ -306,6 +425,39 @@
       "voiceScriptTemplate": "शुभ प्रभात! आजच्या या पावन सकाळच्या सर्वांना शुभ सकाळ। {name} कडून तुमचा दिवस आनंददायी जावो।"
     },
     {
+      "id": "cf_20261212_morning_india_mr_12_1",
+      "text": "कोवळ्या उन्हात बहरलेल्या फुलांप्रमाणे तुमचा आजचा दिवस फुलून उठो, नव्या सकाळच्या या गोड शुभेच्छा तुमच्यासाठीच आहेत.",
+      "category": "morning",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "marathi",
+        "wishes"
+      ],
+      "deityOrMoodBadge": "शुभ सकाळ",
+      "ribbonTitle": "शुभ सकाळ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "प्रसन्न सकाळच्या मनापासून गोड शुभेच्छा, {name} कडून तुमचा आजचा शनिवार सुखकर आणि आनंददायी जावो.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "MH"
+      ]
+    },
+    {
       "id": "cf_20261212_morning_india_mr_12",
       "text": "उगवणाऱ्या सूर्यासोबत तुमच्या आयुष्यात नवी ऊर्जा, उत्तम आरोग्य आणि मनाला हवी असलेली शांतता आज नक्की नांदो.",
       "category": "morning",
@@ -377,6 +529,48 @@
       "ribbonTitle": "शुभ प्रभात",
       "visualStyle": "desi_classic",
       "voiceScriptTemplate": "शुभ प्रभात! आज की इस पावन सुबह का आप सभी को शुभ प्रभात। {name} की तरफ से आपका दिन मंगलमय हो।"
+    },
+    {
+      "id": "cf_20261212_morning_india_hi_10_1",
+      "text": "सुनहरी धूप और ताजे फूलों की खुशबू के साथ इस नए दिन का स्वागत करें, आज की सुबह खुशियां लाए।",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "hindi",
+        "joy"
+      ],
+      "deityOrMoodBadge": "शुभ प्रभात",
+      "ribbonTitle": "शुभ प्रभात",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "ताजी हवा और नई उम्मीदों भरी सुबह की नमस्ते, {name} की तरफ से आपको प्यारा सुप्रभात।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
     },
     {
       "id": "cf_20261212_morning_india_hi_10",
@@ -452,6 +646,39 @@
       "voiceScriptTemplate": "શુભ પ્રભાત! આજની આ પવિત્ર સવારની આપ સૌને શુભ પ્રભાત। {name} તરફથી આપનો દિવસ મંગળમય રહે।"
     },
     {
+      "id": "cf_20261212_morning_india_gu_11_1",
+      "text": "સોનેરી સવાર અને તાજા ફૂલોની સુગંધ સાથે નવા દિવસને આવકારો, આજની સવાર તમારા પરિવારમાં સુખ અને શાંતિ લાવે.",
+      "category": "morning",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "family",
+        "peace"
+      ],
+      "deityOrMoodBadge": "શુભ પ્રભાત",
+      "ribbonTitle": "શુભ પ્રભાત",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "તાજી હવા અને નવી આશાઓ સાથે શુભ સવાર, {name} તરફથી તમને અને પરિવારને હૃદયપૂર્વક સુપ્રભાત.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "GJ"
+      ]
+    },
+    {
       "id": "cf_20261212_morning_india_gu_11",
       "text": "સવારના આછા તડકાની જેમ તમારા જીવનમાં પણ નવી આશા, ઉત્સાહ અને અપાર સુખનું અજવાળું હંમેશા ફેલાયેલું રહે.",
       "category": "morning",
@@ -482,6 +709,46 @@
       "faithTag": "all",
       "stateTags": [
         "GJ"
+      ]
+    },
+    {
+      "id": "cf_20261212_morning_india_en_in_14_1",
+      "text": "May the golden morning light and fragrance of fresh marigolds fill your home with laughter, harmony, and quiet strength.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "harmony",
+        "home"
+      ],
+      "deityOrMoodBadge": "Good Morning",
+      "ribbonTitle": "Good Morning",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "A very warm and cheerful Saturday morning to you, {name} wishes your home endless joy today.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
       ]
     },
     {
@@ -556,6 +823,40 @@
       "ribbonTitle": "শুভ সকাল",
       "visualStyle": "desi_classic",
       "voiceScriptTemplate": "শুভ সকাল! এই সুন্দর সকালের শুভেচ্ছা সবাইকে। {name}-এর পক্ষ থেকে আপনার দিনটি শুভ হোক।"
+    },
+    {
+      "id": "cf_20261212_morning_india_bn_13_1",
+      "text": "সোনালি রোদ আর গাঁদা ফুলের স্নিগ্ধ গন্ধে ভরে উঠুক আপনার শনিবারের সকাল, প্রতিটি মুহূর্ত হোক শান্তিময় ও আনন্দময়।",
+      "category": "morning",
+      "languageCode": "bn",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-12",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "video",
+        "bengali",
+        "marigold"
+      ],
+      "deityOrMoodBadge": "শুভ সকাল",
+      "ribbonTitle": "শুভ সকাল",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "শনিবারের স্নিগ্ধ সকালের আন্তরিক শুভেচ্ছা, {name}-এর পক্ষ থেকে আপনার আজকের দিনটি ভীষণ ভালো কাটুক।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india_bed.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.jpg",
+      "mediaType": "video",
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-12/morning_india.mp4",
+      "faithTag": "all",
+      "stateTags": [
+        "WB",
+        "AS"
+      ]
     },
     {
       "id": "cf_20261212_morning_india_bn_13",

@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T07:57:40.537Z",
-  "totalQuotes": 79,
+  "updatedAt": "2026-12-12T11:59:21.670Z",
+  "totalQuotes": 122,
   "buckets": {
     "india_morning": {
       "path": "feeds/india_morning.json",
       "region": "india",
       "category": "morning",
-      "count": 16,
-      "updatedAt": "2026-12-12T07:57:40.537Z"
+      "count": 24,
+      "updatedAt": "2026-12-12T11:59:21.670Z"
     },
     "india_bhakti": {
       "path": "feeds/india_bhakti.json",
       "region": "india",
       "category": "bhakti",
-      "count": 15,
-      "updatedAt": "2026-12-12T07:57:40.537Z"
+      "count": 23,
+      "updatedAt": "2026-12-12T11:59:21.670Z"
     },
     "india_suvichar": {
       "path": "feeds/india_suvichar.json",
       "region": "india",
       "category": "suvichar",
-      "count": 6,
-      "updatedAt": "2026-12-12T07:57:40.537Z"
+      "count": 10,
+      "updatedAt": "2026-12-12T11:59:21.670Z"
     },
     "india_motivation": {
       "path": "feeds/india_motivation.json",
       "region": "india",
       "category": "motivation",
-      "count": 5,
-      "updatedAt": "2026-12-12T07:57:40.537Z"
+      "count": 9,
+      "updatedAt": "2026-12-12T11:59:21.670Z"
     },
     "india_festival": {
       "path": "feeds/india_festival.json",
@@ -42,8 +42,8 @@
       "path": "feeds/global_morning.json",
       "region": "global",
       "category": "morning",
-      "count": 2,
-      "updatedAt": "2026-12-12T07:57:40.537Z"
+      "count": 3,
+      "updatedAt": "2026-12-12T11:59:21.670Z"
     },
     "global_motivation": {
       "path": "feeds/global_motivation.json",
@@ -56,15 +56,15 @@
       "path": "feeds/global_mindset.json",
       "region": "global",
       "category": "mindset",
-      "count": 2,
-      "updatedAt": "2026-12-12T07:57:40.537Z"
+      "count": 3,
+      "updatedAt": "2026-12-12T11:59:21.670Z"
     },
     "global_faith": {
       "path": "feeds/global_faith.json",
       "region": "global",
       "category": "faith",
-      "count": 2,
-      "updatedAt": "2026-12-12T07:57:40.537Z"
+      "count": 3,
+      "updatedAt": "2026-12-12T11:59:21.670Z"
     },
     "mena_duas": {
       "path": "feeds/mena_duas.json",
@@ -77,8 +77,8 @@
       "path": "feeds/india_videos.json",
       "region": "india",
       "category": "videos",
-      "count": 31,
-      "updatedAt": "2026-12-12T07:57:40.537Z"
+      "count": 47,
+      "updatedAt": "2026-12-12T11:59:21.670Z"
     }
   }
 }
