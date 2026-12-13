@@ -18,6 +18,8 @@ export const DEFAULT_GEMINI_MODEL = (process.env.GEMINI_MODEL || 'gemini-4-hydro
 export const GEMINI_MODELS = [...new Set([DEFAULT_GEMINI_MODEL, 'gemini-3.5-flash', 'gemini-2.5-flash'])];
 
 export const HISTORY_RETENTION_DAYS = 60;
+export const MIN_VERIFIED_IMAGE_BYTES = 5120;
+const RAW_REPO_BASE = 'https://raw.githubusercontent.com/aaasshhuuu/dinora-content/main/';
 
 export const AUDIO_PILLAR_DIRS = {
   billionaire: 'audio/billionaire',
@@ -227,12 +229,12 @@ export async function writeJsonPretty(filePath, payload) {
 }
 
 export async function fetchWithRetry(url, options = {}, label, maxAttempts = 4) {
-  const { timeoutMs = 30000, ...fetchOptions } = options || {};
+  const { timeoutMs = 30000, fetchFn = fetch, ...fetchOptions } = options || {};
   let lastErr = null;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
       const signal = fetchOptions.signal || AbortSignal.timeout(timeoutMs);
-      const res = await fetch(url, { ...fetchOptions, signal });
+      const res = await fetchFn(url, { ...fetchOptions, signal });
       if (res.ok) return res;
 
       const errBody = await res.text().catch(() => '');
@@ -414,63 +416,157 @@ export async function normalizeToJpgBuffer(rawBuf, outJpgPath) {
 }
 
 /**
- * Generates a single bespoke Cloudflare Flux (@cf/black-forest-labs/flux-1-schnell) JPEG image.
+ * Verifies a saved image file exists on disk and exceeds 5 KB (5120 bytes).
+ */
+export async function verifySavedImage(localPath) {
+  if (!localPath || typeof localPath !== 'string') return false;
+  try {
+    const st = await fs.stat(localPath);
+    return st.isFile() && st.size > MIN_VERIFIED_IMAGE_BYTES;
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Resolves a CDN URL or relative `media/...` path to a safe local file path inside `<repoRoot>/media/`.
+ */
+export function resolveLocalMediaPath(repoRoot, urlOrPath) {
+  if (typeof urlOrPath !== 'string' || !urlOrPath.trim()) return null;
+  let rel = urlOrPath.trim();
+  if (rel.startsWith(CDN_BASE)) {
+    rel = rel.slice(CDN_BASE.length);
+  } else if (rel.startsWith(RAW_REPO_BASE)) {
+    rel = rel.slice(RAW_REPO_BASE.length);
+  } else if (/^https?:\/\//i.test(rel)) {
+    return null;
+  }
+  rel = rel.replaceAll('\\', '/').replace(/^\/+/, '').split('?')[0].split('#')[0];
+  if (!rel.startsWith('media/')) return null;
+
+  const mediaRoot = path.resolve(repoRoot, 'media');
+  const resolved = path.resolve(repoRoot, rel);
+  const relativeFromMedia = path.relative(mediaRoot, resolved);
+  if (!relativeFromMedia || relativeFromMedia.startsWith('..') || path.isAbsolute(relativeFromMedia)) {
+    return null;
+  }
+  return resolved;
+}
+
+/**
+ * Verifies that a media URL points to a local `media/...` file on disk that passes `verifySavedImage`.
+ */
+export async function isExistingMediaUrlValid(repoRoot, urlOrPath) {
+  const localPath = resolveLocalMediaPath(repoRoot, urlOrPath);
+  if (!localPath) return false;
+  return verifySavedImage(localPath);
+}
+
+function buildFluxFallbackPrompt(prompt, attempt, explicitFallback = '') {
+  if (attempt === 0) return String(prompt || '').trim();
+  if (attempt === 1 && typeof explicitFallback === 'string' && explicitFallback.trim().length >= 12) {
+    return explicitFallback.trim();
+  }
+  const stripped = String(prompt || '')
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/\bstrictly\s+no\s+text[^.]*\.?/gi, ' ')
+    .replace(/\bno\s+(text|letters|words|numbers|speech bubbles|captions|calligraphy|logos|watermark|faces)\b/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const words = stripped.split(/[,\s]+/).filter(Boolean);
+  if (attempt === 1) {
+    const core = words.slice(0, 20).join(' ');
+    return `${core || 'Atmospheric serene landscape'}, rich lighting, clean composition, no text, no letters, no watermark.`;
+  }
+  const minimal = words.slice(0, 10).join(' ');
+  return `${minimal || 'Serene dark sky dusk landscape'}, simple artistic digital painting, no text, no watermark.`;
+}
+
+/**
+ * Generates a single bespoke Cloudflare Flux (@cf/black-forest-labs/flux-1-schnell) JPEG image,
+ * retrying up to 2 times with simpler fallback prompts if Flux fails or returns an invalid/tiny image.
  */
 export async function generateFluxImage({
   cfAccountId,
   cfApiToken,
   prompt,
+  fallbackPrompt = '',
   outJpgPath,
   label = 'Cloudflare Flux',
   repoRoot = process.cwd(),
+  fetchFn = fetch,
+  retryDelayMs = 800,
 }) {
   const url = `https://api.cloudflare.com/client/v4/accounts/${cfAccountId}/ai/run/@cf/black-forest-labs/flux-1-schnell`;
-  const res = await fetchWithRetry(
-    url,
-    {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${cfApiToken}`,
-        'Content-Type': 'application/json',
-      },
-      timeoutMs: 30000,
-      body: JSON.stringify({
-        prompt,
-        steps: 4,
-      }),
-    },
-    label,
-    3,
-  );
+  const maxAttempts = 3; // initial attempt + up to 2 fallback retries
+  let lastErr = null;
 
-  const contentType = (res.headers.get('content-type') || '').toLowerCase();
-  const rawBuf = Buffer.from(await res.arrayBuffer());
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    const attemptPrompt = buildFluxFallbackPrompt(prompt, attempt, fallbackPrompt);
+    try {
+      const res = await fetchWithRetry(
+        url,
+        {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${cfApiToken}`,
+            'Content-Type': 'application/json',
+          },
+          timeoutMs: 45000,
+          fetchFn,
+          body: JSON.stringify({
+            prompt: attemptPrompt,
+            steps: 4,
+          }),
+        },
+        `${label} [try ${attempt + 1}/${maxAttempts}]`,
+        2,
+      );
 
-  let imageBuffer;
-  if (contentType.includes('application/json') || (rawBuf.length > 0 && rawBuf[0] === 0x7b)) {
-    const parsed = JSON.parse(rawBuf.toString('utf8'));
-    if (parsed?.success === false) {
-      throw new Error(`${label} failed: ${JSON.stringify(parsed.errors || parsed)}`);
+      const contentType = (res.headers.get('content-type') || '').toLowerCase();
+      const rawBuf = Buffer.from(await res.arrayBuffer());
+
+      let imageBuffer;
+      if (contentType.includes('application/json') || (rawBuf.length > 0 && rawBuf[0] === 0x7b)) {
+        const parsed = JSON.parse(rawBuf.toString('utf8'));
+        if (parsed?.success === false) {
+          throw new Error(`${label} failed: ${JSON.stringify(parsed.errors || parsed)}`);
+        }
+        const rawB64 = parsed?.result?.image ?? parsed?.image;
+        if (typeof rawB64 !== 'string' || !rawB64.trim()) {
+          throw new Error(`${label} returned empty JSON image payload.`);
+        }
+        const cleanB64 = rawB64.replace(/^data:image\/[a-z0-9+.-]+;base64,/i, '').trim();
+        imageBuffer = Buffer.from(cleanB64, 'base64');
+      } else {
+        imageBuffer = rawBuf;
+      }
+
+      if (!imageBuffer || imageBuffer.length <= MIN_VERIFIED_IMAGE_BYTES) {
+        throw new Error(`${label} returned invalid/tiny image (${imageBuffer?.length || 0} bytes).`);
+      }
+
+      await fs.mkdir(path.dirname(outJpgPath), { recursive: true });
+      await normalizeToJpgBuffer(imageBuffer, outJpgPath);
+      if (!(await verifySavedImage(outJpgPath))) {
+        await fs.rm(outJpgPath, { force: true }).catch(() => {});
+        throw new Error(`${label} saved image failed > ${MIN_VERIFIED_IMAGE_BYTES} bytes verification.`);
+      }
+
+      const stat = await fs.stat(outJpgPath);
+      console.log(`Generated artwork ${path.relative(repoRoot, outJpgPath)} (${Math.round(stat.size / 1024)} KB)`);
+      return outJpgPath;
+    } catch (err) {
+      lastErr = err;
+      await fs.rm(outJpgPath, { force: true }).catch(() => {});
+      if (attempt < maxAttempts - 1) {
+        console.warn(`${label} attempt ${attempt + 1}/${maxAttempts} failed (${err.message}); retrying with simpler fallback prompt.`);
+        if (retryDelayMs > 0) await sleep(retryDelayMs * (attempt + 1));
+      }
     }
-    const rawB64 = parsed?.result?.image ?? parsed?.image;
-    if (typeof rawB64 !== 'string' || !rawB64.trim()) {
-      throw new Error(`${label} returned empty JSON image payload.`);
-    }
-    const cleanB64 = rawB64.replace(/^data:image\/[a-z0-9+.-]+;base64,/i, '').trim();
-    imageBuffer = Buffer.from(cleanB64, 'base64');
-  } else {
-    imageBuffer = rawBuf;
   }
 
-  if (!imageBuffer || imageBuffer.length < 4096) {
-    throw new Error(`${label} returned invalid image (${imageBuffer?.length || 0} bytes).`);
-  }
-
-  await fs.mkdir(path.dirname(outJpgPath), { recursive: true });
-  await normalizeToJpgBuffer(imageBuffer, outJpgPath);
-  const stat = await fs.stat(outJpgPath);
-  console.log(`Generated artwork ${path.relative(repoRoot, outJpgPath)} (${Math.round(stat.size / 1024)} KB)`);
-  return outJpgPath;
+  throw lastErr || new Error(`${label} failed after ${maxAttempts} attempts.`);
 }
 
 function deterministicShuffle(items, seedText) {
@@ -608,7 +704,7 @@ export async function createRealAudioRotator(repoRoot, seedKey = 'default', opti
           ? Object.entries(moodCounts)
           : Object.keys(AUDIO_PILLAR_DIRS).map((k) => [k, 1]);
 
-      const maxPerMood = Math.max(1, Math.min(3, Number(options.maxFetchPerMood) || 3));
+      const maxPerMood = Math.max(1, Math.min(12, Number(options.maxFetchPerMood) || 3));
       const fetchJobs = [];
       for (const [pillarKey, requestedCount] of targetCounts) {
         if (!AUDIO_PILLAR_DIRS[pillarKey]) continue;

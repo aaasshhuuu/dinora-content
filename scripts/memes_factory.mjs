@@ -1,5 +1,7 @@
+import fs from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import {
   CDN_BASE,
   HISTORY_RETENTION_DAYS,
@@ -10,14 +12,17 @@ import {
   generateFluxImage,
   getIstDateInfo,
   hashText,
+  isExistingMediaUrlValid,
   isPlayStoreSafe,
   normalizeTextKey,
   pruneOldMediaDates,
   purgeJsdelivr,
   readJsonSafe,
+  resolveLocalMediaPath,
   runWithConcurrency,
   startTimer,
   syncSuperAppManifest,
+  verifySavedImage,
   writeJsonPretty,
 } from './lib/shared_utils.mjs';
 
@@ -49,6 +54,17 @@ const REACTION_FALLBACK_SCENES = [
   'sleepy college student at 3 AM hunched over a glowing laptop surrounded by towering empty ceramic chai cups',
   'dramatic golden retriever sitting inside a cozy room looking deeply betrayed beside an empty treat jar',
   'overworked office worker staring blankly at a glowing calendar showing Monday morning while holding an oversized coffee mug',
+  'dramatic 3D cartoon pigeon wearing tiny headphones sitting stubbornly on a chaotic Indian balcony railing during rain',
+  'wide-eyed cartoon cricket fan clutching a decorative pillow in extreme last-ball suspense under living room lamp light',
+  'smug tuxedo cat lounging on a velvet sofa ignoring a ringing alarm clock beside spilled cold coffee',
+  'stylized 3D cartoon student proudly balancing a giant stack of unread textbooks while scrolling a glowing smartphone',
+  'dramatic 3D cartoon monkey wearing reading glasses squinting closely at tiny restaurant bill receipt under warm cafe light',
+  'comic 3D red panda buried under a mountain of colorful sticky notes on an office desk with a blank cheerful smile',
+  'dramatic cinematic raccoon hiding behind a glowing refrigerator door at 2 AM clutching a leftover snack box',
+  'exaggerated 3D cartoon frog sitting calmly in a tiny teacup while dramatic chaotic rainstorm splashes outside the window',
+  'confused golden labrador wearing a tiny tie staring in silence at an endlessly spinning loading circle on a laptop',
+  'proud cartoon rooster standing heroically on a terrace wall at sunrise while everyone below hides under blankets',
+  'dramatic 3D cartoon penguin standing in front of an open freezer looking betrayed at frozen green peas inside an ice-cream tub',
 ];
 
 export function isMemePlayStoreSafe(text) {
@@ -154,25 +170,98 @@ Return ONLY one clean \`\`\`json code block:
   ];
 }
 
-function buildComedySpecs(istInfo) {
+export function buildComedySpecs(istInfo, { bulk = false } = {}) {
   const daySeed = Math.floor(Date.parse(`${istInfo.dateStr}T00:00:00Z`) / 86400000) + Number(istInfo.istSlot || 0);
-  const memeSpecs = [
-    { specKey: 'meme_trending_hinglish_1', format: 'meme', memeCategory: 'trending_viral', languageCode: 'en_in', fallbackScene: REACTION_FALLBACK_SCENES[daySeed % REACTION_FALLBACK_SCENES.length] },
-    { specKey: 'meme_cricket_hi_2', format: 'meme', memeCategory: 'cricket_sports', languageCode: 'hi', fallbackScene: REACTION_FALLBACK_SCENES[(daySeed + 1) % REACTION_FALLBACK_SCENES.length] },
-    { specKey: 'meme_office_en_in_3', format: 'meme', memeCategory: 'college_office', languageCode: 'en_in', fallbackScene: REACTION_FALLBACK_SCENES[(daySeed + 2) % REACTION_FALLBACK_SCENES.length] },
-    { specKey: 'meme_sarcasm_global_4', format: 'meme', memeCategory: 'english_humor', languageCode: 'en_global', fallbackScene: REACTION_FALLBACK_SCENES[(daySeed + 3) % REACTION_FALLBACK_SCENES.length] },
+
+  if (!bulk) {
+    const normalMemeMatrix = [
+      { memeCategory: 'trending_viral', languageCode: 'en_in' },
+      { memeCategory: 'cricket_sports', languageCode: 'hi' },
+      { memeCategory: 'college_office', languageCode: 'en_in' },
+      { memeCategory: 'english_humor', languageCode: 'en_global' },
+      { memeCategory: 'desi_relatable', languageCode: 'hi' },
+      { memeCategory: 'family_friends', languageCode: 'gu' },
+      { memeCategory: 'sarcasm', languageCode: 'en_in' },
+      { memeCategory: 'desi_relatable', languageCode: 'mr' },
+      { memeCategory: 'trending_viral', languageCode: 'hi' },
+      { memeCategory: 'college_office', languageCode: 'en_global' },
+      { memeCategory: 'sarcasm', languageCode: 'hi' },
+      { memeCategory: 'cricket_sports', languageCode: 'en_in' },
+    ];
+    const memeSpecs = normalMemeMatrix.map((entry, idx) => ({
+      specKey: `meme_${entry.memeCategory}_${entry.languageCode}_${idx + 1}`,
+      format: 'meme',
+      type: 'meme',
+      memeCategory: entry.memeCategory,
+      languageCode: entry.languageCode,
+      fallbackScene: REACTION_FALLBACK_SCENES[(daySeed + idx) % REACTION_FALLBACK_SCENES.length],
+    }));
+
+    const jokeSpecs = [
+      { specKey: 'joke_trending_en_in_13', format: 'joke', type: 'joke', memeCategory: 'trending_viral', languageCode: 'en_in' },
+      { specKey: 'joke_desi_hi_14', format: 'joke', type: 'joke', memeCategory: 'desi_relatable', languageCode: 'hi' },
+      { specKey: 'joke_family_gu_15', format: 'joke', type: 'joke', memeCategory: 'family_friends', languageCode: 'gu' },
+      { specKey: 'joke_english_global_16', format: 'joke', type: 'joke', memeCategory: 'english_humor', languageCode: 'en_global' },
+    ];
+
+    return [...memeSpecs, ...jokeSpecs];
+  }
+
+  // Bulk seed mode: 40 visual PICTURE memes (guaranteeing 35+ after strict image verification) + 25 WhatsApp text jokes
+  const bulkMemeLangsByCategory = {
+    trending_viral: ['en_in', 'hi', 'en_global', 'gu', 'mr', 'en_in'],
+    desi_relatable: ['hi', 'en_in', 'gu', 'mr', 'hi', 'en_in'],
+    cricket_sports: ['hi', 'en_in', 'en_global', 'hi', 'en_in', 'mr'],
+    college_office: ['en_in', 'hi', 'en_global', 'gu', 'mr', 'en_in'],
+    family_friends: ['hi', 'gu', 'mr', 'en_in', 'hi'],
+    sarcasm: ['en_in', 'en_global', 'hi', 'mr', 'en_in', 'gu'],
+    english_humor: ['en_global', 'en_in', 'en_global', 'en_in', 'en_global'],
+  };
+
+  const memeSpecs = [];
+  let seq = 1;
+  for (const cat of MEME_CATEGORIES) {
+    const langs = bulkMemeLangsByCategory[cat] || ['en_in', 'hi'];
+    for (const lang of langs) {
+      memeSpecs.push({
+        specKey: `bulk_meme_${cat}_${lang}_${seq}`,
+        format: 'meme',
+        type: 'meme',
+        memeCategory: cat,
+        languageCode: lang,
+        fallbackScene: REACTION_FALLBACK_SCENES[(daySeed + seq) % REACTION_FALLBACK_SCENES.length],
+      });
+      seq++;
+    }
+  }
+
+  const bulkJokeMatrix = [
+    ['trending_viral', 'en_in'], ['trending_viral', 'hi'], ['trending_viral', 'en_global'], ['trending_viral', 'gu'],
+    ['desi_relatable', 'hi'], ['desi_relatable', 'en_in'], ['desi_relatable', 'gu'], ['desi_relatable', 'mr'],
+    ['cricket_sports', 'hi'], ['cricket_sports', 'en_in'], ['cricket_sports', 'en_global'],
+    ['college_office', 'en_in'], ['college_office', 'hi'], ['college_office', 'mr'], ['college_office', 'en_global'],
+    ['family_friends', 'hi'], ['family_friends', 'gu'], ['family_friends', 'mr'], ['family_friends', 'en_in'],
+    ['sarcasm', 'en_in'], ['sarcasm', 'en_global'], ['sarcasm', 'hi'],
+    ['english_humor', 'en_global'], ['english_humor', 'en_in'], ['english_humor', 'en_global'],
   ];
 
-  const jokeSpecs = [
-    { specKey: 'joke_trending_en_in_5', format: 'joke', memeCategory: 'trending_viral', languageCode: 'en_in' },
-    { specKey: 'joke_desi_hi_6', format: 'joke', memeCategory: 'desi_relatable', languageCode: 'hi' },
-    { specKey: 'joke_family_gu_7', format: 'joke', memeCategory: 'family_friends', languageCode: 'gu' },
-    { specKey: 'joke_office_mr_8', format: 'joke', memeCategory: 'college_office', languageCode: 'mr' },
-    { specKey: 'joke_sarcasm_en_in_9', format: 'joke', memeCategory: 'sarcasm', languageCode: 'en_in' },
-    { specKey: 'joke_english_global_10', format: 'joke', memeCategory: 'english_humor', languageCode: 'en_global' },
-  ];
+  const jokeSpecs = bulkJokeMatrix.map(([cat, lang]) => ({
+    specKey: `bulk_joke_${cat}_${lang}_${seq++}`,
+    format: 'joke',
+    type: 'joke',
+    memeCategory: cat,
+    languageCode: lang,
+  }));
 
   return [...memeSpecs, ...jokeSpecs];
+}
+
+function chunkSpecs(specs, chunkSize) {
+  const chunks = [];
+  for (let i = 0; i < specs.length; i += chunkSize) {
+    chunks.push(specs.slice(i, i + chunkSize));
+  }
+  return chunks;
 }
 
 function buildComedyPrompt(istInfo, specs, trends, historyEntries) {
@@ -259,10 +348,13 @@ export function buildMemeOrJokeItem({
       ? raw.reactionScene.trim()
       : (spec.fallbackScene || REACTION_FALLBACK_SCENES[seq % REACTION_FALLBACK_SCENES.length]);
     const artPrompt = `Expressive stylized 3D cartoon reaction scene, ${scene}, exaggerated comedic facial expression, vibrant cinematic lighting, clean top negative space for meme typography, strictly NO text, NO letters, NO numbers, NO speech bubbles, NO captions, NO watermark.`;
+    const fallbackArtPrompt = `Stylized 3D cartoon reaction art, ${spec.fallbackScene || scene}, expressive funny face, vibrant lighting, no text, no watermark.`;
 
     const jpgRelPath = `media/memes/${istInfo.dateStr}/${id}.jpg`;
+    const cdnImageUrl = `${CDN_BASE}${jpgRelPath}`;
     const item = {
       id,
+      type: 'meme',
       format: 'meme',
       memeCategory,
       category: memeCategory,
@@ -278,13 +370,15 @@ export function buildMemeOrJokeItem({
       batchKey: `${istInfo.dateStr}_${istInfo.istSlot}`,
       regions: languageCode === 'en_global' ? ['global', 'west'] : ['india'],
       tags,
-      backgroundImageUrl: `${CDN_BASE}${jpgRelPath}`,
+      imageUrl: cdnImageUrl,
+      backgroundImageUrl: cdnImageUrl,
       mediaType: 'image',
       musicBedUrl: null,
       voiceScriptTemplate: null,
     };
 
     Object.defineProperty(item, '_artPrompt', { value: artPrompt, enumerable: false });
+    Object.defineProperty(item, '_fallbackArtPrompt', { value: fallbackArtPrompt, enumerable: false });
     Object.defineProperty(item, '_jpgRelPath', { value: jpgRelPath, enumerable: false });
     Object.defineProperty(item, '_hash', { value: h, enumerable: false });
 
@@ -305,6 +399,7 @@ export function buildMemeOrJokeItem({
 
   const item = {
     id,
+    type: 'joke',
     format: 'joke',
     memeCategory,
     category: memeCategory,
@@ -320,6 +415,7 @@ export function buildMemeOrJokeItem({
     batchKey: `${istInfo.dateStr}_${istInfo.istSlot}`,
     regions: languageCode === 'en_global' ? ['global', 'west'] : ['india'],
     tags,
+    imageUrl: null,
     backgroundImageUrl: null,
     mediaType: 'text',
     musicBedUrl: null,
@@ -334,12 +430,101 @@ export function buildMemeOrJokeItem({
 
 function referencesPrunedMemeMedia(item, prunedDates) {
   if (!prunedDates || prunedDates.size === 0) return false;
-  const bg = item?.backgroundImageUrl;
-  if (typeof bg !== 'string') return false;
-  for (const oldDate of prunedDates) {
-    if (bg.includes(`/media/memes/${oldDate}/`)) return true;
+  const urls = [item?.imageUrl, item?.backgroundImageUrl];
+  for (const bg of urls) {
+    if (typeof bg !== 'string') continue;
+    for (const oldDate of prunedDates) {
+      if (bg.includes(`/media/memes/${oldDate}/`)) return true;
+    }
   }
   return false;
+}
+
+function resolveItemKind(item) {
+  const rawType = String(item?.type || item?.format || '').trim().toLowerCase();
+  if (rawType === 'joke') return 'joke';
+  if (rawType === 'meme') return 'meme';
+  if (item?.setup && item?.punchline && !item?.imageUrl && !item?.backgroundImageUrl) return 'joke';
+  return 'meme';
+}
+
+/**
+ * Strips any existing feed entries that reference pruned dates, fail safety,
+ * lack valid image files on disk (for visual memes or media/... URLs), or duplicate text.
+ * Also normalizes visual memes to set BOTH `imageUrl` and `backgroundImageUrl`, plus `type` & `format`.
+ */
+export async function cleanExistingMemesAndJokes(repoRoot, items, prunedDates = new Set()) {
+  const seenIds = new Set();
+  const seenHashes = new Set();
+  const cleaned = [];
+
+  for (const it of items || []) {
+    if (!it || typeof it.id !== 'string' || typeof it.text !== 'string') continue;
+    if (referencesPrunedMemeMedia(it, prunedDates)) continue;
+    if (!isMemePlayStoreSafe(it.text)) continue;
+
+    const kind = resolveItemKind(it);
+    if (kind === 'meme') {
+      const candidateUrl = typeof it.imageUrl === 'string' && it.imageUrl.trim()
+        ? it.imageUrl.trim()
+        : (typeof it.backgroundImageUrl === 'string' ? it.backgroundImageUrl.trim() : '');
+      const localPath = resolveLocalMediaPath(repoRoot, candidateUrl);
+      if (!localPath || !(await verifySavedImage(localPath))) {
+        continue;
+      }
+      const relPath = path.relative(repoRoot, localPath).replaceAll('\\', '/');
+      const verifiedCdnUrl = `${CDN_BASE}${relPath}`;
+      const h = hashText(it.text);
+      if (seenIds.has(it.id) || seenHashes.has(h)) continue;
+      seenIds.add(it.id);
+      seenHashes.add(h);
+      cleaned.push({
+        ...it,
+        type: 'meme',
+        format: 'meme',
+        imageUrl: verifiedCdnUrl,
+        backgroundImageUrl: verifiedCdnUrl,
+        mediaType: 'image',
+      });
+    } else {
+      const maybeMediaUrl = (typeof it.imageUrl === 'string' && it.imageUrl.trim())
+        || (typeof it.backgroundImageUrl === 'string' && it.backgroundImageUrl.trim())
+        || '';
+      if (maybeMediaUrl && !(await isExistingMediaUrlValid(repoRoot, maybeMediaUrl))) {
+        continue;
+      }
+      const h = hashText(it.text);
+      if (seenIds.has(it.id) || seenHashes.has(h)) continue;
+      seenIds.add(it.id);
+      seenHashes.add(h);
+      cleaned.push({
+        ...it,
+        type: 'joke',
+        format: 'joke',
+        imageUrl: null,
+        backgroundImageUrl: null,
+        mediaType: 'text',
+      });
+    }
+  }
+  return cleaned;
+}
+
+/**
+ * Ensures visual memes (`type === 'meme'`) ALWAYS appear before text-only jokes (`type === 'joke'`).
+ */
+export function orderMemesVisualFirst(items, maxItems = MAX_MEMES_ITEMS) {
+  const memes = [];
+  const jokes = [];
+  for (const it of items || []) {
+    if (resolveItemKind(it) === 'meme') memes.push(it);
+    else jokes.push(it);
+  }
+  const maxJokes = Math.min(jokes.length, 80);
+  const maxMemes = Math.max(0, maxItems - maxJokes);
+  const keptMemes = memes.slice(0, maxMemes);
+  const keptJokes = jokes.slice(0, Math.max(0, maxItems - keptMemes.length));
+  return [...keptMemes, ...keptJokes];
 }
 
 function deduplicateMemesAndJokes(items, prunedDates = new Set()) {
@@ -350,6 +535,11 @@ function deduplicateMemesAndJokes(items, prunedDates = new Set()) {
     if (!it || typeof it.id !== 'string' || typeof it.text !== 'string') continue;
     if (referencesPrunedMemeMedia(it, prunedDates)) continue;
     if (!isMemePlayStoreSafe(it.text)) continue;
+    const kind = resolveItemKind(it);
+    if (kind === 'meme') {
+      const imgUrl = it.imageUrl || it.backgroundImageUrl;
+      if (typeof imgUrl !== 'string' || !imgUrl.trim()) continue;
+    }
     const h = hashText(it.text);
     if (seenIds.has(it.id) || seenHashes.has(h)) continue;
     seenIds.add(it.id);
@@ -361,11 +551,22 @@ function deduplicateMemesAndJokes(items, prunedDates = new Set()) {
 
 async function runSelfTest() {
   const istInfo = getIstDateInfo(new Date('2026-12-12T06:30:00Z'));
-  const specs = buildComedySpecs(istInfo);
+  const specs = buildComedySpecs(istInfo, { bulk: false });
   const memeSpecs = specs.filter((s) => s.format === 'meme');
   const jokeSpecs = specs.filter((s) => s.format === 'joke');
-  if (memeSpecs.length === 0 || jokeSpecs.length === 0) {
-    throw new Error('Self-test failed: both meme and joke formats must be generated');
+  if (memeSpecs.length < 10 || jokeSpecs.length < 4) {
+    throw new Error(`Self-test failed: normal run requires >=10 memes and >=4 jokes, got ${memeSpecs.length}+${jokeSpecs.length}`);
+  }
+
+  const bulkSpecs = buildComedySpecs(istInfo, { bulk: true });
+  const bulkMemes = bulkSpecs.filter((s) => s.format === 'meme');
+  const bulkJokes = bulkSpecs.filter((s) => s.format === 'joke');
+  if (bulkMemes.length < 35 || bulkJokes.length < 25) {
+    throw new Error(`Self-test failed: bulk run requires >=35 memes and >=25 jokes, got ${bulkMemes.length}+${bulkJokes.length}`);
+  }
+  const bulkCats = new Set(bulkSpecs.map((s) => s.memeCategory));
+  for (const cat of MEME_CATEGORIES) {
+    if (!bulkCats.has(cat)) throw new Error(`Self-test failed: bulk mode missing category ${cat}`);
   }
 
   // Test Play Store safety gate
@@ -410,20 +611,106 @@ async function runSelfTest() {
       existingHashes: hashes,
     });
     if (!item) throw new Error(`Self-test failed: failed to build ${spec.specKey}`);
-    if (item.format === 'meme' && !item.backgroundImageUrl.includes(`/media/memes/${istInfo.dateStr}/`)) {
-      throw new Error('Self-test failed: meme missing media/memes/<dateKey>/ URL');
+    if (item.format === 'meme') {
+      if (item.type !== 'meme') throw new Error('Self-test failed: meme missing type: "meme"');
+      if (!item.imageUrl || item.imageUrl !== item.backgroundImageUrl) {
+        throw new Error('Self-test failed: meme must set both imageUrl and backgroundImageUrl identically');
+      }
+      if (!item.imageUrl.includes(`/media/memes/${istInfo.dateStr}/`)) {
+        throw new Error('Self-test failed: meme missing media/memes/<dateKey>/ URL');
+      }
     }
-    if (item.format === 'joke' && (!item.setup || !item.punchline)) {
-      throw new Error('Self-test failed: joke missing setup/punchline');
+    if (item.format === 'joke' && (item.type !== 'joke' || !item.setup || !item.punchline || item.imageUrl !== null)) {
+      throw new Error('Self-test failed: joke schema invalid');
     }
     built.push(item);
   }
 
-  // Test 300-item retention cap & 14-day pruned date removal
+  // Test strict image-existence gate, Flux retry with fallback prompt, and visual-first ordering
+  const tmpRepo = await fs.mkdtemp(path.join(os.tmpdir(), 'dinora-memes-test-'));
+  try {
+    const validRel = `media/memes/${istInfo.dateStr}/valid_meme.jpg`;
+    const tinyRel = `media/memes/${istInfo.dateStr}/tiny_meme.jpg`;
+    await fs.mkdir(path.join(tmpRepo, 'media', 'memes', istInfo.dateStr), { recursive: true });
+    await fs.writeFile(path.join(tmpRepo, validRel), Buffer.concat([Buffer.from([0xff, 0xd8, 0xff, 0xe0]), Buffer.alloc(6000, 1)]));
+    await fs.writeFile(path.join(tmpRepo, tinyRel), Buffer.alloc(1024, 2));
+
+    if (!(await verifySavedImage(path.join(tmpRepo, validRel)))) {
+      throw new Error('Self-test failed: verifySavedImage should accept >5KB image');
+    }
+    if (await verifySavedImage(path.join(tmpRepo, tinyRel))) {
+      throw new Error('Self-test failed: verifySavedImage should reject <=5KB image');
+    }
+
+    // Test Flux retry fallback prompt on initial failure
+    let fluxCallCount = 0;
+    const retryOut = path.join(tmpRepo, 'media', 'memes', istInfo.dateStr, 'retry_meme.jpg');
+    await generateFluxImage({
+      cfAccountId: 'test',
+      cfApiToken: 'test',
+      prompt: 'Complex detailed comedic 3D scene with multiple props',
+      fallbackPrompt: 'Simple cartoon cat reaction, no text',
+      outJpgPath: retryOut,
+      repoRoot: tmpRepo,
+      retryDelayMs: 0,
+      fetchFn: async () => {
+        fluxCallCount++;
+        if (fluxCallCount === 1) {
+          return new Response(Buffer.alloc(500), { status: 200, headers: { 'content-type': 'image/jpeg' } });
+        }
+        return new Response(
+          Buffer.concat([Buffer.from([0xff, 0xd8, 0xff, 0xe0]), Buffer.alloc(6000, 7)]),
+          { status: 200, headers: { 'content-type': 'image/jpeg' } },
+        );
+      },
+    });
+    if (fluxCallCount !== 2 || !(await verifySavedImage(retryOut))) {
+      throw new Error('Self-test failed: generateFluxImage fallback retry did not succeed as expected');
+    }
+
+    const jokeFirst = built.find((b) => b.format === 'joke');
+    const validMeme = {
+      ...built.find((b) => b.format === 'meme'),
+      id: 'valid_meme_disk',
+      imageUrl: `${CDN_BASE}${validRel}`,
+      backgroundImageUrl: `${CDN_BASE}${validRel}`,
+    };
+    const missingMeme = {
+      ...built.find((b) => b.format === 'meme'),
+      id: 'missing_meme_disk',
+      text: 'Missing file meme caption test',
+      imageUrl: `${CDN_BASE}media/memes/${istInfo.dateStr}/does_not_exist.jpg`,
+      backgroundImageUrl: `${CDN_BASE}media/memes/${istInfo.dateStr}/does_not_exist.jpg`,
+    };
+    const tinyMeme = {
+      ...built.find((b) => b.format === 'meme'),
+      id: 'tiny_meme_disk',
+      text: 'Tiny file meme caption test',
+      imageUrl: `${CDN_BASE}${tinyRel}`,
+      backgroundImageUrl: `${CDN_BASE}${tinyRel}`,
+    };
+
+    const cleanedDisk = await cleanExistingMemesAndJokes(tmpRepo, [jokeFirst, missingMeme, tinyMeme, validMeme]);
+    if (cleanedDisk.some((i) => i.id === 'missing_meme_disk' || i.id === 'tiny_meme_disk')) {
+      throw new Error('Self-test failed: missing or tiny meme was not stripped');
+    }
+    if (!cleanedDisk.some((i) => i.id === 'valid_meme_disk') || !cleanedDisk.some((i) => i.id === jokeFirst.id)) {
+      throw new Error('Self-test failed: valid meme or joke was unexpectedly stripped');
+    }
+    const ordered = orderMemesVisualFirst(cleanedDisk);
+    if (ordered[0].type !== 'meme' || ordered[ordered.length - 1].type !== 'joke') {
+      throw new Error('Self-test failed: orderMemesVisualFirst failed to place visual memes first');
+    }
+  } finally {
+    await fs.rm(tmpRepo, { recursive: true, force: true });
+  }
+
+  // Test 14-day pruned date removal
   const stale = {
     ...built[0],
     id: 'stale_1',
     text: 'stale joke text',
+    imageUrl: `${CDN_BASE}media/memes/2026-11-01/stale.jpg`,
     backgroundImageUrl: `${CDN_BASE}media/memes/2026-11-01/stale.jpg`,
   };
   const deduped = deduplicateMemesAndJokes([stale, ...built], new Set(['2026-11-01']));
@@ -431,7 +718,7 @@ async function runSelfTest() {
     throw new Error('Self-test failed: item referencing pruned 14-day media folder was not removed');
   }
 
-  console.log(`memes_factory self-test passed: ${memeSpecs.length} visual memes + ${jokeSpecs.length} WhatsApp jokes, Play Store safety gate, media/memes/${istInfo.dateStr}/ pathing, and 14-day pruning verified.`);
+  console.log(`memes_factory self-test passed: normal (${memeSpecs.length} memes + ${jokeSpecs.length} jokes), bulk (${bulkMemes.length} memes + ${bulkJokes.length} jokes), strict >5KB image gate, Flux fallback retry, visual-first ordering, and 14-day pruning verified.`);
 }
 
 async function main() {
@@ -448,13 +735,14 @@ async function main() {
   if (!cfApiToken) throw new Error('Missing required environment variable: CF_API_TOKEN');
   if (!geminiKey) throw new Error('Missing required environment variable: GEMINI_API_KEY');
 
+  const isBulk = process.argv.includes('--bulk');
   const endTotalTimer = startTimer('memes_factory_total');
   const istInfo = getIstDateInfo();
   const prunedDates = await pruneOldMediaDates(REPO_ROOT, 'memes', istInfo.dateStr, MEME_MEDIA_RETENTION_DAYS);
 
   const feedPath = path.join(REPO_ROOT, 'feeds', 'memes_jokes.json');
   const existingDoc = await readJsonSafe(feedPath, { version: 1, items: [] });
-  const existingItems = deduplicateMemesAndJokes(existingDoc?.items, prunedDates);
+  const existingItems = await cleanExistingMemesAndJokes(REPO_ROOT, existingDoc?.items, prunedDates);
 
   const { historyPath, entries: historyEntries } = await loadMemesHistory(REPO_ROOT, istInfo.dateStr);
   const existingIds = new Set(existingItems.map((i) => i.id));
@@ -463,31 +751,42 @@ async function main() {
     ...historyEntries.flatMap((e) => (Array.isArray(e?.textHashes) ? e.textHashes : [])),
   ]);
 
-  console.log(`=== Dinora 6-Hourly Viral Memes & Jokes Factory | IST ${istInfo.dateStr} slot=${istInfo.istSlot} ===`);
+  console.log(`=== Dinora ${isBulk ? 'BULK SEED' : '6-Hourly'} Viral Memes & Jokes Factory | IST ${istInfo.dateStr} slot=${istInfo.istSlot} ===`);
 
   const endTrendsTimer = startTimer('memes_gemini_trends');
   const trends = await discoverViralTrendsWithGemini(geminiKey, istInfo, historyEntries);
   endTrendsTimer();
-  const specs = buildComedySpecs(istInfo);
+  const specs = buildComedySpecs(istInfo, { bulk: isBulk });
 
   const endComedyTimer = startTimer('memes_gemini_comedy');
-  const { parsed: rawPayload } = await callGeminiJson({
-    geminiKey,
-    prompt: buildComedyPrompt(istInfo, specs, trends, historyEntries),
-    label: 'Viral Memes & Jokes Writer',
-    temperature: 0.92,
+  const specChunks = chunkSpecs(specs, 16);
+  const chunkPayloads = await runWithConcurrency(specChunks, 3, async (chunk, chunkIdx) => {
+    const { parsed: chunkPayload } = await callGeminiJson({
+      geminiKey,
+      prompt: buildComedyPrompt(istInfo, chunk, trends, historyEntries),
+      label: `Viral Memes & Jokes Writer [${chunkIdx + 1}/${specChunks.length}]`,
+      temperature: 0.92,
+    });
+    return Array.isArray(chunkPayload)
+      ? chunkPayload
+      : Array.isArray(chunkPayload?.items)
+      ? chunkPayload.items
+      : [];
   });
   endComedyTimer();
 
-  const rawList = Array.isArray(rawPayload)
-    ? rawPayload
-    : Array.isArray(rawPayload?.items)
-    ? rawPayload.items
-    : [];
   const rawByKey = new Map();
-  for (const r of rawList) {
-    const k = String(r?.specKey || '').trim();
-    if (k && !rawByKey.has(k)) rawByKey.set(k, r);
+  const rawByGlobalIdx = [];
+  for (let c = 0; c < specChunks.length; c++) {
+    const chunkRows = Array.isArray(chunkPayloads[c]) ? chunkPayloads[c] : [];
+    for (let j = 0; j < specChunks[c].length; j++) {
+      const r = chunkRows[j];
+      rawByGlobalIdx.push(r);
+    }
+    for (const r of chunkRows) {
+      const k = String(r?.specKey || '').trim();
+      if (k && !rawByKey.has(k)) rawByKey.set(k, r);
+    }
   }
 
   const nowIso = new Date().toISOString();
@@ -496,7 +795,7 @@ async function main() {
 
   for (let i = 0; i < specs.length; i++) {
     const spec = specs[i];
-    const raw = rawByKey.get(spec.specKey) || rawList[i];
+    const raw = rawByKey.get(spec.specKey) || rawByGlobalIdx[i];
     const item = buildMemeOrJokeItem({
       spec,
       raw,
@@ -513,31 +812,52 @@ async function main() {
   const memeCandidates = candidates.filter((item) => item.format === 'meme');
   const failedMemeIds = new Set();
   await runWithConcurrency(memeCandidates, 3, async (item) => {
+    const outJpgPath = path.join(REPO_ROOT, item._jpgRelPath);
     try {
       await generateFluxImage({
         cfAccountId,
         cfApiToken,
         prompt: item._artPrompt,
-        outJpgPath: path.join(REPO_ROOT, item._jpgRelPath),
+        fallbackPrompt: item._fallbackArtPrompt,
+        outJpgPath,
         label: `Flux Meme [${item.id}]`,
         repoRoot: REPO_ROOT,
       });
+      if (!(await verifySavedImage(outJpgPath))) {
+        await fs.rm(outJpgPath, { force: true }).catch(() => {});
+        throw new Error('Generated meme image failed >5KB verification.');
+      }
     } catch (err) {
-      console.warn(`Flux meme artwork skipped for ${item.id}: ${err.message}`);
+      await fs.rm(outJpgPath, { force: true }).catch(() => {});
+      console.warn(`Flux meme artwork skipped & item dropped for ${item.id}: ${err.message}`);
       failedMemeIds.add(item.id);
     }
   });
   endFluxTimer();
 
-  const newItems = candidates.filter((item) => !failedMemeIds.has(item.id));
+  const newItems = [];
+  for (const item of candidates) {
+    if (failedMemeIds.has(item.id)) continue;
+    if (item.type === 'meme' || item.format === 'meme') {
+      const localPath = path.join(REPO_ROOT, item._jpgRelPath);
+      if (!(await verifySavedImage(localPath))) {
+        console.warn(`Dropping meme ${item.id}: image missing or <=5KB on disk.`);
+        continue;
+      }
+    }
+    newItems.push(item);
+  }
   if (newItems.length === 0) {
-    throw new Error('Zero valid memes/jokes were generated after safety & deduplication checks.');
+    throw new Error('Zero valid memes/jokes were generated after safety & image verification checks.');
   }
 
   const endSyncTimer = startTimer('memes_manifest_sync');
 
-  // Prepend newest viral drops at the top, keep up to 300 freshest items
-  const merged = deduplicateMemesAndJokes([...newItems, ...existingItems], prunedDates).slice(0, MAX_MEMES_ITEMS);
+  // Prepend newest viral drops and ensure visual picture memes ALWAYS appear first before text jokes
+  const merged = orderMemesVisualFirst(
+    deduplicateMemesAndJokes([...newItems, ...existingItems], prunedDates),
+    MAX_MEMES_ITEMS,
+  );
 
   await writeJsonPretty(feedPath, {
     version: 1,
@@ -591,7 +911,10 @@ async function main() {
   );
 }
 
-main().catch((err) => {
-  console.error('memes_factory failed:', err);
-  process.exit(1);
-});
+const isEntrypoint = process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
+if (isEntrypoint) {
+  main().catch((err) => {
+    console.error('memes_factory failed:', err);
+    process.exit(1);
+  });
+}

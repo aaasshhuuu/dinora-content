@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { CLASSIC_POETRY_BANK } from './data/classic_poetry_bank.mjs';
 import {
   CDN_BASE,
@@ -17,9 +17,11 @@ import {
   normalizeTextKey,
   purgeJsdelivr,
   readJsonSafe,
+  resolveLocalMediaPath,
   runWithConcurrency,
   startTimer,
   syncSuperAppManifest,
+  verifySavedImage,
   writeJsonPretty,
 } from './lib/shared_utils.mjs';
 
@@ -48,7 +50,29 @@ const MOODY_AESTHETIC_PALETTES = [
   'antique brass fountain pen and weathered open journal resting on warm candlelit parchment with deep velvet shadows',
   'solitary glowing iron streetlamp standing in misty midnight alley over wet slate cobblestones',
   'single withered crimson velvet rose resting on dark obsidian cloth under soft dramatic chiaroscuro beam',
+  'sunset tea steam rising from clay kulhad beside quiet wooden balcony overlooking dusky amber horizon',
   'quiet misty mountain lake at twilight blue hour with faint lantern glow on dark wooden pier',
+  'old leather-bound poetry volumes stacked near crackling warm hearth embers in shadowed wooden study',
+  'moonlit Mughal sandstone courtyard arch casting long indigo shadows across calm reflecting fountain water',
+  'delicate jasmine petals floating in dark brass water bowl beside flickering beeswax candle',
+  'monsoon rain ripples across dark night puddle reflecting warm golden tea-stall lantern glow',
+  'empty vintage wooden train window seat at dusk overlooking blurred misty twilight countryside',
+  'soft amber moonlight filtering through rain-wet pine needles onto dark forest moss',
+  'ancient brass inkpot and dried autumn maple leaf resting on weathered ivory parchment',
+  'lone lantern hanging beside dark weathered doorway as cool evening fog settles over old stone lane',
+  'deep twilight ocean shoreline with gentle foam catching faint silver crescent moon reflection',
+  'warm ceramic teacup on rain-beaded marble sill overlooking hazy violet city skyline at twilight',
+  'wrought-iron balcony railing framed by silhouette bougainvillea beneath deep indigo starry sky',
+  'antique hourglass glowing gently beside warm oil lamp inside silent midnight library alcove',
+  'single white lotus resting on mirror-dark pond under soft silver twilight mist',
+  'faint golden sunset streaks breaking through heavy slate monsoon clouds over calm river ghat',
+  'dark mahogany desk with closed parchment envelope and brass seal bathed in low warm candle light',
+  'quiet fog-draped wooden bridge spanning dark still water under pale silver winter moon',
+  'delicate incense smoke ribbon drifting through warm golden sunbeam inside shadowed stone archway',
+  'fallen crimson gulmohar blossoms scattered across wet dark courtyard stone after evening rain',
+  'soft amber light spilling from distant cottage window across silent snow-dusted meadow at dusk',
+  'vintage brass pocket watch resting beside open blank pages on dark walnut wood at midnight',
+  'calm desert horizon at midnight blue hour with crescent moon glowing above silent undulating dunes',
 ];
 
 const POETRY_TEMPLATE_BY_CAT = {
@@ -111,7 +135,11 @@ async function loadPoetryHistory(repoRoot, todayIst) {
   return { historyPath, entries: pruned };
 }
 
-function selectDailyClassics(istInfo, historyEntries, existingTextKeys) {
+function selectDailyClassics(istInfo, historyEntries, existingTextKeys, { bulk = false } = {}) {
+  if (bulk) {
+    return CLASSIC_POETRY_BANK.filter((c) => !existingTextKeys.has(normalizeTextKey(c.text)));
+  }
+
   const usedClassicIds = new Set(
     historyEntries.flatMap((e) => (Array.isArray(e?.classicIds) ? e.classicIds : [])),
   );
@@ -146,45 +174,105 @@ function selectDailyClassics(istInfo, historyEntries, existingTextKeys) {
 }
 
 /**
- * Builds the modern original poetry & shayari batch targets across all 7 languages and 6 modern categories + modern english_poetry.
+ * Builds the modern original poetry & shayari batch targets across all 7 languages and all 8 categories.
  */
-export function buildModernPoetrySpecs(istInfo) {
+export function buildModernPoetrySpecs(istInfo, { bulk = false } = {}) {
   const daySeed = Math.floor(Date.parse(`${istInfo.dateStr}T00:00:00Z`) / 86400000);
   const modernCats = ['broken_heart', 'ishq', 'zindagi', 'tanhaai', 'attitude', 'dosti'];
   const langRotation = ['hi', 'ur', 'en_in', 'gu', 'mr', 'pa', 'en_global'];
 
-  const specs = [];
-  // Ensure every single one of the 7 languages appears in every daily batch
-  for (let i = 0; i < langRotation.length; i++) {
-    const lang = langRotation[i];
-    const cat = lang === 'en_global' ? 'english_poetry' : modernCats[(daySeed + i) % modernCats.length];
-    specs.push({
-      specKey: `mod_${cat}_${lang}_${i + 1}`,
-      poetryCategory: cat,
-      languageCode: lang,
-      paletteCue: MOODY_AESTHETIC_PALETTES[(daySeed + i) % MOODY_AESTHETIC_PALETTES.length],
-    });
+  if (!bulk) {
+    const specs = [];
+    // Ensure every single one of the 7 languages appears in every daily batch
+    for (let i = 0; i < langRotation.length; i++) {
+      const lang = langRotation[i];
+      const cat = lang === 'en_global' ? 'english_poetry' : modernCats[(daySeed + i) % modernCats.length];
+      specs.push({
+        specKey: `mod_${cat}_${lang}_${i + 1}`,
+        poetryCategory: cat,
+        languageCode: lang,
+        paletteCue: MOODY_AESTHETIC_PALETTES[(daySeed + i) % MOODY_AESTHETIC_PALETTES.length],
+      });
+    }
+
+    // Add 2 extra high-engagement Hindi & Urdu couplets covering remaining modern categories
+    const extraCatA = modernCats[(daySeed + 4) % modernCats.length];
+    const extraCatB = modernCats[(daySeed + 5) % modernCats.length];
+    specs.push(
+      {
+        specKey: `mod_${extraCatA}_hi_8`,
+        poetryCategory: extraCatA,
+        languageCode: 'hi',
+        paletteCue: MOODY_AESTHETIC_PALETTES[(daySeed + 1) % MOODY_AESTHETIC_PALETTES.length],
+      },
+      {
+        specKey: `mod_${extraCatB}_ur_9`,
+        poetryCategory: extraCatB,
+        languageCode: 'ur',
+        paletteCue: MOODY_AESTHETIC_PALETTES[(daySeed + 3) % MOODY_AESTHETIC_PALETTES.length],
+      },
+    );
+
+    return specs;
   }
 
-  // Add 2 extra high-engagement Hindi & Urdu couplets covering remaining modern categories
-  const extraCatA = modernCats[(daySeed + 4) % modernCats.length];
-  const extraCatB = modernCats[(daySeed + 5) % modernCats.length];
-  specs.push(
-    {
-      specKey: `mod_${extraCatA}_hi_8`,
-      poetryCategory: extraCatA,
-      languageCode: 'hi',
-      paletteCue: MOODY_AESTHETIC_PALETTES[(daySeed + 1) % MOODY_AESTHETIC_PALETTES.length],
-    },
-    {
-      specKey: `mod_${extraCatB}_ur_9`,
-      poetryCategory: extraCatB,
-      languageCode: 'ur',
-      paletteCue: MOODY_AESTHETIC_PALETTES[(daySeed + 3) % MOODY_AESTHETIC_PALETTES.length],
-    },
-  );
+  // Bulk seed mode: 136 original poetry specs across all 8 categories and all 7 languages
+  const specs = [];
+  let seq = 1;
+  const multiLangCycle = [
+    'hi', 'ur', 'en_in', 'gu', 'mr', 'pa', 'en_global',
+    'hi', 'ur', 'en_in', 'gu', 'mr', 'pa', 'en_global',
+    'hi', 'ur', 'en_in', 'en_global',
+  ];
+
+  for (const cat of modernCats) {
+    for (let j = 0; j < multiLangCycle.length; j++) {
+      const lang = multiLangCycle[j];
+      specs.push({
+        specKey: `bulk_${cat}_${lang}_${seq}`,
+        poetryCategory: cat,
+        languageCode: lang,
+        paletteCue: MOODY_AESTHETIC_PALETTES[(daySeed + seq) % MOODY_AESTHETIC_PALETTES.length],
+      });
+      seq++;
+    }
+  }
+
+  const classicTraditionLangs = ['hi', 'ur', 'hi', 'ur', 'pa', 'gu', 'mr', 'en_in', 'hi', 'ur', 'hi', 'ur', 'pa', 'en_global'];
+  for (const lang of classicTraditionLangs) {
+    specs.push({
+      specKey: `bulk_classic_legends_${lang}_${seq}`,
+      poetryCategory: 'classic_legends',
+      languageCode: lang,
+      paletteCue: MOODY_AESTHETIC_PALETTES[(daySeed + seq) % MOODY_AESTHETIC_PALETTES.length],
+    });
+    seq++;
+  }
+
+  const englishPoetryLangs = [
+    'en_global', 'en_in', 'en_global', 'en_in', 'en_global',
+    'en_global', 'en_in', 'en_global', 'en_in', 'en_global',
+    'en_global', 'en_in', 'en_global', 'en_global',
+  ];
+  for (const lang of englishPoetryLangs) {
+    specs.push({
+      specKey: `bulk_english_poetry_${lang}_${seq}`,
+      poetryCategory: 'english_poetry',
+      languageCode: lang,
+      paletteCue: MOODY_AESTHETIC_PALETTES[(daySeed + seq) % MOODY_AESTHETIC_PALETTES.length],
+    });
+    seq++;
+  }
 
   return specs;
+}
+
+function chunkSpecs(specs, chunkSize) {
+  const chunks = [];
+  for (let i = 0; i < specs.length; i += chunkSize) {
+    chunks.push(specs.slice(i, i + chunkSize));
+  }
+  return chunks;
 }
 
 function buildModernPoetryPrompt(istInfo, specs, historyEntries) {
@@ -206,6 +294,15 @@ ${JSON.stringify(recentOpenings)}
 CRAFT & TONE STANDARDS:
 - 2 to 4 crisp poetic lines separated by "\\n".
 - Razor-sharp imagery, emotional weight, understated depth (NO cheesy WhatsApp forward clichés like "dil toot gaya", "pyar dhokha hai", NO emojis, NO hashtags).
+- Category nuances:
+  - "broken_heart": quiet ache, unspoken goodbye, rain-stained memory
+  - "ishq": tender devotion, longing glance, understated romance
+  - "zindagi": lived wisdom, quiet resilience, time passing
+  - "tanhaai": midnight solitude, moonlit silence, inner reflection
+  - "attitude": calm self-worth, dignified boundaries, quiet confidence
+  - "dosti": timeless companionship, silent loyalty, shared chai dusk
+  - "classic_legends": classical ghazal/doha cadence honoring timeless literary form (original verse, attributed to poetic pen name)
+  - "english_poetry": literary-grade evocative modern English verse
 - Authentic native rhythm and script:
   - "hi": soulful Hindustani / Urdu-Hindi Devanagari Shayari (natural meter/radif)
   - "ur": pure Urdu Nastaliq script Sher / Nazm couplet
@@ -276,8 +373,9 @@ export function buildPoetryItem({
       ? raw.writerName.trim().slice(0, 36)
       : pickPenName(lang, seq));
 
-  const jpgRelPath = `media/poetry/${istInfo.dateStr}/${id}.jpg`;
+  const jpgRelPath = spec.fixedJpgRelPath || `media/poetry/${istInfo.dateStr}/${id}.jpg`;
   const backgroundImageUrl = `${CDN_BASE}${jpgRelPath}`;
+  const fallbackArtPrompt = `Moody aesthetic poetic photography, ${spec.paletteCue || MOODY_AESTHETIC_PALETTES[seq % MOODY_AESTHETIC_PALETTES.length]}, atmospheric calm lighting, no text, no letters, no watermark.`;
   const artPrompt = buildPoetryArtPrompt(isClassic ? spec.visualCue : raw?.visualScene, spec.paletteCue || MOODY_AESTHETIC_PALETTES[seq % MOODY_AESTHETIC_PALETTES.length]);
 
   const rawTags = Array.isArray(raw?.tags)
@@ -307,6 +405,7 @@ export function buildPoetryItem({
   };
 
   Object.defineProperty(item, '_artPrompt', { value: artPrompt, enumerable: false });
+  Object.defineProperty(item, '_fallbackArtPrompt', { value: fallbackArtPrompt, enumerable: false });
   Object.defineProperty(item, '_jpgRelPath', { value: jpgRelPath, enumerable: false });
   Object.defineProperty(item, '_classicId', { value: isClassic ? spec.classicId : null, enumerable: false });
 
@@ -332,6 +431,23 @@ function deduplicatePoetry(items) {
     result.push(it);
   }
   return result;
+}
+
+/**
+ * Strips any existing poetry items whose local `media/...` artwork does not exist on disk or fails >5KB check.
+ */
+export async function cleanExistingPoetryItems(repoRoot, items) {
+  const deduped = deduplicatePoetry(items);
+  const kept = [];
+  for (const it of deduped) {
+    const localImg = resolveLocalMediaPath(repoRoot, it?.backgroundImageUrl);
+    if (!localImg || !(await verifySavedImage(localImg))) {
+      continue;
+    }
+    kept.push(it);
+  }
+  await sanitizeExistingPoetryAudioUrls(repoRoot, kept);
+  return kept;
 }
 
 async function sanitizeExistingPoetryAudioUrls(repoRoot, items) {
@@ -388,6 +504,9 @@ async function pruneUnusedPoetryMedia(repoRoot, keptItems, todayIst) {
 
 async function runSelfTest() {
   const istInfo = getIstDateInfo(new Date('2026-12-12T05:00:00Z'));
+  if (CLASSIC_POETRY_BANK.length < 60) {
+    throw new Error(`Self-test failed: expected >= 60 entries in CLASSIC_POETRY_BANK, got ${CLASSIC_POETRY_BANK.length}`);
+  }
   const requiredLegends = [
     'Mirza Ghalib',
     'Mir Taqi Mir',
@@ -399,19 +518,36 @@ async function runSelfTest() {
     'John Keats',
     'Emily Dickinson',
     'Robert Frost',
+    'Rabindranath Tagore',
   ];
   const bankWriters = new Set(CLASSIC_POETRY_BANK.map((c) => c.writerName));
   for (const w of requiredLegends) {
     if (!bankWriters.has(w)) throw new Error(`Self-test failed: missing legend ${w} in CLASSIC_POETRY_BANK`);
   }
 
-  const modernSpecs = buildModernPoetrySpecs(istInfo);
+  const modernSpecs = buildModernPoetrySpecs(istInfo, { bulk: false });
   const langsCovered = new Set(modernSpecs.map((s) => s.languageCode));
   for (const lang of POETRY_LANGUAGES) {
     if (!langsCovered.has(lang)) throw new Error(`Self-test failed: modern poetry batch missing language ${lang}`);
   }
 
-  // Test audio/poetry/ -> audio/reality/ fallback & rotation
+  const bulkModernSpecs = buildModernPoetrySpecs(istInfo, { bulk: true });
+  if (bulkModernSpecs.length < 120) {
+    throw new Error(`Self-test failed: bulk modern poetry requires >= 120 items, got ${bulkModernSpecs.length}`);
+  }
+  const bulkCats = new Set(bulkModernSpecs.map((s) => s.poetryCategory));
+  const bulkLangs = new Set(bulkModernSpecs.map((s) => s.languageCode));
+  for (const cat of POETRY_CATEGORIES) {
+    if (!bulkCats.has(cat)) throw new Error(`Self-test failed: bulk poetry missing category ${cat}`);
+  }
+  for (const lang of POETRY_LANGUAGES) {
+    if (!bulkLangs.has(lang)) throw new Error(`Self-test failed: bulk poetry missing language ${lang}`);
+  }
+  if (MOODY_AESTHETIC_PALETTES.length < 25 || MOODY_AESTHETIC_PALETTES.length > 30) {
+    throw new Error(`Self-test failed: expected 25-30 moody aesthetic palettes for bulk art, got ${MOODY_AESTHETIC_PALETTES.length}`);
+  }
+
+  // Test audio/poetry/ -> audio/reality/ fallback & rotation + existing-media cleanup gate
   const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'dinora-poetry-test-'));
   try {
     await fs.mkdir(path.join(tmpDir, 'audio', 'reality'), { recursive: true });
@@ -429,7 +565,8 @@ async function runSelfTest() {
     const autoPoetryRotator = await createRealAudioRotator(tmpDir, istInfo.dateStr, {
       autoFetch: true,
       dateKey: istInfo.dateStr,
-      moodCounts: { poetry: 2, reality: 2 },
+      moodCounts: { poetry: 4, reality: 4 },
+      maxFetchPerMood: 4,
       checkFfmpeg: false,
       fetchMusicFn: async ({ mood, outMp3Path, usedAudioSet, repoRoot }) => {
         await fs.mkdir(path.dirname(outMp3Path), { recursive: true });
@@ -456,8 +593,35 @@ async function runSelfTest() {
       throw new Error('Self-test failed: poetry autoFetch failed to yield distinct consecutive tracks');
     }
     const poetryCatalog = autoPoetryRotator.listCatalogTracks(['poetry', 'reality']);
-    if (poetryCatalog.length < 4 || poetryCatalog.some((t) => t.isProcedural)) {
+    if (poetryCatalog.length < 8 || poetryCatalog.some((t) => t.isProcedural)) {
       throw new Error('Self-test failed: poetry audioTracks catalog invalid');
+    }
+
+    // Verify cleanup pass strips missing/tiny poetry image items
+    const validRel = `media/poetry/${istInfo.dateStr}/po_valid.jpg`;
+    await fs.mkdir(path.join(tmpDir, 'media', 'poetry', istInfo.dateStr), { recursive: true });
+    await fs.writeFile(path.join(tmpDir, validRel), Buffer.alloc(6000, 9));
+    const sampleItems = [
+      {
+        id: 'po_valid_1',
+        text: 'ज़रा ठहर जाओ कि शाम अभी ढली नहीं है\nउम्मीद की शमां अभी बुझी नहीं है',
+        poetryCategory: 'zindagi',
+        languageCode: 'hi',
+        writerName: '~ नूर',
+        backgroundImageUrl: `${CDN_BASE}${validRel}`,
+      },
+      {
+        id: 'po_missing_2',
+        text: 'सफ़र में धूप तो होगी जो चल सको तो चलो\nसभी हैं भीड़ में तुम भी निकल सको तो चलो',
+        poetryCategory: 'zindagi',
+        languageCode: 'hi',
+        writerName: '~ साया',
+        backgroundImageUrl: `${CDN_BASE}media/poetry/${istInfo.dateStr}/missing.jpg`,
+      },
+    ];
+    const cleaned = await cleanExistingPoetryItems(tmpDir, sampleItems);
+    if (cleaned.length !== 1 || cleaned[0].id !== 'po_valid_1') {
+      throw new Error('Self-test failed: cleanExistingPoetryItems did not strip missing artwork item');
     }
   } finally {
     await fs.rm(tmpDir, { recursive: true, force: true });
@@ -467,8 +631,8 @@ async function runSelfTest() {
   const ids = new Set();
   const texts = new Set();
   const built = [];
-  const classics = selectDailyClassics(istInfo, [], texts);
-  if (classics.length < 2) throw new Error('Self-test failed: expected classic legends & english poetry selection');
+  const classics = selectDailyClassics(istInfo, [], texts, { bulk: true });
+  if (classics.length < 60) throw new Error(`Self-test failed: bulk classic selection expected >= 60, got ${classics.length}`);
 
   let seq = 1;
   for (const c of classics) {
@@ -487,7 +651,7 @@ async function runSelfTest() {
     }
     built.push(item);
   }
-  for (const s of modernSpecs) {
+  for (const s of bulkModernSpecs) {
     const item = buildPoetryItem({
       spec: s,
       raw: {
@@ -509,8 +673,11 @@ async function runSelfTest() {
     }
     built.push(item);
   }
+  if (built.length < 150) {
+    throw new Error(`Self-test failed: combined bulk poetry feed expected >= 150 items, got ${built.length}`);
+  }
 
-  // Test 60-day history pruning + 400 cap
+  // Test 60-day history pruning
   const fakeHistory = Array.from({ length: 70 }, (_, idx) => ({
     date: new Date(Date.parse(`${istInfo.dateStr}T00:00:00Z`) - (69 - idx) * 86400000).toISOString().slice(0, 10),
     classicIds: [],
@@ -522,7 +689,7 @@ async function runSelfTest() {
     throw new Error(`Self-test failed: expected 60 pruned poetry history days, got ${prunedHist.length}`);
   }
 
-  console.log(`poetry_factory self-test passed: 10 verified public-domain legends, all 7 languages, 8 categories, fallback audio rotation, 60-day history pruning, and media/poetry/${istInfo.dateStr}/ paths verified.`);
+  console.log(`poetry_factory self-test passed: ${CLASSIC_POETRY_BANK.length} classic bank entries, ${bulkModernSpecs.length} bulk modern specs (${built.length} combined items), ${MOODY_AESTHETIC_PALETTES.length} moody Flux palettes, all 7 languages & 8 categories, >5KB image cleanup gate, and 60-day history pruning verified.`);
 }
 
 async function main() {
@@ -539,12 +706,12 @@ async function main() {
   if (!cfApiToken) throw new Error('Missing required environment variable: CF_API_TOKEN');
   if (!geminiKey) throw new Error('Missing required environment variable: GEMINI_API_KEY');
 
+  const isBulk = process.argv.includes('--bulk');
   const endTotalTimer = startTimer('poetry_factory_total');
   const istInfo = getIstDateInfo();
   const feedPath = path.join(REPO_ROOT, 'feeds', 'poetry_shayari.json');
   const existingDoc = await readJsonSafe(feedPath, { version: 1, items: [] });
-  const existingItems = deduplicatePoetry(existingDoc?.items);
-  await sanitizeExistingPoetryAudioUrls(REPO_ROOT, existingItems);
+  const existingItems = await cleanExistingPoetryItems(REPO_ROOT, existingDoc?.items);
 
   const { historyPath, entries: historyEntries } = await loadPoetryHistory(REPO_ROOT, istInfo.dateStr);
   const usedHashes = new Set(
@@ -553,11 +720,11 @@ async function main() {
   const existingIds = new Set(existingItems.map((i) => i.id));
   const existingTexts = new Set(existingItems.map((i) => normalizeTextKey(i.text)));
 
-  const modernSpecs = buildModernPoetrySpecs(istInfo);
-  const classicSpecs = selectDailyClassics(istInfo, historyEntries, existingTexts);
+  const modernSpecs = buildModernPoetrySpecs(istInfo, { bulk: isBulk });
+  const classicSpecs = selectDailyClassics(istInfo, historyEntries, existingTexts, { bulk: isBulk });
 
   console.log(
-    `=== Dinora Poetry & Shayari Engine | IST ${istInfo.dateStr} | classics=${classicSpecs.length}, modern=${modernSpecs.length} ===`,
+    `=== Dinora ${isBulk ? 'BULK SEED ' : ''}Poetry & Shayari Engine | IST ${istInfo.dateStr} | classics=${classicSpecs.length}, modern=${modernSpecs.length} ===`,
   );
 
   const moodCounts = { poetry: 0, reality: 0 };
@@ -566,15 +733,34 @@ async function main() {
     moodCounts[mood] = (moodCounts[mood] || 0) + 1;
   }
 
-  const [{ parsed: rawPayload }, audioRotator] = await Promise.all([
+  const stamp = istInfo.dateStr.replaceAll('-', '');
+  const bulkArtJobs = isBulk
+    ? MOODY_AESTHETIC_PALETTES.map((paletteCue, idx) => ({
+        relPath: `media/poetry/${istInfo.dateStr}/po_bulk_${stamp}_${String(idx + 1).padStart(2, '0')}.jpg`,
+        prompt: buildPoetryArtPrompt(paletteCue, paletteCue),
+        fallbackPrompt: `Moody aesthetic poetic photography, ${paletteCue}, calm darkness, no text, no watermark.`,
+      }))
+    : [];
+
+  const specChunks = chunkSpecs(modernSpecs, 17);
+  const [chunkPayloads, audioRotator, bulkArtResults] = await Promise.all([
     (async () => {
       const endGeminiTimer = startTimer('poetry_gemini_generation');
       try {
-        return await callGeminiJson({
-          geminiKey,
-          prompt: buildModernPoetryPrompt(istInfo, modernSpecs, historyEntries),
-          label: 'Poetry & Shayari Generator',
-          temperature: 0.9,
+        return await runWithConcurrency(specChunks, 3, async (chunk, chunkIdx) => {
+          const { parsed } = await callGeminiJson({
+            geminiKey,
+            prompt: buildModernPoetryPrompt(istInfo, chunk, historyEntries),
+            label: `Poetry & Shayari Generator [${chunkIdx + 1}/${specChunks.length}]`,
+            temperature: 0.9,
+          });
+          return Array.isArray(parsed)
+            ? parsed
+            : Array.isArray(parsed?.items)
+            ? parsed.items
+            : Array.isArray(parsed?.poetry)
+            ? parsed.poetry
+            : [];
         });
       } finally {
         endGeminiTimer();
@@ -586,7 +772,7 @@ async function main() {
         return await createRealAudioRotator(REPO_ROOT, `${istInfo.dateStr}:poetry`, {
           dateKey: istInfo.dateStr,
           moodCounts,
-          maxFetchPerMood: 3,
+          maxFetchPerMood: isBulk ? 6 : 3,
           autoFetch: true,
           durationSec: 15,
         });
@@ -594,30 +780,70 @@ async function main() {
         endAudioTimer();
       }
     })(),
+    (async () => {
+      if (!isBulk) return [];
+      const endBulkArtTimer = startTimer('poetry_bulk_flux_artworks');
+      try {
+        return await runWithConcurrency(bulkArtJobs, 3, async (job, idx) => {
+          const outJpgPath = path.join(REPO_ROOT, job.relPath);
+          try {
+            await generateFluxImage({
+              cfAccountId,
+              cfApiToken,
+              prompt: job.prompt,
+              fallbackPrompt: job.fallbackPrompt,
+              outJpgPath,
+              label: `Flux Poetry Bulk Art [${idx + 1}/${bulkArtJobs.length}]`,
+              repoRoot: REPO_ROOT,
+            });
+            if (await verifySavedImage(outJpgPath)) {
+              return job.relPath;
+            }
+            await fs.rm(outJpgPath, { force: true }).catch(() => {});
+            return null;
+          } catch (err) {
+            await fs.rm(outJpgPath, { force: true }).catch(() => {});
+            console.warn(`Bulk poetry artwork #${idx + 1} skipped: ${err.message}`);
+            return null;
+          }
+        });
+      } finally {
+        endBulkArtTimer();
+      }
+    })(),
   ]);
   console.log(`Poetry CC0 audio pool ready: ${JSON.stringify(audioRotator.summaryCounts())}`);
 
-  const rawList = Array.isArray(rawPayload)
-    ? rawPayload
-    : Array.isArray(rawPayload?.items)
-    ? rawPayload.items
-    : Array.isArray(rawPayload?.poetry)
-    ? rawPayload.poetry
-    : [];
+  const verifiedBulkArtPaths = bulkArtResults.filter(Boolean);
+  if (isBulk && verifiedBulkArtPaths.length === 0) {
+    throw new Error('Zero verified bulk poetry artworks were generated.');
+  }
+
   const rawByKey = new Map();
-  for (const r of rawList) {
-    const k = String(r?.specKey || '').trim();
-    if (k && !rawByKey.has(k)) rawByKey.set(k, r);
+  const rawByGlobalIdx = [];
+  for (let c = 0; c < specChunks.length; c++) {
+    const chunkRows = Array.isArray(chunkPayloads[c]) ? chunkPayloads[c] : [];
+    for (let j = 0; j < specChunks[c].length; j++) {
+      rawByGlobalIdx.push(chunkRows[j]);
+    }
+    for (const r of chunkRows) {
+      const k = String(r?.specKey || '').trim();
+      if (k && !rawByKey.has(k)) rawByKey.set(k, r);
+    }
   }
 
   const candidates = [];
   let seq = 1;
+  let artCursor = 0;
 
   for (const c of classicSpecs) {
     const mood = getAudioMoodForPoetryCategory(c.poetryCategory);
     const fallbackMood = mood === 'poetry' ? 'reality' : 'poetry';
+    const fixedJpgRelPath = isBulk
+      ? verifiedBulkArtPaths[artCursor++ % verifiedBulkArtPaths.length]
+      : undefined;
     const item = buildPoetryItem({
-      spec: c,
+      spec: fixedJpgRelPath ? { ...c, fixedJpgRelPath } : c,
       raw: null,
       istInfo,
       seq: seq++,
@@ -631,11 +857,14 @@ async function main() {
 
   for (let i = 0; i < modernSpecs.length; i++) {
     const spec = modernSpecs[i];
-    const raw = rawByKey.get(spec.specKey) || rawList[i];
+    const raw = rawByKey.get(spec.specKey) || rawByGlobalIdx[i];
     const mood = getAudioMoodForPoetryCategory(spec.poetryCategory);
     const fallbackMood = mood === 'poetry' ? 'reality' : 'poetry';
+    const fixedJpgRelPath = isBulk
+      ? verifiedBulkArtPaths[artCursor++ % verifiedBulkArtPaths.length]
+      : undefined;
     const candidate = buildPoetryItem({
-      spec,
+      spec: fixedJpgRelPath ? { ...spec, fixedJpgRelPath } : spec,
       raw,
       istInfo,
       seq: seq++,
@@ -645,32 +874,51 @@ async function main() {
       isClassic: false,
     });
     if (!candidate) continue;
-    if (usedHashes.has(hashText(candidate.text))) continue;
+    if (!isBulk && usedHashes.has(hashText(candidate.text))) continue;
     candidates.push(candidate);
   }
 
-  const endFluxTimer = startTimer('poetry_flux_images');
-  const artResults = await runWithConcurrency(candidates, 3, async (item) => {
-    try {
-      await generateFluxImage({
-        cfAccountId,
-        cfApiToken,
-        prompt: item._artPrompt,
-        outJpgPath: path.join(REPO_ROOT, item._jpgRelPath),
-        label: `Flux Poetry [${item.id}]`,
-        repoRoot: REPO_ROOT,
-      });
-      return item;
-    } catch (err) {
-      console.warn(`Flux poetry artwork skipped for ${item.id}: ${err.message}`);
-      return null;
+  let newItems = [];
+  if (isBulk) {
+    for (const item of candidates) {
+      const localPath = path.join(REPO_ROOT, item._jpgRelPath);
+      if (await verifySavedImage(localPath)) {
+        newItems.push(item);
+      } else {
+        console.warn(`Dropping poetry item ${item.id}: missing or <=5KB image at ${item._jpgRelPath}`);
+      }
     }
-  });
-  endFluxTimer();
+  } else {
+    const endFluxTimer = startTimer('poetry_flux_images');
+    const artResults = await runWithConcurrency(candidates, 3, async (item) => {
+      const outJpgPath = path.join(REPO_ROOT, item._jpgRelPath);
+      try {
+        await generateFluxImage({
+          cfAccountId,
+          cfApiToken,
+          prompt: item._artPrompt,
+          fallbackPrompt: item._fallbackArtPrompt,
+          outJpgPath,
+          label: `Flux Poetry [${item.id}]`,
+          repoRoot: REPO_ROOT,
+        });
+        if (!(await verifySavedImage(outJpgPath))) {
+          await fs.rm(outJpgPath, { force: true }).catch(() => {});
+          throw new Error('Generated poetry image failed >5KB verification.');
+        }
+        return item;
+      } catch (err) {
+        await fs.rm(outJpgPath, { force: true }).catch(() => {});
+        console.warn(`Flux poetry artwork skipped & item dropped for ${item.id}: ${err.message}`);
+        return null;
+      }
+    });
+    endFluxTimer();
+    newItems = artResults.filter(Boolean);
+  }
 
-  const newItems = artResults.filter(Boolean);
   if (newItems.length === 0) {
-    throw new Error('Zero valid poetry items were generated.');
+    throw new Error('Zero valid poetry items survived image verification.');
   }
 
   const endSyncTimer = startTimer('poetry_manifest_sync');
@@ -731,7 +979,10 @@ async function main() {
   console.log(`Completed poetry_factory (${istInfo.dateStr}): added ${newItems.length} items, total curated=${merged.length}.`);
 }
 
-main().catch((err) => {
-  console.error('poetry_factory failed:', err);
-  process.exit(1);
-});
+const isEntrypoint = process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
+if (isEntrypoint) {
+  main().catch((err) => {
+    console.error('poetry_factory failed:', err);
+    process.exit(1);
+  });
+}

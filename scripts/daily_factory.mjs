@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import {
   CDN_BASE,
   HISTORY_RETENTION_DAYS,
@@ -18,9 +18,11 @@ import {
   purgeJsdelivr,
   readJsonSafe,
   renderRealAudioVideoMp4,
+  resolveLocalMediaPath,
   runWithConcurrency,
   startTimer,
   syncSuperAppManifest,
+  verifySavedImage,
   writeJsonPretty,
 } from './lib/shared_utils.mjs';
 
@@ -278,6 +280,10 @@ const BILLIONAIRE_FALLBACK_SCENES = [
   'dark obsidian marble study desk with warm tungsten architect lamp casting crisp light across matte black notebook and espresso cup, luxury penthouse night skyline outside',
   'minimalist matte charcoal boardroom overlooking misty city towers at blue hour, dramatic chiaroscuro light beam, understated dark luxury photography',
   'handcrafted dark walnut chessboard in moody spotlight against deep obsidian background, crisp reflections and quiet strategic atmosphere',
+  'sleek brushed-steel architectural library stairs bathed in low warm golden spotlight amid deep midnight shadows',
+  'classic mechanical chronograph watch resting beside dark leather portfolio on slate stone under warm architectural light',
+  'private midnight rooftop terrace overlooking distant city lights through calm drizzle, understated dark editorial aesthetic',
+  'monolithic concrete gallery corridor lit by sharp warm vertical sunbeam across deep charcoal shadows',
 ];
 
 const REALITY_FALLBACK_SCENES = [
@@ -285,6 +291,9 @@ const REALITY_FALLBACK_SCENES = [
   'rain-streaked train window at twilight overlooking blurred city lights, warm clay kulhad chai cup on dark wooden ledge, atmospheric solitude',
   'quiet misty mountain highway fading into soft slate twilight fog, dramatic negative space, raw contemplative photography',
   'empty stone pier extending into mirror-still dark dusk lake under quiet silver-blue clouds, understated emotional stillness',
+  'lone empty wooden chair beside rain-beaded vintage window looking out onto dark monsoon street',
+  'flickering warm lantern resting beside weathered stone steps in cool autumn night fog',
+  'quiet midnight railway platform illuminated by soft amber lamp reflecting on wet slate tiles',
 ];
 
 const MORNING_INDIA_SCENES = [
@@ -292,6 +301,9 @@ const MORNING_INDIA_SCENES = [
   'radiant golden dawn over serene Indian river ghats, copper suraj-arghya kalash, fresh hibiscus and jasmine blossoms catching warm amber sunbeams',
   'colourful Indian courtyard morning at sunrise, ornate jharokha arch overlooking golden horizon mist, brass tea kettle and fresh marigold petals',
   'luminous saffron-gold morning sky above tranquil temple lake, blooming water lilies, gentle mist and glowing sunrise rays',
+  'serene dew-dropped tulsi courtyard at golden sunrise, warm brass morning lamp and drifting jasmine petals',
+  'peaceful Himalayan foothills awash in warm saffron first light, mist curling across quiet terraced valley',
+  'bright dawn sunlight filtering through carved wooden veranda arches onto brass teacup and fresh rose blossoms',
 ];
 
 const MUSLIM_DAILY_SCENES_NORMAL = [
@@ -619,10 +631,14 @@ function selectDailyLegends(daySeed, recentEntries) {
 }
 
 /**
- * Builds the strict 1-to-1 quote slot specifications across Dinora's 5 high-conviction pillars.
- * Each spec corresponds to ONE unique quote AND ONE unique bespoke Flux artwork.
+ * Builds quote slot specifications across Dinora's 5 high-conviction pillars.
+ * In daily mode (`bulk = false`), each spec maps 1-to-1 to a bespoke Flux artwork.
+ * In bulk mode (`bulk = true`), builds 72 high-conviction specs paired across 36 unique bespoke Flux artworks.
  */
-export function buildDailyQuoteSpecs(istInfo, radarResult, recentEntries) {
+export function buildDailyQuoteSpecs(istInfo, radarResult, recentEntries, { bulk = false } = {}) {
+  if (bulk) {
+    return buildBulkQuoteSpecs(istInfo, radarResult, recentEntries);
+  }
   const { dateStr, weekday, isoWeekday } = istInfo;
   const daySeed = Math.floor(Date.parse(`${dateStr}T00:00:00Z`) / 86400000);
   const styleChoice = chooseCraftoStyleForToday(daySeed, recentEntries);
@@ -968,6 +984,246 @@ export function buildDailyQuoteSpecs(istInfo, radarResult, recentEntries) {
   return { styleChoice, specs };
 }
 
+function buildBulkQuoteSpecs(istInfo, radarResult, recentEntries) {
+  const { dateStr, weekday, isoWeekday } = istInfo;
+  const daySeed = Math.floor(Date.parse(`${dateStr}T00:00:00Z`) / 86400000);
+  const styleChoice = chooseCraftoStyleForToday(daySeed, recentEntries);
+  const hinduTheme = HINDU_WEEKDAY_THEMES[weekday];
+  const isFriday = weekday === 5;
+  const vratSpecial = radarResult?.panchang?.vratOrSpecial || null;
+  const todaySpotlight = radarResult?.todayEvents?.[0] || null;
+  const tomorrowSpotlight = radarResult?.tomorrowEvents?.[0] || null;
+
+  const specs = [];
+  let artGroupSeq = 0;
+
+  // 1. PILLAR: billionaire_mindset (14 quotes -> 7 unique artworks)
+  const billionairePlan = [
+    ['en_global', 'global', 'mindset', 'Asymmetric Mindset'],
+    ['en_global', 'global', 'motivation', 'Silent Leverage'],
+    ['en_in', 'india', 'motivation', 'Builder Capital'],
+    ['hi', 'india', 'motivation', 'साम्राज्य सोच'],
+    ['en_global', 'global', 'mindset', 'Compounding Focus'],
+    ['en_in', 'india', 'motivation', 'Execution Edge'],
+    ['hi', 'india', 'motivation', 'असली ताक़त'],
+    ['gu', 'india', 'motivation', 'દૂરદર્શી વિચાર'],
+    ['en_global', 'global', 'motivation', 'Ownership Rule'],
+    ['mr', 'india', 'motivation', 'शांत सामर्थ्य'],
+    ['en_in', 'india', 'motivation', 'Long Horizon'],
+    ['hi', 'india', 'motivation', 'मौन परिश्रम'],
+    ['en_global', 'global', 'mindset', 'Capital Discipline'],
+    ['en_in', 'india', 'motivation', 'First Principles'],
+  ];
+  const billionaireAngles = [
+    'compounding leverage and quiet asset building',
+    'strategic patience while others chase short-term noise',
+    'asymmetric bets where downside is capped and upside compounds',
+    'silent execution over public announcements',
+    'protecting deep focus like scarce capital',
+    'skin in the game and owning equity rather than renting time',
+    'staying calm under uncertainty when crowds panic',
+  ];
+  billionairePlan.forEach(([lang, region, cat, ribbon], idx) => {
+    const groupIdx = Math.floor(idx / 2);
+    const isGlobal = region === 'global';
+    specs.push({
+      specKey: `bulk_billionaire_${lang}_${idx + 1}`,
+      artGroupKey: `art_bill_${groupIdx + 1}`,
+      pillar: 'billionaire_mindset',
+      audioPillar: PILLAR_TO_AUDIO.billionaire_mindset,
+      allowVoiceScript: false,
+      allowVideo: false,
+      languageCode: lang,
+      region,
+      regions: isGlobal ? ['global', 'west'] : ['india'],
+      category: cat,
+      defaultTemplateId: idx % 3 === 0 ? 'golden_horizon' : 'midnight',
+      visualStyle: 'minimal',
+      faithTag: null,
+      dayOfWeek: null,
+      isFestival: false,
+      ribbonTitle: ribbon,
+      fallbackScene: BILLIONAIRE_FALLBACK_SCENES[groupIdx % BILLIONAIRE_FALLBACK_SCENES.length],
+      baseTags: ['billionaire_mindset', 'wealth', 'focus', 'leverage'],
+      promptDirective: `High-status Billionaire Mindset focusing on ${billionaireAngles[idx % billionaireAngles.length]}. Sharp, unsentimental, original conviction. NO cheap generic clichés.`,
+    });
+    if (idx % 2 === 0) artGroupSeq++;
+  });
+
+  // 2. PILLAR: legends_biography (16 quotes -> 8 unique artworks, 2 per legend across all 8 legends)
+  LEGENDS_POOL.forEach((legend, lIdx) => {
+    const isGlobal = legend.region === 'global';
+    const langsForLegend = isGlobal
+      ? ['en_global', 'en_global']
+      : [legend.langs[0] || 'hi', legend.langs[1] || 'en_in'];
+    langsForLegend.forEach((lang, subIdx) => {
+      const cat = isGlobal
+        ? (legend.id === 'marcus_aurelius' ? 'stoic' : (subIdx === 1 ? 'motivation' : 'mindset'))
+        : 'motivation';
+      specs.push({
+        specKey: `bulk_bio_${legend.id}_${lang}_${subIdx + 1}`,
+        artGroupKey: `art_bio_${lIdx + 1}`,
+        pillar: 'legends_biography',
+        audioPillar: PILLAR_TO_AUDIO.legends_biography,
+        allowVoiceScript: false,
+        allowVideo: false,
+        languageCode: lang,
+        region: legend.region,
+        regions: isGlobal ? ['global', 'west'] : ['india'],
+        category: cat,
+        defaultTemplateId: isGlobal ? 'midnight' : 'golden_horizon',
+        visualStyle: 'minimal',
+        faithTag: null,
+        dayOfWeek: null,
+        isFestival: false,
+        fixedAuthor: legend.name,
+        ribbonTitle: lang === 'hi' ? 'असली मोड़' : (lang === 'gu' ? 'જીવનનો વળાંક' : (lang === 'mr' ? 'निर्णायक वळण' : 'Turning Point')),
+        fallbackScene: legend.visualCue,
+        baseTags: ['legends_biography', legend.id, 'turning_point', 'history'],
+        promptDirective: `Documented Biography Turning Point #${subIdx + 1} of ${legend.name}: distill a distinct real setback, bold gamble, or defining principle from ${legend.name}'s life.`,
+        styleBias: lIdx % 2 === 0 ? 'cinematic archival dramatic shadow' : 'editorial museum still-life',
+      });
+    });
+    artGroupSeq++;
+  });
+
+  // 3. PILLAR: life_reality (14 quotes -> 7 unique artworks)
+  const realityPlan = [
+    ['hi', 'india', 'suvichar', 'कड़वा सच'],
+    ['en_in', 'india', 'suvichar', 'Life Reality'],
+    ['en_global', 'global', 'mindset', 'Unfiltered Truth'],
+    ['gu', 'india', 'suvichar', 'જીવન સત્ય'],
+    ['mr', 'india', 'suvichar', 'आयुष्य सत्य'],
+    ['ur', 'india', 'suvichar', 'تلخ حقیقت'],
+    ['hi', 'india', 'suvichar', 'वक़्त का आईना'],
+    ['en_global', 'global', 'stoic', 'Quiet Solitude'],
+    ['en_in', 'india', 'suvichar', 'Silent Growth'],
+    ['gu', 'india', 'suvichar', 'મૌન સંઘર્ષ'],
+    ['hi', 'india', 'suvichar', 'ख़ामोश सबक़'],
+    ['en_global', 'global', 'mindset', 'Hard Truths'],
+    ['mr', 'india', 'suvichar', 'वास्तविकता'],
+    ['en_in', 'india', 'suvichar', 'Self Respect'],
+  ];
+  realityPlan.forEach(([lang, region, cat, ribbon], idx) => {
+    const groupIdx = Math.floor(idx / 2);
+    const isGlobal = region === 'global';
+    specs.push({
+      specKey: `bulk_reality_${lang}_${idx + 1}`,
+      artGroupKey: `art_real_${groupIdx + 1}`,
+      pillar: 'life_reality',
+      audioPillar: PILLAR_TO_AUDIO.life_reality,
+      allowVoiceScript: false,
+      allowVideo: false,
+      languageCode: lang,
+      region,
+      regions: isGlobal ? ['global', 'west'] : ['india'],
+      category: cat,
+      defaultTemplateId: idx % 3 === 0 ? 'terracotta' : 'midnight',
+      visualStyle: 'minimal',
+      faithTag: null,
+      dayOfWeek: null,
+      isFestival: false,
+      ribbonTitle: ribbon,
+      fallbackScene: REALITY_FALLBACK_SCENES[groupIdx % REALITY_FALLBACK_SCENES.length],
+      baseTags: ['life_reality', 'truth', 'self_respect', 'reflection'],
+      promptDirective: `ShareChat-grade Raw Life Reality: piercing, honest insight on silent struggle, changing priorities, self-respect, or outgrowing performative friendships.`,
+    });
+    if (idx % 2 === 0) artGroupSeq++;
+  });
+
+  // 4. PILLAR: bhakti_daily (14 quotes -> 7 unique artworks, faith-locked Hindu/Muslim/Sikh + Global Faith)
+  const hinduBaseScene = hinduTheme.scenes[daySeed % hinduTheme.scenes.length];
+  const vratClause = vratSpecial ? ` honoring ${vratSpecial}` : '';
+  const bhaktiPlan = [
+    { lang: 'hi', region: 'india', cat: 'bhakti', faith: 'hindu', tpl: hinduTheme.templateId, badge: vratSpecial || hinduTheme.badgeHi, video: true, scene: `${styleChoice.cue}, ${hinduBaseScene}${vratClause}`, dir: `Hindu Bhakti devotion for ${hinduTheme.name}${vratClause} in soulful Hindi.` },
+    { lang: 'gu', region: 'india', cat: 'bhakti', faith: 'hindu', tpl: hinduTheme.templateId, badge: hinduTheme.badgeHi, video: false, scene: `${styleChoice.cue}, ${hinduBaseScene}${vratClause}`, dir: `Hindu Bhakti devotion and surrender in lyrical Gujarati.` },
+    { lang: 'mr', region: 'india', cat: 'bhakti', faith: 'hindu', tpl: hinduTheme.templateId, badge: hinduTheme.badgeHi, video: false, scene: `${styleChoice.cue}, ${hinduTheme.scenes[(daySeed + 1) % hinduTheme.scenes.length]}`, dir: `Hindu Bhakti devotion and peaceful dharma in Marathi.` },
+    { lang: 'en_in', region: 'india', cat: 'bhakti', faith: 'hindu', tpl: hinduTheme.templateId, badge: hinduTheme.badgeEn, video: false, scene: `${styleChoice.cue}, ${hinduTheme.scenes[(daySeed + 1) % hinduTheme.scenes.length]}`, dir: `Soulful Indian-English Hindu spiritual reflection on grace and inner stillness.` },
+    { lang: 'hi', region: 'india', cat: 'bhakti', faith: 'hindu', tpl: 'saffron_bhakti', badge: 'प्रभु कृपा', video: true, scene: `${styleChoice.cue}, glowing brass temple lamps and saffron marigold petals in tranquil sanctum`, dir: `Deeply calming Hindi Bhakti prayer on trusting divine timing.` },
+    { lang: 'hi', region: 'india', cat: 'bhakti', faith: 'hindu', tpl: 'radha_krishna', badge: 'राधे राधे', video: false, scene: `${styleChoice.cue}, sacred bamboo flute and peacock feather beside calm moonlight river`, dir: `Serene Radha-Krishna Bhakti message on selfless love and peace in Hindi.` },
+    { lang: 'ur', region: 'india', cat: 'bhakti', faith: 'muslim', tpl: 'emerald_crescent', badge: isFriday ? 'جمعہ مبارک' : 'صبر اور دعا', video: true, scene: `${styleChoice.cue}, ${(isFriday ? MUSLIM_DAILY_SCENES_FRIDAY : MUSLIM_DAILY_SCENES_NORMAL)[0]}`, dir: `Faith-locked Muslim Dua on Sabr, Shukr, and Tawakkul in heartfelt Urdu.` },
+    { lang: 'ur', region: 'india', cat: 'bhakti', faith: 'muslim', tpl: 'emerald_crescent', badge: 'توکل اور شکر', video: false, scene: `${styleChoice.cue}, ${(isFriday ? MUSLIM_DAILY_SCENES_FRIDAY : MUSLIM_DAILY_SCENES_NORMAL)[0]}`, dir: `Heartfelt Urdu reflection on gratitude, forgiveness, and Allah's mercy.` },
+    { lang: 'en_in', region: 'india', cat: 'bhakti', faith: 'muslim', tpl: 'emerald_crescent', badge: 'Sabr & Shukr', video: false, scene: `${styleChoice.cue}, ${(isFriday ? MUSLIM_DAILY_SCENES_FRIDAY : MUSLIM_DAILY_SCENES_NORMAL)[1]}`, dir: `Peaceful Indian-English Muslim reflection on patience and prayer.` },
+    { lang: 'hi', region: 'india', cat: 'bhakti', faith: 'muslim', tpl: 'emerald_crescent', badge: 'दुआ और सब्र', video: false, scene: `${styleChoice.cue}, ${(isFriday ? MUSLIM_DAILY_SCENES_FRIDAY : MUSLIM_DAILY_SCENES_NORMAL)[1]}`, dir: `Soulful Hindustani Dua about trusting destiny with grateful heart.` },
+    { lang: 'pa', region: 'india', cat: 'bhakti', faith: 'sikh', tpl: 'golden_horizon', badge: 'ਸਤਿਨਾਮ ਵਾਹਿਗੁਰੂ', video: true, scene: `${styleChoice.cue}, ${SIKH_DAILY_SCENES[0]}`, dir: `Faith-locked Sikh Waheguru reflection on Chardi Kala and Seva in Gurmukhi Punjabi.` },
+    { lang: 'pa', region: 'india', cat: 'bhakti', faith: 'sikh', tpl: 'golden_horizon', badge: 'ਚੜ੍ਹਦੀ ਕਲਾ', video: false, scene: `${styleChoice.cue}, ${SIKH_DAILY_SCENES[0]}`, dir: `Sikh spiritual wisdom in Gurmukhi Punjabi honoring Hukam and humility.` },
+    { lang: 'en_global', region: 'global', cat: 'faith', faith: 'all', tpl: 'golden_horizon', badge: 'Sacred Peace', video: false, scene: `${styleChoice.cue}, quiet golden sunbeams piercing serene mountain sanctuary mist`, dir: `Universal Global reflection on quiet faith, surrender, and spiritual calm.` },
+    { lang: 'en_global', region: 'global', cat: 'gratitude', faith: 'all', tpl: 'sunrise_lotus', badge: 'Daily Grace', video: false, scene: `${styleChoice.cue}, quiet golden sunbeams piercing serene mountain sanctuary mist`, dir: `Universal Global gratitude meditation on grace and inner stillness.` },
+  ];
+  bhaktiPlan.forEach((b, idx) => {
+    const groupIdx = Math.floor(idx / 2);
+    const isGlobal = b.region === 'global';
+    specs.push({
+      specKey: `bulk_bhakti_${b.faith}_${b.lang}_${idx + 1}`,
+      artGroupKey: `art_bhakti_${groupIdx + 1}`,
+      pillar: 'bhakti_daily',
+      audioPillar: PILLAR_TO_AUDIO.bhakti_daily,
+      allowVoiceScript: false,
+      allowVideo: b.video,
+      languageCode: b.lang,
+      region: b.region,
+      regions: isGlobal ? ['global', 'west'] : ['india'],
+      category: b.cat,
+      defaultTemplateId: b.tpl,
+      visualStyle: isGlobal ? 'minimal' : 'desi_classic',
+      faithTag: b.faith,
+      dayOfWeek: b.faith === 'hindu' ? isoWeekday : (b.faith === 'muslim' && isFriday ? 5 : null),
+      isFestival: b.faith === 'hindu' && Boolean(vratSpecial),
+      ribbonTitle: b.badge,
+      fallbackScene: b.scene,
+      baseTags: ['bhakti_daily', b.cat, b.faith],
+      promptDirective: b.dir,
+    });
+    if (idx % 2 === 0) artGroupSeq++;
+  });
+
+  // 5. PILLAR: morning_festival (14 quotes -> 7 unique artworks)
+  const morningPlan = [
+    { lang: 'hi', region: 'india', cat: 'morning', voice: true, video: true, ribbon: `शुभ ${WEEKDAY_NAMES_HI[weekday]}`, isFest: false, dir: `Luminous Hindi Suprabhat Good Morning blessing with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'gu', region: 'india', cat: 'morning', voice: true, video: false, ribbon: `શુભ ${WEEKDAY_NAMES_GU[weekday]}`, isFest: false, dir: `Warm Gujarati Suprabhat morning greeting with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'mr', region: 'india', cat: 'morning', voice: true, video: false, ribbon: `शुभ ${WEEKDAY_NAMES_MR[weekday]}`, isFest: false, dir: `Heartfelt Marathi Shubh Sakal morning blessing with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'en_in', region: 'india', cat: 'morning', voice: true, video: false, ribbon: `Happy ${WEEKDAY_NAMES_EN[weekday]}`, isFest: false, dir: `Warm Indian-English morning greeting for ${WEEKDAY_NAMES_EN[weekday]} with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'pa', region: 'india', cat: 'morning', voice: true, video: false, ribbon: 'ਸ਼ੁਭ ਸਵੇਰ', isFest: false, dir: `Joyful Gurmukhi Punjabi morning blessing with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'hi', region: 'india', cat: 'morning', voice: true, video: false, ribbon: 'नई सुबह', isFest: false, dir: `Hopeful Hindi morning quote about fresh energy and gratitude with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'en_global', region: 'global', cat: 'morning', voice: false, video: false, ribbon: 'Morning Clarity', isFest: false, dir: `Crisp uplifting Global English morning intention setting quote (voiceScriptTemplate: null).` },
+    { lang: 'en_global', region: 'global', cat: 'morning', voice: false, video: false, ribbon: 'Dawn Intention', isFest: false, dir: `Calm minimalist Global English dawn affirmation (voiceScriptTemplate: null).` },
+    { lang: 'hi', region: 'india', cat: todaySpotlight?.category || 'festival', voice: true, video: true, ribbon: todaySpotlight?.ribbonTitleHi || 'शुभ पर्व', isFest: Boolean(todaySpotlight), dir: todaySpotlight ? `LIVE TODAY FESTIVAL (${todaySpotlight.title}): warm Hindi greeting with literal "{name}" in voiceScriptTemplate.` : `Joyful Hindi celebration of today's auspicious morning with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'en_in', region: 'india', cat: todaySpotlight?.category || 'festival', voice: true, video: false, ribbon: todaySpotlight?.ribbonTitleEn || 'Festive Grace', isFest: Boolean(todaySpotlight), dir: todaySpotlight ? `LIVE TODAY FESTIVAL (${todaySpotlight.title}): joyful Indian-English greeting with literal "{name}" in voiceScriptTemplate.` : `Warm Indian-English morning positivity wish with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'gu', region: 'india', cat: 'festival', voice: true, video: false, ribbon: tomorrowSpotlight?.ribbonTitleHi || 'શુભ મંગળ', isFest: Boolean(tomorrowSpotlight), dir: tomorrowSpotlight ? `ADVANCE WISHES (${tomorrowSpotlight.title}): warm Gujarati greeting with literal "{name}" in voiceScriptTemplate.` : `Warm Gujarati morning blessings for family prosperity with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'mr', region: 'india', cat: 'festival', voice: true, video: false, ribbon: 'मंगल प्रभात', isFest: false, dir: `Warm Marathi morning gratitude blessing with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'hi', region: 'india', cat: 'morning', voice: true, video: false, ribbon: 'प्रभात वंदन', isFest: false, dir: `Bright Hindi morning quote honoring elders and family joy with literal "{name}" in voiceScriptTemplate.` },
+    { lang: 'en_in', region: 'india', cat: 'morning', voice: true, video: false, ribbon: 'Fresh Dawn', isFest: false, dir: `Crisp Indian-English sunrise inspiration with literal "{name}" in voiceScriptTemplate.` },
+  ];
+  morningPlan.forEach((m, idx) => {
+    const groupIdx = Math.floor(idx / 2);
+    const isGlobal = m.region === 'global';
+    specs.push({
+      specKey: `bulk_morning_${m.lang}_${idx + 1}`,
+      artGroupKey: `art_morn_${groupIdx + 1}`,
+      pillar: 'morning_festival',
+      audioPillar: PILLAR_TO_AUDIO.morning_festival,
+      allowVoiceScript: m.voice,
+      allowVideo: m.video,
+      languageCode: m.lang,
+      region: m.region,
+      regions: isGlobal ? ['global', 'west'] : ['india'],
+      category: m.cat,
+      defaultTemplateId: m.isFest ? 'festive_gold' : 'sunrise_lotus',
+      visualStyle: isGlobal ? 'minimal' : 'desi_classic',
+      faithTag: 'all',
+      dayOfWeek: null,
+      isFestival: m.isFest,
+      ribbonTitle: m.ribbon,
+      fallbackScene: `${styleChoice.cue}, ${MORNING_INDIA_SCENES[groupIdx % MORNING_INDIA_SCENES.length]}`,
+      baseTags: ['morning_festival', m.cat, 'suprabhat', 'sunrise'],
+      promptDirective: m.dir,
+    });
+    if (idx % 2 === 0) artGroupSeq++;
+  });
+
+  return { styleChoice, specs, bulkArtworkCount: artGroupSeq };
+}
+
 function buildGeminiQuotesPrompt(istInfo, specs, radarResult, recentEntries) {
   const recentOpenings = recentEntries
     .flatMap((e) => (Array.isArray(e.quoteOpenings) ? e.quoteOpenings.map((qo) => `${qo.languageCode}: "${qo.opening}"`) : []))
@@ -1107,9 +1363,10 @@ export function mapRawSpecToQuote({ spec, raw, istInfo, seq, existingIds, existi
       : buildVoiceScriptFallback(spec.languageCode, ribbonTitle, istInfo.weekday);
   }
 
-  const jpgRelPath = `media/daily/${istInfo.dateStr}/${id}.jpg`;
+  const jpgRelPath = spec.fixedJpgRelPath || `media/daily/${istInfo.dateStr}/${id}.jpg`;
   const backgroundImageUrl = `${CDN_BASE}${jpgRelPath}`;
   const artPrompt = buildBespokeArtPrompt(spec, raw.visualScene);
+  const fallbackArtPrompt = `Atmospheric photography, ${spec.fallbackScene}, clean center space, no text, no letters, no watermark.`;
 
   const quote = {
     id,
@@ -1145,6 +1402,7 @@ export function mapRawSpecToQuote({ spec, raw, istInfo, seq, existingIds, existi
 
   Object.defineProperty(quote, '_spec', { value: spec, enumerable: false });
   Object.defineProperty(quote, '_artPrompt', { value: artPrompt, enumerable: false });
+  Object.defineProperty(quote, '_fallbackArtPrompt', { value: fallbackArtPrompt, enumerable: false });
   Object.defineProperty(quote, '_jpgRelPath', { value: jpgRelPath, enumerable: false });
 
   existingIds.add(id);
@@ -1164,11 +1422,60 @@ function referencesPrunedMedia(quote, prunedDates) {
   return false;
 }
 
+function isBulkPoolArtUrl(url) {
+  return typeof url === 'string' && /\/cf_bulk_\d{8}_\d+/i.test(url);
+}
+
+/**
+ * Strips any existing quotes whose local `media/...` image file does not exist on disk
+ * or fails >5KB verification. Also downgrades missing `.mp4` videos and clears missing `.mp3` beds.
+ */
+export async function stripMissingMediaQuotes(repoRoot, quotes) {
+  const cleaned = [];
+  for (const q of Array.isArray(quotes) ? quotes : []) {
+    if (!q || typeof q.id !== 'string' || typeof q.text !== 'string') continue;
+    const localImg = resolveLocalMediaPath(repoRoot, q.backgroundImageUrl);
+    if (!localImg || !(await verifySavedImage(localImg))) {
+      continue;
+    }
+    const copy = { ...q };
+    if (copy.videoUrl) {
+      const localVid = resolveLocalMediaPath(repoRoot, copy.videoUrl);
+      let vidOk = false;
+      if (localVid) {
+        try {
+          const st = await fs.stat(localVid);
+          vidOk = st.isFile() && st.size > 5120;
+        } catch {
+          vidOk = false;
+        }
+      }
+      if (!vidOk) {
+        delete copy.videoUrl;
+        copy.mediaType = 'image';
+      }
+    }
+    if (copy.musicBedUrl) {
+      const localAud = resolveLocalMediaPath(repoRoot, copy.musicBedUrl);
+      if (localAud) {
+        try {
+          const st = await fs.stat(localAud);
+          if (!st.isFile() || st.size <= 1024) copy.musicBedUrl = null;
+        } catch {
+          copy.musicBedUrl = null;
+        }
+      }
+    }
+    cleaned.push(copy);
+  }
+  return cleaned;
+}
+
 /**
  * Purges legacy items that either:
- * 1) share a duplicate `backgroundImageUrl` (count > 1 or in global `bannedBgs`),
+ * 1) share a duplicate `backgroundImageUrl` (count > 1 for non-bulk items, or > 3 for bulk-pool artworks, or in `bannedBgs`),
  * 2) point to synthetic `_bed.mp3` sine-wave audio, or
- * 3) violate strict 1-to-1 artwork / daily media rules.
+ * 3) violate strict artwork / daily media rules.
  */
 export function purgeAndDeduplicateQuotes(quotes, prunedDates = new Set(), bannedBgs = new Set()) {
   const list = Array.isArray(quotes) ? quotes : [];
@@ -1184,7 +1491,7 @@ export function purgeAndDeduplicateQuotes(quotes, prunedDates = new Set(), banne
 
   const seenIds = new Set();
   const seenTexts = new Set();
-  const seenBgs = new Set();
+  const seenBgCounts = new Map();
   const cleaned = [];
 
   for (const q of list) {
@@ -1193,14 +1500,18 @@ export function purgeAndDeduplicateQuotes(quotes, prunedDates = new Set(), banne
     if (!isAllowedDailyMediaUrl(bg)) continue;
     if (referencesPrunedMedia(q, prunedDates)) continue;
     if (isLegacySineAudioUrl(q.musicBedUrl) || isLegacySineAudioUrl(q.videoUrl)) continue;
-    // Purge ALL legacy items sharing a duplicate backgroundImageUrl across distinct quote IDs
-    if (bannedBgs.has(bg) || (bgToIds.get(bg)?.size || 0) > 1) continue;
+
+    const isBulkArt = isBulkPoolArtUrl(bg);
+    const maxUses = isBulkArt ? 3 : 1;
+    // Purge legacy items sharing a duplicate backgroundImageUrl across distinct quote IDs
+    if (bannedBgs.has(bg) || (bgToIds.get(bg)?.size || 0) > maxUses) continue;
 
     const norm = normalizeTextKey(q.text);
-    if (!norm || seenIds.has(q.id) || seenTexts.has(norm) || seenBgs.has(bg)) continue;
+    const usedCount = seenBgCounts.get(bg) || 0;
+    if (!norm || seenIds.has(q.id) || seenTexts.has(norm) || usedCount >= maxUses) continue;
     seenIds.add(q.id);
     seenTexts.add(norm);
-    seenBgs.add(bg);
+    seenBgCounts.set(bg, usedCount + 1);
     cleaned.push(q);
   }
   return cleaned;
@@ -1269,7 +1580,8 @@ async function collectGlobalDuplicateBackgrounds(repoRoot, existingMainQuotes, q
   }
   const banned = new Set();
   for (const [bg, ids] of bgToIds.entries()) {
-    if (ids.size > 1) banned.add(bg);
+    const maxUses = isBulkPoolArtUrl(bg) ? 3 : 1;
+    if (ids.size > maxUses) banned.add(bg);
   }
   return banned;
 }
@@ -1287,20 +1599,11 @@ async function runLegacyPurgeOnRepo({ repoRoot, nowIso, prunedDates = new Set() 
   ]);
   const bannedBgs = await collectGlobalDuplicateBackgrounds(repoRoot, existingMain?.quotes, quoteBucketIds, existingIndex);
 
-  const purgedMainQuotes = [];
-  for (const q of purgeAndDeduplicateQuotes(existingMain?.quotes, prunedDates, bannedBgs).slice(0, MAX_MAIN_FEED_ITEMS)) {
-    const bg = q.backgroundImageUrl;
-    if (bg.startsWith(CDN_BASE)) {
-      const localPath = path.join(repoRoot, bg.slice(CDN_BASE.length));
-      try {
-        await fs.access(localPath);
-      } catch {
-        continue;
-      }
-    }
-    if (q.pillar !== 'morning_festival' && q.voiceScriptTemplate) continue;
-    purgedMainQuotes.push(q);
-  }
+  const verifiedMainOnDisk = await stripMissingMediaQuotes(
+    repoRoot,
+    purgeAndDeduplicateQuotes(existingMain?.quotes, prunedDates, bannedBgs).slice(0, MAX_MAIN_FEED_ITEMS),
+  );
+  const purgedMainQuotes = verifiedMainOnDisk.filter((q) => q.pillar === 'morning_festival' || !q.voiceScriptTemplate);
 
   await writeJsonPretty(mainFeedPath, {
     version: existingMain?.version || 1,
@@ -1325,20 +1628,11 @@ async function runLegacyPurgeOnRepo({ repoRoot, nowIso, prunedDates = new Set() 
       category: meta?.category || 'all',
       quotes: [],
     });
-    const cleaned = [];
-    for (const q of sortNewestFirst(purgeAndDeduplicateQuotes(doc?.quotes, prunedDates, bannedBgs)).slice(0, MAX_BUCKET_ITEMS)) {
-      const bg = q.backgroundImageUrl;
-      if (bg.startsWith(CDN_BASE)) {
-        const localPath = path.join(repoRoot, bg.slice(CDN_BASE.length));
-        try {
-          await fs.access(localPath);
-        } catch {
-          continue;
-        }
-      }
-      if (q.pillar !== 'morning_festival' && q.voiceScriptTemplate) continue;
-      cleaned.push(q);
-    }
+    const verifiedBucketOnDisk = await stripMissingMediaQuotes(
+      repoRoot,
+      sortNewestFirst(purgeAndDeduplicateQuotes(doc?.quotes, prunedDates, bannedBgs)).slice(0, MAX_BUCKET_ITEMS),
+    );
+    const cleaned = verifiedBucketOnDisk.filter((q) => q.pillar === 'morning_festival' || !q.voiceScriptTemplate);
     await writeJsonPretty(filePath, {
       ...doc,
       count: cleaned.length,
@@ -1436,7 +1730,8 @@ async function syncCategoryBuckets({ repoRoot, feedsDir, newQuotes, indiaVideos,
       quotes: [],
     });
     const extra = additionsByBucket.get(bucketId) || [];
-    const existingPurged = purgeAndDeduplicateQuotes(doc.quotes, prunedDates, bannedBgs);
+    const existingOnDisk = await stripMissingMediaQuotes(repoRoot, doc.quotes);
+    const existingPurged = purgeAndDeduplicateQuotes(existingOnDisk, prunedDates, bannedBgs);
     const combined = sortNewestFirst(
       purgeAndDeduplicateQuotes([...extra, ...existingPurged], prunedDates),
     ).slice(0, MAX_BUCKET_ITEMS);
@@ -1597,7 +1892,49 @@ async function runSelfTest() {
     await fs.rm(tmpAudioRoot, { recursive: true, force: true });
   }
 
-  console.log(`daily_factory self-test passed: ${mapped.length} 1-to-1 quotes across 5 pillars, strict voiceScriptTemplate gating, real-MP3 rotation & empty-folder null check, and legacy duplicate/_bed.mp3 purge verified.`);
+  // Verify bulk specs (60-80 quotes across 5 pillars & 30-40 unique artworks)
+  const bulkPlan = buildDailyQuoteSpecs(istInfo, radarMock, [], { bulk: true });
+  if (bulkPlan.specs.length < 60 || bulkPlan.specs.length > 80) {
+    throw new Error(`Self-test failed: bulk mode expected 60-80 quotes, got ${bulkPlan.specs.length}`);
+  }
+  if (bulkPlan.bulkArtworkCount < 30 || bulkPlan.bulkArtworkCount > 40) {
+    throw new Error(`Self-test failed: bulk mode expected 30-40 unique artworks, got ${bulkPlan.bulkArtworkCount}`);
+  }
+  const bulkPillars = new Set(bulkPlan.specs.map((s) => s.pillar));
+  for (const req of ['billionaire_mindset', 'legends_biography', 'life_reality', 'bhakti_daily', 'morning_festival']) {
+    if (!bulkPillars.has(req)) throw new Error(`Self-test failed: bulk mode missing pillar ${req}`);
+  }
+
+  // Verify stripMissingMediaQuotes + cf_bulk shared art retention
+  const tmpDiskRoot = await fs.mkdtemp(path.join(os.tmpdir(), 'dinora-quote-disk-'));
+  try {
+    const validRel = `media/daily/${istInfo.dateStr}/cf_bulk_20261212_01.jpg`;
+    await fs.mkdir(path.join(tmpDiskRoot, 'media', 'daily', istInfo.dateStr), { recursive: true });
+    await fs.writeFile(path.join(tmpDiskRoot, validRel), Buffer.alloc(6000, 3));
+    const bulkQ1 = { ...mapped[0], id: 'b_q1', text: 'Bulk test quote 1 unique text', backgroundImageUrl: `${CDN_BASE}${validRel}` };
+    const bulkQ2 = { ...mapped[1], id: 'b_q2', text: 'Bulk test quote 2 unique text', backgroundImageUrl: `${CDN_BASE}${validRel}` };
+    const missingQ = { ...mapped[2], id: 'm_q3', text: 'Missing file quote text', backgroundImageUrl: `${CDN_BASE}media/daily/${istInfo.dateStr}/missing.jpg` };
+    const diskSurvived = await stripMissingMediaQuotes(tmpDiskRoot, [bulkQ1, bulkQ2, missingQ]);
+    if (diskSurvived.length !== 2 || diskSurvived.some((q) => q.id === 'm_q3')) {
+      throw new Error('Self-test failed: stripMissingMediaQuotes did not remove missing file quote');
+    }
+    const bulkDeduped = purgeAndDeduplicateQuotes(diskSurvived);
+    if (bulkDeduped.length !== 2) {
+      throw new Error('Self-test failed: cf_bulk shared artwork quotes were wrongly purged');
+    }
+  } finally {
+    await fs.rm(tmpDiskRoot, { recursive: true, force: true });
+  }
+
+  console.log(`daily_factory self-test passed: ${mapped.length} daily 1-to-1 quotes + ${bulkPlan.specs.length} bulk quotes (${bulkPlan.bulkArtworkCount} artworks) across 5 pillars, strict voiceScriptTemplate gating, >5KB image cleanup gate, real-MP3 rotation, and legacy duplicate/_bed.mp3 purge verified.`);
+}
+
+function chunkQuoteSpecs(specs, chunkSize) {
+  const chunks = [];
+  for (let i = 0; i < specs.length; i += chunkSize) {
+    chunks.push(specs.slice(i, i + chunkSize));
+  }
+  return chunks;
 }
 
 async function main() {
@@ -1619,6 +1956,7 @@ async function main() {
   if (!cfApiToken) throw new Error('Missing required environment variable: CF_API_TOKEN');
   if (!geminiKey) throw new Error('Missing required environment variable: GEMINI_API_KEY');
 
+  const isBulk = process.argv.includes('--bulk');
   const endTotalTimer = startTimer('daily_factory_total');
   const istInfo = getIstDateInfo();
   const dailyDir = path.join(REPO_ROOT, 'media', 'daily', istInfo.dateStr);
@@ -1635,7 +1973,7 @@ async function main() {
   const endRadarTimer = startTimer('daily_gemini_radar');
   const radarResult = await discoverLiveEventsWithGemini(geminiKey, istInfo, activeCalendarFestivals, recentEntries);
   endRadarTimer();
-  const { styleChoice, specs } = buildDailyQuoteSpecs(istInfo, radarResult, recentEntries);
+  const { styleChoice, specs } = buildDailyQuoteSpecs(istInfo, radarResult, recentEntries, { bulk: isBulk });
 
   const dailyAudioPillars = ['billionaire', 'biography', 'reality', 'bhakti', 'morning'];
   const moodCounts = {};
@@ -1643,17 +1981,27 @@ async function main() {
     moodCounts[s.audioPillar] = (moodCounts[s.audioPillar] || 0) + 1;
   }
 
-  console.log(`=== Dinora Daily Quotes Factory | IST ${istInfo.dateStr} | specs=${specs.length} ===`);
+  console.log(`=== Dinora ${isBulk ? 'BULK SEED ' : ''}Daily Quotes Factory | IST ${istInfo.dateStr} | specs=${specs.length} ===`);
 
-  const [{ parsed: rawPayload }, audioRotator] = await Promise.all([
+  const specChunks = isBulk ? chunkQuoteSpecs(specs, 15) : [specs];
+  const [chunkPayloads, audioRotator] = await Promise.all([
     (async () => {
       const endQuotesTimer = startTimer('daily_gemini_quotes');
       try {
-        return await callGeminiJson({
-          geminiKey,
-          prompt: buildGeminiQuotesPrompt(istInfo, specs, radarResult, recentEntries),
-          label: 'Daily Quotes Generator',
-          temperature: 0.88,
+        return await runWithConcurrency(specChunks, 3, async (chunk, chunkIdx) => {
+          const { parsed } = await callGeminiJson({
+            geminiKey,
+            prompt: buildGeminiQuotesPrompt(istInfo, chunk, radarResult, recentEntries),
+            label: isBulk ? `Daily Quotes Generator [${chunkIdx + 1}/${specChunks.length}]` : 'Daily Quotes Generator',
+            temperature: 0.88,
+          });
+          return Array.isArray(parsed)
+            ? parsed
+            : Array.isArray(parsed?.quotes)
+            ? parsed.quotes
+            : Array.isArray(parsed?.items)
+            ? parsed.items
+            : [];
         });
       } finally {
         endQuotesTimer();
@@ -1665,7 +2013,7 @@ async function main() {
         return await createRealAudioRotator(REPO_ROOT, istInfo.dateStr, {
           dateKey: istInfo.dateStr,
           moodCounts,
-          maxFetchPerMood: 3,
+          maxFetchPerMood: isBulk ? 4 : 3,
           autoFetch: true,
           durationSec: 15,
         });
@@ -1676,14 +2024,19 @@ async function main() {
   ]);
   console.log(`Daily CC0 audio pool ready: ${JSON.stringify(audioRotator.summaryCounts())}`);
 
-  const rawItems = Array.isArray(rawPayload)
-    ? rawPayload
-    : Array.isArray(rawPayload?.quotes)
-    ? rawPayload.quotes
-    : Array.isArray(rawPayload?.items)
-    ? rawPayload.items
-    : [];
-  if (rawItems.length === 0) {
+  const rawBySpecKey = new Map();
+  const rawByGlobalIdx = [];
+  for (let c = 0; c < specChunks.length; c++) {
+    const chunkRows = Array.isArray(chunkPayloads[c]) ? chunkPayloads[c] : [];
+    for (let j = 0; j < specChunks[c].length; j++) {
+      rawByGlobalIdx.push(chunkRows[j]);
+    }
+    for (const item of chunkRows) {
+      const k = String(item?.specKey || '').trim();
+      if (k && !rawBySpecKey.has(k)) rawBySpecKey.set(k, item);
+    }
+  }
+  if (rawByGlobalIdx.filter(Boolean).length === 0) {
     throw new Error('Gemini returned zero quotes.');
   }
 
@@ -1699,27 +2052,36 @@ async function main() {
     'global_en',
   ]);
   const bannedBgs = await collectGlobalDuplicateBackgrounds(REPO_ROOT, existingMain?.quotes, quoteBucketIds, indexDocForBg);
-  const existingPurged = purgeAndDeduplicateQuotes(existingMain?.quotes, prunedDates, bannedBgs);
+  const existingOnDisk = await stripMissingMediaQuotes(REPO_ROOT, existingMain?.quotes);
+  const existingPurged = purgeAndDeduplicateQuotes(existingOnDisk, prunedDates, bannedBgs);
 
   const existingIds = new Set(existingPurged.map((q) => q.id));
-  const existingTexts = new Set(
-    existingPurged.filter((q) => q.publishDate !== istInfo.dateStr).map((q) => normalizeTextKey(q.text)),
-  );
+  const existingTexts = new Set(existingPurged.map((q) => normalizeTextKey(q.text)));
 
-  const rawBySpecKey = new Map();
-  for (const item of rawItems) {
-    const k = String(item?.specKey || '').trim();
-    if (k && !rawBySpecKey.has(k)) rawBySpecKey.set(k, item);
+  const stamp = istInfo.dateStr.replaceAll('-', '');
+  const bulkArtGroupRelPath = new Map();
+  if (isBulk) {
+    let artIdx = 1;
+    for (const spec of specs) {
+      if (spec.artGroupKey && !bulkArtGroupRelPath.has(spec.artGroupKey)) {
+        bulkArtGroupRelPath.set(
+          spec.artGroupKey,
+          `media/daily/${istInfo.dateStr}/cf_bulk_${stamp}_${String(artIdx++).padStart(2, '0')}.jpg`,
+        );
+      }
+    }
   }
 
   const candidates = [];
   let seq = 1;
 
-  for (const spec of specs) {
-    const raw = rawBySpecKey.get(spec.specKey) || rawItems[seq - 1];
+  for (let i = 0; i < specs.length; i++) {
+    const spec = specs[i];
+    const raw = rawBySpecKey.get(spec.specKey) || rawByGlobalIdx[i];
     const track = audioRotator.nextTrack(spec.audioPillar);
+    const fixedJpgRelPath = isBulk && spec.artGroupKey ? bulkArtGroupRelPath.get(spec.artGroupKey) : undefined;
     const candidate = mapRawSpecToQuote({
-      spec,
+      spec: fixedJpgRelPath ? { ...spec, fixedJpgRelPath } : spec,
       raw,
       istInfo,
       seq,
@@ -1735,33 +2097,60 @@ async function main() {
   }
 
   const endFluxTimer = startTimer('daily_flux_images');
-  const artResults = await runWithConcurrency(candidates, 3, async (candidate) => {
-    const jpgPath = path.join(REPO_ROOT, candidate._jpgRelPath);
+  const uniqueArtJobsMap = new Map();
+  for (const candidate of candidates) {
+    if (!uniqueArtJobsMap.has(candidate._jpgRelPath)) {
+      uniqueArtJobsMap.set(candidate._jpgRelPath, {
+        relPath: candidate._jpgRelPath,
+        jpgPath: path.join(REPO_ROOT, candidate._jpgRelPath),
+        prompt: candidate._artPrompt,
+        fallbackPrompt: candidate._fallbackArtPrompt,
+        label: `Flux [${path.basename(candidate._jpgRelPath, '.jpg')}]`,
+      });
+    }
+  }
+
+  const verifiedRelPaths = new Set();
+  await runWithConcurrency([...uniqueArtJobsMap.values()], 3, async (job) => {
     try {
       await generateFluxImage({
         cfAccountId,
         cfApiToken,
-        prompt: candidate._artPrompt,
-        outJpgPath: jpgPath,
-        label: `Flux [${candidate.id}]`,
+        prompt: job.prompt,
+        fallbackPrompt: job.fallbackPrompt,
+        outJpgPath: job.jpgPath,
+        label: job.label,
         repoRoot: REPO_ROOT,
       });
-      return { candidate, jpgPath, ok: true };
+      if (await verifySavedImage(job.jpgPath)) {
+        verifiedRelPaths.add(job.relPath);
+      } else {
+        await fs.rm(job.jpgPath, { force: true }).catch(() => {});
+        console.warn(`Flux artwork ${job.relPath} failed >5KB check; dropping linked quote(s).`);
+      }
     } catch (err) {
-      console.warn(`Flux artwork skipped for ${candidate.id}: ${err.message}`);
-      return { candidate, jpgPath, ok: false };
+      await fs.rm(job.jpgPath, { force: true }).catch(() => {});
+      console.warn(`Flux artwork skipped for ${job.relPath}: ${err.message}`);
     }
   });
   endFluxTimer();
 
-  const readyArt = artResults.filter((r) => r.ok);
+  const readyArt = [];
+  for (const candidate of candidates) {
+    const jpgPath = path.join(REPO_ROOT, candidate._jpgRelPath);
+    if (verifiedRelPaths.has(candidate._jpgRelPath) && (await verifySavedImage(jpgPath))) {
+      readyArt.push({ candidate, jpgPath, ok: true });
+    } else {
+      console.warn(`Dropping quote ${candidate.id}: missing or <=5KB image at ${candidate._jpgRelPath}`);
+    }
+  }
   if (readyArt.length === 0) {
-    throw new Error('Zero valid quotes survived validation & artwork generation.');
+    throw new Error('Zero valid quotes survived validation & >5KB artwork verification.');
   }
 
   const ffmpegAvailable = await hasFfmpeg();
   const videoTargets = ffmpegAvailable
-    ? readyArt.filter(({ candidate }) => candidate._spec?.allowVideo && candidate._track?.localPath)
+    ? readyArt.filter(({ candidate }) => candidate._spec?.allowVideo && candidate._track?.localPath).slice(0, isBulk ? 6 : 20)
     : [];
   if (videoTargets.length > 0) {
     const endVideoTimer = startTimer('daily_ffmpeg_videos');
@@ -1804,11 +2193,12 @@ async function main() {
 
   const indiaVideosPath = path.join(feedsDir, 'india_videos.json');
   const existingIndiaVideosDoc = await readJsonSafe(indiaVideosPath, { quotes: [] });
+  const existingIndiaVideosOnDisk = await stripMissingMediaQuotes(REPO_ROOT, existingIndiaVideosDoc?.quotes);
   const indiaVideos = sortNewestFirst(
     purgeAndDeduplicateQuotes(
       [
         ...newQuotes.filter(isIndiaVideoQuote),
-        ...purgeAndDeduplicateQuotes(existingIndiaVideosDoc?.quotes, prunedDates, bannedBgs),
+        ...purgeAndDeduplicateQuotes(existingIndiaVideosOnDisk, prunedDates, bannedBgs),
         ...mergedMainQuotes.filter(isIndiaVideoQuote),
       ],
       prunedDates,
@@ -1827,11 +2217,12 @@ async function main() {
 
   const globalEnPath = path.join(feedsDir, 'global_en.json');
   const existingGlobalEnDoc = await readJsonSafe(globalEnPath, { quotes: [] });
+  const existingGlobalEnOnDisk = await stripMissingMediaQuotes(REPO_ROOT, existingGlobalEnDoc?.quotes);
   const globalEn = sortNewestFirst(
     purgeAndDeduplicateQuotes(
       [
         ...newQuotes.filter(isCleanGlobalQuote),
-        ...purgeAndDeduplicateQuotes(existingGlobalEnDoc?.quotes, prunedDates, bannedBgs),
+        ...purgeAndDeduplicateQuotes(existingGlobalEnOnDisk, prunedDates, bannedBgs),
         ...mergedMainQuotes.filter(isCleanGlobalQuote),
       ],
       prunedDates,
@@ -1877,11 +2268,14 @@ async function main() {
   endTotalTimer();
 
   console.log(
-    `Completed ${istInfo.dateStr}: generated ${newQuotes.length} 1-to-1 quote+artwork items (${newQuotes.filter((q) => q.mediaType === 'video').length} real-audio videos). Main=${mergedMainQuotes.length}, global_en=${globalEn.length}, india_videos=${indiaVideos.length}.`,
+    `Completed ${istInfo.dateStr}: generated ${newQuotes.length} ${isBulk ? 'bulk' : '1-to-1'} quote+artwork items (${newQuotes.filter((q) => q.mediaType === 'video').length} real-audio videos). Main=${mergedMainQuotes.length}, global_en=${globalEn.length}, india_videos=${indiaVideos.length}.`,
   );
 }
 
-main().catch((err) => {
-  console.error('daily_factory failed:', err);
-  process.exit(1);
-});
+const isEntrypoint = process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
+if (isEntrypoint) {
+  main().catch((err) => {
+    console.error('daily_factory failed:', err);
+    process.exit(1);
+  });
+}
