@@ -2,8 +2,8 @@
   "version": 1,
   "bucket": "memes_jokes",
   "category": "memes_jokes",
-  "count": 86,
-  "updatedAt": "2026-12-18T17:19:48.217Z",
+  "count": 96,
+  "updatedAt": "2026-12-19T20:50:42.902Z",
   "categories": [
     "trending_viral",
     "desi_relatable",
@@ -21,6 +21,318 @@
     "en_global"
   ],
   "items": [
+    {
+      "id": "mm_20261220_00_m_01",
+      "format": "meme",
+      "memeCategory": "trending_viral",
+      "category": "trending_viral",
+      "languageCode": "en_in",
+      "topCaption": "AI can code a whole website in three seconds, but Indian OTP takes ten minutes to cross the balcony.",
+      "text": "AI can code a whole website in three seconds, but Indian OTP takes ten minutes to cross the balcony.",
+      "setup": null,
+      "punchline": null,
+      "trendTag": "AI vs OTP",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "meme",
+        "trending_viral",
+        "en_in",
+        "tech",
+        "hinglish",
+        "relatable"
+      ],
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/memes/2026-12-20/mm_20261220_00_m_01.jpg",
+      "mediaType": "image",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261220_00_m_02",
+      "format": "meme",
+      "memeCategory": "cricket_sports",
+      "category": "cricket_sports",
+      "languageCode": "hi",
+      "topCaption": "जब जीत के लिए आखिरी ओवर बचा हो, तब कमरे का हर बंदा खुद को एमएस धोनी समझने लगता है।",
+      "text": "जब जीत के लिए आखिरी ओवर बचा हो, तब कमरे का हर बंदा खुद को एमएस धोनी समझने लगता है।",
+      "setup": null,
+      "punchline": null,
+      "trendTag": "Cricket Last Over",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "meme",
+        "cricket_sports",
+        "hi",
+        "cricket",
+        "hindi",
+        "sports"
+      ],
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/memes/2026-12-20/mm_20261220_00_m_02.jpg",
+      "mediaType": "image",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261220_00_m_03",
+      "format": "meme",
+      "memeCategory": "college_office",
+      "category": "college_office",
+      "languageCode": "en_in",
+      "topCaption": "When boss sends 'quick call?' on Sunday evening and you suddenly forget how to speak English.",
+      "text": "When boss sends 'quick call?' on Sunday evening and you suddenly forget how to speak English.",
+      "setup": null,
+      "punchline": null,
+      "trendTag": "Office Sunday Call",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "meme",
+        "college_office",
+        "en_in",
+        "office",
+        "worklife",
+        "hinglish"
+      ],
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/memes/2026-12-20/mm_20261220_00_m_03.jpg",
+      "mediaType": "image",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261220_00_m_04",
+      "format": "meme",
+      "memeCategory": "english_humor",
+      "category": "english_humor",
+      "languageCode": "en_global",
+      "topCaption": "My brain at three in the morning deciding to replay every awkward high school hand wave in full high definition.",
+      "text": "My brain at three in the morning deciding to replay every awkward high school hand wave in full high definition.",
+      "setup": null,
+      "punchline": null,
+      "trendTag": "Midnight Brain",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "meme",
+        "english_humor",
+        "en_global",
+        "sarcasm",
+        "relatable",
+        "overthinking"
+      ],
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/memes/2026-12-20/mm_20261220_00_m_04.jpg",
+      "mediaType": "image",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261220_00_j_05",
+      "format": "joke",
+      "memeCategory": "trending_viral",
+      "category": "trending_viral",
+      "languageCode": "en_in",
+      "topCaption": null,
+      "setup": "Why can self-driving cars never master Indian city roads?",
+      "punchline": "Because artificial intelligence will never understand that a yellow light means drive twice as fast.",
+      "text": "Why can self-driving cars never master Indian city roads?\n\nBecause artificial intelligence will never understand that a yellow light means drive twice as fast.",
+      "trendTag": "Traffic vs AI",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "trending_viral",
+        "en_in",
+        "traffic",
+        "india",
+        "ai"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261220_00_j_06",
+      "format": "joke",
+      "memeCategory": "desi_relatable",
+      "category": "desi_relatable",
+      "languageCode": "hi",
+      "topCaption": null,
+      "setup": "दुकानदार ने कहा: यह नया टेबल फैन बिल्कुल भी आवाज नहीं करता।",
+      "punchline": "ग्राहक बोला: जब बिजली ही नहीं रहेगी तो आवाज कहां से करेगा!",
+      "text": "दुकानदार ने कहा: यह नया टेबल फैन बिल्कुल भी आवाज नहीं करता।\n\nग्राहक बोला: जब बिजली ही नहीं रहेगी तो आवाज कहां से करेगा!",
+      "trendTag": "Desi Customer Joke",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "desi_relatable",
+        "hi",
+        "desi",
+        "hindi",
+        "funny"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261220_00_j_07",
+      "format": "joke",
+      "memeCategory": "family_friends",
+      "category": "family_friends",
+      "languageCode": "gu",
+      "topCaption": null,
+      "setup": "મહેશે તેના મિત્રને પૂછ્યું: તારી પત્ની તારી દરેક વાત પર તરત જ હસી પડે છે?",
+      "punchline": "મિત્રે કહ્યું: હા, કારણ કે હું જ મારા પોતાના પગારની વાતો કરું છું!",
+      "text": "મહેશે તેના મિત્રને પૂછ્યું: તારી પત્ની તારી દરેક વાત પર તરત જ હસી પડે છે?\n\nમિત્રે કહ્યું: હા, કારણ કે હું જ મારા પોતાના પગારની વાતો કરું છું!",
+      "trendTag": "Gujarati Family Fun",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "family_friends",
+        "gu",
+        "gujarati",
+        "family",
+        "husbandwife"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261220_00_j_08",
+      "format": "joke",
+      "memeCategory": "college_office",
+      "category": "college_office",
+      "languageCode": "mr",
+      "topCaption": null,
+      "setup": "बॉसने कर्मचाऱ्याला विचारलं: कालच्या मीटिंगला अनुपस्थित का होता?",
+      "punchline": "कर्मचारी म्हणाला: तुम्हीच तर सांगता की काम शांततेत करावं, म्हणून मी घरीच शांत बसलो होतो!",
+      "text": "बॉसने कर्मचाऱ्याला विचारलं: कालच्या मीटिंगला अनुपस्थित का होता?\n\nकर्मचारी म्हणाला: तुम्हीच तर सांगता की काम शांततेत करावं, म्हणून मी घरीच शांत बसलो होतो!",
+      "trendTag": "Marathi Office Humor",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "college_office",
+        "mr",
+        "marathi",
+        "office",
+        "boss"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261220_00_j_09",
+      "format": "joke",
+      "memeCategory": "sarcasm",
+      "category": "sarcasm",
+      "languageCode": "en_in",
+      "topCaption": null,
+      "setup": "I told my fitness trainer that I really want to burn at least five hundred calories today.",
+      "punchline": "He kindly suggested leaving the pizza in the oven for an extra twenty minutes.",
+      "text": "I told my fitness trainer that I really want to burn at least five hundred calories today.\n\nHe kindly suggested leaving the pizza in the oven for an extra twenty minutes.",
+      "trendTag": "Fitness Sarcasm",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "sarcasm",
+        "en_in",
+        "gym",
+        "pizza",
+        "hinglish"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261220_00_j_10",
+      "format": "joke",
+      "memeCategory": "english_humor",
+      "category": "english_humor",
+      "languageCode": "en_global",
+      "topCaption": null,
+      "setup": "My doctor told me the best way to achieve inner peace is to complete things I start.",
+      "punchline": "So far today I have successfully finished a family-sized bag of potato chips and three donuts.",
+      "text": "My doctor told me the best way to achieve inner peace is to complete things I start.\n\nSo far today I have successfully finished a family-sized bag of potato chips and three donuts.",
+      "trendTag": "Inner Peace Joke",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-20",
+      "publishedAt": "2026-12-19T20:50:42.902Z",
+      "batchKey": "2026-12-20_00",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "joke",
+        "english_humor",
+        "en_global",
+        "global",
+        "food",
+        "sarcasm"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
     {
       "id": "mm_20261218_18_m_01",
       "format": "meme",
