@@ -2,8 +2,8 @@
   "version": 1,
   "bucket": "memes_jokes",
   "category": "memes_jokes",
-  "count": 116,
-  "updatedAt": "2026-12-21T03:43:32.551Z",
+  "count": 126,
+  "updatedAt": "2026-12-21T23:58:51.967Z",
   "categories": [
     "trending_viral",
     "desi_relatable",
@@ -21,6 +21,318 @@
     "en_global"
   ],
   "items": [
+    {
+      "id": "mm_20261222_00_m_01",
+      "format": "meme",
+      "memeCategory": "trending_viral",
+      "category": "trending_viral",
+      "languageCode": "en_in",
+      "topCaption": "Tech bros bole robots sab sambhal lenge, par red light pe horn bajane wala uncle abhi bhi undefeated hai.",
+      "text": "Tech bros bole robots sab sambhal lenge, par red light pe horn bajane wala uncle abhi bhi undefeated hai.",
+      "setup": null,
+      "punchline": null,
+      "trendTag": "AI vs Traffic",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "meme",
+        "trending_viral",
+        "en_in",
+        "ai",
+        "traffic",
+        "hinglish"
+      ],
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/memes/2026-12-22/mm_20261222_00_m_01.jpg",
+      "mediaType": "image",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261222_00_m_02",
+      "format": "meme",
+      "memeCategory": "cricket_sports",
+      "category": "cricket_sports",
+      "languageCode": "hi",
+      "topCaption": "मैच में बारह रन बाकी हों तो गली का हर चचा सोफे से ही फील्डिंग सेट करने लगता है।",
+      "text": "मैच में बारह रन बाकी हों तो गली का हर चचा सोफे से ही फील्डिंग सेट करने लगता है।",
+      "setup": null,
+      "punchline": null,
+      "trendTag": "Cricket Experts",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "meme",
+        "cricket_sports",
+        "hi",
+        "cricket",
+        "hindi",
+        "desi"
+      ],
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/memes/2026-12-22/mm_20261222_00_m_02.jpg",
+      "mediaType": "image",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261222_00_m_03",
+      "format": "meme",
+      "memeCategory": "college_office",
+      "category": "college_office",
+      "languageCode": "en_in",
+      "topCaption": "Tuesday morning call mein nodding like a pro while mentally calculating weekend kitni chai cups door hai.",
+      "text": "Tuesday morning call mein nodding like a pro while mentally calculating weekend kitni chai cups door hai.",
+      "setup": null,
+      "punchline": null,
+      "trendTag": "Tuesday Chai Survival",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "meme",
+        "college_office",
+        "en_in",
+        "office",
+        "chai",
+        "tuesday"
+      ],
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/memes/2026-12-22/mm_20261222_00_m_03.jpg",
+      "mediaType": "image",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261222_00_m_04",
+      "format": "meme",
+      "memeCategory": "english_humor",
+      "category": "english_humor",
+      "languageCode": "en_global",
+      "topCaption": "Checking my bank balance after buying one iced coffee and two snacks like a detective solving a crime.",
+      "text": "Checking my bank balance after buying one iced coffee and two snacks like a detective solving a crime.",
+      "setup": null,
+      "punchline": null,
+      "trendTag": "Budget Mystery",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "meme",
+        "english_humor",
+        "en_global",
+        "sarcasm",
+        "coffee",
+        "money"
+      ],
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/memes/2026-12-22/mm_20261222_00_m_04.jpg",
+      "mediaType": "image",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261222_00_j_05",
+      "format": "joke",
+      "memeCategory": "trending_viral",
+      "category": "trending_viral",
+      "languageCode": "en_in",
+      "topCaption": null,
+      "setup": "Smart speakers understand my whispers from across the hall, yet banking OTPs still travel by bullock cart.",
+      "punchline": "At least the cart driver doesn't expire the session right when you enter the last digit.",
+      "text": "Smart speakers understand my whispers from across the hall, yet banking OTPs still travel by bullock cart.\n\nAt least the cart driver doesn't expire the session right when you enter the last digit.",
+      "trendTag": "OTP Struggle",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "trending_viral",
+        "en_in",
+        "tech",
+        "otp",
+        "india"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261222_00_j_06",
+      "format": "joke",
+      "memeCategory": "desi_relatable",
+      "category": "desi_relatable",
+      "languageCode": "hi",
+      "topCaption": null,
+      "setup": "माँ ने फ्रिज खोलकर पूछा कि ये पांच दिन पुराना टिफिन अब तक अंदर क्या कर रहा है।",
+      "punchline": "मैंने कहा मम्मी ये खाना नहीं, अब हमारे घर का स्थायी किरायेदार बन चुका है।",
+      "text": "माँ ने फ्रिज खोलकर पूछा कि ये पांच दिन पुराना टिफिन अब तक अंदर क्या कर रहा है।\n\nमैंने कहा मम्मी ये खाना नहीं, अब हमारे घर का स्थायी किरायेदार बन चुका है।",
+      "trendTag": "Desi Fridge",
+      "defaultTemplateId": "terracotta",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "desi_relatable",
+        "hi",
+        "desi",
+        "mom",
+        "hindi"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261222_00_j_07",
+      "format": "joke",
+      "memeCategory": "family_friends",
+      "category": "family_friends",
+      "languageCode": "gu",
+      "topCaption": null,
+      "setup": "કાકાએ લગ્નમાં પૂછ્યું કે બેટા તારો પગાર કેટલો છે અને આગળનું શું વિચાર્યું છે?",
+      "punchline": "મેં કહ્યું કાકા ગુલાબજાંબુ ઠંડા થાય છે, પહેલા મીઠાઈ પર ધ્યાન આપીએ તો સારું રહેશે.",
+      "text": "કાકાએ લગ્નમાં પૂછ્યું કે બેટા તારો પગાર કેટલો છે અને આગળનું શું વિચાર્યું છે?\n\nમેં કહ્યું કાકા ગુલાબજાંબુ ઠંડા થાય છે, પહેલા મીઠાઈ પર ધ્યાન આપીએ તો સારું રહેશે.",
+      "trendTag": "Wedding Questions",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "family_friends",
+        "gu",
+        "gujarati",
+        "family",
+        "wedding"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261222_00_j_08",
+      "format": "joke",
+      "memeCategory": "college_office",
+      "category": "college_office",
+      "languageCode": "mr",
+      "topCaption": null,
+      "setup": "मंगळवारी दुपारी टीम लीडने विचारलं की हे काम शुक्रवारी संध्याकाळपर्यंत नक्की पूर्ण होईल ना?",
+      "punchline": "मी हसून म्हणालो नक्कीच, फक्त कॅलेंडरवरचा शुक्रवार थोडा पुढे ढकलता आला तर बरं होईल.",
+      "text": "मंगळवारी दुपारी टीम लीडने विचारलं की हे काम शुक्रवारी संध्याकाळपर्यंत नक्की पूर्ण होईल ना?\n\nमी हसून म्हणालो नक्कीच, फक्त कॅलेंडरवरचा शुक्रवार थोडा पुढे ढकलता आला तर बरं होईल.",
+      "trendTag": "Deadline Panic",
+      "defaultTemplateId": "soft_dawn",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "college_office",
+        "mr",
+        "marathi",
+        "office",
+        "deadline"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261222_00_j_09",
+      "format": "joke",
+      "memeCategory": "sarcasm",
+      "category": "sarcasm",
+      "languageCode": "en_in",
+      "topCaption": null,
+      "setup": "My friend proudly announced he wakes up at five every morning to conquer his daily goals.",
+      "punchline": "Turns out his main goal is turning off three alarms and sleeping till eleven.",
+      "text": "My friend proudly announced he wakes up at five every morning to conquer his daily goals.\n\nTurns out his main goal is turning off three alarms and sleeping till eleven.",
+      "trendTag": "Morning Hustle",
+      "defaultTemplateId": "minimal_pure",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "joke",
+        "sarcasm",
+        "en_in",
+        "sleep",
+        "morning",
+        "friends"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
+    {
+      "id": "mm_20261222_00_j_10",
+      "format": "joke",
+      "memeCategory": "english_humor",
+      "category": "english_humor",
+      "languageCode": "en_global",
+      "topCaption": null,
+      "setup": "Adulting is basically deciding what to cook for dinner every single night until you retire.",
+      "punchline": "And somehow still ending up eating cereal straight from the box over the kitchen sink.",
+      "text": "Adulting is basically deciding what to cook for dinner every single night until you retire.\n\nAnd somehow still ending up eating cereal straight from the box over the kitchen sink.",
+      "trendTag": "Adulting Life",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-22",
+      "publishedAt": "2026-12-21T23:58:51.967Z",
+      "batchKey": "2026-12-22_00",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "joke",
+        "english_humor",
+        "en_global",
+        "adulting",
+        "dinner",
+        "humor"
+      ],
+      "backgroundImageUrl": null,
+      "mediaType": "text",
+      "musicBedUrl": null,
+      "voiceScriptTemplate": null
+    },
     {
       "id": "mm_20261221_06_m_01",
       "format": "meme",
