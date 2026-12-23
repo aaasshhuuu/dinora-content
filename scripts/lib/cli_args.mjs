@@ -52,11 +52,25 @@ export function parseFactoryArgs(argv = process.argv.slice(2), defaultCount = 12
   };
 }
 
-export function chunkList(items, chunkSize = 25) {
-  const size = Math.max(1, Math.floor(Number(chunkSize) || 25));
+export const DEFAULT_LLM_CHUNK_SIZE = 40;
+
+export function chunkList(items, chunkSize = DEFAULT_LLM_CHUNK_SIZE) {
+  const size = Math.max(1, Math.floor(Number(chunkSize) || DEFAULT_LLM_CHUNK_SIZE));
   const chunks = [];
   for (let i = 0; i < items.length; i += size) {
     chunks.push(items.slice(i, i + size));
   }
   return chunks;
+}
+
+export function buildChunkSizes(totalCount, chunkSize = DEFAULT_LLM_CHUNK_SIZE) {
+  const size = Math.max(1, Math.floor(Number(chunkSize) || DEFAULT_LLM_CHUNK_SIZE));
+  const sizes = [];
+  let rem = Math.max(0, Math.floor(Number(totalCount) || 0));
+  while (rem > 0) {
+    const batch = Math.min(size, rem);
+    sizes.push(batch);
+    rem -= batch;
+  }
+  return sizes;
 }

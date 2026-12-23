@@ -10,7 +10,7 @@ import {
   generateArtPoolWave,
   syncArtCatalog,
 } from './lib/art_pool.mjs';
-import { chunkList, parseFactoryArgs } from './lib/cli_args.mjs';
+import { DEFAULT_LLM_CHUNK_SIZE, buildChunkSizes, chunkList, parseFactoryArgs } from './lib/cli_args.mjs';
 import {
   SUPPORTED_LANGUAGES,
   hasDebugTimestampNoise,
@@ -21,7 +21,11 @@ import {
 } from './lib/lang_guard.mjs';
 import {
   CDN_BASE,
+  DEFAULT_LLM_CONCURRENCY,
+  DEFAULT_LLM_STAGGER_MS,
+  DEFAULT_LLM_TIMEOUT_MS,
   callRotatingLlmJson,
+  createBudgetGuard,
   getIstDateInfo,
   hashText,
   isPlayStoreSafe,
@@ -219,21 +223,20 @@ async function generateVerifiedShlokaExpansion({
   publishDate,
   fetchFn = globalThis.fetch,
   retryDelaysMs,
+  budget,
 }) {
   if (needCount <= 0) return [];
+  if (budget?.isExpired()) {
+    budget.logStopOnce();
+    return [];
+  }
   const hasCredentials = Boolean(geminiKey || (cfAccountId && cfApiToken));
   if (!hasCredentials) {
     console.log(`[shlokas:${lang}] No Gemini/CF credentials — skipping LLM expansion (seed bank only).`);
     return [];
   }
 
-  const chunkSizes = [];
-  let rem = needCount;
-  while (rem > 0) {
-    const batch = Math.min(25, rem);
-    chunkSizes.push(batch);
-    rem -= batch;
-  }
+  const chunkSizes = buildChunkSizes(needCount, DEFAULT_LLM_CHUNK_SIZE);
 
   const tasks = chunkSizes.map((size, idx) => ({
     idx,
@@ -247,7 +250,7 @@ async function generateVerifiedShlokaExpansion({
 
   const chunkResults = await runWithConcurrency(
     tasks,
-    2,
+    DEFAULT_LLM_CONCURRENCY,
     async (task) => {
       const prompt = buildExpansionPrompt({
         lang,
@@ -264,7 +267,9 @@ async function generateVerifiedShlokaExpansion({
           label: `shlokas_${lang}_chunk_${task.idx + 1}`,
           rotateIndex: task.idx,
           fetchFn,
+          timeoutMs: DEFAULT_LLM_TIMEOUT_MS,
           retryDelaysMs,
+          deadlineMs: budget?.deadlineMs ?? Infinity,
         });
         const rawItems = Array.isArray(parsed?.items) ? parsed.items : Array.isArray(parsed) ? parsed : [];
         console.log(`[shlokas:${lang}] Chunk ${task.idx + 1}/${tasks.length} -> ${rawItems.length} raw via ${model}`);
@@ -274,11 +279,16 @@ async function generateVerifiedShlokaExpansion({
         return [];
       }
     },
-    { staggerMs: 1200 }
+    {
+      staggerMs: DEFAULT_LLM_STAGGER_MS,
+      deadlineMs: budget?.deadlineMs ?? Infinity,
+      onBudgetReached: () => budget?.logStopOnce?.(),
+    }
   );
 
   const verified = [];
   for (const rawList of chunkResults) {
+    if (!Array.isArray(rawList)) continue;
     for (const raw of rawList) {
       if (verified.length >= needCount) break;
       if (String(raw?.confidence || 'high').toLowerCase() !== 'high') continue;
@@ -319,10 +329,11 @@ export async function runShlokasFactory({
   }
 
   const stopTimer = startTimer('shlokas_factory');
+  const budget = createBudgetGuard(env);
   const istInfo = getIstDateInfo();
   let catalog = await syncArtCatalog(repoRoot);
 
-  if (args.artCount > 0 && env.CF_ACCOUNT_ID && env.CF_API_TOKEN) {
+  if (args.artCount > 0 && env.CF_ACCOUNT_ID && env.CF_API_TOKEN && !budget.isExpired()) {
     const wave = await generateArtPoolWave({
       repoRoot,
       cfAccountId: env.CF_ACCOUNT_ID,
@@ -331,6 +342,7 @@ export async function runShlokasFactory({
       count: args.artCount,
       seedKey: `shlokas_${istInfo.dateStr}`,
       fetchFn,
+      deadlineMs: budget.deadlineMs,
     });
     catalog = wave.catalog;
   }
@@ -343,6 +355,10 @@ export async function runShlokasFactory({
 
   const summaries = [];
   for (const lang of Object.keys(args.targetCounts)) {
+    if (budget.isExpired()) {
+      budget.logStopOnce();
+      break;
+    }
     const runTarget = args.targetCounts[lang];
     const { items: existingItems } = await loadExistingShardItems(repoRoot, lang, 'shlokas');
     const { hashSet, recentOpenings } = await loadHashHistory(repoRoot, lang, 'shlokas');
@@ -393,22 +409,27 @@ export async function runShlokasFactory({
           `[shlokas:${lang}] Reached authentic corpus cap (${projectedTotal}/${SHLOKA_AUTHENTIC_CORPUS_CAP}) — stopping expansion.`
         );
       } else if (candidates.length < runTarget) {
-        const capRoom = SHLOKA_AUTHENTIC_CORPUS_CAP - projectedTotal;
-        const expansionNeed = Math.min(runTarget - candidates.length, capRoom);
-        const expanded = await generateVerifiedShlokaExpansion({
-          lang,
-          needCount: expansionNeed,
-          existingKeys: knownKeys,
-          avoidSamples,
-          geminiKey,
-          cfAccountId,
-          cfApiToken,
-          artAssigner,
-          publishDate: istInfo.dateStr,
-          fetchFn,
-          retryDelaysMs,
-        });
-        candidates.push(...expanded.filter((e) => !hashSet.has(hashText(e.shlokText))));
+        if (budget.isExpired()) {
+          budget.logStopOnce();
+        } else {
+          const capRoom = SHLOKA_AUTHENTIC_CORPUS_CAP - projectedTotal;
+          const expansionNeed = Math.min(runTarget - candidates.length, capRoom);
+          const expanded = await generateVerifiedShlokaExpansion({
+            lang,
+            needCount: expansionNeed,
+            existingKeys: knownKeys,
+            avoidSamples,
+            geminiKey,
+            cfAccountId,
+            cfApiToken,
+            artAssigner,
+            publishDate: istInfo.dateStr,
+            fetchFn,
+            retryDelaysMs,
+            budget,
+          });
+          candidates.push(...expanded.filter((e) => !hashSet.has(hashText(e.shlokText))));
+        }
       }
     }
 
@@ -423,6 +444,10 @@ export async function runShlokasFactory({
     console.log(
       `[shlokas:${lang}] Saved +${shardRes.addedCount} (total=${shardRes.totalItems}/${MAX_ITEMS_PER_BUCKET}, pages=${shardRes.totalPages})`
     );
+    if (budget.isExpired()) {
+      budget.logStopOnce();
+      break;
+    }
   }
 
   stopTimer();

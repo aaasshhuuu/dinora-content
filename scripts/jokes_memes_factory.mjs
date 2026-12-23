@@ -10,7 +10,7 @@ import {
   generateArtPoolWave,
   syncArtCatalog,
 } from './lib/art_pool.mjs';
-import { parseFactoryArgs } from './lib/cli_args.mjs';
+import { DEFAULT_LLM_CHUNK_SIZE, buildChunkSizes, parseFactoryArgs } from './lib/cli_args.mjs';
 import {
   SUPPORTED_LANGUAGES,
   hasDebugTimestampNoise,
@@ -20,7 +20,11 @@ import {
 } from './lib/lang_guard.mjs';
 import {
   CDN_BASE,
+  DEFAULT_LLM_CONCURRENCY,
+  DEFAULT_LLM_STAGGER_MS,
+  DEFAULT_LLM_TIMEOUT_MS,
   callRotatingLlmJson,
+  createBudgetGuard,
   fetchLiveIndiaHeadlines,
   getIstDateInfo,
   hashText,
@@ -263,10 +267,11 @@ export async function runJokesMemesFactory({
   }
 
   const stopTimer = startTimer('jokes_memes_factory');
+  const budget = createBudgetGuard(env);
   const istInfo = getIstDateInfo();
   let catalog = await syncArtCatalog(repoRoot);
 
-  if (args.artCount > 0 && env.CF_ACCOUNT_ID && env.CF_API_TOKEN) {
+  if (args.artCount > 0 && env.CF_ACCOUNT_ID && env.CF_API_TOKEN && !budget.isExpired()) {
     const wave = await generateArtPoolWave({
       repoRoot,
       cfAccountId: env.CF_ACCOUNT_ID,
@@ -275,6 +280,7 @@ export async function runJokesMemesFactory({
       count: args.artCount,
       seedKey: `humor_${istInfo.dateStr}_${istInfo.istSlot}`,
       fetchFn,
+      deadlineMs: budget.deadlineMs,
     });
     catalog = wave.catalog;
   }
@@ -287,11 +293,15 @@ export async function runJokesMemesFactory({
     throw new Error('[jokes_memes] Missing both GEMINI_API_KEY and CF_ACCOUNT_ID/CF_API_TOKEN.');
   }
 
-  const headlines = await fetchLiveIndiaHeadlines({ fetchFn, maxHeadlines: 10 }).catch(() => []);
+  const headlines = budget.isExpired() ? [] : await fetchLiveIndiaHeadlines({ fetchFn, maxHeadlines: 10 }).catch(() => []);
   const artAssigner = createArtPoolAssigner(catalog, `${istInfo.dateStr}_${istInfo.istHhmm}_humor`);
   const summaries = [];
 
   for (const lang of Object.keys(args.targetCounts)) {
+    if (budget.isExpired()) {
+      budget.logStopOnce();
+      break;
+    }
     const targetCount = args.targetCounts[lang];
     const { hashSet, recentOpenings } = await loadHashHistory(repoRoot, lang, 'jokes_memes');
     const { items: existingItems } = await loadExistingShardItems(repoRoot, lang, 'jokes_memes');
@@ -304,17 +314,11 @@ export async function runJokesMemesFactory({
       if (avoidOpenings.length < 40 && t) avoidOpenings.push(t.replace(/\s+/g, ' ').split(' ').slice(0, 6).join(' '));
     }
 
-    const chunkSizes = [];
-    let rem = targetCount;
-    while (rem > 0) {
-      const batch = Math.min(25, rem);
-      chunkSizes.push(batch);
-      rem -= batch;
-    }
+    const chunkSizes = buildChunkSizes(targetCount, DEFAULT_LLM_CHUNK_SIZE);
 
     const rawChunks = await runWithConcurrency(
       chunkSizes,
-      2,
+      DEFAULT_LLM_CONCURRENCY,
       async (batchSize, idx) => {
         const prompt = buildHumorChunkPrompt({
           lang,
@@ -332,7 +336,9 @@ export async function runJokesMemesFactory({
             label: `jokes_memes_${lang}_c${idx + 1}`,
             rotateIndex: idx,
             fetchFn,
+            timeoutMs: DEFAULT_LLM_TIMEOUT_MS,
             retryDelaysMs,
+            deadlineMs: budget.deadlineMs,
           });
           const rawList = Array.isArray(parsed?.items) ? parsed.items : Array.isArray(parsed) ? parsed : [];
           console.log(`[jokes_memes:${lang}] Chunk ${idx + 1}/${chunkSizes.length} -> ${rawList.length} raw via ${model}`);
@@ -342,11 +348,16 @@ export async function runJokesMemesFactory({
           return [];
         }
       },
-      { staggerMs: 1200 }
+      {
+        staggerMs: DEFAULT_LLM_STAGGER_MS,
+        deadlineMs: budget.deadlineMs,
+        onBudgetReached: () => budget.logStopOnce(),
+      }
     );
 
     const accepted = [];
     for (const chunk of rawChunks) {
+      if (!Array.isArray(chunk)) continue;
       for (const raw of chunk) {
         if (accepted.length >= targetCount) break;
         const normalized = validateAndNormalizeHumorItem(raw, {
@@ -392,6 +403,10 @@ export async function runJokesMemesFactory({
     console.log(
       `[jokes_memes:${lang}] Saved +${res.addedCount} (total=${res.totalItems}/${MAX_ITEMS_PER_BUCKET}, pages=${res.totalPages})`
     );
+    if (budget.isExpired()) {
+      budget.logStopOnce();
+      break;
+    }
   }
 
   stopTimer();

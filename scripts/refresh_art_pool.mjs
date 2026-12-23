@@ -6,7 +6,13 @@ import {
   runArtPoolSelfTest,
   syncArtCatalog,
 } from './lib/art_pool.mjs';
-import { getIstDateInfo, startTimer } from './lib/shared_utils.mjs';
+import {
+  DEFAULT_FLUX_CONCURRENCY,
+  DEFAULT_FLUX_TIMEOUT_MS,
+  getIstDateInfo,
+  resolveFactoryDeadlineMs,
+  startTimer,
+} from './lib/shared_utils.mjs';
 
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(SCRIPT_DIR, '..');
@@ -53,11 +59,15 @@ async function main() {
 
   const istInfo = getIstDateInfo();
   const targetPools = SECTION_TO_POOLS[section] || ART_POOLS;
+  const deadlineMs = resolveFactoryDeadlineMs(process.env);
   const { catalog, generated } = await generateArtPoolWave({
     repoRoot: REPO_ROOT,
     targetPools,
     count,
     seedKey: `${istInfo.dateStr}${istInfo.istSlot}`,
+    concurrency: DEFAULT_FLUX_CONCURRENCY,
+    timeoutMs: DEFAULT_FLUX_TIMEOUT_MS,
+    deadlineMs,
   });
   const counts = Object.fromEntries(ART_POOLS.map((p) => [p, catalog.pools[p].length]));
   console.log(`Art wave completed (+${generated.length} new zero-text artworks). Pool totals: ${JSON.stringify(counts)}`);

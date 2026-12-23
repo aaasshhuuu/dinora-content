@@ -11,7 +11,14 @@ export const FALLBACK_GEMINI_MODELS = [
   'gemini-3.6-flash',
   'gemini-3.8-flash',
 ];
-export const GEMINI_RETRY_DELAYS_MS = [3000, 7000];
+export const GEMINI_RETRY_DELAYS_MS = [1500];
+export const DEFAULT_LLM_TIMEOUT_MS = 25000;
+export const DEFAULT_LLM_CONCURRENCY = 3;
+export const DEFAULT_LLM_STAGGER_MS = 400;
+export const DEFAULT_FLUX_TIMEOUT_MS = 25000;
+export const DEFAULT_FLUX_CONCURRENCY = 4;
+export const DEFAULT_MAX_FACTORY_MINUTES = 8;
+export const BUDGET_STOP_LOG = '[budget] soft time cap reached — saving generated items cleanly';
 export const CLOUDFLARE_TEXT_FALLBACK_MODELS = [
   '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
   '@cf/meta/llama-3.1-8b-instruct',
@@ -62,22 +69,88 @@ export function startTimer(stage) {
   };
 }
 
+export function resolveFactoryDeadlineMs(env = process.env, defaultMaxMinutes = DEFAULT_MAX_FACTORY_MINUTES) {
+  const now = Date.now();
+  const candidates = [];
+
+  const rawMaxMin = env?.MAX_FACTORY_MINUTES;
+  const hasExplicitMax = rawMaxMin !== undefined && rawMaxMin !== null && String(rawMaxMin).trim() !== '';
+  const maxMin = hasExplicitMax ? Number(rawMaxMin) : defaultMaxMinutes;
+  if (Number.isFinite(maxMin) && maxMin >= 0) {
+    candidates.push(now + maxMin * 60 * 1000);
+  }
+
+  const rawWaveDeadline = env?.WAVE_DEADLINE_MS;
+  if (rawWaveDeadline !== undefined && rawWaveDeadline !== null && String(rawWaveDeadline).trim() !== '') {
+    const waveMs = Number(rawWaveDeadline);
+    if (Number.isFinite(waveMs) && waveMs > 0) {
+      candidates.push(waveMs);
+    }
+  } else if (!hasExplicitMax && env?.WAVE_SOFT_BUDGET_MIN !== undefined && String(env.WAVE_SOFT_BUDGET_MIN).trim() !== '') {
+    const softMin = Number(env.WAVE_SOFT_BUDGET_MIN);
+    if (Number.isFinite(softMin) && softMin >= 0) {
+      candidates.push(now + softMin * 60 * 1000);
+    }
+  }
+
+  if (candidates.length === 0) return now + defaultMaxMinutes * 60 * 1000;
+  return Math.min(...candidates);
+}
+
+export function createBudgetGuard(env = process.env, defaultMaxMinutes = DEFAULT_MAX_FACTORY_MINUTES) {
+  const deadlineMs = resolveFactoryDeadlineMs(env, defaultMaxMinutes);
+  let logged = false;
+  return {
+    deadlineMs,
+    isExpired() {
+      return Date.now() >= deadlineMs;
+    },
+    logStopOnce() {
+      if (!logged) {
+        logged = true;
+        console.log(BUDGET_STOP_LOG);
+      }
+    },
+  };
+}
+
 /**
  * Runs async `fn(item, index)` across `items` with bounded concurrency while preserving output order.
- * Optionally enforces a `staggerMs` minimum gap between consecutive task dispatches.
+ * Optionally enforces a `staggerMs` minimum gap between consecutive task dispatches
+ * and stops dispatching new tasks once `deadlineMs` is reached.
  */
 export async function runWithConcurrency(items, limit, fn, options = {}) {
   const list = Array.isArray(items) ? items : Array.from(items || []);
   if (list.length === 0) return [];
   const staggerMs = Math.max(0, Number(options?.staggerMs) || 0);
+  const rawDeadline = options?.deadlineMs;
+  const deadlineMs =
+    rawDeadline !== undefined && rawDeadline !== null && Number.isFinite(Number(rawDeadline))
+      ? Number(rawDeadline)
+      : Infinity;
+  const onBudgetReached = typeof options?.onBudgetReached === 'function' ? options.onBudgetReached : null;
   const concurrency = Math.max(1, Math.min(Math.floor(Number(limit) || 1), list.length));
   const results = new Array(list.length);
   let nextIndex = 0;
   let lastDispatchAt = 0;
   let gateChain = Promise.resolve();
+  let budgetStopped = false;
+
+  function triggerBudgetStop() {
+    if (!budgetStopped) {
+      budgetStopped = true;
+      if (onBudgetReached) onBudgetReached();
+    }
+  }
 
   async function waitStaggerTurn() {
-    if (staggerMs <= 0) return;
+    if (staggerMs <= 0) {
+      if (budgetStopped || Date.now() >= deadlineMs) {
+        triggerBudgetStop();
+        return false;
+      }
+      return true;
+    }
     const prev = gateChain;
     let release;
     gateChain = new Promise((resolve) => {
@@ -85,20 +158,42 @@ export async function runWithConcurrency(items, limit, fn, options = {}) {
     });
     await prev;
     try {
+      if (budgetStopped || Date.now() >= deadlineMs) {
+        triggerBudgetStop();
+        return false;
+      }
       if (lastDispatchAt > 0) {
         const waitMs = lastDispatchAt + staggerMs - Date.now();
-        if (waitMs > 0) await sleep(waitMs);
+        if (waitMs > 0) {
+          const remainingBudgetMs = Number.isFinite(deadlineMs) ? Math.max(0, deadlineMs - Date.now()) : waitMs;
+          await sleep(Math.min(waitMs, remainingBudgetMs));
+        }
+      }
+      if (Date.now() >= deadlineMs) {
+        triggerBudgetStop();
+        return false;
       }
       lastDispatchAt = Date.now();
+      return true;
     } finally {
       release();
     }
   }
 
   async function worker() {
-    while (nextIndex < list.length) {
+    while (true) {
+      if (budgetStopped || Date.now() >= deadlineMs) {
+        triggerBudgetStop();
+        break;
+      }
       const idx = nextIndex++;
-      await waitStaggerTurn();
+      if (idx >= list.length) break;
+      const canRun = await waitStaggerTurn();
+      if (!canRun) break;
+      if (Date.now() >= deadlineMs) {
+        triggerBudgetStop();
+        break;
+      }
       results[idx] = await fn(list[idx], idx);
     }
   }
@@ -255,8 +350,21 @@ export async function writeJsonPretty(filePath, payload) {
   await fs.writeFile(filePath, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
 }
 
+function isTimeoutOrAbortError(err) {
+  const name = String(err?.name || '');
+  const msg = String(err?.message || '').toLowerCase();
+  return name === 'TimeoutError' || name === 'AbortError' || msg.includes('timed out') || msg.includes('aborted');
+}
+
 export async function fetchWithRetry(url, options = {}, label, maxAttempts = 4) {
-  const { timeoutMs = 30000, fetchFn = fetch, ...fetchOptions } = options || {};
+  const {
+    timeoutMs = DEFAULT_LLM_TIMEOUT_MS,
+    fetchFn = fetch,
+    retryOnTimeout = true,
+    baseRetryDelayMs = 2000,
+    deadlineMs = Infinity,
+    ...fetchOptions
+  } = options || {};
   let lastErr = null;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
@@ -266,21 +374,28 @@ export async function fetchWithRetry(url, options = {}, label, maxAttempts = 4) 
 
       const errBody = await res.text().catch(() => '');
       lastErr = new Error(`${label} HTTP ${res.status}: ${errBody.slice(0, 260)}`);
+      lastErr.status = res.status;
       if (!isRetryableStatus(res.status) || attempt === maxAttempts) {
+        throw lastErr;
+      }
+      if (Number.isFinite(deadlineMs) && Date.now() >= deadlineMs) {
         throw lastErr;
       }
 
       const retryAfterSec = Number(res.headers.get('retry-after'));
       const waitMs =
         Number.isFinite(retryAfterSec) && retryAfterSec > 0
-          ? retryAfterSec * 1000
-          : 2000 * Math.pow(2, attempt - 1) + Math.floor(Math.random() * 500);
+          ? Math.min(retryAfterSec * 1000, 5000)
+          : baseRetryDelayMs * Math.pow(2, attempt - 1) + Math.floor(Math.random() * 400);
       console.warn(`${label} returned ${res.status}; retrying in ${waitMs}ms (attempt ${attempt}/${maxAttempts})`);
       await sleep(waitMs);
     } catch (err) {
       lastErr = err;
+      const timedOut = isTimeoutOrAbortError(err);
       if (
         attempt === maxAttempts ||
+        (!retryOnTimeout && timedOut) ||
+        (Number.isFinite(deadlineMs) && Date.now() >= deadlineMs) ||
         err.message?.includes('HTTP 400') ||
         err.message?.includes('HTTP 401') ||
         err.message?.includes('HTTP 403') ||
@@ -288,7 +403,7 @@ export async function fetchWithRetry(url, options = {}, label, maxAttempts = 4) 
       ) {
         throw err;
       }
-      const waitMs = 2000 * Math.pow(2, attempt - 1);
+      const waitMs = baseRetryDelayMs * Math.pow(2, attempt - 1);
       console.warn(`${label} failed (${err.message}); retrying in ${waitMs}ms (attempt ${attempt}/${maxAttempts})`);
       await sleep(waitMs);
     }
@@ -442,15 +557,21 @@ async function executeGeminiModelChain({
   buildBody,
   parseData,
   fetchFn = fetch,
-  timeoutMs = 45000,
+  timeoutMs = DEFAULT_LLM_TIMEOUT_MS,
   retryDelaysMs = GEMINI_RETRY_DELAYS_MS,
+  deadlineMs = Infinity,
 }) {
   const modelList = sanitizeGeminiModelList(models);
-  const delays = Array.isArray(retryDelaysMs) ? retryDelaysMs : GEMINI_RETRY_DELAYS_MS;
+  const rawDelays = Array.isArray(retryDelaysMs) ? retryDelaysMs : GEMINI_RETRY_DELAYS_MS;
+  // Cap retries per single model to at most 1 retry before advancing to the next model in rotation.
+  const delays = rawDelays.slice(0, 1);
   const maxRetries = delays.length;
   let lastErr = null;
 
   for (const model of modelList) {
+    if (lastErr && Number.isFinite(deadlineMs) && Date.now() >= deadlineMs) {
+      break;
+    }
     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`;
     for (let attempt = 0; attempt <= maxRetries; attempt++) {
       try {
@@ -475,7 +596,11 @@ async function executeGeminiModelChain({
             console.warn(`${label} model "${model}" rejected request (HTTP ${res.status}); trying next fallback.`);
             break;
           }
-          if ((res.status === 503 || res.status === 429 || isRetryableStatus(res.status)) && attempt < maxRetries) {
+          if (
+            (res.status === 503 || res.status === 429 || isRetryableStatus(res.status)) &&
+            attempt < maxRetries &&
+            !(Number.isFinite(deadlineMs) && Date.now() >= deadlineMs)
+          ) {
             const waitMs = computeJitteredRetryWait(delays[attempt]);
             console.warn(`${label} [${model}] HTTP ${res.status}; retrying in ${waitMs}ms (retry ${attempt + 1}/${maxRetries}).`);
             await sleep(waitMs);
@@ -493,12 +618,17 @@ async function executeGeminiModelChain({
         if (err?.status === 404 || err?.status === 400 || err?.status === 401 || err?.status === 403 || msg.includes('HTTP 404') || msg.includes('HTTP 400')) {
           break;
         }
-        if (attempt < maxRetries) {
+        if (isTimeoutOrAbortError(err)) {
+          console.warn(`${label} [${model}] timed out after ${timeoutMs}ms; advancing immediately to next fallback.`);
+          break;
+        }
+        if (attempt < maxRetries && !(Number.isFinite(deadlineMs) && Date.now() >= deadlineMs)) {
           const waitMs = computeJitteredRetryWait(delays[attempt]);
           console.warn(`${label} [${model}] attempt ${attempt + 1}/${maxRetries + 1} failed (${msg.slice(0, 160)}); retrying in ${waitMs}ms.`);
           await sleep(waitMs);
         } else {
-          console.warn(`${label} [${model}] failed after ${maxRetries + 1} attempts (${msg.slice(0, 140)}); advancing to next fallback.`);
+          console.warn(`${label} [${model}] failed after ${attempt + 1} attempt(s) (${msg.slice(0, 140)}); advancing to next fallback.`);
+          break;
         }
       }
     }
@@ -514,9 +644,18 @@ export async function callCloudflareWorkersAiJson({
   label = 'Cloudflare Text AI',
   models = CLOUDFLARE_TEXT_FALLBACK_MODELS,
   fetchFn = fetch,
+  timeoutMs = DEFAULT_LLM_TIMEOUT_MS,
+  retryDelaysMs = GEMINI_RETRY_DELAYS_MS,
+  deadlineMs = Infinity,
 }) {
+  const delays = Array.isArray(retryDelaysMs) ? retryDelaysMs.slice(0, 1) : GEMINI_RETRY_DELAYS_MS.slice(0, 1);
+  const maxAttempts = 1 + delays.length;
+  const baseRetryDelayMs = delays.length > 0 ? Math.max(1, Number(delays[0]) || 1500) : 1500;
   let lastErr = null;
   for (const cfModel of models) {
+    if (lastErr && Number.isFinite(deadlineMs) && Date.now() >= deadlineMs) {
+      break;
+    }
     const endpoint = `https://api.cloudflare.com/client/v4/accounts/${cfAccountId}/ai/run/${cfModel}`;
     try {
       const res = await fetchWithRetry(
@@ -527,7 +666,10 @@ export async function callCloudflareWorkersAiJson({
             Authorization: `Bearer ${cfApiToken}`,
             'Content-Type': 'application/json',
           },
-          timeoutMs: 60000,
+          timeoutMs,
+          retryOnTimeout: false,
+          baseRetryDelayMs,
+          deadlineMs,
           fetchFn,
           body: JSON.stringify({
             messages: [
@@ -544,7 +686,7 @@ export async function callCloudflareWorkersAiJson({
           }),
         },
         `${label} [CF ${cfModel}]`,
-        2,
+        maxAttempts,
       );
 
       const data = await res.json();
@@ -587,7 +729,9 @@ export async function callGeminiGrounded({
   label = 'Gemini Search',
   models,
   fetchFn = fetch,
+  timeoutMs = DEFAULT_LLM_TIMEOUT_MS,
   retryDelaysMs = GEMINI_RETRY_DELAYS_MS,
+  deadlineMs = Infinity,
 }) {
   if (!geminiKey) {
     return { model: null, parsed: null, rawText: '', error: new Error(`${label} missing GEMINI_API_KEY`) };
@@ -598,7 +742,9 @@ export async function callGeminiGrounded({
       models,
       label,
       fetchFn,
+      timeoutMs,
       retryDelaysMs,
+      deadlineMs,
       buildBody: () => ({
         contents: [{ parts: [{ text: prompt }] }],
         tools: [{ google_search: {} }],
@@ -625,7 +771,9 @@ export async function callGeminiJson({
   cfAccountId = (process.env.CF_ACCOUNT_ID || '').trim(),
   cfApiToken = (process.env.CF_API_TOKEN || '').trim(),
   fetchFn = fetch,
+  timeoutMs = DEFAULT_LLM_TIMEOUT_MS,
   retryDelaysMs = GEMINI_RETRY_DELAYS_MS,
+  deadlineMs = Infinity,
 }) {
   let geminiErr = null;
   if (geminiKey) {
@@ -635,7 +783,9 @@ export async function callGeminiJson({
         models,
         label,
         fetchFn,
+        timeoutMs,
         retryDelaysMs,
+        deadlineMs,
         buildBody: () => ({
           contents: [{ parts: [{ text: prompt }] }],
           generationConfig: {
@@ -664,7 +814,7 @@ export async function callGeminiJson({
     geminiErr = new Error(`${label} missing GEMINI_API_KEY.`);
   }
 
-  if (cfAccountId && cfApiToken) {
+  if (cfAccountId && cfApiToken && !(Number.isFinite(deadlineMs) && Date.now() >= deadlineMs)) {
     try {
       const cfRes = await callCloudflareWorkersAiJson({
         cfAccountId,
@@ -672,6 +822,9 @@ export async function callGeminiJson({
         prompt,
         label,
         fetchFn,
+        timeoutMs,
+        retryDelaysMs,
+        deadlineMs,
       });
       console.warn(`${label}: Gemini models unavailable; succeeded via ${cfRes.model}.`);
       return cfRes;
@@ -698,7 +851,9 @@ export async function callRotatingLlmJson({
   label = 'Rotating LLM JSON',
   rotateIndex = 0,
   fetchFn = fetch,
+  timeoutMs = DEFAULT_LLM_TIMEOUT_MS,
   retryDelaysMs = GEMINI_RETRY_DELAYS_MS,
+  deadlineMs = Infinity,
 }) {
   const baseModels = sanitizeGeminiModelList(resolveGeminiModels());
   const slots = [...baseModels, ...(cfAccountId && cfApiToken ? ['cloudflare'] : [])];
@@ -712,9 +867,12 @@ export async function callRotatingLlmJson({
         prompt,
         label,
         fetchFn,
+        timeoutMs,
+        retryDelaysMs,
+        deadlineMs,
       });
     } catch (cfPrimaryErr) {
-      if (!geminiKey) throw cfPrimaryErr;
+      if (!geminiKey || (Number.isFinite(deadlineMs) && Date.now() >= deadlineMs)) throw cfPrimaryErr;
       console.warn(`${label}: Cloudflare rotated slot failed (${cfPrimaryErr.message}); falling back to Gemini chain.`);
       return callGeminiJson({
         geminiKey,
@@ -724,7 +882,9 @@ export async function callRotatingLlmJson({
         label,
         models: baseModels,
         fetchFn,
+        timeoutMs,
         retryDelaysMs,
+        deadlineMs,
       });
     }
   }
@@ -739,7 +899,9 @@ export async function callRotatingLlmJson({
     label,
     models: rotatedModels,
     fetchFn,
+    timeoutMs,
     retryDelaysMs,
+    deadlineMs,
   });
 }
 
@@ -834,12 +996,17 @@ export async function generateFluxImage({
   repoRoot = process.cwd(),
   fetchFn = fetch,
   retryDelayMs = 800,
+  timeoutMs = DEFAULT_FLUX_TIMEOUT_MS,
+  deadlineMs = Infinity,
 }) {
   const url = `https://api.cloudflare.com/client/v4/accounts/${cfAccountId}/ai/run/@cf/black-forest-labs/flux-1-schnell`;
   const maxAttempts = 3;
   let lastErr = null;
 
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    if (attempt > 0 && Number.isFinite(deadlineMs) && Date.now() >= deadlineMs) {
+      break;
+    }
     const attemptPrompt = buildFluxFallbackPrompt(prompt, attempt, fallbackPrompt);
     try {
       const res = await fetchWithRetry(
@@ -850,7 +1017,9 @@ export async function generateFluxImage({
             Authorization: `Bearer ${cfApiToken}`,
             'Content-Type': 'application/json',
           },
-          timeoutMs: 45000,
+          timeoutMs,
+          retryOnTimeout: false,
+          deadlineMs,
           fetchFn,
           body: JSON.stringify({
             prompt: attemptPrompt,
@@ -858,7 +1027,7 @@ export async function generateFluxImage({
           }),
         },
         `${label} [try ${attempt + 1}/${maxAttempts}]`,
-        2,
+        1,
       );
 
       const contentType = (res.headers.get('content-type') || '').toLowerCase();
@@ -892,6 +1061,16 @@ export async function generateFluxImage({
     } catch (err) {
       lastErr = err;
       await fs.rm(outJpgPath, { force: true }).catch(() => {});
+      if (
+        err?.status === 401 ||
+        err?.status === 403 ||
+        err.message?.includes('HTTP 401') ||
+        err.message?.includes('HTTP 403') ||
+        (isTimeoutOrAbortError(err) && attempt >= 1) ||
+        (Number.isFinite(deadlineMs) && Date.now() >= deadlineMs)
+      ) {
+        break;
+      }
       if (attempt < maxAttempts - 1) {
         console.warn(`${label} attempt ${attempt + 1}/${maxAttempts} failed (${err.message}); retrying with simpler fallback prompt.`);
         if (retryDelayMs > 0) await sleep(retryDelayMs * (attempt + 1));

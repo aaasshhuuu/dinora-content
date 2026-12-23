@@ -59,7 +59,10 @@ jobs:
   high_volume_wave:
     name: Rolling Sharded Wave
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
+    env:
+      WAVE_SOFT_BUDGET_MIN: '20'
+      MAX_FACTORY_MINUTES: '6'
     steps:
       - name: Checkout dinora-content
         uses: actions/checkout@v4
@@ -71,7 +74,12 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Initialize shared wave soft budget deadline
+        run: |
+          node -e "const fs = require('node:fs'); const mins = Math.max(1, Number(process.env.WAVE_SOFT_BUDGET_MIN || 20)); const deadline = Date.now() + mins * 60 * 1000; fs.appendFileSync(process.env.GITHUB_ENV, 'WAVE_DEADLINE_MS=' + deadline + '\n'); console.log('Initialized WAVE_DEADLINE_MS=' + deadline + ' (' + mins + 'm wave soft budget, ' + (process.env.MAX_FACTORY_MINUTES || '6') + 'm per-factory cap)');"
+
       - name: Refresh zero-text Flux artwork pool (10-15 per wave)
+        if: ${{ !cancelled() }}
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
@@ -89,7 +97,9 @@ jobs:
             node scripts/refresh_art_pool.mjs --sync-only
           fi
 
-      - name: Generate high-volume sharded feeds (strict language isolation + zero audio)
+      - name: Checkpoint 1 — Generate Quotes sharded feeds
+        if: ${{ !cancelled() && ((github.event.inputs.section || 'all') == 'all' || github.event.inputs.section == 'quotes') }}
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
@@ -97,34 +107,76 @@ jobs:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: |
           LANG_ARG="${{ github.event.inputs.language || 'all' }}"
-          SECTION="${{ github.event.inputs.section || 'all' }}"
           COUNT_ARG="${{ github.event.inputs.count_per_section || '125' }}"
           UNIFORM_ARG="${{ github.event.inputs.uniform_all || 'false' }}"
-
-          FLAGS="--lang=${LANG_ARG} --count=${COUNT_ARG}"
+          FLAGS=(--lang="${LANG_ARG}" --count="${COUNT_ARG}")
           if [ "${UNIFORM_ARG}" = "true" ]; then
-            FLAGS="${FLAGS} --uniform"
+            FLAGS+=(--uniform)
           fi
+          node scripts/quotes_factory.mjs "${FLAGS[@]}"
 
-          if [ "${SECTION}" = "all" ] || [ "${SECTION}" = "quotes" ]; then
-            node scripts/quotes_factory.mjs ${FLAGS}
+      - name: Checkpoint 2 — Generate Poetry & Shayari sharded feeds
+        if: ${{ !cancelled() && ((github.event.inputs.section || 'all') == 'all' || github.event.inputs.section == 'shayari') }}
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          LANG_ARG="${{ github.event.inputs.language || 'all' }}"
+          COUNT_ARG="${{ github.event.inputs.count_per_section || '125' }}"
+          UNIFORM_ARG="${{ github.event.inputs.uniform_all || 'false' }}"
+          FLAGS=(--lang="${LANG_ARG}" --count="${COUNT_ARG}")
+          if [ "${UNIFORM_ARG}" = "true" ]; then
+            FLAGS+=(--uniform)
           fi
-          if [ "${SECTION}" = "all" ] || [ "${SECTION}" = "shayari" ]; then
-            node scripts/poetry_factory.mjs ${FLAGS}
+          node scripts/poetry_factory.mjs "${FLAGS[@]}"
+
+      - name: Checkpoint 3 — Generate Jokes & Memes sharded feeds
+        if: ${{ !cancelled() && ((github.event.inputs.section || 'all') == 'all' || github.event.inputs.section == 'jokes_memes') }}
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          LANG_ARG="${{ github.event.inputs.language || 'all' }}"
+          COUNT_ARG="${{ github.event.inputs.count_per_section || '125' }}"
+          UNIFORM_ARG="${{ github.event.inputs.uniform_all || 'false' }}"
+          FLAGS=(--lang="${LANG_ARG}" --count="${COUNT_ARG}")
+          if [ "${UNIFORM_ARG}" = "true" ]; then
+            FLAGS+=(--uniform)
           fi
-          if [ "${SECTION}" = "all" ] || [ "${SECTION}" = "jokes_memes" ]; then
-            node scripts/jokes_memes_factory.mjs ${FLAGS}
+          node scripts/jokes_memes_factory.mjs "${FLAGS[@]}"
+
+      - name: Checkpoint 4 — Generate Sanskrit Shlokas sharded feeds
+        if: ${{ !cancelled() && ((github.event.inputs.section || 'all') == 'all' || github.event.inputs.section == 'shlokas') }}
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          LANG_ARG="${{ github.event.inputs.language || 'all' }}"
+          COUNT_ARG="${{ github.event.inputs.count_per_section || '125' }}"
+          UNIFORM_ARG="${{ github.event.inputs.uniform_all || 'false' }}"
+          FLAGS=(--lang="${LANG_ARG}" --count="${COUNT_ARG}")
+          if [ "${UNIFORM_ARG}" = "true" ]; then
+            FLAGS+=(--uniform)
           fi
-          if [ "${SECTION}" = "all" ] || [ "${SECTION}" = "shlokas" ]; then
-            node scripts/shlokas_factory.mjs ${FLAGS}
-          fi
+          node scripts/shlokas_factory.mjs "${FLAGS[@]}"
 
       - name: Rebuild feeds/manifest.json and root index.json
+        if: ${{ !cancelled() }}
         run: |
           node scripts/refresh_art_pool.mjs --sync-only
           node scripts/rebuild_index.mjs
 
       - name: Verify syntax and commit with hardened rebase recovery
+        if: ${{ !cancelled() }}
         run: |
           for f in scripts/*.mjs scripts/lib/*.mjs scripts/data/*.mjs; do node --check "$f"; done
           git config user.name "github-actions[bot]"

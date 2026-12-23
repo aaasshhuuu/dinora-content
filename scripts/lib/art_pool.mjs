@@ -4,6 +4,8 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import {
   CDN_BASE,
+  DEFAULT_FLUX_CONCURRENCY,
+  DEFAULT_FLUX_TIMEOUT_MS,
   deterministicShuffle,
   generateFluxImage,
   readJsonSafe,
@@ -282,6 +284,9 @@ export async function generateArtPoolWave({
   fetchFn = fetch,
   sceneHintsByPool = {},
   retryDelayMs = 800,
+  concurrency = DEFAULT_FLUX_CONCURRENCY,
+  timeoutMs = DEFAULT_FLUX_TIMEOUT_MS,
+  deadlineMs = Infinity,
 } = {}) {
   const catalog = await syncArtCatalog(repoRoot);
   if (!cfAccountId || !cfApiToken) {
@@ -317,41 +322,48 @@ export async function generateArtPoolWave({
     });
   }
 
-  const results = await runWithConcurrency(jobs, 3, async (job) => {
-    try {
-      await generateFluxImage({
-        cfAccountId,
-        cfApiToken,
-        prompt: job.prompt,
-        fallbackPrompt: job.fallbackPrompt,
-        outJpgPath: job.outJpgPath,
-        label: `Flux Pool [${job.pool}/${job.id}]`,
-        repoRoot,
-        fetchFn,
-        retryDelayMs,
-      });
-      if (!(await verifySavedImage(job.outJpgPath))) {
+  const results = await runWithConcurrency(
+    jobs,
+    concurrency,
+    async (job) => {
+      try {
+        await generateFluxImage({
+          cfAccountId,
+          cfApiToken,
+          prompt: job.prompt,
+          fallbackPrompt: job.fallbackPrompt,
+          outJpgPath: job.outJpgPath,
+          label: `Flux Pool [${job.pool}/${job.id}]`,
+          repoRoot,
+          fetchFn,
+          retryDelayMs,
+          timeoutMs,
+          deadlineMs,
+        });
+        if (!(await verifySavedImage(job.outJpgPath))) {
+          await fs.rm(job.outJpgPath, { force: true }).catch(() => {});
+          return null;
+        }
+        const st = await fs.stat(job.outJpgPath);
+        return {
+          pool: job.pool,
+          entry: {
+            id: job.id,
+            path: job.relPath,
+            url: `${CDN_BASE}${job.relPath}`,
+            bytes: st.size,
+            createdAt: new Date().toISOString(),
+            promptHash: job.promptHash,
+          },
+        };
+      } catch (err) {
         await fs.rm(job.outJpgPath, { force: true }).catch(() => {});
+        console.warn(`Flux art skipped (${job.pool}/${job.id}): ${err.message}`);
         return null;
       }
-      const st = await fs.stat(job.outJpgPath);
-      return {
-        pool: job.pool,
-        entry: {
-          id: job.id,
-          path: job.relPath,
-          url: `${CDN_BASE}${job.relPath}`,
-          bytes: st.size,
-          createdAt: new Date().toISOString(),
-          promptHash: job.promptHash,
-        },
-      };
-    } catch (err) {
-      await fs.rm(job.outJpgPath, { force: true }).catch(() => {});
-      console.warn(`Flux art skipped (${job.pool}/${job.id}): ${err.message}`);
-      return null;
-    }
-  });
+    },
+    { deadlineMs },
+  );
 
   const generated = results.filter(Boolean);
   for (const res of generated) {
@@ -500,6 +512,41 @@ export async function runArtPoolSelfTest() {
     const remainingFiles = await fs.readdir(poolDir);
     if (remainingFiles.length !== 120 || remainingFiles.includes('tiny_invalid.jpg')) {
       throw new Error(`art_pool self-test failed: disk cleanup/cap failed (${remainingFiles.length} files left)`);
+    }
+
+    // 4. Verify concurrency=4 and 25s timeout wiring on generateArtPoolWave
+    const validJpg = Buffer.concat([Buffer.from([0xff, 0xd8, 0xff, 0xe0]), Buffer.alloc(6000, 7)]);
+    let activeRequests = 0;
+    let maxConcurrent = 0;
+    let seenSignal = false;
+    const waveRes = await generateArtPoolWave({
+      repoRoot: tmpDir,
+      cfAccountId: 'cf-acc',
+      cfApiToken: 'cf-tok',
+      targetPools: ['billionaire', 'reality'],
+      count: 8,
+      seedKey: 'selftest',
+      retryDelayMs: 1,
+      concurrency: DEFAULT_FLUX_CONCURRENCY,
+      timeoutMs: DEFAULT_FLUX_TIMEOUT_MS,
+      fetchFn: async (_url, opts) => {
+        if (opts?.signal instanceof AbortSignal) seenSignal = true;
+        activeRequests += 1;
+        if (activeRequests > maxConcurrent) maxConcurrent = activeRequests;
+        await new Promise((r) => setTimeout(r, 20));
+        activeRequests -= 1;
+        return {
+          ok: true,
+          status: 200,
+          headers: { get: () => 'image/jpeg' },
+          arrayBuffer: async () => validJpg,
+        };
+      },
+    });
+    if (waveRes.generated.length !== 8 || maxConcurrent < 2 || maxConcurrent > 4 || !seenSignal) {
+      throw new Error(
+        `art_pool self-test failed: concurrency/timeout check (generated=${waveRes.generated.length}, maxConcurrent=${maxConcurrent}, seenSignal=${seenSignal})`,
+      );
     }
   } finally {
     await fs.rm(tmpDir, { recursive: true, force: true });

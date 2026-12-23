@@ -10,7 +10,7 @@ import {
   generateArtPoolWave,
   syncArtCatalog,
 } from './lib/art_pool.mjs';
-import { parseFactoryArgs } from './lib/cli_args.mjs';
+import { DEFAULT_LLM_CHUNK_SIZE, buildChunkSizes, parseFactoryArgs } from './lib/cli_args.mjs';
 import {
   SUPPORTED_LANGUAGES,
   hasDebugTimestampNoise,
@@ -20,9 +20,13 @@ import {
 } from './lib/lang_guard.mjs';
 import {
   CDN_BASE,
+  DEFAULT_LLM_CONCURRENCY,
+  DEFAULT_LLM_STAGGER_MS,
+  DEFAULT_LLM_TIMEOUT_MS,
   FALLBACK_GEMINI_MODELS,
   GEMINI_MODELS,
   callRotatingLlmJson,
+  createBudgetGuard,
   diffDays,
   fetchLiveIndiaHeadlines,
   getIstDateInfo,
@@ -224,10 +228,11 @@ export async function runQuotesFactory({
   }
 
   const stopTimer = startTimer('quotes_factory');
+  const budget = createBudgetGuard(env);
   const istInfo = getIstDateInfo();
   let catalog = await syncArtCatalog(repoRoot);
 
-  if (args.artCount > 0 && env.CF_ACCOUNT_ID && env.CF_API_TOKEN) {
+  if (args.artCount > 0 && env.CF_ACCOUNT_ID && env.CF_API_TOKEN && !budget.isExpired()) {
     const wave = await generateArtPoolWave({
       repoRoot,
       cfAccountId: env.CF_ACCOUNT_ID,
@@ -236,6 +241,7 @@ export async function runQuotesFactory({
       count: args.artCount,
       seedKey: `quotes_${istInfo.dateStr}_${istInfo.istSlot}`,
       fetchFn,
+      deadlineMs: budget.deadlineMs,
     });
     catalog = wave.catalog;
   }
@@ -248,11 +254,15 @@ export async function runQuotesFactory({
     throw new Error('[quotes] Missing both GEMINI_API_KEY and CF_ACCOUNT_ID/CF_API_TOKEN.');
   }
 
-  const headlines = await fetchLiveIndiaHeadlines({ fetchFn, maxHeadlines: 12 }).catch(() => []);
+  const headlines = budget.isExpired() ? [] : await fetchLiveIndiaHeadlines({ fetchFn, maxHeadlines: 12 }).catch(() => []);
   const artAssigner = createArtPoolAssigner(catalog, `${istInfo.dateStr}_${istInfo.istHhmm}_quotes`);
 
   const summaries = [];
   for (const lang of Object.keys(args.targetCounts)) {
+    if (budget.isExpired()) {
+      budget.logStopOnce();
+      break;
+    }
     const targetCount = args.targetCounts[lang];
     const { hashSet, recentOpenings } = await loadHashHistory(repoRoot, lang, 'quotes');
     const { items: existingItems } = await loadExistingShardItems(repoRoot, lang, 'quotes');
@@ -268,17 +278,11 @@ export async function runQuotesFactory({
     const activeFests = await getActiveFestivals(repoRoot, istInfo.dateStr, lang);
     const activeFestTags = activeFests.flatMap((f) => (Array.isArray(f.tags) ? f.tags : []));
 
-    const chunkSizes = [];
-    let rem = targetCount;
-    while (rem > 0) {
-      const batch = Math.min(25, rem);
-      chunkSizes.push(batch);
-      rem -= batch;
-    }
+    const chunkSizes = buildChunkSizes(targetCount, DEFAULT_LLM_CHUNK_SIZE);
 
     const rawChunks = await runWithConcurrency(
       chunkSizes,
-      2,
+      DEFAULT_LLM_CONCURRENCY,
       async (batchSize, idx) => {
         const prompt = buildQuotesChunkPrompt({
           lang,
@@ -297,7 +301,9 @@ export async function runQuotesFactory({
             label: `quotes_${lang}_c${idx + 1}`,
             rotateIndex: idx,
             fetchFn,
+            timeoutMs: DEFAULT_LLM_TIMEOUT_MS,
             retryDelaysMs,
+            deadlineMs: budget.deadlineMs,
           });
           const rawList = Array.isArray(parsed?.items) ? parsed.items : Array.isArray(parsed) ? parsed : [];
           console.log(`[quotes:${lang}] Chunk ${idx + 1}/${chunkSizes.length} -> ${rawList.length} raw via ${model}`);
@@ -307,11 +313,16 @@ export async function runQuotesFactory({
           return [];
         }
       },
-      { staggerMs: 1200 }
+      {
+        staggerMs: DEFAULT_LLM_STAGGER_MS,
+        deadlineMs: budget.deadlineMs,
+        onBudgetReached: () => budget.logStopOnce(),
+      }
     );
 
     const acceptedRaw = [];
     for (const chunk of rawChunks) {
+      if (!Array.isArray(chunk)) continue;
       for (const raw of chunk) {
         const txt = String(raw?.text || '').trim();
         const k = normalizeTextKey(txt);
@@ -354,6 +365,10 @@ export async function runQuotesFactory({
     console.log(
       `[quotes:${lang}] Saved +${res.addedCount} (total=${res.totalItems}/${MAX_ITEMS_PER_BUCKET}, pages=${res.totalPages})`
     );
+    if (budget.isExpired()) {
+      budget.logStopOnce();
+      break;
+    }
   }
 
   stopTimer();
@@ -384,10 +399,12 @@ export async function runQuotesSelfTest() {
     }
 
     const seenModels = [];
+    let seenAbortSignal = false;
     const mockFetch = async (url, opts) => {
       if (url.includes('trends.google.com') || url.includes('news.google.com')) {
         return { ok: true, status: 200, text: async () => '<rss><channel></channel></rss>' };
       }
+      if (opts?.signal instanceof AbortSignal) seenAbortSignal = true;
       const bodyStr = String(opts?.body || '');
       if (/"temperature"|"topP"|"top_p"|"topK"|"top_k"/i.test(bodyStr)) {
         throw new Error(`Disallowed sampling parameter detected in LLM request: ${bodyStr}`);
@@ -395,7 +412,7 @@ export async function runQuotesSelfTest() {
       seenModels.push(url);
       // Fail first Gemini attempts to verify 3.5 -> 3.6 -> 3.8 -> Cloudflare Llama 3.3 fallback!
       if (url.includes('generativelanguage.googleapis.com')) {
-        return { ok: false, status: 429, text: async () => 'quota exhausted' };
+        return { ok: false, status: 429, headers: { get: () => null }, text: async () => 'quota exhausted' };
       }
       if (url.includes('@cf/meta/llama-3.3')) {
         return {
@@ -452,13 +469,19 @@ export async function runQuotesSelfTest() {
         CF_API_TOKEN: 'cf-tok',
       },
       fetchFn: mockFetch,
-      retryDelaysMs: [1],
+      retryDelaysMs: [1, 1, 1],
     });
 
-    if (!seenModels.some((u) => u.includes('gemini-3.5-flash-lite')) ||
-        !seenModels.some((u) => u.includes('gemini-3.6-flash')) ||
-        !seenModels.some((u) => u.includes('gemini-3.8-flash')) ||
-        !seenModels.some((u) => u.includes('@cf/meta/llama-3.3'))) {
+    if (!seenAbortSignal) {
+      throw new Error('Expected AbortSignal.timeout to be passed on LLM fetch calls');
+    }
+    const g35Calls = seenModels.filter((u) => u.includes('gemini-3.5-flash-lite')).length;
+    const g36Calls = seenModels.filter((u) => u.includes('gemini-3.6-flash')).length;
+    const g38Calls = seenModels.filter((u) => u.includes('gemini-3.8-flash')).length;
+    if (g35Calls !== 2 || g36Calls !== 2 || g38Calls !== 2) {
+      throw new Error(`Expected max 1 retry (2 attempts) per Gemini model on 429, got 3.5=${g35Calls}, 3.6=${g36Calls}, 3.8=${g38Calls}`);
+    }
+    if (!seenModels.some((u) => u.includes('@cf/meta/llama-3.3'))) {
       throw new Error(`Fallback chain incomplete: ${seenModels.join(', ')}`);
     }
 
@@ -478,6 +501,61 @@ export async function runQuotesSelfTest() {
     }
     if (hiP1.items[0].backgroundImageUrl === hiP1.items[1].backgroundImageUrl) {
       throw new Error('Adjacent quote cards shared identical backgroundImageUrl');
+    }
+
+    // 3. Verify soft wall-clock budget guard stops cleanly and saves items generated so far
+    let budgetCalls = 0;
+    const budgetTestResult = await runQuotesFactory({
+      repoRoot: tmpRoot,
+      argv: ['--lang=all', '--count=125'],
+      env: {
+        GEMINI_API_KEY: 'test-key',
+        WAVE_DEADLINE_MS: String(Date.now() + 300),
+      },
+      fetchFn: async (url) => {
+        if (url.includes('trends.google.com') || url.includes('news.google.com')) {
+          return { ok: true, status: 200, text: async () => '<rss><channel></channel></rss>' };
+        }
+        budgetCalls += 1;
+        await new Promise((r) => setTimeout(r, 320));
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            candidates: [
+              {
+                content: {
+                  parts: [
+                    {
+                      text: JSON.stringify({
+                        items: [
+                          {
+                            pillar: 'life_reality',
+                            text: 'शांत मन से लिया गया हर निर्णय समय की कसौटी पर हमेशा खरा उतरता है।',
+                            author: 'दिनोरा',
+                          },
+                        ],
+                      }),
+                    },
+                  ],
+                },
+              },
+            ],
+          }),
+        };
+      },
+      retryDelaysMs: [1],
+    });
+    const hiAfterBudget = JSON.parse(await fs.readFile(path.join(tmpRoot, 'feeds', 'hi', 'quotes_p1.json'), 'utf8'));
+    if (
+      budgetCalls < 1 ||
+      budgetCalls > 2 ||
+      budgetTestResult.summaries.length !== 1 ||
+      !hiAfterBudget.items.some((it) => it.text.includes('शांत मन से लिया गया हर निर्णय'))
+    ) {
+      throw new Error(
+        `Soft budget guard failed: calls=${budgetCalls}, summaries=${budgetTestResult.summaries.length}, hiCount=${hiAfterBudget.items.length}`,
+      );
     }
   } finally {
     await fs.rm(tmpRoot, { recursive: true, force: true });

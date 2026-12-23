@@ -12,7 +12,7 @@ import {
   generateArtPoolWave,
   syncArtCatalog,
 } from './lib/art_pool.mjs';
-import { parseFactoryArgs } from './lib/cli_args.mjs';
+import { DEFAULT_LLM_CHUNK_SIZE, buildChunkSizes, parseFactoryArgs } from './lib/cli_args.mjs';
 import {
   SUPPORTED_LANGUAGES,
   hasDebugTimestampNoise,
@@ -23,7 +23,11 @@ import {
 } from './lib/lang_guard.mjs';
 import {
   CDN_BASE,
+  DEFAULT_LLM_CONCURRENCY,
+  DEFAULT_LLM_STAGGER_MS,
+  DEFAULT_LLM_TIMEOUT_MS,
   callRotatingLlmJson,
+  createBudgetGuard,
   getIstDateInfo,
   hashText,
   isPlayStoreSafe,
@@ -190,10 +194,11 @@ export async function runPoetryFactory({
   }
 
   const stopTimer = startTimer('poetry_factory');
+  const budget = createBudgetGuard(env);
   const istInfo = getIstDateInfo();
   let catalog = await syncArtCatalog(repoRoot);
 
-  if (args.artCount > 0 && env.CF_ACCOUNT_ID && env.CF_API_TOKEN) {
+  if (args.artCount > 0 && env.CF_ACCOUNT_ID && env.CF_API_TOKEN && !budget.isExpired()) {
     const wave = await generateArtPoolWave({
       repoRoot,
       cfAccountId: env.CF_ACCOUNT_ID,
@@ -202,6 +207,7 @@ export async function runPoetryFactory({
       count: args.artCount,
       seedKey: `poetry_${istInfo.dateStr}_${istInfo.istSlot}`,
       fetchFn,
+      deadlineMs: budget.deadlineMs,
     });
     catalog = wave.catalog;
   }
@@ -218,6 +224,10 @@ export async function runPoetryFactory({
   const summaries = [];
 
   for (const lang of Object.keys(args.targetCounts)) {
+    if (budget.isExpired()) {
+      budget.logStopOnce();
+      break;
+    }
     const targetCount = args.targetCounts[lang];
     const { hashSet, recentOpenings } = await loadHashHistory(repoRoot, lang, 'shayari');
     const { items: existingItems } = await loadExistingShardItems(repoRoot, lang, 'shayari');
@@ -250,17 +260,11 @@ export async function runPoetryFactory({
     }
 
     const llmNeed = Math.max(0, targetCount - classicCandidates.length);
-    const chunkSizes = [];
-    let rem = llmNeed;
-    while (rem > 0) {
-      const batch = Math.min(25, rem);
-      chunkSizes.push(batch);
-      rem -= batch;
-    }
+    const chunkSizes = buildChunkSizes(llmNeed, DEFAULT_LLM_CHUNK_SIZE);
 
     const rawChunks = await runWithConcurrency(
       chunkSizes,
-      2,
+      DEFAULT_LLM_CONCURRENCY,
       async (batchSize, idx) => {
         const prompt = buildPoetryChunkPrompt({
           lang,
@@ -277,7 +281,9 @@ export async function runPoetryFactory({
             label: `poetry_${lang}_c${idx + 1}`,
             rotateIndex: idx,
             fetchFn,
+            timeoutMs: DEFAULT_LLM_TIMEOUT_MS,
             retryDelaysMs,
+            deadlineMs: budget.deadlineMs,
           });
           const rawList = Array.isArray(parsed?.items) ? parsed.items : Array.isArray(parsed) ? parsed : [];
           console.log(`[poetry:${lang}] Chunk ${idx + 1}/${chunkSizes.length} -> ${rawList.length} raw via ${model}`);
@@ -287,11 +293,16 @@ export async function runPoetryFactory({
           return [];
         }
       },
-      { staggerMs: 1200 }
+      {
+        staggerMs: DEFAULT_LLM_STAGGER_MS,
+        deadlineMs: budget.deadlineMs,
+        onBudgetReached: () => budget.logStopOnce(),
+      }
     );
 
     const generated = [...classicCandidates];
     for (const chunk of rawChunks) {
+      if (!Array.isArray(chunk)) continue;
       for (const raw of chunk) {
         if (generated.length >= targetCount) break;
         const txt = String(raw?.text || '').trim();
@@ -330,6 +341,10 @@ export async function runPoetryFactory({
     console.log(
       `[poetry:${lang}] Saved +${res.addedCount} (total=${res.totalItems}/${MAX_ITEMS_PER_BUCKET}, pages=${res.totalPages})`
     );
+    if (budget.isExpired()) {
+      budget.logStopOnce();
+      break;
+    }
   }
 
   stopTimer();
