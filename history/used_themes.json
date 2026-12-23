@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T13:54:49.858Z",
+  "updatedAt": "2026-12-23T08:45:19.756Z",
   "retentionDays": 60,
   "entries": [
     {
@@ -206,6 +206,749 @@
           "pillar": "morning_festival",
           "languageCode": "en_in",
           "opening": "May this Saturday morning bring fresh"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "visualStyleId": "glossy_3d",
+      "visualStyleName": "Glossy 3D Devotional Art",
+      "eventTitles": [
+        "Winter Season Observance",
+        "Christmas Eve"
+      ],
+      "legendsUsed": [
+        "Ratan Tata",
+        "Dhirubhai Ambani",
+        "APJ Abdul Kalam",
+        "Chanakya",
+        "Elon Musk",
+        "Steve Jobs",
+        "Warren Buffett",
+        "Marcus Aurelius"
+      ],
+      "visualPrompts": [
+        {
+          "id": "cf_20261223_bulk_billionaire_en_global_1_01",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, Minimalist concrete desk with a single brass paperweight under stark architectural spotlight, high contrast shadows., dark obsi"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_en_global_2_02",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, An isolated lighthouse standing firm against roaring dark ocean waves beneath an expansive, heavy overcast horizon., dark obsid"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_en_in_3_03",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A massive steel suspension bridge cutting through thick early morning mountain mist, emphasizing structural endurance., minimal"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_hi_4_04",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A solitary desk illuminated by a dim reading lamp inside a sprawling glass skyscraper overlooking a sleeping metropolis., minim"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_en_global_5_05",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, An empty executive boardroom with polished dark oak table reflecting geometric ceiling fixtures under soft lighting., handcraft"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_en_in_6_06",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A sprawling automated logistics hub viewed from a high gantry, filled with smooth motion under clean industrial lights., handcr"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_hi_7_07",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, An ancient stone pillar standing unbroken in the center of a dynamic whirlwind of fallen autumn leaves., sleek brushed-steel ar"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_gu_8_08",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A sleek fountain pen resting beside an empty leather notebook on a polished teak wood desk., sleek brushed-steel architectural "
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_en_global_9_09",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, An expansive valley viewed from high altitude through a clean aircraft window above a sea of calm clouds., classic mechanical c"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_mr_10_10",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A massive dam holding back a vast body of water under a dramatic golden hour sky., classic mechanical chronograph watch resting"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_en_in_11_11",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A chess board setup with heavy weighted pieces under dramatic chiaroscuro lighting against a dark slate background., private mi"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_hi_12_12",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A glass hourglass where fine golden sand trickles steadily down into a perfectly symmetrical lower chamber., private midnight r"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_en_global_13_13",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A dense forest of tall pine trees stretching toward a clear blue sky, shot straight up from the forest floor., monolithic concr"
+        },
+        {
+          "id": "cf_20261223_bulk_billionaire_en_in_14_14",
+          "pillar": "billionaire_mindset",
+          "promptSummary": "Luxury dark minimal editorial photography, A crystal-clear glass of water reflecting sharp architectural lines under natural morning light., monolithic concrete gallery c"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_ratan_tata_en_in_1_15",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A sleek modern automobile parked on a scenic highway at dusk with warm headlights cutting through the twilight., inspired by R"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_ratan_tata_hi_2_16",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A sleek modern compact car driving through a misty urban highway at dawn, cinematic lighting, deep shadows, atmospheric haze, "
+        },
+        {
+          "id": "cf_20261223_bulk_bio_dhirubhai_ambani_hi_1_17",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A towering glass skyscraper reaching into dramatic storm clouds, golden sunlight piercing through the cracks, cinematic contra"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_dhirubhai_ambani_gu_2_18",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A lone silhouette standing on a high coastal cliff facing an immense open ocean under a twilight sky, dramatic waves crashing "
+        },
+        {
+          "id": "cf_20261223_bulk_bio_apj_kalam_en_in_1_19",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A silver rocket ascending vertically into the dark stratosphere, leaving a bright trail of blue plasma fire against distant st"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_apj_kalam_hi_2_20",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A young boy looking up at a starry night sky with a handmade wooden glider in his hands, soft ambient moonlight, nostalgic ton"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_chanakya_hi_1_21",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, An ancient stone chessboard on a marble table with brass and stone pieces arranged strategically, soft glowing candlelight cas"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_chanakya_mr_2_22",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, An ancient brass oil lamp burning steadily inside a dark stone fortress corridor, warm flickering flame, deep shadows, cinemat"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_elon_musk_en_global_1_23",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, Massive stainless steel aerospace assembly facility at night, bright industrial spotlights reflecting off metal hulls, hyper-d"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_elon_musk_en_global_2_24",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A charred rocket engine nozzle resting on a concrete test stand, smoke wisps dissipating under harsh industrial lighting, mood"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_steve_jobs_en_global_1_25",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A minimalist white desk with a single sleek brushed aluminum laptop, soft morning light casting a clean diagonal shadow, zen a"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_steve_jobs_en_global_2_26",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, An empty auditorium with dramatic volumetric stage lighting cutting through fine dust particles in the air, cinematic and insp"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_warren_buffett_en_global_1_27",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, An old leather armchair beside a tall mahogany bookshelf filled with classic leather-bound ledgers, warm afternoon light filte"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_warren_buffett_en_global_2_28",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A classic mechanical fountain pen resting beside a blank parchment ledger on a dark wooden table, sharp macro focus, elegant a"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_marcus_aurelius_en_global_1_29",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, Weathered classical marble columns standing firm against a dramatic stormy sky, rays of sunlight breaking through dark clouds,"
+        },
+        {
+          "id": "cf_20261223_bulk_bio_marcus_aurelius_en_global_2_30",
+          "pillar": "legends_biography",
+          "promptSummary": "Cinematic archival documentary photography, A rugged stone mountain trail winding steeply through dense pine forest into thick mountain fog, moody and atmospheric natural"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_hi_1_31",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A solitary wooden chair sitting in the middle of a barren, foggy field under a cold winter dusk sky, cinematic lighting"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_en_in_2_32",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A lone silhouette walking down a long urban railway platform bathed in amber streetlamp glow, misty night atmosphere, p"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_en_global_3_33",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, An empty dark workshop illuminated by a single shaft of dusty morning sunlight hitting an old wooden workbench, moody c"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_gu_4_34",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A dry autumn leaf drifting slowly down over a still, dark forest pond reflecting gray winter clouds, hyperdetailed natu"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_mr_5_35",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A weathered stone footpath winding through a dense, foggy mountain forest during the onset of winter evening, dramatic "
+        },
+        {
+          "id": "cf_20261223_bulk_reality_ur_6_36",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, An old brass lantern resting on a frosty wooden windowsill overlooking a dimly lit silent alleyway, moody night scene.,"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_hi_7_37",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A cracked antique pocket watch resting on a bed of dry gray winter leaves, soft morning frost on the glass, close-up ma"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_en_global_8_38",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A vast, calm ocean surface stretching to the horizon under a heavy, overcast winter sky, ultra-realistic minimalist pho"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_en_in_9_39",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A lone empty bench on a foggy pier looking out into an empty gray sea, cold winter morning mood, high detail., soft rai"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_gu_10_40",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, Empty barren branches of an old banyan tree set against a pale winter dawn sky, soft mist rolling through the field., s"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_hi_11_41",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, An old rusted iron key lying forgotten on a cracked concrete pavement covered in winter frost, dramatic overhead shot.,"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_en_global_12_42",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A swift mountain river flowing smoothly over dark grey smooth river stones amidst misty winter pines, long exposure pho"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_mr_13_43",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A single dried leaf resting on a weathered black basalt rock near a misty stream, serene and cold winter morning., soft"
+        },
+        {
+          "id": "cf_20261223_bulk_reality_en_in_14_44",
+          "pillar": "life_reality",
+          "promptSummary": "Atmospheric moody realistic editorial photography, A tall, solitary pine tree standing resilient against a fierce, grey winter squall on a mountain cliff, dramatic cinema"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_hindu_hi_1_45",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A traditional brass Ganesha idol placed on a wooden pedestal surrounded by fresh marigold flowers and warm diya glow, peaceful atmosphere., luminous Indian Crafto devotio"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_hindu_gu_2_46",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A serene temple scene with a devotee offering prayers to a deity surrounded by lush greenery and a bright sun, luminous Indian Crafto devotional-festive digital art aesth"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_hindu_mr_3_47",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A peaceful scene of a devotee meditating in a tranquil forest surrounded by tall trees and a gentle stream, luminous Indian Crafto devotional-festive digital art aestheti"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_hindu_en_in_4_48",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A calm and serene scene of a devotee sitting in a lotus position surrounded by candles and a peaceful atmosphere, luminous Indian Crafto devotional-festive digital art ae"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_hindu_hi_5_49",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A scene of a devotee waiting patiently at a temple entrance surrounded by intricate carvings and a bright sun, luminous Indian Crafto devotional-festive digital art aesth"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_hindu_hi_6_50",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A serene scene of Radha and Krishna surrounded by lush greenery and a peaceful lake, luminous Indian Crafto devotional-festive digital art aesthetic, clean uncluttered da"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_muslim_ur_7_51",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A peaceful scene of a mosque surrounded by a serene landscape and a bright moon, luminous Indian Crafto devotional-festive digital art aesthetic, clean uncluttered dark-s"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_muslim_ur_8_52",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A serene scene of a devotee offering prayers in a peaceful landscape surrounded by tall trees and a gentle stream, luminous Indian Crafto devotional-festive digital art a"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_muslim_en_in_9_53",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A calm and serene scene of a devotee sitting in a peaceful atmosphere surrounded by candles and a gentle breeze, luminous Indian Crafto devotional-festive digital art aes"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_muslim_hi_10_54",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A peaceful scene of a mosque surrounded by a serene landscape and a bright sun, luminous Indian Crafto devotional-festive digital art aesthetic, clean uncluttered dark-sc"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_sikh_pa_11_55",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A serene scene of the Golden Temple surrounded by a peaceful landscape and a bright sun, luminous Indian Crafto devotional-festive digital art aesthetic, clean uncluttere"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_sikh_pa_12_56",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A peaceful scene of a devotee meditating in a serene landscape surrounded by tall trees and a gentle stream, luminous Indian Crafto devotional-festive digital art aesthet"
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_all_en_global_13_57",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A serene scene of a peaceful landscape surrounded by a bright sun and a gentle breeze, luminous Indian Crafto devotional-festive digital art aesthetic, clean uncluttered "
+        },
+        {
+          "id": "cf_20261223_bulk_bhakti_all_en_global_14_58",
+          "pillar": "bhakti_daily",
+          "promptSummary": "A peaceful scene of a devotee offering prayers in a serene landscape surrounded by tall trees and a gentle stream, luminous Indian Crafto devotional-festive digital art a"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_hi_1_59",
+          "pillar": "morning_festival",
+          "promptSummary": "A bright and colorful scene of a sunrise surrounded by a peaceful landscape and a gentle breeze, luminous Indian Crafto devotional-festive digital art aesthetic, clean un"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_gu_2_60",
+          "pillar": "morning_festival",
+          "promptSummary": "A vibrant and colorful scene of a sunrise surrounded by a peaceful landscape and a gentle breeze, luminous Indian Crafto devotional-festive digital art aesthetic, clean u"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_mr_3_61",
+          "pillar": "morning_festival",
+          "promptSummary": "A golden ray of morning sun piercing through dewy green leaves in a quiet countryside garden, cinematic lighting., luminous Indian Crafto devotional-festive digital art a"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_en_in_4_62",
+          "pillar": "morning_festival",
+          "promptSummary": "A minimalist corporate desk beside a large window with soft morning sunlight casting long shadows over a steaming cup of tea., luminous Indian Crafto devotional-festive d"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_pa_5_63",
+          "pillar": "morning_festival",
+          "promptSummary": "Golden wheat fields glistening with morning dew under a soft orange sunrise sky in Punjab., luminous Indian Crafto devotional-festive digital art aesthetic, clean unclutt"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_hi_6_64",
+          "pillar": "morning_festival",
+          "promptSummary": "A serene mountain peak surrounded by soft morning mist catching the first golden rays of the sun., luminous Indian Crafto devotional-festive digital art aesthetic, clean "
+        },
+        {
+          "id": "cf_20261223_bulk_morning_en_global_7_65",
+          "pillar": "morning_festival",
+          "promptSummary": "An abstract composition of layered pastel mountains at dawn, reflecting tranquil waters and subtle atmospheric gradients., luminous Indian Crafto devotional-festive digit"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_en_global_8_66",
+          "pillar": "morning_festival",
+          "promptSummary": "A solitary wooden bench facing a calm misty lake at sunrise with no people, captured in ultra-wide cinematic framing., luminous Indian Crafto devotional-festive digital a"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_hi_9_67",
+          "pillar": "morning_festival",
+          "promptSummary": "Frost-covered pine branches glistening under a pale winter sun with soft wisps of fog rising from the ground., luminous Indian Crafto devotional-festive digital art aesth"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_en_in_10_68",
+          "pillar": "morning_festival",
+          "promptSummary": "A warm ceramic mug of hot cocoa sitting on a frosted windowsill overlooking a tranquil snow-dusted garden., luminous Indian Crafto devotional-festive digital art aestheti"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_gu_11_69",
+          "pillar": "morning_festival",
+          "promptSummary": "Warm glowing fairy lights draped elegantly over an evergreen pine branch with soft bokeh background in the evening., luminous Indian Crafto devotional-festive digital art"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_mr_12_70",
+          "pillar": "morning_festival",
+          "promptSummary": "A lush green valley covered in morning mist with sunbeams filtering through ancient banyan tree branches., luminous Indian Crafto devotional-festive digital art aesthetic"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_hi_13_71",
+          "pillar": "morning_festival",
+          "promptSummary": "A cozy Indian family living room illuminated by soft morning light, featuring traditional warm ethnic decor elements., luminous Indian Crafto devotional-festive digital a"
+        },
+        {
+          "id": "cf_20261223_bulk_morning_en_in_14_72",
+          "pillar": "morning_festival",
+          "promptSummary": "A modern architectural balcony overlooking a bustling Indian cityscape bathed in the golden hues of early sunrise., luminous Indian Crafto devotional-festive digital art "
+        }
+      ],
+      "quoteOpenings": [
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_global",
+          "opening": "Capital flows toward individuals who treat"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_global",
+          "opening": "The market rewards those who wait"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_in",
+          "opening": "Structure your positions so that a"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "hi",
+          "opening": "घोषणाएं शोर पैदा करती हैं, और"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_global",
+          "opening": "Defend your cognitive bandwidth with the"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_in",
+          "opening": "Renting out your hours guarantees a"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "hi",
+          "opening": "जब पूरी भीड़ घबराहट में दौड़"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "gu",
+          "opening": "મૂડી એવા લોકો પાસે વહે છે"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_global",
+          "opening": "True leverage is built over decades"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "mr",
+          "opening": "जोखीम मोजकी आणि परतावा अफाट असणारे"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_in",
+          "opening": "Let your competitors announce their intentions"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "hi",
+          "opening": "अपनी ऊर्जा को व्यर्थ की बहसों"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_global",
+          "opening": "Exchange the illusion of immediate applause"
+        },
+        {
+          "pillar": "billionaire_mindset",
+          "languageCode": "en_in",
+          "opening": "In moments of systemic panic, disciplined"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_in",
+          "opening": "When the Nano project faced relentless"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "hi",
+          "opening": "जब पूरी दुनिया आर्थिक मंदी से"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "hi",
+          "opening": "यदि आप खुद का सपना नहीं"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "gu",
+          "opening": "જે માણસ જોખમ લેવાની હિંમત નથી"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_in",
+          "opening": "Failure will never overtake me if"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "hi",
+          "opening": "सपने वो नहीं जो हम सोते"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "hi",
+          "opening": "जिस व्यक्ति का लक्ष्य स्पष्ट होता"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "mr",
+          "opening": "संकटाच्या काळात धैर्य आणि शांतता ठेवणारा"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "When something is important enough, you"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "Failure is an option here. If"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "Your time is limited, so do"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "The people who are crazy enough"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "Risk comes from not knowing what"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "It takes 20 years to build"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "You have power over your mind,"
+        },
+        {
+          "pillar": "legends_biography",
+          "languageCode": "en_global",
+          "opening": "The impediment to action advances action."
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "hi",
+          "opening": "वक्त की ढलान पर अपनों के"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "en_in",
+          "opening": "When your bank balance drops, even"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "en_global",
+          "opening": "Character is forged not in the"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "gu",
+          "opening": "સમય ખરાબ હોય ત્યારે પડછાયો પણ"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "mr",
+          "opening": "वेळ वाईट असली की स्वतःची सावलीही"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "ur",
+          "opening": "وقت بدلتا ہے তো اپنے بھی"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "hi",
+          "opening": "जब इंसान खुद हारने लगता है,"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "en_global",
+          "opening": "Silence is the ultimate weapon against"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "en_in",
+          "opening": "People don't leave you because you"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "gu",
+          "opening": "જે સંબંધોમાં સ્વાર્થ ભળે છે, તે"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "hi",
+          "opening": "मतलब के रिश्ते जब तक चलते"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "en_global",
+          "opening": "The deepest rivers flow with the"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "mr",
+          "opening": "स्वार्थी जगात कोणीही कोणाचे नसते, गरज"
+        },
+        {
+          "pillar": "life_reality",
+          "languageCode": "en_in",
+          "opening": "Stop explaining yourself to people who"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "hi",
+          "opening": "बुधवार के दिन विघ्नहर्ता गणेश जी"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "gu",
+          "opening": "ભગવાનની કૃપાથી જીવન સુંદર બને છે"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "mr",
+          "opening": "भक्ती म्हणजे परमेश्वराशी असलेला प्रेमसंबंध"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "en_in",
+          "opening": "In the stillness of the heart,"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "hi",
+          "opening": "भक्ति में हमें परमेश्वर की समयबद्धता"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "hi",
+          "opening": "राधा-कृष्ण की भक्ति में निस्वार्थ प्रेम"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "ur",
+          "opening": "صبر و شکر اور توفیق سے"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "ur",
+          "opening": "شکر و معافری اور اللہ کی"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "en_in",
+          "opening": "Patience and prayer are the keys"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "hi",
+          "opening": "भाग्य पर विश्वास रखें और दिल"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "pa",
+          "opening": "ਚਰਦੀ ਕਲਾ ਅਤੇ ਸੇਵਾ ਦੀ ਭਾਵਨਾ"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "pa",
+          "opening": "ਹੁਕਮ ਅਤੇ ਨਮ੍ਰਤਾ ਦੀ ਭਾਵਨਾ ਨਾਲ"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "en_global",
+          "opening": "Faith is the whispered promise of"
+        },
+        {
+          "pillar": "bhakti_daily",
+          "languageCode": "en_global",
+          "opening": "Gratitude is the bridge that connects"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "hi",
+          "opening": "सुप्रभात {name}, नए दिन की शुरुआत"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "gu",
+          "opening": "સુપ્રભાત {name}, નવા દિવસની શરૂઆત થાય"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "mr",
+          "opening": "नवीन दिवसाची नवी सुरुवात, जिद्दीने आणि"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "en_in",
+          "opening": "Midweek clarity brings steady momentum to"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "pa",
+          "opening": "ਸਵੇਰ ਦੀ ਨਵੀਂ ਕਿਰਨ ਜ਼ਿੰਦਗੀ ਵਿੱਚ"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "hi",
+          "opening": "हर नई सुबह हमें अपने लक्ष्यों"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "en_global",
+          "opening": "Quiet clarity at dawn is the"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "en_global",
+          "opening": "Stillness before the world awakens offers"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "hi",
+          "opening": "सर्दियों की इस ठंडी सुबह की"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "en_in",
+          "opening": "Embrace the crisp winter season with"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "gu",
+          "opening": "ક્રિસમસ ઇવની આ પવિત્ર સંધ્યા આપના"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "mr",
+          "opening": "निसर्गाच्या या सुंदर सानिध्यात प्रत्येक दिवस"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "hi",
+          "opening": "परिवार का साथ और अपनों की"
+        },
+        {
+          "pillar": "morning_festival",
+          "languageCode": "en_in",
+          "opening": "Rise with purpose today, for every"
         }
       ]
     }

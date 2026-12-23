@@ -3,7 +3,66 @@
   "bucket": "global_faith",
   "region": "global",
   "category": "faith",
-  "count": 0,
-  "updatedAt": "2026-12-12T13:54:49.846Z",
-  "quotes": []
+  "count": 2,
+  "updatedAt": "2026-12-23T08:45:19.740Z",
+  "quotes": [
+    {
+      "id": "cf_20261223_bulk_bhakti_all_en_global_14_58",
+      "pillar": "bhakti_daily",
+      "text": "Gratitude is the bridge that connects us to the divine",
+      "category": "gratitude",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "bhakti_daily",
+        "gratitude",
+        "all",
+        "global",
+        "reflection"
+      ],
+      "deityOrMoodBadge": "Global Reflections",
+      "ribbonTitle": "Global Reflections",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": null,
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_29.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "cf_20261223_bulk_bhakti_all_en_global_13_57",
+      "pillar": "bhakti_daily",
+      "text": "Faith is the whispered promise of a peaceful tomorrow",
+      "category": "faith",
+      "languageCode": "en_global",
+      "defaultTemplateId": "golden_horizon",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "bhakti_daily",
+        "faith",
+        "all",
+        "global",
+        "reflection"
+      ],
+      "deityOrMoodBadge": "Global Reflections",
+      "ribbonTitle": "Global Reflections",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": null,
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_29.jpg",
+      "mediaType": "image"
+    }
+  ]
 }

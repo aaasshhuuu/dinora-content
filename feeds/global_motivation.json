@@ -3,7 +3,161 @@
   "bucket": "global_motivation",
   "region": "global",
   "category": "motivation",
-  "count": 0,
-  "updatedAt": "2026-12-12T13:54:49.846Z",
-  "quotes": []
+  "count": 5,
+  "updatedAt": "2026-12-23T08:45:19.740Z",
+  "quotes": [
+    {
+      "id": "cf_20261223_bulk_bio_warren_buffett_en_global_2_28",
+      "pillar": "legends_biography",
+      "text": "It takes 20 years to build a reputation and five minutes to ruin it if you compromise.",
+      "author": "Warren Buffett",
+      "category": "motivation",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "legends_biography",
+        "warren_buffett",
+        "turning_point",
+        "history",
+        "integrity",
+        "reputation"
+      ],
+      "deityOrMoodBadge": "Integrity First",
+      "ribbonTitle": "Integrity First",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_biography_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_14.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "cf_20261223_bulk_bio_steve_jobs_en_global_2_26",
+      "pillar": "legends_biography",
+      "text": "The people who are crazy enough to think they can change the world are the ones who do.",
+      "author": "Steve Jobs",
+      "category": "motivation",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "legends_biography",
+        "steve_jobs",
+        "turning_point",
+        "history",
+        "creativity",
+        "vision"
+      ],
+      "deityOrMoodBadge": "Visionary Spark",
+      "ribbonTitle": "Visionary Spark",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_biography_4.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_13.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "cf_20261223_bulk_bio_elon_musk_en_global_2_24",
+      "pillar": "legends_biography",
+      "text": "Failure is an option here. If things are not failing, you are not innovating fast enough.",
+      "author": "Elon Musk",
+      "category": "motivation",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "legends_biography",
+        "elon_musk",
+        "turning_point",
+        "history",
+        "failure",
+        "engineering"
+      ],
+      "deityOrMoodBadge": "Radical Innovation",
+      "ribbonTitle": "Radical Innovation",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_biography_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_12.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "cf_20261223_bulk_billionaire_en_global_9_09",
+      "pillar": "billionaire_mindset",
+      "text": "True leverage is built over decades by those willing to be misunderstood for quarters.",
+      "category": "motivation",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "billionaire_mindset",
+        "wealth",
+        "focus",
+        "leverage",
+        "patience",
+        "horizon"
+      ],
+      "deityOrMoodBadge": "Long Horizons",
+      "ribbonTitle": "Long Horizons",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_billionaire_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_05.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "cf_20261223_bulk_billionaire_en_global_2_02",
+      "pillar": "billionaire_mindset",
+      "text": "The market rewards those who wait out the storm while others panic sell their vision.",
+      "category": "motivation",
+      "languageCode": "en_global",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "billionaire_mindset",
+        "wealth",
+        "focus",
+        "leverage",
+        "patience",
+        "market"
+      ],
+      "deityOrMoodBadge": "Strategic Patience",
+      "ribbonTitle": "Strategic Patience",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_billionaire_4.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_01.jpg",
+      "mediaType": "image"
+    }
+  ]
 }

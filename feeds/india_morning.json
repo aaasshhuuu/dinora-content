@@ -3,9 +3,318 @@
   "bucket": "india_morning",
   "region": "india",
   "category": "morning",
-  "count": 4,
-  "updatedAt": "2026-12-12T13:54:49.846Z",
+  "count": 12,
+  "updatedAt": "2026-12-23T08:45:19.740Z",
   "quotes": [
+    {
+      "id": "cf_20261223_bulk_morning_pa_5_63",
+      "pillar": "morning_festival",
+      "text": "ਸਵੇਰ ਦੀ ਨਵੀਂ ਕਿਰਨ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਨੌਂ ਉਤਸ਼ਾਹ ਅਤੇ ਸਕਾਰਾਤਮਕ ਊਰਜਾ ਲੈ ਕੇ ਆਵੇ।",
+      "category": "morning",
+      "languageCode": "pa",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "punjabi",
+        "energy"
+      ],
+      "deityOrMoodBadge": "ਸ਼ੁਭ ਸਵੇਰ",
+      "ribbonTitle": "ਸ਼ੁਭ ਸਵੇਰ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ {name}, ਅੱਜ ਦਾ ਦਿਨ ਤੁਹਾਡੇ ਲਈ ਖੁਸ਼ੀਆਂ ਭਰਿਆ ਹੋਵੇ।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_1.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_32.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "PB",
+        "HR",
+        "DL",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261223_bulk_morning_mr_3_61",
+      "pillar": "morning_festival",
+      "text": "नवीन दिवसाची नवी सुरुवात, जिद्दीने आणि आत्मविश्वासाने आपली स्वप्ने पूर्ण करा.",
+      "category": "morning",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "marathi",
+        "inspiration"
+      ],
+      "deityOrMoodBadge": "शुभ सकाळ",
+      "ribbonTitle": "शुभ सकाळ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "सुप्रभात {name}, आजचा दिवस तुमच्यासाठी नवीन यशाची द्वारे उघडो.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_2.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_31.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261223_bulk_morning_hi_6_64",
+      "pillar": "morning_festival",
+      "text": "हर नई सुबह हमें अपने लक्ष्यों के करीब पहुँचने का एक और मौका देती है।",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "hindi",
+        "goals"
+      ],
+      "deityOrMoodBadge": "शुभ प्रभात",
+      "ribbonTitle": "शुभ प्रभात",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "सुप्रभात {name}, आपकी आज की मेहनत आपके सुनहरे कल की नींव रखेगी।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_32.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261223_bulk_morning_hi_13_71",
+      "pillar": "morning_festival",
+      "text": "परिवार का साथ और अपनों की दुआएं जीवन के हर मार्ग को आसान बना देती हैं।",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "family",
+        "hindi"
+      ],
+      "deityOrMoodBadge": "परिवार प्रेम",
+      "ribbonTitle": "परिवार प्रेम",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "सुप्रभात {name}, अपनों के प्यार और आशीर्वाद से आपका दिन खुशनुमा रहे।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_1.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_36.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ]
+    },
+    {
+      "id": "cf_20261223_bulk_morning_hi_1_59",
+      "pillar": "morning_festival",
+      "text": "सुप्रभात {name}, नए दिन की शुरुआत हो",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "hindi",
+        "greeting"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "ribbonTitle": "सुप्रभात",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "सुप्रभात {name}, नए दिन की शुरुआत हो",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_1.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_30.jpg",
+      "mediaType": "video",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_20261223_bulk_morning_hi_1_59.mp4"
+    },
+    {
+      "id": "cf_20261223_bulk_morning_gu_2_60",
+      "pillar": "morning_festival",
+      "text": "સુપ્રભાત {name}, નવા દિવસની શરૂઆત થાય",
+      "category": "morning",
+      "languageCode": "gu",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "gujarati",
+        "greeting"
+      ],
+      "deityOrMoodBadge": "સુપ્રભાત",
+      "ribbonTitle": "સુપ્રભાત",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "સુપ્રભાત {name}, નવા દિવસની શરૂઆત થાય",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_30.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "GJ"
+      ]
+    },
+    {
+      "id": "cf_20261223_bulk_morning_en_in_4_62",
+      "pillar": "morning_festival",
+      "text": "Midweek clarity brings steady momentum to turn ambitious plans into reality today.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "wednesday",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Wednesday Morning",
+      "ribbonTitle": "Wednesday Morning",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Good morning {name}, let this steady Wednesday bring you closer to your goals.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_4.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_31.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
+    {
+      "id": "cf_20261223_bulk_morning_en_in_14_72",
+      "pillar": "morning_festival",
+      "text": "Rise with purpose today, for every small effort compounds into remarkable long term success.",
+      "category": "morning",
+      "languageCode": "en_in",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "purpose",
+        "success"
+      ],
+      "deityOrMoodBadge": "Sunrise Drive",
+      "ribbonTitle": "Sunrise Drive",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Good morning {name}, step into today with unwavering focus and boundless energy.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_36.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    },
     {
       "id": "cf_20261212_morning_mr_03_18",
       "pillar": "morning_festival",

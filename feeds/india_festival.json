@@ -3,7 +3,157 @@
   "bucket": "india_festival",
   "region": "india",
   "category": "festival",
-  "count": 0,
-  "updatedAt": "2026-12-12T13:54:49.846Z",
-  "quotes": []
+  "count": 4,
+  "updatedAt": "2026-12-23T08:45:19.740Z",
+  "quotes": [
+    {
+      "id": "cf_20261223_bulk_morning_mr_12_70",
+      "pillar": "morning_festival",
+      "text": "निसर्गाच्या या सुंदर सानिध्यात प्रत्येक दिवस एक नवी ऊर्जा आणि उमेद घेऊन येतो.",
+      "category": "festival",
+      "languageCode": "mr",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "festival",
+        "suprabhat",
+        "sunrise",
+        "nature",
+        "marathi"
+      ],
+      "deityOrMoodBadge": "निसर्ग व सकाळ",
+      "ribbonTitle": "निसर्ग व सकाळ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "शुभ सकाळ {name}, निसर्गाची ही चैतन्यमयी ऊर्जा तुम्हाला यशाकडे घेऊन जावो.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_4.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_35.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH"
+      ]
+    },
+    {
+      "id": "cf_20261223_bulk_morning_hi_9_67",
+      "pillar": "morning_festival",
+      "text": "सर्दियों की इस ठंडी सुबह की गर्माहट आपके जीवन में प्रेम और अपनापन लाए।",
+      "category": "festival",
+      "languageCode": "hi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-23",
+      "isFestival": true,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "festival",
+        "suprabhat",
+        "sunrise",
+        "winter",
+        "observance"
+      ],
+      "deityOrMoodBadge": "शीत ऋतु",
+      "ribbonTitle": "शीत ऋतु",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "नमस्कार {name}, सर्दियों की इस खूबसूरत सुबह में आपका दिन मंगलमय हो।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_1.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_34.jpg",
+      "mediaType": "video",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_20261223_bulk_morning_hi_9_67.mp4"
+    },
+    {
+      "id": "cf_20261223_bulk_morning_gu_11_69",
+      "pillar": "morning_festival",
+      "text": "ક્રિસમસ ઇવની આ પવિત્ર સંધ્યા આપના જીવનમાં આનંદ અને ઉત્સવની નવી રોશની લાવી દે.",
+      "category": "festival",
+      "languageCode": "gu",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-23",
+      "isFestival": true,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "festival",
+        "suprabhat",
+        "sunrise",
+        "christmas",
+        "eve"
+      ],
+      "deityOrMoodBadge": "ક્રિસમસ ઇવ",
+      "ribbonTitle": "ક્રિસમસ ઇવ",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "শুভ સવાર {name}, આગામી ક્રિસમસ ઇવનો આ તહેવાર તમારા પરિવારમાં ખુશીઓ લાવે.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_2.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_35.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "GJ"
+      ]
+    },
+    {
+      "id": "cf_20261223_bulk_morning_en_in_10_68",
+      "pillar": "morning_festival",
+      "text": "Embrace the crisp winter season with open arms and a heart full of gratitude.",
+      "category": "festival",
+      "languageCode": "en_in",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-23",
+      "isFestival": true,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "festival",
+        "suprabhat",
+        "sunrise",
+        "winter",
+        "season"
+      ],
+      "deityOrMoodBadge": "Winter Season",
+      "ribbonTitle": "Winter Season",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "Good morning {name}, enjoy the refreshing chill and peace of this winter season.",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_3.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_34.jpg",
+      "mediaType": "image",
+      "faithTag": "all",
+      "stateTags": [
+        "MH",
+        "KA",
+        "TN",
+        "DL",
+        "GJ",
+        "TE",
+        "WB",
+        "OTHER"
+      ]
+    }
+  ]
 }

@@ -3,7 +3,68 @@
   "bucket": "global_morning",
   "region": "global",
   "category": "morning",
-  "count": 0,
-  "updatedAt": "2026-12-12T13:54:49.846Z",
-  "quotes": []
+  "count": 2,
+  "updatedAt": "2026-12-23T08:45:19.740Z",
+  "quotes": [
+    {
+      "id": "cf_20261223_bulk_morning_en_global_8_66",
+      "pillar": "morning_festival",
+      "text": "Stillness before the world awakens offers the purest perspective for the day ahead.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "stillness",
+        "perspective"
+      ],
+      "deityOrMoodBadge": "Morning Calm",
+      "ribbonTitle": "Morning Calm",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_4.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_33.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "cf_20261223_bulk_morning_en_global_7_65",
+      "pillar": "morning_festival",
+      "text": "Quiet clarity at dawn is the foundation upon which enduring achievements are quietly constructed.",
+      "category": "morning",
+      "languageCode": "en_global",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "dawn",
+        "clarity"
+      ],
+      "deityOrMoodBadge": "Dawn Intention",
+      "ribbonTitle": "Dawn Intention",
+      "visualStyle": "minimal",
+      "voiceScriptTemplate": null,
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_2.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_33.jpg",
+      "mediaType": "image"
+    }
+  ]
 }

@@ -3,9 +3,95 @@
   "bucket": "india_videos",
   "region": "india",
   "category": "videos",
-  "count": 8,
-  "updatedAt": "2026-12-12T13:54:49.846Z",
+  "count": 10,
+  "updatedAt": "2026-12-23T08:45:19.740Z",
   "quotes": [
+    {
+      "id": "cf_20261223_bulk_morning_hi_9_67",
+      "pillar": "morning_festival",
+      "text": "सर्दियों की इस ठंडी सुबह की गर्माहट आपके जीवन में प्रेम और अपनापन लाए।",
+      "category": "festival",
+      "languageCode": "hi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-23",
+      "isFestival": true,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "festival",
+        "suprabhat",
+        "sunrise",
+        "winter",
+        "observance"
+      ],
+      "deityOrMoodBadge": "शीत ऋतु",
+      "ribbonTitle": "शीत ऋतु",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "नमस्कार {name}, सर्दियों की इस खूबसूरत सुबह में आपका दिन मंगलमय हो।",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_1.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_34.jpg",
+      "mediaType": "video",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_20261223_bulk_morning_hi_9_67.mp4"
+    },
+    {
+      "id": "cf_20261223_bulk_morning_hi_1_59",
+      "pillar": "morning_festival",
+      "text": "सुप्रभात {name}, नए दिन की शुरुआत हो",
+      "category": "morning",
+      "languageCode": "hi",
+      "defaultTemplateId": "sunrise_lotus",
+      "publishDate": "2026-12-23",
+      "isFestival": false,
+      "regions": [
+        "india"
+      ],
+      "tags": [
+        "morning_festival",
+        "morning",
+        "suprabhat",
+        "sunrise",
+        "hindi",
+        "greeting"
+      ],
+      "deityOrMoodBadge": "सुप्रभात",
+      "ribbonTitle": "सुप्रभात",
+      "visualStyle": "desi_classic",
+      "voiceScriptTemplate": "सुप्रभात {name}, नए दिन की शुरुआत हो",
+      "musicBedUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/audio_morning_1.mp3",
+      "textPlacement": "center",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_bulk_20261223_30.jpg",
+      "mediaType": "video",
+      "faithTag": "all",
+      "stateTags": [
+        "UP",
+        "BR",
+        "RJ",
+        "MP",
+        "DL",
+        "HR",
+        "JH",
+        "CG",
+        "UK",
+        "HP"
+      ],
+      "videoUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/daily/2026-12-23/cf_20261223_bulk_morning_hi_1_59.mp4"
+    },
     {
       "id": "cf_20261212_morning_mr_03_18",
       "pillar": "morning_festival",
