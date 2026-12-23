@@ -1,0 +1,175 @@
+name: Dinora High-Volume Content Factory
+
+on:
+  schedule:
+    # 4 rolling waves/day (every 6 hours):
+    # Priority language (hi): 4 x 125 = 500+ fresh Quotes, 500+ Shayari, 500+ Desi Jokes/Memes/day.
+    # Secondary languages (gu, mr, en_in, en_global): 4 x 50 = 200/day each (or 500/day with uniform_all).
+    - cron: '0 0,6,12,18 * * *'
+  workflow_dispatch:
+    inputs:
+      language:
+        description: 'Target language bucket (all = hi 125 + balanced waves across gu, mr, en_in, en_global)'
+        required: false
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - hi
+          - gu
+          - mr
+          - en_in
+          - en_global
+      section:
+        description: 'Target content section to generate'
+        required: false
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - quotes
+          - shayari
+          - shlokas
+          - jokes_memes
+          - art_only
+      count_per_section:
+        description: 'Fresh items per section for priority language (default 125 -> 500/day across 4 waves)'
+        required: false
+        default: '125'
+        type: string
+      art_per_wave:
+        description: 'New zero-text Flux artworks per wave (10-15 recommended)'
+        required: false
+        default: '12'
+        type: string
+      uniform_all:
+        description: 'Generate count_per_section uniformly across all 5 languages (5 x 125 = 625 items/section/wave)'
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: dinora-content-main-push
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  high_volume_wave:
+    name: Rolling Sharded Wave
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout dinora-content
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Refresh zero-text Flux artwork pool (10-15 per wave)
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          SECTION="${{ github.event.inputs.section || 'all' }}"
+          ART_COUNT="${{ github.event.inputs.art_per_wave || '12' }}"
+          if [ "${SECTION}" = "art_only" ]; then
+            ART_SECTION="all"
+          else
+            ART_SECTION="${SECTION}"
+          fi
+          if [ -n "${CF_ACCOUNT_ID:-}" ] && [ -n "${CF_API_TOKEN:-}" ] && [ "${ART_COUNT}" -gt 0 ] 2>/dev/null; then
+            node scripts/refresh_art_pool.mjs --section="${ART_SECTION}" --count="${ART_COUNT}" || node scripts/refresh_art_pool.mjs --sync-only
+          else
+            node scripts/refresh_art_pool.mjs --sync-only
+          fi
+
+      - name: Generate high-volume sharded feeds (strict language isolation + zero audio)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          LANG_ARG="${{ github.event.inputs.language || 'all' }}"
+          SECTION="${{ github.event.inputs.section || 'all' }}"
+          COUNT_ARG="${{ github.event.inputs.count_per_section || '125' }}"
+          UNIFORM_ARG="${{ github.event.inputs.uniform_all || 'false' }}"
+
+          FLAGS="--lang=${LANG_ARG} --count=${COUNT_ARG}"
+          if [ "${UNIFORM_ARG}" = "true" ]; then
+            FLAGS="${FLAGS} --uniform"
+          fi
+
+          if [ "${SECTION}" = "all" ] || [ "${SECTION}" = "quotes" ]; then
+            node scripts/quotes_factory.mjs ${FLAGS}
+          fi
+          if [ "${SECTION}" = "all" ] || [ "${SECTION}" = "shayari" ]; then
+            node scripts/poetry_factory.mjs ${FLAGS}
+          fi
+          if [ "${SECTION}" = "all" ] || [ "${SECTION}" = "jokes_memes" ]; then
+            node scripts/jokes_memes_factory.mjs ${FLAGS}
+          fi
+          if [ "${SECTION}" = "all" ] || [ "${SECTION}" = "shlokas" ]; then
+            node scripts/shlokas_factory.mjs ${FLAGS}
+          fi
+
+      - name: Rebuild feeds/manifest.json and root index.json
+        run: |
+          node scripts/refresh_art_pool.mjs --sync-only
+          node scripts/rebuild_index.mjs
+
+      - name: Verify syntax and commit with hardened rebase recovery
+        run: |
+          for f in scripts/*.mjs scripts/lib/*.mjs scripts/data/*.mjs; do node --check "$f"; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No new changes generated in this wave; skipping push."
+            exit 0
+          fi
+
+          git commit -m "chore(content): staggered rolling shard wave [skip ci]"
+
+          for attempt in 1 2 3 4; do
+            if git push origin main; then
+              echo "Successfully pushed wave to main on attempt ${attempt}."
+              exit 0
+            fi
+
+            echo "Push blocked on attempt ${attempt}; attempting hardened rebase..."
+            if ! git pull --rebase origin main; then
+              echo "Resolving rebase conflicts deterministically on generated outputs..."
+              git checkout --theirs -- index.json feeds/manifest.json media/art/catalog.json 2>/dev/null || true
+              git checkout --theirs -- feeds/ history/ media/art/ 2>/dev/null || true
+              node scripts/refresh_art_pool.mjs --sync-only || true
+              node scripts/rebuild_index.mjs
+              git add -A
+              if ! GIT_EDITOR=true git rebase --continue; then
+                git rebase --abort || true
+                git reset --soft origin/main
+                node scripts/refresh_art_pool.mjs --sync-only || true
+                node scripts/rebuild_index.mjs
+                git add -A
+                git commit -m "chore(content): staggered rolling shard wave merged [skip ci]" || true
+              fi
+            else
+              node scripts/refresh_art_pool.mjs --sync-only || true
+              node scripts/rebuild_index.mjs
+              if ! git diff --quiet; then
+                git add -A
+                git commit --amend --no-edit || true
+              fi
+            fi
+            sleep 2
+          done
+
+          echo "Failed to push after 4 hardened rebase attempts."
+          exit 1

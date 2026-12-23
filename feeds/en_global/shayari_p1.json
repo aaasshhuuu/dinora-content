@@ -1,0 +1,92 @@
+{
+  "version": 3,
+  "languageCode": "en_global",
+  "section": "shayari",
+  "page": 1,
+  "pageSize": 200,
+  "totalItems": 3,
+  "totalPages": 1,
+  "hasMore": false,
+  "updatedAt": "2026-12-23T11:42:32.029Z",
+  "items": [
+    {
+      "id": "po_20261212_cls_rumi_seeking_en",
+      "text": "What you seek is seeking you;\nKeep walking the silent road until the veil dissolves.",
+      "poetryCategory": "classic_legends",
+      "category": "classic_legends",
+      "languageCode": "en_global",
+      "writerName": "Rumi",
+      "author": "Rumi",
+      "isClassicLegend": true,
+      "sourceWork": "Fihi Ma Fihi",
+      "defaultTemplateId": "festive_gold",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "classic_legends",
+        "en_global"
+      ],
+      "visualStyle": "minimal",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_cls_dickinson_heart",
+      "text": "If I can stop one heart from breaking,\nI shall not live in vain.",
+      "poetryCategory": "english_poetry",
+      "category": "english_poetry",
+      "languageCode": "en_global",
+      "writerName": "Emily Dickinson",
+      "author": "Emily Dickinson",
+      "isClassicLegend": true,
+      "sourceWork": "Poems (1890)",
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "english_poetry",
+        "en_global"
+      ],
+      "visualStyle": "minimal",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
+      "mediaType": "image"
+    },
+    {
+      "id": "po_20261212_english_poetry_en_global_10",
+      "text": "We measure time in half-burnt candles,\nin letters folded twice and never sent,\nand somewhere between midnight and frost,\nwe learn how quiet survival really is.",
+      "poetryCategory": "english_poetry",
+      "category": "english_poetry",
+      "languageCode": "en_global",
+      "writerName": "Eleanor Vale",
+      "author": "Eleanor Vale",
+      "isClassicLegend": false,
+      "defaultTemplateId": "midnight",
+      "publishDate": "2026-12-12",
+      "regions": [
+        "global",
+        "west"
+      ],
+      "tags": [
+        "poetry",
+        "shayari",
+        "english_poetry",
+        "en_global",
+        "minimalist",
+        "winter"
+      ],
+      "visualStyle": "minimal",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image"
+    }
+  ]
+}

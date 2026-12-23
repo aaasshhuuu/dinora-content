@@ -1,36 +1,185 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-23T04:31:46.489Z",
-  "cdnBase": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/",
-  "worlds": {
-    "quotes": {
-      "id": "quotes",
-      "path": "dinora_feed_v1.json",
-      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/dinora_feed_v1.json",
-      "count": 19,
-      "updatedAt": "2026-12-12T13:54:49.846Z"
+  "version": 3,
+  "schema": "dinora_sharded_content_v3",
+  "updatedAt": "2026-12-23T11:58:40.813Z",
+  "manifestUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/manifest.json",
+  "artCatalogUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/catalog.json",
+  "supportedLanguages": [
+    "hi",
+    "gu",
+    "mr",
+    "en_in",
+    "en_global"
+  ],
+  "sections": [
+    "quotes",
+    "shayari",
+    "shlokas",
+    "jokes_memes"
+  ],
+  "totals": {
+    "items": 854,
+    "pages": 20,
+    "artworks": 63
+  },
+  "artPools": {
+    "billionaire": 2,
+    "biography": 1,
+    "reality": 4,
+    "shloka_sacred": 7,
+    "shayari_mood": 8,
+    "morning_nature": 7,
+    "desi_joke_bg": 18,
+    "global_meme_bg": 16
+  },
+  "byLanguage": {
+    "hi": {
+      "totalItems": 174,
+      "totalPages": 4,
+      "sections": {
+        "quotes": {
+          "pageCount": 1,
+          "itemCount": 5,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shayari": {
+          "pageCount": 1,
+          "itemCount": 3,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shlokas": {
+          "pageCount": 1,
+          "itemCount": 135,
+          "updatedAt": "2026-12-23T11:58:40.278Z"
+        },
+        "jokes_memes": {
+          "pageCount": 1,
+          "itemCount": 31,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        }
+      }
     },
-    "poetry": {
-      "id": "poetry_shayari",
-      "path": "feeds/poetry_shayari.json",
-      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/poetry_shayari.json",
-      "count": 12,
-      "updatedAt": "2026-12-12T13:56:47.721Z"
+    "gu": {
+      "totalItems": 155,
+      "totalPages": 4,
+      "sections": {
+        "quotes": {
+          "pageCount": 1,
+          "itemCount": 3,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shayari": {
+          "pageCount": 1,
+          "itemCount": 1,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shlokas": {
+          "pageCount": 1,
+          "itemCount": 135,
+          "updatedAt": "2026-12-23T11:58:40.331Z"
+        },
+        "jokes_memes": {
+          "pageCount": 1,
+          "itemCount": 16,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        }
+      }
     },
-    "memes": {
-      "id": "memes_jokes",
-      "path": "feeds/memes_jokes.json",
-      "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/memes_jokes.json",
-      "count": 155,
-      "updatedAt": "2026-12-23T04:31:46.489Z"
+    "mr": {
+      "totalItems": 152,
+      "totalPages": 4,
+      "sections": {
+        "quotes": {
+          "pageCount": 1,
+          "itemCount": 2,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shayari": {
+          "pageCount": 1,
+          "itemCount": 1,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shlokas": {
+          "pageCount": 1,
+          "itemCount": 135,
+          "updatedAt": "2026-12-23T11:58:40.388Z"
+        },
+        "jokes_memes": {
+          "pageCount": 1,
+          "itemCount": 14,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        }
+      }
+    },
+    "en_in": {
+      "totalItems": 200,
+      "totalPages": 4,
+      "sections": {
+        "quotes": {
+          "pageCount": 1,
+          "itemCount": 3,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shayari": {
+          "pageCount": 1,
+          "itemCount": 1,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shlokas": {
+          "pageCount": 1,
+          "itemCount": 135,
+          "updatedAt": "2026-12-23T11:58:40.433Z"
+        },
+        "jokes_memes": {
+          "pageCount": 1,
+          "itemCount": 61,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        }
+      }
+    },
+    "en_global": {
+      "totalItems": 173,
+      "totalPages": 4,
+      "sections": {
+        "quotes": {
+          "pageCount": 1,
+          "itemCount": 4,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shayari": {
+          "pageCount": 1,
+          "itemCount": 3,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        },
+        "shlokas": {
+          "pageCount": 1,
+          "itemCount": 135,
+          "updatedAt": "2026-12-23T11:58:40.489Z"
+        },
+        "jokes_memes": {
+          "pageCount": 1,
+          "itemCount": 31,
+          "updatedAt": "2026-12-23T11:42:32.029Z"
+        }
+      }
     }
   },
-  "feeds": {
-    "mainQuotes": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/dinora_feed_v1.json",
-    "quotesIndex": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/index.json",
-    "poetryShayari": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/poetry_shayari.json",
-    "memesJokes": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/memes_jokes.json",
-    "indiaVideos": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/india_videos.json",
-    "globalEn": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/global_en.json"
+  "bySection": {
+    "quotes": {
+      "totalItems": 17,
+      "totalPages": 5
+    },
+    "shayari": {
+      "totalItems": 9,
+      "totalPages": 5
+    },
+    "shlokas": {
+      "totalItems": 675,
+      "totalPages": 5
+    },
+    "jokes_memes": {
+      "totalItems": 153,
+      "totalPages": 5
+    }
   }
 }
