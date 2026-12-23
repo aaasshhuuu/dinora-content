@@ -4,11 +4,130 @@
   "section": "shayari",
   "page": 1,
   "pageSize": 200,
-  "totalItems": 3,
+  "totalItems": 10,
   "totalPages": 1,
   "hasMore": false,
-  "updatedAt": "2026-12-23T11:42:32.029Z",
+  "updatedAt": "2026-12-23T12:46:11.997Z",
   "items": [
+    {
+      "id": "shayari_en_global_rumi_reed_flute_en",
+      "poetryCategory": "classic_legends",
+      "category": "classic_legends",
+      "text": "Listen to the reed flute, how it tells a tale,\nComplaining of separations since it was cut from the reed-bed.",
+      "writerName": "Rumi",
+      "sourceWork": "Masnavi Book I",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "classic_legends",
+        "shayari",
+        "en_global"
+      ]
+    },
+    {
+      "id": "shayari_en_global_tagore_sunset_clouds_en",
+      "poetryCategory": "english_poetry",
+      "category": "english_poetry",
+      "text": "Clouds come floating into my life, no longer to carry rain or usher storm,\nbut to add color to my sunset sky.",
+      "writerName": "Rabindranath Tagore",
+      "sourceWork": "Stray Birds (1916)",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "english_poetry",
+        "shayari",
+        "en_global"
+      ]
+    },
+    {
+      "id": "shayari_en_global_rumi_ruin_treasure_en",
+      "poetryCategory": "classic_legends",
+      "category": "classic_legends",
+      "text": "Where there is ruin, there is hope for a treasure;\nWhy do you not seek the treasure within the broken heart?",
+      "writerName": "Rumi",
+      "sourceWork": "Masnavi",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "classic_legends",
+        "shayari",
+        "en_global"
+      ]
+    },
+    {
+      "id": "shayari_en_global_tagore_tears_stars_en",
+      "poetryCategory": "english_poetry",
+      "category": "english_poetry",
+      "text": "If you shed tears when you miss the sun,\nyou also miss the stars.",
+      "writerName": "Rabindranath Tagore",
+      "sourceWork": "Stray Birds (1916)",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "english_poetry",
+        "shayari",
+        "en_global"
+      ]
+    },
+    {
+      "id": "shayari_en_global_rumi_lantern_sun_en",
+      "poetryCategory": "classic_legends",
+      "category": "classic_legends",
+      "text": "I died as a mineral and became a plant,\nI died as plant and rose to animal;\nWhy should I fear? When was I less by dying?",
+      "writerName": "Rumi",
+      "sourceWork": "Masnavi Book III",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "classic_legends",
+        "shayari",
+        "en_global"
+      ]
+    },
+    {
+      "id": "shayari_en_global_shakespeare_sonnet116",
+      "poetryCategory": "english_poetry",
+      "category": "english_poetry",
+      "text": "Let me not to the marriage of true minds\nAdmit impediments. Love is not love\nWhich alters when it alteration finds.",
+      "writerName": "William Shakespeare",
+      "sourceWork": "Sonnet 116",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "english_poetry",
+        "shayari",
+        "en_global"
+      ]
+    },
+    {
+      "id": "shayari_en_global_rumi_divan_ocean_en",
+      "poetryCategory": "classic_legends",
+      "category": "classic_legends",
+      "text": "You are not a drop in the ocean;\nYou are the entire ocean contained within one silent drop.",
+      "writerName": "Rumi",
+      "sourceWork": "Divan-e-Shams (Nicholson 1898)",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "classic_legends",
+        "shayari",
+        "en_global"
+      ]
+    },
     {
       "id": "po_20261212_cls_rumi_seeking_en",
       "text": "What you seek is seeking you;\nKeep walking the silent road until the veil dissolves.",
