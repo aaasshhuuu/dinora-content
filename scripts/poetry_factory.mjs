@@ -704,7 +704,9 @@ async function main() {
 
   if (!cfAccountId) throw new Error('Missing required environment variable: CF_ACCOUNT_ID');
   if (!cfApiToken) throw new Error('Missing required environment variable: CF_API_TOKEN');
-  if (!geminiKey) throw new Error('Missing required environment variable: GEMINI_API_KEY');
+  if (!geminiKey) {
+    console.warn('GEMINI_API_KEY is not set; callGeminiJson will rely on Cloudflare Workers AI fallback.');
+  }
 
   const isBulk = process.argv.includes('--bulk');
   const endTotalTimer = startTimer('poetry_factory_total');
@@ -747,12 +749,13 @@ async function main() {
     (async () => {
       const endGeminiTimer = startTimer('poetry_gemini_generation');
       try {
-        return await runWithConcurrency(specChunks, 3, async (chunk, chunkIdx) => {
+        return await runWithConcurrency(specChunks, 2, async (chunk, chunkIdx) => {
           const { parsed } = await callGeminiJson({
             geminiKey,
+            cfAccountId,
+            cfApiToken,
             prompt: buildModernPoetryPrompt(istInfo, chunk, historyEntries),
             label: `Poetry & Shayari Generator [${chunkIdx + 1}/${specChunks.length}]`,
-            temperature: 0.9,
           });
           return Array.isArray(parsed)
             ? parsed
@@ -761,7 +764,7 @@ async function main() {
             : Array.isArray(parsed?.poetry)
             ? parsed.poetry
             : [];
-        });
+        }, { staggerMs: 1200 });
       } finally {
         endGeminiTimer();
       }

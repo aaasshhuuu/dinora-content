@@ -5,10 +5,10 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import {
   CDN_BASE,
   HISTORY_RETENTION_DAYS,
-  callGeminiGrounded,
   callGeminiJson,
   diffDays,
   extractOpening,
+  fetchLiveIndiaHeadlines,
   generateFluxImage,
   getIstDateInfo,
   hashText,
@@ -97,10 +97,10 @@ async function loadMemesHistory(repoRoot, todayIst) {
 }
 
 /**
- * Uses Gemini + Google Search Grounding (NO responseMimeType) to discover
- * safe, actively trending topics in India & Global internet (last 6-24 hours).
+ * Fetches live India trends & news headlines from free public RSS feeds and asks
+ * `callGeminiJson` to distill safe, actively trending humor hooks (no search grounding required).
  */
-async function discoverViralTrendsWithGemini(geminiKey, istInfo, historyEntries) {
+async function discoverViralTrends(geminiKey, istInfo, historyEntries, { cfAccountId = '', cfApiToken = '' } = {}) {
   const recentTopics = historyEntries
     .slice(-10)
     .flatMap((e) => (Array.isArray(e?.trendTitles) ? e.trendTitles : []))
@@ -111,20 +111,27 @@ async function discoverViralTrendsWithGemini(geminiKey, istInfo, historyEntries)
     weekday: 'long',
   }).format(new Date());
 
+  const liveHeadlines = await fetchLiveIndiaHeadlines();
+  console.log(`Fetched ${liveHeadlines.length} live India RSS headlines for viral trends context.`);
+
+  const headlinesBlock = liveHeadlines.length > 0
+    ? `REAL-TIME INDIA HEADLINES & SEARCH TRENDS RIGHT NOW (Google Trends IN + Google News IN RSS):\n${liveHeadlines.map((h, i) => `${i + 1}. ${h}`).join('\n')}`
+    : `No external RSS headlines available right now — use evergreen current ${weekdayName} India & global internet, cricket, tech/AI, chai, and office/college humor.`;
+
   const radarPrompt = `You are a LIVE Pop-Culture, Sports, Tech & Relatable Humor Trend Radar for ${istInfo.dateStr} (${weekdayName}, ~${istInfo.istHour}:00 IST).
-Use Google Search to scan what is actively trending in the LAST 6 to 24 HOURS across India & Global internet:
-1. Cricket / IPL / Indian or global sports buzz right now
-2. Viral Bollywood / OTT web-series dialogues or wholesome pop-culture memes
-3. Tech / AI / gadget / developer trends right now
-4. Seasonal India weather / exam results / weekday (${weekdayName}) office & college moods
+${headlinesBlock}
+
+Synthesize up to 8 safe, funny, hyper-relatable meme & joke hooks inspired by:
+1. Cricket / Indian or global sports buzz or safe pop-culture/weather/tech news from the live India headlines above
+2. Viral OTT / office / college / ${weekdayName} moods across India & global internet
+3. Relatable AI, metro traffic, chai/coffee, or weekend/budgeting humor
 
 STRICT SAFETY RULE:
-Exclude ALL political controversies, election drama, religious/caste debates, tragedies, crime, or NSFW topics. Keep ONLY lighthearted, Play Store family-safe relatable hooks!
+Exclude ALL political controversies, election drama, religious/caste debates, tragedies, deaths, crime, or NSFW topics from the headlines! Keep ONLY lighthearted, Play Store family-safe relatable hooks!
 
 Recent trend topics to avoid repeating verbatim: ${JSON.stringify(recentTopics)}
 
-Return ONLY one clean \`\`\`json code block:
-\`\`\`json
+Return ONLY a clean JSON object:
 {
   "date": "${istInfo.dateStr}",
   "trends": [
@@ -134,22 +141,26 @@ Return ONLY one clean \`\`\`json code block:
       "angle": "1 sentence explaining the funny relatable angle right now"
     }
   ]
-}
-\`\`\``;
+}`;
 
-  const { parsed } = await callGeminiGrounded({
-    geminiKey,
-    prompt: radarPrompt,
-    label: 'Viral Trends Radar',
-    temperature: 0.3,
-  });
+  try {
+    const { parsed } = await callGeminiJson({
+      geminiKey,
+      cfAccountId,
+      cfApiToken,
+      prompt: radarPrompt,
+      label: 'Viral Trends Radar',
+    });
 
-  const rawTrends = Array.isArray(parsed?.trends) ? parsed.trends : [];
-  const safeTrends = rawTrends
-    .filter((t) => t && typeof t.topic === 'string' && isMemePlayStoreSafe(`${t.topic} ${t.angle || ''}`))
-    .slice(0, 8);
+    const rawTrends = Array.isArray(parsed?.trends) ? parsed.trends : (Array.isArray(parsed) ? parsed : []);
+    const safeTrends = rawTrends
+      .filter((t) => t && typeof t.topic === 'string' && isMemePlayStoreSafe(`${t.topic} ${t.angle || ''}`))
+      .slice(0, 8);
 
-  if (safeTrends.length > 0) return safeTrends;
+    if (safeTrends.length > 0) return safeTrends;
+  } catch (err) {
+    console.warn(`Viral Trends Radar AI call failed (${err.message}); using built-in safe trend hooks.`);
+  }
 
   return [
     {
@@ -718,7 +729,30 @@ async function runSelfTest() {
     throw new Error('Self-test failed: item referencing pruned 14-day media folder was not removed');
   }
 
-  console.log(`memes_factory self-test passed: normal (${memeSpecs.length} memes + ${jokeSpecs.length} jokes), bulk (${bulkMemes.length} memes + ${bulkJokes.length} jokes), strict >5KB image gate, Flux fallback retry, visual-first ordering, and 14-day pruning verified.`);
+  // Test fetchLiveIndiaHeadlines RSS extraction, CDATA stripping, cap at 20, and graceful unreachable fallback
+  const rssItemsA = Array.from({ length: 15 }, (_, idx) => `<item><title><![CDATA[Trend Item &amp; #${idx + 1}]]></title></item>`).join('');
+  const rssItemsB = Array.from({ length: 15 }, (_, idx) => `<item><title>News Story &#39;${idx + 1}&#39;</title></item>`).join('');
+  const rssFeedA = `<rss><channel><title>Daily Search Trends</title>${rssItemsA}</channel></rss>`;
+  const rssFeedB = `<rss><channel><title>Top stories - Google News</title><image><title>Google News</title></image>${rssItemsB}</channel></rss>`;
+  const headlinesOk = await fetchLiveIndiaHeadlines({
+    fetchFn: async (url) => new Response(url.includes('trends.google.com') ? rssFeedA : rssFeedB, { status: 200 }),
+  });
+  if (headlinesOk.length !== 20 || headlinesOk.some((h) => h.includes('CDATA') || h === 'Daily Search Trends' || h === 'Google News')) {
+    throw new Error(`Self-test failed: fetchLiveIndiaHeadlines parsed ${headlinesOk.length} headlines improperly`);
+  }
+  if (headlinesOk[0] !== 'Trend Item & #1' || headlinesOk[1] !== "News Story '1'") {
+    throw new Error(`Self-test failed: fetchLiveIndiaHeadlines entity/CDATA decoding mismatch (${JSON.stringify(headlinesOk.slice(0, 2))})`);
+  }
+  const headlinesErr = await fetchLiveIndiaHeadlines({
+    fetchFn: async () => {
+      throw new Error('Network unreachable');
+    },
+  });
+  if (!Array.isArray(headlinesErr) || headlinesErr.length !== 0) {
+    throw new Error('Self-test failed: fetchLiveIndiaHeadlines must return [] gracefully when unreachable');
+  }
+
+  console.log(`memes_factory self-test passed: normal (${memeSpecs.length} memes + ${jokeSpecs.length} jokes), bulk (${bulkMemes.length} memes + ${bulkJokes.length} jokes), strict >5KB image gate, Flux fallback retry, visual-first ordering, RSS headlines helper, and 14-day pruning verified.`);
 }
 
 async function main() {
@@ -733,7 +767,9 @@ async function main() {
 
   if (!cfAccountId) throw new Error('Missing required environment variable: CF_ACCOUNT_ID');
   if (!cfApiToken) throw new Error('Missing required environment variable: CF_API_TOKEN');
-  if (!geminiKey) throw new Error('Missing required environment variable: GEMINI_API_KEY');
+  if (!geminiKey) {
+    console.warn('GEMINI_API_KEY is not set; callGeminiJson will rely on Cloudflare Workers AI fallback.');
+  }
 
   const isBulk = process.argv.includes('--bulk');
   const endTotalTimer = startTimer('memes_factory_total');
@@ -754,25 +790,26 @@ async function main() {
   console.log(`=== Dinora ${isBulk ? 'BULK SEED' : '6-Hourly'} Viral Memes & Jokes Factory | IST ${istInfo.dateStr} slot=${istInfo.istSlot} ===`);
 
   const endTrendsTimer = startTimer('memes_gemini_trends');
-  const trends = await discoverViralTrendsWithGemini(geminiKey, istInfo, historyEntries);
+  const trends = await discoverViralTrends(geminiKey, istInfo, historyEntries, { cfAccountId, cfApiToken });
   endTrendsTimer();
   const specs = buildComedySpecs(istInfo, { bulk: isBulk });
 
   const endComedyTimer = startTimer('memes_gemini_comedy');
   const specChunks = chunkSpecs(specs, 16);
-  const chunkPayloads = await runWithConcurrency(specChunks, 3, async (chunk, chunkIdx) => {
+  const chunkPayloads = await runWithConcurrency(specChunks, 2, async (chunk, chunkIdx) => {
     const { parsed: chunkPayload } = await callGeminiJson({
       geminiKey,
+      cfAccountId,
+      cfApiToken,
       prompt: buildComedyPrompt(istInfo, chunk, trends, historyEntries),
       label: `Viral Memes & Jokes Writer [${chunkIdx + 1}/${specChunks.length}]`,
-      temperature: 0.92,
     });
     return Array.isArray(chunkPayload)
       ? chunkPayload
       : Array.isArray(chunkPayload?.items)
       ? chunkPayload.items
       : [];
-  });
+  }, { staggerMs: 1200 });
   endComedyTimer();
 
   const rawByKey = new Map();

@@ -4,12 +4,15 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import {
   CDN_BASE,
+  FALLBACK_GEMINI_MODELS,
+  GEMINI_MODELS,
   HISTORY_RETENTION_DAYS,
   callGeminiGrounded,
   callGeminiJson,
   createRealAudioRotator,
   diffDays,
   extractOpening,
+  fetchLiveIndiaHeadlines,
   generateFluxImage,
   getIstDateInfo,
   hasFfmpeg,
@@ -18,6 +21,7 @@ import {
   purgeJsdelivr,
   readJsonSafe,
   renderRealAudioVideoMp4,
+  resolveGeminiModels,
   resolveLocalMediaPath,
   runWithConcurrency,
   startTimer,
@@ -455,27 +459,49 @@ function normalizeRadarEvent(raw, isTomorrow = false) {
 }
 
 /**
- * Queries Gemini with Google Search grounding (WITHOUT responseMimeType)
- * for today's and tomorrow's live India festivals & Hindu Panchang Tithi/Vrat.
+ * Fetches live India trends & news headlines from free public RSS feeds and combines them
+ * with `festivals_calendar.json` via `callGeminiJson` (no paid search grounding required).
  */
-async function discoverLiveEventsWithGemini(geminiKey, istInfo, activeCalendarFestivals, recentEntries) {
+async function discoverLiveEvents(geminiKey, istInfo, activeCalendarFestivals, recentEntries, { cfAccountId = '', cfApiToken = '' } = {}) {
   const recentEventTitles = recentEntries
     .flatMap((e) => (Array.isArray(e.eventTitles) ? e.eventTitles : []))
     .slice(-15);
 
-  const radarPrompt = `You are a live Indian Cultural, Panchang, and Festival Radar for ${istInfo.dateStr} (IST) and tomorrow ${istInfo.tomorrowStr} (IST).
-Use Google Search to verify LIVE and ACCURATE facts for India for BOTH dates:
+  const liveHeadlines = await fetchLiveIndiaHeadlines();
+  console.log(`Fetched ${liveHeadlines.length} live India RSS headlines for daily events radar.`);
+
+  const calendarSummary = activeCalendarFestivals.map((c) => ({
+    name: c.name,
+    date: c.date,
+    badge: c.badge,
+    faithTag: c.faithTag || 'all',
+  }));
+  const headlinesBlock = liveHeadlines.length > 0
+    ? liveHeadlines.map((h, i) => `${i + 1}. ${h}`).join('\n')
+    : '(no RSS headlines fetched; rely on calendar & date context)';
+
+  const radarPrompt = `You are a live Indian Cultural, Panchang, Sports & Festival Radar for ${istInfo.dateStr} (IST) and tomorrow ${istInfo.tomorrowStr} (IST).
+
+KNOWN CALENDAR FESTIVALS NEAR THIS DATE (from festivals_calendar.json):
+${JSON.stringify(calendarSummary)}
+
+LIVE INDIA HEADLINES & SEARCH TRENDS RIGHT NOW (from Google Trends IN + Google News IN RSS):
+${headlinesBlock}
+
+Using the known calendar festivals, live headlines above, and accurate facts for BOTH dates:
 1. TODAY (${istInfo.dateStr}, IST):
-   - Hindu Panchang: Hindu month, Paksha, Tithi, and any major Vrat/Auspicious Day today (e.g., Ekadashi, Purnima, Amavasya, Pradosh Vrat, Sankashti Chaturthi, Navratri Day, Sawan Somwar, Mahashivratri, Janmashtami — or null if none).
-   - All-faith & Regional State Festivals in India today (Diwali, Holi, Eid, Ramzan, Gurpurab, Uttarayan, Gudi Padwa, Chhath, Pongal, Bihu, Ugadi, Onam, Durga Puja, etc.).
-   - National Days & Major Live Celebrations in India today.
+   - Hindu Panchang: Hindu month, Paksha, Tithi, and any major Vrat/Auspicious Day today (e.g., Ekadashi, Purnima, Amavasya, Pradosh Vrat, Sankashti Chaturthi, Navratri Day, Sawan Somwar, Mahashivratri, Janmashtami — or null if none or uncertain).
+   - All-faith & Regional State Festivals in India today (Diwali, Holi, Eid, Ramzan, Christmas, Gurpurab, Uttarayan, Gudi Padwa, Chhath, Pongal, Bihu, Ugadi, Onam, Durga Puja, etc.).
+   - National Days, Cultural Celebrations, or uplifting India Sports/Milestone moments visible in the calendar or live headlines today.
 2. TOMORROW (${istInfo.tomorrowStr}, IST - for Advance Wishes):
    - Major Indian festivals, important Hindu Vrats, or all-faith celebrations happening tomorrow.
 
+STRICT SAFETY RULE:
+Ignore political disputes, crime, tragedies, or controversies from headlines; extract ONLY uplifting festivals, cultural observances, national milestones, or celebratory sports moments.
+
 Recent events already covered recently: ${JSON.stringify(recentEventTitles)}
 
-Return ONLY one clean \`\`\`json code block:
-\`\`\`json
+Return ONLY a clean JSON object:
 {
   "todayDate": "${istInfo.dateStr}",
   "tomorrowDate": "${istInfo.tomorrowStr}",
@@ -511,15 +537,21 @@ Return ONLY one clean \`\`\`json code block:
       "visualSceneHint": "Crafto festive artwork scene hint with NO text"
     }
   ]
-}
-\`\`\``;
+}`;
 
-  const { parsed } = await callGeminiGrounded({
-    geminiKey,
-    prompt: radarPrompt,
-    label: 'Daily Festival Radar',
-    temperature: 0.2,
-  });
+  let parsed = null;
+  try {
+    const res = await callGeminiJson({
+      geminiKey,
+      cfAccountId,
+      cfApiToken,
+      prompt: radarPrompt,
+      label: 'Daily Festival Radar',
+    });
+    parsed = res?.parsed || null;
+  } catch (err) {
+    console.warn(`Daily Festival Radar AI call failed (${err.message}); continuing with festivals_calendar.json.`);
+  }
 
   const panchang = parsed?.panchang && typeof parsed.panchang === 'object' ? parsed.panchang : null;
   const rawVrat = typeof panchang?.vratOrSpecial === 'string' ? panchang.vratOrSpecial.trim() : '';
@@ -1926,7 +1958,142 @@ async function runSelfTest() {
     await fs.rm(tmpDiskRoot, { recursive: true, force: true });
   }
 
-  console.log(`daily_factory self-test passed: ${mapped.length} daily 1-to-1 quotes + ${bulkPlan.specs.length} bulk quotes (${bulkPlan.bulkArtworkCount} artworks) across 5 pillars, strict voiceScriptTemplate gating, >5KB image cleanup gate, real-MP3 rotation, and legacy duplicate/_bed.mp3 purge verified.`);
+  // Verify Gemini model fallback chain, deprecated param removal, 404 skip, 503/429 retries, and Cloudflare fallback
+  const expectedModels = ['gemini-3.5-flash-lite', 'gemini-3.6-flash', 'gemini-3.8-flash'];
+  if (JSON.stringify(FALLBACK_GEMINI_MODELS) !== JSON.stringify(expectedModels)) {
+    throw new Error(`Self-test failed: unexpected FALLBACK_GEMINI_MODELS ${JSON.stringify(FALLBACK_GEMINI_MODELS)}`);
+  }
+  const deprecatedTestName = ['gemini', '2.5', 'flash'].join('-');
+  if (JSON.stringify(resolveGeminiModels(deprecatedTestName)) !== JSON.stringify(expectedModels)) {
+    throw new Error('Self-test failed: resolveGeminiModels did not ignore deprecated model');
+  }
+  if (JSON.stringify(resolveGeminiModels('gemini-3.8-flash')) !== JSON.stringify(['gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-3.6-flash'])) {
+    throw new Error('Self-test failed: resolveGeminiModels did not prioritize valid GEMINI_MODEL');
+  }
+  if (JSON.stringify(GEMINI_MODELS) !== JSON.stringify(resolveGeminiModels())) {
+    throw new Error('Self-test failed: GEMINI_MODELS mismatch');
+  }
+
+  const forbiddenConfigFields = ['temperature', 'topP', 'top_p', 'topK', 'top_k'];
+  const jsonCallLog = [];
+  const res404And503 = await callGeminiJson({
+    geminiKey: 'test-key',
+    prompt: 'Return JSON',
+    label: 'Test404And503',
+    models: expectedModels,
+    cfAccountId: '',
+    cfApiToken: '',
+    retryDelaysMs: [0, 0],
+    fetchFn: async (url, init) => {
+      const body = JSON.parse(init.body);
+      for (const field of forbiddenConfigFields) {
+        if (field in (body.generationConfig || {})) {
+          throw new Error(`Self-test failed: deprecated field "${field}" present in generationConfig`);
+        }
+      }
+      if (body.generationConfig?.responseMimeType !== 'application/json') {
+        throw new Error('Self-test failed: responseMimeType missing in callGeminiJson');
+      }
+      jsonCallLog.push(url);
+      if (url.includes('gemini-3.5-flash-lite')) {
+        return new Response('Not Found', { status: 404 });
+      }
+      if (url.includes('gemini-3.6-flash')) {
+        const count = jsonCallLog.filter((u) => u.includes('gemini-3.6-flash')).length;
+        if (count <= 2) return new Response('High Demand', { status: 503 });
+        return new Response(
+          JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }] }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Unexpected', { status: 500 });
+    },
+  });
+  if (res404And503.model !== 'gemini-3.6-flash' || res404And503.parsed?.ok !== true) {
+    throw new Error('Self-test failed: callGeminiJson did not fall back from 404 to 3.6-flash');
+  }
+  const callsToLite = jsonCallLog.filter((u) => u.includes('gemini-3.5-flash-lite')).length;
+  const callsTo36 = jsonCallLog.filter((u) => u.includes('gemini-3.6-flash')).length;
+  if (callsToLite !== 1 || callsTo36 !== 3) {
+    throw new Error(`Self-test failed: expected 1 call on 404 model and 3 calls (2 retries) on 503 model, got ${callsToLite}/${callsTo36}`);
+  }
+
+  // Verify 503 exhaustion across all 3 Gemini models triggers Cloudflare Workers AI fallback
+  const cfCallLog = [];
+  const resCfFallback = await callGeminiJson({
+    geminiKey: 'test-key',
+    prompt: 'Return JSON array',
+    label: 'TestCfFallback',
+    models: expectedModels,
+    cfAccountId: 'acct-123',
+    cfApiToken: 'tok-456',
+    retryDelaysMs: [0, 0],
+    fetchFn: async (url) => {
+      cfCallLog.push(url);
+      if (url.includes('generativelanguage.googleapis.com')) {
+        return new Response('Service Unavailable', { status: 503 });
+      }
+      if (url.includes('api.cloudflare.com')) {
+        return new Response(
+          JSON.stringify({
+            success: true,
+            result: { response: 'Here is the JSON:\n```json\n[{"specKey":"a","text":"Valid CF fallback quote"}]\n```' },
+          }),
+          { status: 200, headers: { 'content-type': 'application/json' } },
+        );
+      }
+      return new Response('Unknown', { status: 500 });
+    },
+  });
+  const geminiCallsInCf = cfCallLog.filter((u) => u.includes('generativelanguage.googleapis.com')).length;
+  if (geminiCallsInCf !== 9 || !resCfFallback.model.startsWith('cloudflare:') || !Array.isArray(resCfFallback.parsed) || resCfFallback.parsed[0]?.specKey !== 'a') {
+    throw new Error(`Self-test failed: Cloudflare fallback test failed (geminiCalls=${geminiCallsInCf}, model=${resCfFallback.model})`);
+  }
+
+  // Verify callGeminiGrounded also omits deprecated sampling fields, skips 404 immediately, and retries 429 twice
+  const groundedCalls = [];
+  const groundedRes = await callGeminiGrounded({
+    geminiKey: 'test-key',
+    prompt: 'Grounded query',
+    label: 'TestGrounded',
+    models: expectedModels,
+    retryDelaysMs: [0, 0],
+    fetchFn: async (url, init) => {
+      const body = JSON.parse(init.body);
+      for (const field of forbiddenConfigFields) {
+        if (field in (body.generationConfig || {})) {
+          throw new Error(`Self-test failed: deprecated field "${field}" in grounded generationConfig`);
+        }
+      }
+      groundedCalls.push(url);
+      if (url.includes('gemini-3.5-flash-lite')) return new Response('Not Found', { status: 404 });
+      if (url.includes('gemini-3.6-flash')) return new Response('Rate Limit', { status: 429 });
+      return new Response(
+        JSON.stringify({ candidates: [{ content: { parts: [{ text: '```json\n{"grounded":true}\n```' }] } }] }),
+        { status: 200, headers: { 'content-type': 'application/json' } },
+      );
+    },
+  });
+  if (groundedRes.model !== 'gemini-3.8-flash' || groundedRes.parsed?.grounded !== true || groundedCalls.length !== 5) {
+    throw new Error(`Self-test failed: callGeminiGrounded retry/fallback failed (calls=${groundedCalls.length}, model=${groundedRes.model})`);
+  }
+
+  // Verify staggered concurrency helper enforces limit=2 & staggerMs
+  let activeCount = 0;
+  let maxActiveSeen = 0;
+  const dispatchTimes = [];
+  await runWithConcurrency([1, 2, 3], 2, async () => {
+    dispatchTimes.push(Date.now());
+    activeCount++;
+    if (activeCount > maxActiveSeen) maxActiveSeen = activeCount;
+    await new Promise((r) => setTimeout(r, 20));
+    activeCount--;
+  }, { staggerMs: 40 });
+  if (maxActiveSeen > 2 || dispatchTimes.length !== 3 || dispatchTimes[1] - dispatchTimes[0] < 30) {
+    throw new Error('Self-test failed: runWithConcurrency stagger/limit enforcement failed');
+  }
+
+  console.log(`daily_factory self-test passed: ${mapped.length} daily 1-to-1 quotes + ${bulkPlan.specs.length} bulk quotes (${bulkPlan.bulkArtworkCount} artworks) across 5 pillars, strict voiceScriptTemplate gating, >5KB image cleanup gate, real-MP3 rotation, Gemini 404/503/429 & Cloudflare fallback, and legacy duplicate/_bed.mp3 purge verified.`);
 }
 
 function chunkQuoteSpecs(specs, chunkSize) {
@@ -1954,7 +2121,9 @@ async function main() {
 
   if (!cfAccountId) throw new Error('Missing required environment variable: CF_ACCOUNT_ID');
   if (!cfApiToken) throw new Error('Missing required environment variable: CF_API_TOKEN');
-  if (!geminiKey) throw new Error('Missing required environment variable: GEMINI_API_KEY');
+  if (!geminiKey) {
+    console.warn('GEMINI_API_KEY is not set; callGeminiJson will rely on Cloudflare Workers AI fallback.');
+  }
 
   const isBulk = process.argv.includes('--bulk');
   const endTotalTimer = startTimer('daily_factory_total');
@@ -1971,7 +2140,7 @@ async function main() {
 
   const activeCalendarFestivals = await loadActiveCalendarFestivals(istInfo.dateStr);
   const endRadarTimer = startTimer('daily_gemini_radar');
-  const radarResult = await discoverLiveEventsWithGemini(geminiKey, istInfo, activeCalendarFestivals, recentEntries);
+  const radarResult = await discoverLiveEvents(geminiKey, istInfo, activeCalendarFestivals, recentEntries, { cfAccountId, cfApiToken });
   endRadarTimer();
   const { styleChoice, specs } = buildDailyQuoteSpecs(istInfo, radarResult, recentEntries, { bulk: isBulk });
 
@@ -1988,12 +2157,13 @@ async function main() {
     (async () => {
       const endQuotesTimer = startTimer('daily_gemini_quotes');
       try {
-        return await runWithConcurrency(specChunks, 3, async (chunk, chunkIdx) => {
+        return await runWithConcurrency(specChunks, 2, async (chunk, chunkIdx) => {
           const { parsed } = await callGeminiJson({
             geminiKey,
+            cfAccountId,
+            cfApiToken,
             prompt: buildGeminiQuotesPrompt(istInfo, chunk, radarResult, recentEntries),
             label: isBulk ? `Daily Quotes Generator [${chunkIdx + 1}/${specChunks.length}]` : 'Daily Quotes Generator',
-            temperature: 0.88,
           });
           return Array.isArray(parsed)
             ? parsed
@@ -2002,7 +2172,7 @@ async function main() {
             : Array.isArray(parsed?.items)
             ? parsed.items
             : [];
-        });
+        }, { staggerMs: 1200 });
       } finally {
         endQuotesTimer();
       }

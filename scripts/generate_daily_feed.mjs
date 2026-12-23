@@ -1,9 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { callGeminiJson, resolveGeminiModels } from './lib/shared_utils.mjs';
 
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
-const GEMINI_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.5-flash'];
+const GEMINI_MODELS = resolveGeminiModels();
 const MAX_BUCKET_QUOTES = 150;
 const BASE_SLICE_SIZE = 60;
 const PURGE_API_BASE = 'https://purge.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/';
@@ -87,16 +88,6 @@ function diffDays(fromStr, toStr) {
   return Math.round(ms / 86400000);
 }
 
-function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-function stripJsonFences(raw) {
-  const trimmed = String(raw || '').trim();
-  const fenced = trimmed.match(/^```(?:json)?\s*([\s\S]*?)\s*```$/i);
-  return fenced ? fenced[1].trim() : trimmed;
-}
-
 function normalizePhotoUrl(rawUrl) {
   if (!rawUrl) return null;
   try {
@@ -159,37 +150,15 @@ async function fetchFreshDailyPhotos(accessKey, existingUrls) {
 }
 
 async function callGeminiWithFallback(apiKey, prompt) {
-  let lastError = null;
-  for (const model of GEMINI_MODELS) {
-    for (let attempt = 1; attempt <= 2; attempt++) {
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
-      try {
-        const res = await fetch(url, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: { responseMimeType: 'application/json', temperature: 0.88 },
-          }),
-        });
-        if (!res.ok) {
-          const text = await res.text();
-          lastError = new Error(`${model} HTTP ${res.status}: ${text.slice(0, 180)}`);
-          await sleep(attempt * 2000);
-          continue;
-        }
-        const data = await res.json();
-        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-        const parsed = JSON.parse(stripJsonFences(rawText));
-        const items = Array.isArray(parsed) ? parsed : (Array.isArray(parsed?.quotes) ? parsed.quotes : null);
-        if (items && items.length > 0) return items;
-      } catch (err) {
-        lastError = err;
-      }
-      await sleep(attempt * 1500);
-    }
-  }
-  throw lastError || new Error('Gemini API failed across all models.');
+  const { parsed } = await callGeminiJson({
+    geminiKey: apiKey,
+    prompt,
+    label: 'Daily Feed Generator',
+    models: GEMINI_MODELS,
+  });
+  const items = Array.isArray(parsed) ? parsed : (Array.isArray(parsed?.quotes) ? parsed.quotes : null);
+  if (items && items.length > 0) return items;
+  throw new Error('Gemini API returned empty quotes array.');
 }
 
 function buildIndiaPrompt(today, weekday, dayTheme, activeFestivals) {
@@ -294,9 +263,10 @@ function sortNewestFirst(quotes) {
 }
 
 async function main() {
-  const geminiKey = process.env.GEMINI_API_KEY;
-  if (!geminiKey) {
-    console.error('Missing GEMINI_API_KEY secret.');
+  const geminiKey = (process.env.GEMINI_API_KEY || '').trim();
+  const hasCfFallback = Boolean((process.env.CF_ACCOUNT_ID || '').trim() && (process.env.CF_API_TOKEN || '').trim());
+  if (!geminiKey && !hasCfFallback) {
+    console.error('Missing GEMINI_API_KEY secret (and no Cloudflare Workers AI fallback configured).');
     process.exit(1);
   }
 

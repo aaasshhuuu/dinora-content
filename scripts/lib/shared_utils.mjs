@@ -14,8 +14,40 @@ const execFileAsync = promisify(execFile);
 export const CDN_BASE = 'https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/';
 export const PURGE_BASE = 'https://purge.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/';
 
-export const DEFAULT_GEMINI_MODEL = (process.env.GEMINI_MODEL || 'gemini-4-hydrogen').trim();
-export const GEMINI_MODELS = [...new Set([DEFAULT_GEMINI_MODEL, 'gemini-3.5-flash', 'gemini-2.5-flash'])];
+export const FALLBACK_GEMINI_MODELS = [
+  'gemini-3.5-flash-lite',
+  'gemini-3.6-flash',
+  'gemini-3.8-flash',
+];
+export const GEMINI_RETRY_DELAYS_MS = [3000, 7000];
+export const CLOUDFLARE_TEXT_FALLBACK_MODELS = [
+  '@cf/meta/llama-3.3-70b-instruct-fp8-fast',
+  '@cf/meta/llama-3.1-8b-instruct',
+];
+export const LIVE_INDIA_RSS_FEEDS = [
+  'https://trends.google.com/trending/rss?geo=IN',
+  'https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en',
+];
+
+const DEPRECATED_GEMINI_MODEL_RX = /^gemini-(?:2\.5|2\.0|1\.5)(?:-|$)/i;
+
+export function isDeprecatedGeminiModel(model) {
+  return DEPRECATED_GEMINI_MODEL_RX.test(String(model || '').trim());
+}
+
+export function resolveGeminiModels(envModel = process.env.GEMINI_MODEL) {
+  const candidate = String(envModel || '').trim();
+  if (candidate && !isDeprecatedGeminiModel(candidate)) {
+    return [...new Set([candidate, ...FALLBACK_GEMINI_MODELS])];
+  }
+  if (candidate && isDeprecatedGeminiModel(candidate)) {
+    console.warn(`Ignoring deprecated GEMINI_MODEL "${candidate}"; using ${FALLBACK_GEMINI_MODELS.join(', ')}.`);
+  }
+  return [...FALLBACK_GEMINI_MODELS];
+}
+
+export const DEFAULT_GEMINI_MODEL = resolveGeminiModels()[0];
+export const GEMINI_MODELS = resolveGeminiModels();
 
 export const HISTORY_RETENTION_DAYS = 60;
 export const MIN_VERIFIED_IMAGE_BYTES = 5120;
@@ -58,17 +90,41 @@ export function startTimer(stage) {
 
 /**
  * Runs async `fn(item, index)` across `items` with bounded concurrency while preserving output order.
+ * Optionally enforces a `staggerMs` minimum gap between consecutive task dispatches.
  */
-export async function runWithConcurrency(items, limit, fn) {
+export async function runWithConcurrency(items, limit, fn, options = {}) {
   const list = Array.isArray(items) ? items : Array.from(items || []);
   if (list.length === 0) return [];
+  const staggerMs = Math.max(0, Number(options?.staggerMs) || 0);
   const concurrency = Math.max(1, Math.min(Math.floor(Number(limit) || 1), list.length));
   const results = new Array(list.length);
   let nextIndex = 0;
+  let lastDispatchAt = 0;
+  let gateChain = Promise.resolve();
+
+  async function waitStaggerTurn() {
+    if (staggerMs <= 0) return;
+    const prev = gateChain;
+    let release;
+    gateChain = new Promise((resolve) => {
+      release = resolve;
+    });
+    await prev;
+    try {
+      if (lastDispatchAt > 0) {
+        const waitMs = lastDispatchAt + staggerMs - Date.now();
+        if (waitMs > 0) await sleep(waitMs);
+      }
+      lastDispatchAt = Date.now();
+    } finally {
+      release();
+    }
+  }
 
   async function worker() {
     while (nextIndex < list.length) {
       const idx = nextIndex++;
+      await waitStaggerTurn();
       results[idx] = await fn(list[idx], idx);
     }
   }
@@ -269,6 +325,303 @@ export async function fetchWithRetry(url, options = {}, label, maxAttempts = 4) 
   throw lastErr;
 }
 
+function sanitizeGeminiModelList(models) {
+  const raw = Array.isArray(models) && models.length > 0 ? models : resolveGeminiModels();
+  const clean = raw
+    .map((m) => String(m || '').trim())
+    .filter((m) => m && !isDeprecatedGeminiModel(m));
+  return clean.length > 0 ? [...new Set(clean)] : [...FALLBACK_GEMINI_MODELS];
+}
+
+function decodeXmlEntities(str) {
+  return String(str || '')
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&(apos|#0*39|#x0*27);/gi, "'")
+    .replace(/&#(\d+);/g, (_, dec) => {
+      const code = Number(dec);
+      return Number.isFinite(code) && code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : '';
+    })
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => {
+      const code = Number.parseInt(hex, 16);
+      return Number.isFinite(code) && code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : '';
+    })
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+const BOILERPLATE_RSS_TITLES = new Set([
+  'daily search trends',
+  'top stories - google news',
+  'google news',
+  'google trends',
+  'recent searches',
+]);
+
+function cleanRssTitle(raw) {
+  const stripped = String(raw || '')
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/gi, '$1')
+    .replace(/<!\[CDATA\[/gi, '')
+    .replace(/\]\]>/g, '');
+  return decodeXmlEntities(stripped);
+}
+
+/**
+ * Extracts clean `<title>` headlines from an RSS/Atom XML payload, stripping CDATA and boilerplate.
+ */
+export function extractRssTitles(xmlText) {
+  const xml = String(xmlText || '');
+  if (!xml.trim()) return [];
+  const itemTitles = [];
+  const itemRx = /<item\b[^>]*>([\s\S]*?)<\/item>/gi;
+  const singleTitleRx = /<title(?:\s[^>]*)?>([\s\S]*?)<\/title>/i;
+  let itemMatch;
+  while ((itemMatch = itemRx.exec(xml)) !== null) {
+    const tMatch = singleTitleRx.exec(itemMatch[1]);
+    if (!tMatch) continue;
+    const cleaned = cleanRssTitle(tMatch[1]);
+    if (!cleaned || cleaned.length < 3 || BOILERPLATE_RSS_TITLES.has(cleaned.toLowerCase())) continue;
+    itemTitles.push(cleaned);
+  }
+  if (itemTitles.length > 0) return itemTitles;
+
+  const fallbackTitles = [];
+  const allTitlesRx = /<title(?:\s[^>]*)?>([\s\S]*?)<\/title>/gi;
+  let titleMatch;
+  while ((titleMatch = allTitlesRx.exec(xml)) !== null) {
+    const cleaned = cleanRssTitle(titleMatch[1]);
+    if (!cleaned || cleaned.length < 3 || BOILERPLATE_RSS_TITLES.has(cleaned.toLowerCase())) continue;
+    fallbackTitles.push(cleaned);
+  }
+  return fallbackTitles;
+}
+
+/**
+ * Fetches current India trends & news headlines from free public RSS feeds (10s timeout),
+ * returning up to 20 clean deduplicated headlines or `[]` gracefully if unreachable.
+ */
+export async function fetchLiveIndiaHeadlines({
+  fetchFn = fetch,
+  timeoutMs = 10000,
+  maxHeadlines = 20,
+  urls = LIVE_INDIA_RSS_FEEDS,
+} = {}) {
+  try {
+    const feedLists = await Promise.all(
+      (Array.isArray(urls) ? urls : LIVE_INDIA_RSS_FEEDS).map(async (url) => {
+        try {
+          const res = await fetchFn(url, {
+            method: 'GET',
+            headers: {
+              'User-Agent': 'DinoraContentFactory/2.0 (https://github.com/aaasshhuuu/dinora-content)',
+              Accept: 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
+            },
+            signal: AbortSignal.timeout(timeoutMs),
+          });
+          if (!res.ok) {
+            console.warn(`RSS feed returned HTTP ${res.status}: ${url}`);
+            return [];
+          }
+          const xml = await res.text();
+          return extractRssTitles(xml);
+        } catch (err) {
+          console.warn(`RSS feed unreachable (${url}): ${String(err?.message || err).slice(0, 120)}`);
+          return [];
+        }
+      }),
+    );
+
+    const combined = [];
+    const seen = new Set();
+    const maxLen = Math.max(0, ...feedLists.map((list) => list.length));
+    for (let i = 0; i < maxLen && combined.length < maxHeadlines; i++) {
+      for (const list of feedLists) {
+        if (i >= list.length) continue;
+        const title = list[i];
+        const key = normalizeTextKey(title);
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        combined.push(title);
+        if (combined.length >= maxHeadlines) break;
+      }
+    }
+    return combined;
+  } catch (err) {
+    console.warn(`fetchLiveIndiaHeadlines failed gracefully: ${String(err?.message || err).slice(0, 120)}`);
+    return [];
+  }
+}
+
+function extractGeminiCandidateText(data) {
+  const parts = data?.candidates?.[0]?.content?.parts || [];
+  const nonThought = parts
+    .filter((p) => typeof p?.text === 'string' && !p.thought)
+    .map((p) => p.text)
+    .join('\n');
+  return nonThought || parts.map((p) => p?.text || '').join('\n');
+}
+
+function computeJitteredRetryWait(baseDelayMs) {
+  const base = Math.max(0, Number(baseDelayMs) || 0);
+  if (base === 0) return 0;
+  const maxJitter = Math.min(800, Math.round(base * 0.15));
+  return base + Math.floor(Math.random() * (maxJitter + 1));
+}
+
+async function executeGeminiModelChain({
+  geminiKey,
+  models,
+  label,
+  buildBody,
+  parseData,
+  fetchFn = fetch,
+  timeoutMs = 30000,
+  retryDelaysMs = GEMINI_RETRY_DELAYS_MS,
+}) {
+  const modelList = sanitizeGeminiModelList(models);
+  const delays = Array.isArray(retryDelaysMs) ? retryDelaysMs : GEMINI_RETRY_DELAYS_MS;
+  const maxRetries = delays.length;
+  let lastErr = null;
+
+  for (const model of modelList) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`;
+    for (let attempt = 0; attempt <= maxRetries; attempt++) {
+      try {
+        const res = await fetchFn(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: AbortSignal.timeout(timeoutMs),
+          body: JSON.stringify(buildBody(model)),
+        });
+
+        if (!res.ok) {
+          const errBody = await res.text().catch(() => '');
+          const err = new Error(`${label} [${model}] HTTP ${res.status}: ${errBody.slice(0, 260)}`);
+          err.status = res.status;
+          lastErr = err;
+
+          if (res.status === 404) {
+            console.warn(`${label} model "${model}" unavailable (HTTP 404); skipping immediately to next fallback.`);
+            break;
+          }
+          if (res.status === 400 || res.status === 401 || res.status === 403) {
+            console.warn(`${label} model "${model}" rejected request (HTTP ${res.status}); trying next fallback.`);
+            break;
+          }
+          if ((res.status === 503 || res.status === 429 || isRetryableStatus(res.status)) && attempt < maxRetries) {
+            const waitMs = computeJitteredRetryWait(delays[attempt]);
+            console.warn(`${label} [${model}] HTTP ${res.status}; retrying in ${waitMs}ms (retry ${attempt + 1}/${maxRetries}).`);
+            await sleep(waitMs);
+            continue;
+          }
+          console.warn(`${label} [${model}] failed with HTTP ${res.status} after ${attempt + 1} attempt(s); advancing to next fallback.`);
+          break;
+        }
+
+        const data = await res.json();
+        return await parseData(data, model);
+      } catch (err) {
+        lastErr = err;
+        const msg = String(err?.message || err);
+        if (err?.status === 404 || err?.status === 400 || err?.status === 401 || err?.status === 403 || msg.includes('HTTP 404') || msg.includes('HTTP 400')) {
+          break;
+        }
+        if (attempt < maxRetries) {
+          const waitMs = computeJitteredRetryWait(delays[attempt]);
+          console.warn(`${label} [${model}] attempt ${attempt + 1}/${maxRetries + 1} failed (${msg.slice(0, 160)}); retrying in ${waitMs}ms.`);
+          await sleep(waitMs);
+        } else {
+          console.warn(`${label} [${model}] failed after ${maxRetries + 1} attempts (${msg.slice(0, 140)}); advancing to next fallback.`);
+        }
+      }
+    }
+  }
+
+  const finalErr = lastErr || new Error(`${label} failed across all configured Gemini models.`);
+  throw finalErr;
+}
+
+/**
+ * Emergency Cloudflare Workers AI JSON fallback when all Gemini models are unavailable.
+ */
+export async function callCloudflareWorkersAiJson({
+  cfAccountId,
+  cfApiToken,
+  prompt,
+  label = 'Cloudflare Text AI',
+  models = CLOUDFLARE_TEXT_FALLBACK_MODELS,
+  fetchFn = fetch,
+}) {
+  let lastErr = null;
+  for (const cfModel of models) {
+    const endpoint = `https://api.cloudflare.com/client/v4/accounts/${cfAccountId}/ai/run/${cfModel}`;
+    try {
+      const res = await fetchWithRetry(
+        endpoint,
+        {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${cfApiToken}`,
+            'Content-Type': 'application/json',
+          },
+          timeoutMs: 45000,
+          fetchFn,
+          body: JSON.stringify({
+            messages: [
+              {
+                role: 'system',
+                content: 'You are a strict JSON generator. Return ONLY valid JSON matching the requested schema (either a JSON array or a JSON object). Output nothing else—no markdown code fences and no commentary.',
+              },
+              {
+                role: 'user',
+                content: prompt,
+              },
+            ],
+            max_tokens: 4096,
+          }),
+        },
+        `${label} [CF ${cfModel}]`,
+        2,
+      );
+
+      const data = await res.json();
+      if (data?.success === false) {
+        throw new Error(`${label} [CF ${cfModel}] API error: ${JSON.stringify(data.errors || data).slice(0, 220)}`);
+      }
+      const rawCandidate =
+        data?.result?.response ??
+        data?.result?.choices?.[0]?.message?.content ??
+        data?.choices?.[0]?.message?.content ??
+        data?.response;
+
+      let parsed = null;
+      if (rawCandidate && typeof rawCandidate === 'object') {
+        parsed = rawCandidate;
+      } else if (typeof rawCandidate === 'string' && rawCandidate.trim()) {
+        try {
+          parsed = JSON.parse(stripJsonFences(rawCandidate));
+        } catch {
+          parsed = extractJsonFromGroundedText(rawCandidate);
+        }
+      }
+
+      if (!parsed || typeof parsed !== 'object') {
+        throw new Error(`${label} [CF ${cfModel}] returned non-JSON response.`);
+      }
+
+      console.warn(`${label}: Gemini models unavailable; succeeded via Cloudflare Workers AI fallback (${cfModel}).`);
+      return { model: `cloudflare:${cfModel}`, parsed };
+    } catch (err) {
+      lastErr = err;
+      console.warn(`${label} Cloudflare fallback [${cfModel}] failed (${String(err?.message || err).slice(0, 140)}).`);
+    }
+  }
+  throw lastErr || new Error(`${label} failed across all Cloudflare Workers AI fallback models.`);
+}
+
 /**
  * Calls Gemini with Google Search grounding enabled and NO responseMimeType,
  * extracting structured JSON safely from the grounded text response.
@@ -277,115 +630,107 @@ export async function callGeminiGrounded({
   geminiKey,
   prompt,
   label = 'Gemini Search',
-  temperature = 0.2,
-  models = GEMINI_MODELS,
+  models,
+  fetchFn = fetch,
+  retryDelaysMs = GEMINI_RETRY_DELAYS_MS,
 }) {
-  let lastErr = null;
-  for (const model of models) {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`;
-    try {
-      const res = await fetchWithRetry(
-        endpoint,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          timeoutMs: 30000,
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            tools: [{ google_search: {} }],
-            generationConfig: { temperature },
-          }),
-        },
-        `${label} [${model}]`,
-        2,
-      );
-      const data = await res.json();
-      const parts = data?.candidates?.[0]?.content?.parts || [];
-      const textParts = parts
-        .filter((p) => typeof p?.text === 'string' && !p.thought)
-        .map((p) => p.text)
-        .join('\n');
-      const rawText = textParts || parts.map((p) => p?.text || '').join('\n');
-      const extracted = extractJsonFromGroundedText(rawText);
-      if (extracted && typeof extracted === 'object') {
-        console.log(`${label} succeeded with "${model}" (Google Search grounding).`);
-        return { model, parsed: extracted, rawText };
-      }
-      lastErr = new Error(`${label} [${model}] returned non-JSON text.`);
-      console.warn(`${label} [${model}] returned non-JSON text; trying fallback.`);
-    } catch (err) {
-      lastErr = err;
-      console.warn(`${label} [${model}] failed (${String(err.message || err).slice(0, 140)}).`);
-    }
+  if (!geminiKey) {
+    return { model: null, parsed: null, rawText: '', error: new Error(`${label} missing GEMINI_API_KEY`) };
   }
-  return { model: null, parsed: null, rawText: '', error: lastErr };
+  try {
+    return await executeGeminiModelChain({
+      geminiKey,
+      models,
+      label,
+      fetchFn,
+      retryDelaysMs,
+      buildBody: () => ({
+        contents: [{ parts: [{ text: prompt }] }],
+        tools: [{ google_search: {} }],
+      }),
+      parseData: (data, model) => {
+        const rawText = extractGeminiCandidateText(data);
+        const extracted = extractJsonFromGroundedText(rawText);
+        if (extracted && typeof extracted === 'object') {
+          console.log(`${label} succeeded with "${model}" (Google Search grounding).`);
+          return { model, parsed: extracted, rawText };
+        }
+        throw new Error(`${label} [${model}] returned non-JSON text.`);
+      },
+    });
+  } catch (err) {
+    return { model: null, parsed: null, rawText: '', error: err };
+  }
 }
 
 /**
- * Calls Gemini expecting a JSON payload (responseMimeType: application/json) with model fallback.
+ * Calls Gemini expecting a JSON payload (responseMimeType: application/json) with model fallback,
+ * 404 immediate skip, 503/429 jittered backoff (3s, 7s), and Cloudflare Workers AI emergency fallback.
  */
 export async function callGeminiJson({
   geminiKey,
   prompt,
   label = 'Gemini JSON',
-  temperature = 0.88,
-  models = GEMINI_MODELS,
+  models,
+  cfAccountId = (process.env.CF_ACCOUNT_ID || '').trim(),
+  cfApiToken = (process.env.CF_API_TOKEN || '').trim(),
+  fetchFn = fetch,
+  retryDelaysMs = GEMINI_RETRY_DELAYS_MS,
 }) {
-  let lastErr = null;
-  for (const model of models) {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${geminiKey}`;
-    for (let attempt = 1; attempt <= 4; attempt++) {
-      try {
-        const res = await fetchWithRetry(
-          endpoint,
-          {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            timeoutMs: 30000,
-            body: JSON.stringify({
-              contents: [{ parts: [{ text: prompt }] }],
-              generationConfig: {
-                responseMimeType: 'application/json',
-                temperature,
-              },
-            }),
+  let geminiErr = null;
+  if (geminiKey) {
+    try {
+      return await executeGeminiModelChain({
+        geminiKey,
+        models,
+        label,
+        fetchFn,
+        retryDelaysMs,
+        buildBody: () => ({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: {
+            responseMimeType: 'application/json',
           },
-          `${label} [${model}]`,
-          1,
-        );
-        const data = await res.json();
-        const parts = data?.candidates?.[0]?.content?.parts || [];
-        const rawText =
-          parts.filter((p) => typeof p?.text === 'string' && !p.thought).map((p) => p.text).join('\n') ||
-          parts[0]?.text ||
-          '';
-        if (!rawText) throw new Error(`${label} [${model}] returned empty candidate text.`);
-        let parsed = null;
-        try {
-          parsed = JSON.parse(stripJsonFences(rawText));
-        } catch {
-          parsed = extractJsonFromGroundedText(rawText);
-        }
-        if (!parsed || typeof parsed !== 'object') {
-          throw new Error(`${label} [${model}] returned invalid JSON.`);
-        }
-        return { model, parsed };
-      } catch (err) {
-        lastErr = err;
-        const msg = err.message || '';
-        if (msg.includes('HTTP 404') || msg.includes('HTTP 400')) {
-          console.warn(`${label} model "${model}" unavailable (${msg.slice(0, 120)}); trying next fallback.`);
-          break;
-        }
-        if (attempt < 4) {
-          const waitMs = 2000 * Math.pow(2, attempt - 1) + Math.floor(Math.random() * 500);
-          console.warn(`${label} [${model}] attempt ${attempt} failed: ${msg.slice(0, 160)}; retrying in ${waitMs}ms`);
-          await sleep(waitMs);
-        }
-      }
+        }),
+        parseData: (data, model) => {
+          const rawText = extractGeminiCandidateText(data);
+          if (!rawText) throw new Error(`${label} [${model}] returned empty candidate text.`);
+          let parsed = null;
+          try {
+            parsed = JSON.parse(stripJsonFences(rawText));
+          } catch {
+            parsed = extractJsonFromGroundedText(rawText);
+          }
+          if (!parsed || typeof parsed !== 'object') {
+            throw new Error(`${label} [${model}] returned invalid JSON.`);
+          }
+          return { model, parsed };
+        },
+      });
+    } catch (err) {
+      geminiErr = err;
+    }
+  } else {
+    geminiErr = new Error(`${label} missing GEMINI_API_KEY.`);
+  }
+
+  if (cfAccountId && cfApiToken) {
+    try {
+      return await callCloudflareWorkersAiJson({
+        cfAccountId,
+        cfApiToken,
+        prompt,
+        label,
+        fetchFn,
+      });
+    } catch (cfErr) {
+      throw new Error(
+        `${label} failed across all Gemini models (${geminiErr?.message || 'unknown'}) and Cloudflare Workers AI fallback (${cfErr?.message || 'unknown'}).`,
+      );
     }
   }
-  throw lastErr || new Error(`${label} failed across all configured models.`);
+
+  throw geminiErr || new Error(`${label} failed across all configured models.`);
 }
 
 let cachedFfmpegAvailable = null;
