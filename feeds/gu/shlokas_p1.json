@@ -4,11 +4,28 @@
   "section": "shlokas",
   "page": 1,
   "pageSize": 200,
-  "totalItems": 300,
+  "totalItems": 301,
   "totalPages": 2,
   "hasMore": true,
-  "updatedAt": "2026-12-25T13:04:22.650Z",
+  "updatedAt": "2026-12-25T22:25:07.904Z",
   "items": [
+    {
+      "id": "shloka_gu_upanishad_e106345fe7",
+      "shlokCategory": "upanishad",
+      "category": "upanishad",
+      "shlokText": "अहं ब्रह्म अस्मि।",
+      "sourceRef": "બૃહદારણ્યકોપનિષદ ૧.૪.૧૦",
+      "meaning": "આ મહાવક્ય જીવાત્મા અને પરમાત્માની અભિન્નતા દર્શાવે છે કે આત્મા અને પરબ્રહ્મ એક જ છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "upanishad",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_gu_bhagavad_gita_11ddda5e5c",
       "shlokCategory": "bhagavad_gita",
@@ -3388,23 +3405,6 @@
       "publishDate": "2026-12-23",
       "tags": [
         "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_gu_sub_alasyam",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "आलस्यं हि मनुष्याणां शरीरस्थो महान् रिपुः।\nनास्त्युद्यमसमो बन्धुः कृत्वा यं नावसीदति॥",
-      "sourceRef": "ભર્તૃહરિ નીતિશતક ૮૬",
-      "meaning": "આળસ જ મનુષ્યના શરીરમાં વસતો સૌથી મોટો શત્રુ છે, અને મહેનત જેવો કોઈ મિત્ર નથી જે કરીને માણસ ક્યારેય નિરાશ થતો નથી.",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-23",
-      "tags": [
-        "subhashitani",
         "sanskrit",
         "shloka"
       ]
