@@ -4,11 +4,623 @@
   "section": "shlokas",
   "page": 1,
   "pageSize": 200,
-  "totalItems": 831,
+  "totalItems": 867,
   "totalPages": 5,
   "hasMore": true,
-  "updatedAt": "2026-12-26T12:19:41.703Z",
+  "updatedAt": "2026-12-26T21:21:37.047Z",
   "items": [
+    {
+      "id": "shloka_hi_bhagavad_gita_e230b57307",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे। गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः॥",
+      "sourceRef": "भगवद्गीता २.११",
+      "meaning": "भगवान श्रीकृष्ण अर्जुन से बोले कि तू शोक न करने योग्य मनुष्यों के लिए शोक करता है और ज्ञानियों जैसी बातें कहता है। परंतु जिनके प्राण चले गए हैं और जिनके प्राण नहीं गए हैं, उनके लिए पंडितजन शोक नहीं करते।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_bhagavad_gita_14e25079a8",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "ध्यायतो विषयन्पुंसः सङ्गस्तेषूपजायते। सङ्गात्संभयते कामः कामात्क्रोधोऽभिजायते॥",
+      "sourceRef": "भगवद्गीता २.६२",
+      "meaning": "विषयों का चिंतन करने वाले पुरुष की उन विषयों में आसक्ति हो जाती है। आसक्ति से उन विषयों की कामना उत्पन्न होती है और कामना में विघ्न आने से क्रोध उत्पन्न होता है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_bhagavad_gita_a005f88610",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः। सर्वथा वर्तमानोऽपि स योगी मयि वर्तते॥",
+      "sourceRef": "भगवद्गीता ६.३१",
+      "meaning": "जो पुरुष संपूर्ण भूतों में स्थित मुझ परमात्मा को एकरूप से भजता है, वह सब प्रकार से वर्तता हुआ भी मुझमें ही निवास करता है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_3d0e7b039b",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "माता च काविता पिता च सहोदरः। भ्राता च कुलजः स्वजनों बान्धवाश्च कुलप्रिया॥",
+      "sourceRef": "चाणक्य नीति १.१",
+      "meaning": "आचार्य चाणक्य कहते हैं कि धर्म, अर्थ, काम और मोक्ष के विषयों में माता, पिता, भाई, सगे संबंधी और स्वजन सभी अपने-अपने कर्मों के अनुसार प्राणी का साथ देते हैं।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122700_3fda_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_ea287f2e72",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "कोऽतिभारः समर्थानां किं दूरं व्यवसायिनाम्। कः विदेशी सुविद्यानां कः प्रियः प्रियवादिनाम्॥",
+      "sourceRef": "चाणक्य नीति ५.१",
+      "meaning": "सामर्थ्यवान लोगों के लिए कोई भी कार्य भारस्वरूप नहीं होता, उद्यमी लोगों के लिए कोई भी स्थान दूर नहीं होता, विद्वानों के लिए कोई देश विदेश नहीं होता और मीठा बोलने वालों के लिए कोई पराया नहीं होता।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_7218aab4db",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "यथा चतुभिः कनकं परीक्ष्यते निघर्षणच्छेदनतापताडनैः। तथा चतुभिः पुरुषः परीक्ष्यते त्यागेन शीलेन गुणेन कर्मणा॥",
+      "sourceRef": "चाणक्य नीति ७.१",
+      "meaning": "जिस प्रकार सोने को घिसने, काटने, तपाने और पीटने - इन चार तरीकों से परखा जाता है, उसी प्रकार मनुष्य की परीक्षा उसके त्याग, शील, गुण और कर्म से की जाती है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_e973ff6c29",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "आलस्यं हि मनुष्याणां शरीरस्थो महाशरिपुः। नास्त्युद्यमसमों बन्धुः कृत्वा यं नावसीदति॥",
+      "sourceRef": "चाणक्य नीति ९.१",
+      "meaning": "आलस्य मनुष्य के शरीर में रहने वाला सबसे बड़ा शत्रु है। परिश्रम या उद्यम के समान दूसरा कोई सच्चा मित्र नहीं है, क्योंकि परिश्रम करने वाला कभी दुखी नहीं होता।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122700_3fda_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_86d3636d03",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "न कश्चिद्कस्यचित्मित्रं न कश्चिद्कस्यचितरिपुः। व्यवहारात्कुमित्राणि जायन्ते रिपवस्तथा॥",
+      "sourceRef": "चाणक्य नीति १०.१",
+      "meaning": "संसार में जन्मजात न कोई किसी का मित्र होता है और न ही शत्रु। आपसी व्यवहार और आचरण से ही लोग मित्र या शत्रु बनते हैं।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_09df1e62c8",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीर्दैवेन देयमिति का पुरुषः वदन्ति। दैव प्रहत्य कुरु पौरुषमात्मशक्त्या यत्ने कृते यदि न सिध्यति कोऽत्र दोषः॥",
+      "sourceRef": "पंचतन्त्र - मित्रलाभ",
+      "meaning": "उद्यमी और सिंह के समान पराक्रमी पुरुष को ही लक्ष्मी प्राप्त होती है। कायर लोग ही भाग्य का सहारा लेते हैं। अपनी पूरी शक्ति से पुरुषार्थ करो, यदि फिर भी सफलता न मिले तो कोई दोष नहीं है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_e169e14327",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "अलोलुपता शौचं दयानिस्पृहताऽऽर्जम्। आचारात्लभते ह्येतद्ब्राह्मण्यं न च गोत्रतः॥",
+      "sourceRef": "महाभारत - वनपर्व",
+      "meaning": "लोभ का अभाव, पवित्रता, दया, निष्प्रभता और सरलता - ये सभी आचरण से प्राप्त होते हैं, केवल किसी उच्च कुल या गोत्र में जन्म लेने मात्र से कोई श्रेष्ठ नहीं बनता।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_a4eb34a3b0",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "सा विद्या या विमुक्तये मुक्तये भक्तियोगस्य साधनम्। संसारसारनाशाय सा विद्या ज्ञानमुच्यते॥",
+      "sourceRef": "विष्णु पुराण",
+      "meaning": "विद्या वही है जो मुक्ति दिलाए, जो भगवान की भक्ति का साधन बने और जो भवसागर के बंधनों को नष्ट करे। उसी को सच्चा ज्ञान कहा गया है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_4714cb5859",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "सन्तोषत्रयमेवेत्येषु पुरुषस्य भूषणम्। दानं भोगो यशः कीर्तिः शीलं च सत्यमार्जवम्॥",
+      "sourceRef": "भर्तृहरि नीतिशतकम्",
+      "meaning": "दान करना, उपभोग करना, यश और कीर्ति फैलाना, शीलवान होना, तथा सत्य और सरलता का आचरण करना - ये ही मनुष्य के जीवन के सच्चे आभूषण हैं।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_4f5c268e2a",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "यथा दृष्टिस्तथा सृष्टिः जैसी भावना वैसी सिद्धि। मन एव मनुष्याणां कारणं बन्धमोक्षयोः॥",
+      "sourceRef": "अमृतबिन्दूपनिषद्",
+      "meaning": "मनुष्य की जैसी दृष्टि होती है, उसे वैसी ही सृष्टि दिखाई देती है। मनुष्य के बंधन और मोक्ष का एकमात्र कारण उसका अपना मन ही है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_bd66c3d625",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "अहिंसा परमो धर्मः धर्मस्तहिंसा तथैव च। सत्यं ब्रूयात्परं ब्रूयादद्रोहः सर्वभूतेषु॥",
+      "sourceRef": "महाभारत - अनुशासन पर्व",
+      "meaning": "अहिंसा सबसे बड़ा धर्म है। सत्य बोलना और किसी भी प्राणी मात्र से द्वेष याद्रोह न करना ही श्रेष्ठ आचरण है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_cf8e639720",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "आपदामाहर्तारं दातारं सर्वसम्पदाम्। लोकाभिरामं श्री रामं भूयो भूयो नमाम्यहम्॥",
+      "sourceRef": "वाल्मीकि रामायण",
+      "meaning": "समस्त आपदाओं का नाश करने वाले, सभी प्रकार की संपदाओं को प्रदान करने वाले, संसार को प्रिय लगने वाले भगवान श्रीराम को मैं बार-बार नमस्कार करता हूँ।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_236bd5466c",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "शरीरमाद्यं खलु धर्मसाधनम्। तस्मात्सर्वप्रयत्नेन शरीरं परिपालयेत्॥",
+      "sourceRef": "कुमारसंभवम् - कालिदास",
+      "meaning": "निसंदेह यह शरीर ही धर्म को साधने का पहला साधन है। इसलिए मनुष्य को पूरी सावधानी और प्रयत्न के साथ अपने शरीर की रक्षा व स्वास्थ्य का ध्यान रखना चाहिए।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_92095e45c5",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "यतो धर्मस्ततो जयः। यतः कृष्णस्ततो जयः। सर्वत्र जयमाप्नोति यस्य देवो जनार्दनः॥",
+      "sourceRef": "महाभारत - भीष्म पर्व",
+      "meaning": "जहाँ धर्म है, वहीं विजय है। जहाँ भगवान श्रीकृष्ण हैं, वहीं विजय है। जिस मनुष्य के रक्षक भगवान जनार्दन हैं, वह सभी जगह विजय को प्राप्त करता है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_92e2521525",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "श्रद्धया सत्यमाप्नोति श्रद्धया विन्दते श्रियम्। श्रद्धया देवलोकं च प्रप्नोति मानवः॥",
+      "sourceRef": "तैत्तिरीय ब्राह्मण",
+      "meaning": "श्रद्धा के बल पर ही मनुष्य सत्य को प्राप्त करता है, श्रद्धा से ही वह ऐश्वर्य और लक्ष्मी को पाता है, और श्रद्धा के ही माध्यम से वह दिव्य लोकों को प्राप्त होता है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_015e6891b5",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "माता च निर्माता च गुरुश्चैव च पिता। पञ्चैते प्रकृता राज्ञां सर्वे मान्या यथाक्रमम्॥",
+      "sourceRef": "चाणक्य नीति १.२",
+      "meaning": "माता, निर्माता (पालनकर्ता), गुरु और पिता- ये पाँचों हमारे जीवन के निर्माता और पूजनीय हैं। राजाओं और श्रेष्ठ पुरुषों द्वारा ये सभी यथाक्रम आदर के योग्य माने गए हैं।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_47efebc170",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "रौद्रे चित्ते स्थितो धर्मः सत्यं शौचं दया क्षमा। एतानि पञ्च पात्राणि न चैव हि दुरात्मनम्॥",
+      "sourceRef": "चाणक्य नीति २.२",
+      "meaning": "शांत और पवित्र चित्त में ही धर्म, सत्य, पवित्रता, दया और क्षमा निवास करती हैं। ये पांचों गुण दुरात्मा या पापी व्यक्ति के हृदय में कभी टिक नहीं सकते।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_bdd21da5f6",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "यस्मिन् देशे न सम्मानो न वृत्तिर्न च बान्धवाः। न च विद्यागमः कश्चित् तं देशं परिवर्जयेत्॥",
+      "sourceRef": "चाणक्य नीति ४.१",
+      "meaning": "जिस देश या स्थान पर आपका सम्मान न हो, आजीविका का साधन न मिले, कोई सगे-सम्बन्धी न हों और जहाँ ज्ञान प्राप्त करने का अवसर न हो, उस स्थान को तुरंत छोड़ देना चाहिए।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_7e486b6978",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "मूर्खस्य पञ्च चिह्नानि गर्वो दुर्वचनं तथा। क्रोधश्च दृढवादश्च परवाक्येष्वनादरः॥",
+      "sourceRef": "चाणक्य नीति ५.१",
+      "meaning": "मूर्ख व्यक्ति की पाँच प्रमुख विशेषताएँ होती हैं- अहंकार, कड़वा बोलना, अत्यधिक क्रोध करना, बिना तर्क के अपनी बात पर अड़े रहना और दूसरों के वचनों का अनादर करना।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_94500515af",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "सुखार्थं चेत्यते विद्या नासुखार्थस्य कुत्रचित्। सुखार्थी वा त्यजेद्विद्यां विद्यार्थी वा त्यजेत्सुखम्॥",
+      "sourceRef": "चाणक्य नीति ६.१",
+      "meaning": "विद्या हमेशा सुख प्राप्त करने के लिए ही अर्जन की जाती है, दुःखी रहने के लिए नहीं। इसलिए सुख चाहने वाले को विद्या का त्याग कर देना चाहिए और विद्या चाहने वाले को भौतिक सुखों का त्याग करना पड़ता है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_893f538c02",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "आलस्या हि मनुष्याणां शरीरस्थो महान् रिपुः। नास्त्युद्यमसमः बन्धुः कृत्वा यं नावसीदति॥",
+      "sourceRef": "चाणक्य नीति ७.१",
+      "meaning": "आलस्य ही मनुष्य के शरीर में रहने वाला उसका सबसे बड़ा शत्रु है। परिश्रम के समान दूसरा कोई मित्र नहीं है, क्योंकि परिश्रम करने वाला मनुष्य कभी दुःखी नहीं होता।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_ef9ec061de",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "अनभ्यासें विषं विद्या अजीर्णे भोजनं विषम्। दुरिद्धे च विषं गोष्ठी वृद्धस्य तरुणी विषम्॥",
+      "sourceRef": "चाणक्य नीति ८.१",
+      "meaning": "अभ्यास के बिना विद्या विष के समान हो जाती है, अपच होने पर भोजन विष बन जाता है, दरिद्रता में संगोष्ठी और वृद्ध व्यक्ति के लिए युवा स्त्री विष के समान हानिकारक होती है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_01830185d2",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "अलोलोभो न हि दारिद्र्यं नास्ति पातकं निष्कपटम्। मौनं च कलहो नास्ति नास्ति जाग्रतो भयम्॥",
+      "sourceRef": "चाणक्य नीति १०.१",
+      "meaning": "लालच न हो तो दरिद्रता नहीं रहती, छल-कपट न हो तो पाप नहीं रहता, मौन रहने से कलक नहीं होता और जागृत रहने वाले (सावधान रहने वाले) व्यक्ति को कोई भय नहीं होता।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_1bb9487e3e",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "आयुषः क्षणएकोऽपि न लभ्यः स्वर्णकोटिभिः। स चेनीनीयते व्यर्थं का हानिरत परम्॥",
+      "sourceRef": "चाणक्य नीति ११.१",
+      "meaning": "जीवन का एक क्षण भी करोड़ों स्वर्ण मुद्राओं से वापस खरीदा नहीं जा सकता। यदि वह क्षण व्यर्थ में चला जाए, तो इससे बढ़कर बड़ी हानि और क्या हो सकती है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122700_3fda_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_2c9b945fec",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "माता शत्रुः पिता वैरी येन बालॊ न पाठितः। न शोभते सभामध्ये हंसमध्ये बको यथा॥",
+      "sourceRef": "चाणक्य नीति १२.१",
+      "meaning": "वे माता-पिता शत्रु के समान हैं जिन्होंने अपने बच्चे को शिक्षित नहीं किया। अनपढ़ व्यक्ति विद्वानों की सभा में वैसे ही शोभा नहीं देता जैसे हंसों के बीच बगुला शोभा नहीं पाता।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_chanakya_neeti_cc17d6b285",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "ललाटलिखिता रेखा परिमार्टुं न शक्यते। यथा हि तद्भवत्येव तद्बुद्धिः क्रियते जनैः॥",
+      "sourceRef": "चाणक्य नीति १३.१",
+      "meaning": "भाग्य के ललाट पर जो रेखाएँ लिख दी गई हैं, उन्हें कोई नहीं मिटा सकता। जैसी होनी होती है, वैसी ही बुद्धि मनुष्यों की हो जाती है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_74f37b612c",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीर्दैवेन देयमिति कापुरुषः वदन्ति। दैव निहत्य कुरु पौरुषमात्मशक्त्या यत्ने कृते यदि न सिध्यति कोऽत्र दोषः॥",
+      "sourceRef": "हितोपदेशः",
+      "meaning": "परिश्रमी और सिंह के समान पराक्रमी पुरुष को ही लक्ष्मी (सफलता) प्राप्त होती है। 'यह भाग्य से मिलेगा' ऐसा कायर लोग कहते हैं। अपने पुरुषार्थ से भाग्य को पराजित कर प्रयास करें, यदि फिर भी सिद्धि न मिले तो इसमें आपका कोई दोष नहीं।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122700_3fda_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_dc08b4b206",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "वृक्षाः फलान्विताः भूमौ नतं भवति फलं सदै। गुणिनां लक्षणं चैव नम्रता सर्वदा भवेत्॥",
+      "sourceRef": "सुभाषितरत्नभाण्डागारम्",
+      "meaning": "फलदार वृक्ष हमेशा झुक जाते हैं, इसी प्रकार गुणवान और विद्वान मनुष्य भी हमेशा नम्र स्वभाव वाले होते हैं, क्योंकि नम्रता ही सज्जनों का वास्तविक आभूषण है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_388d4d092c",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "सन्तोषत्रयमेवात्र सुखानां परमं पदम्। सन्तोषो अमृततुल्यानां तृप्तिः परमसुखप्रदा॥",
+      "sourceRef": "भर्तृहरि नीतिशतकम्",
+      "meaning": "मनुष्य के जीवन में संतोष ही सबसे बड़ा सुख है। संतोष अमृत के समान है जो तृप्ति प्रदान करता है और सभी प्रकार के सांसारिक दुखों से मुक्ति दिलाता है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_125f3cd3c5",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "आपत्सु मित्रं जानीयाद् युद्धे शूरं धने शुचिम्। भार्या क्षीणेषु वित्तेषु व्यसनेषु च बान्धवान्॥",
+      "sourceRef": "चाणक्य नीति / सुभाषितम्",
+      "meaning": "संकट के समय सच्चे मित्र की पहचान होती है, युद्ध में शूरवीर की, धन के लेन-देन में पवित्रता की, धन नष्ट होने पर पत्नी की और विपत्ति के समय सगे-सम्बन्धियों की परीक्षा होती है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_2d5830edc7",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "अक्रोधेन जयेत्क्रोधमसाधुं साधुना जयेत्। जयेत्कदर्यं दानेन जयेत्सत्येन चाऽनृतम्॥",
+      "sourceRef": "महाभारत, विदुर नीति",
+      "meaning": "क्रोध को शांत स्वभाव (अक्रोध) से जीतना चाहिए, दुष्ट व्यक्ति को सज्जनता से जीतना चाहिए, कंजूस को दान देकर जीतना चाहिए और असत्य को हमेशा सत्य बोलकर जीतना चाहिए।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_subhashitani_ab7e60eac9",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "परोक्षे कार्यहन्तारं प्रत्यक्षप्रियभाषिणम्। वर्जयेत् तादृशं मित्रं विषकुंभं पयोमुखम्॥",
+      "sourceRef": "हितोपदेशः",
+      "meaning": "जो मित्र पीठ पीछे आपके काम बिगाड़ दे और सामने मीठी-मीठी बातें करे, ऐसे धोखेबाज मित्र को तुरंत त्याग देना चाहिए। वह उस विष के घड़े के समान है जिसके ऊपर दूध लगा होता है।",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_hi_ramayan_404143d216",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "सियाराम मय सब जग जानी",
+      "sourceRef": "श्रीरामचरितमानस - बालकांड",
+      "meaning": "भगवान राम की महिमा का वर्णन",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_hi_bhagavad_gita_8372ee0f57",
       "shlokCategory": "bhagavad_gita",
@@ -2793,618 +3405,6 @@
       "publishDate": "2026-12-26",
       "tags": [
         "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_ramayan_1e0ffb369c",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "प्रभुहि बिलोकि प्रफुल्लित गाता। हरषि कहि कर जोरि कृपाता॥",
-      "sourceRef": "श्रीरामचरितमानस - अरण्यकांड",
-      "meaning": "भगवान प्रभु श्रीराम के दर्शन करके भक्त का शरीर आनंद से प्रफुल्लित हो उठता है। वह हर्षित होकर हाथ जोड़कर परम कृपा की वंदना करता है और कृतार्थ होता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_ramayan_7d793b9911",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "बरसा ऋतु प्रगटाई जिमि अंजन। प्रगट भए सुचिता जनु रंजन॥",
-      "sourceRef": "श्रीरामचरितमानस - किष्किंधाकांड",
-      "meaning": "वर्षा ऋतु इस प्रकार प्रकट हुई है जैसे काजल की रेखा। यह सज्जनों के हृदयों को प्रसन्न करने वाली और प्रकृति में नवजीवन का संचार करने वाली होती है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_ramayan_2cdf1b94fe",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "कपिपति किष्किंधा गयउ राम चरन चितु लाव। मिले सकल कपि बानर परम उमंग बढ़ाय॥",
-      "sourceRef": "श्रीरामचरितमानस - किष्किंधाकांड",
-      "meaning": "वानर राज सुग्रीव किष्किंधा वापस लौटे और उनका चित्त श्रीराम के चरणों में लगा रहा। सभी वानर अत्यंत उमंग और उत्साह के साथ प्रभु सेवा में जुट गए।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_ramayan_7fc77bd9b6",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "तरु बर ब्याधि बिषम निसिचर सन। राम प्रताप जासु उर पावन॥",
-      "sourceRef": "श्रीरामचरितमानस - सुंदरकांड",
-      "meaning": "जो मनुष्य भगवान श्रीराम के पवित्र प्रताप को अपने हृदय में बसाए रखता है, वह बड़े से बड़े विषम राक्षसी संकटों और संसार रूपी वृक्ष की व्याधियों को पार कर लेता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_ramayan_0a908ebe59",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "निसिचर निकर दलन बल भारी। चलेउ हनुमान हृदयँ उपकारी॥",
-      "sourceRef": "श्रीरामचरितमानस - सुंदरकांड",
-      "meaning": "राक्षसों के समूह का नाश करने के लिए भारी बल वाले हनुमान जी हृदय में प्रभु उपकार का स्मरण करते हुए लंका की ओर प्रस्थान करते हैं और सफलता प्राप्त करते हैं।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_ramayan_e576a4824d",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "निसिचर निचय पुंज जनु ज्वाला। ब्यापि रही लंका तेहि काला॥",
-      "sourceRef": "श्रीरामचरितमानस - लंकाकांड",
-      "meaning": "राक्षसों का समूह उस समय ऐसा प्रतीत हो रहा था मानो प्रलय की कोई अग्नि की ज्वाला हो, जो उस काल में पूरी लंका नगरी में चारों तरफ व्याप्त हो रही थी।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_ramayan_334f053433",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "राम प्रताप जसु जग बिजयी। सुर नर मुनि सब अनुगामी भयी॥",
-      "sourceRef": "श्रीरामचरितमानस - लंकाकांड",
-      "meaning": "भगवान श्रीराम का प्रताप और यश इस संपूर्ण जगत में विजयी है। देवता, मनुष्य और मुनिगण सभी उनके उस दिव्य यश के अनुगामी और भक्त बन जाते हैं।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_ramayan_b9db1350af",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "राज्य करै रघुनाथ जब बिस्व विजय करि आए। भए प्रफुल्लित सब जन आनंद मंगल गाये॥",
-      "sourceRef": "श्रीरामचरितमानस - उत्तरकांड",
-      "meaning": "जब भगवान रघुनाथ विश्व विजय करके अयोध्या लौटे और राज्य संभाला, तब सभी नगरवासी प्रफुल्लित हो गए और उन्होंने आनंद के मंगल गीत गाए।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_shiv_hanuman_mantra_4b87f042f7",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "ॐ नमः शिवाय शंभवे च मयोभवे च नमः शंकराय च मस्कराय च नमः शिवाय च शिवतराय च॥",
-      "sourceRef": "रुद्राष्टकम् / यजुर्वेद",
-      "meaning": "भगवान शिव को नमस्कार है जो शंभु (कल्याण रूप) हैं, मयोभव (सुखदाता) हैं, शंकर (मंगलकर्ता) हैं और जो समस्त चराचर जगत के परम शिव तथा शिवतर स्वरूप हैं।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_shiv_hanuman_mantra_37d0cfcb6c",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "प्रभु मुद्रिका मेलि मुख माहीं। जलधि लांघि गए अचरज नाहीं॥",
-      "sourceRef": "हनुमान चालीसा",
-      "meaning": "प्रभु श्रीराम की मुद्रिका को अपने मुख में रखकर हनुमान जी ने समुद्र को लांघ लिया, इसमें कोई आश्चर्य की बात नहीं है क्योंकि वे भक्तों के हर असंभव कार्य को संभव करते हैं।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_shiv_hanuman_mantra_3ccb007892",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "जटा कटाह संभ्रम भ्रमन्निलिम्पनिर्झरी विलोलवीचिवल्लरी विराजमानमूर्धनि॥",
-      "sourceRef": "शिव तांडव स्तोत्रम्",
-      "meaning": "भगवान शिव की जटाओं के उस सुंदर कटाव से भ्रमित होकर बहने वाली गंगा जी की चंचल लहरों की लताएँ जिनके मस्तक पर शोभायमान हैं, ऐसे तांडव करने वाले शिव की जय हो।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_shiv_hanuman_mantra_9676359882",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "गजाननं भूतगणादि सेवितं कपित्थजम्बूफलचारुहक्षणम्। उमासुतं शोकविनाशकारणं नमामि विघ्नेश्वरपादपंकजम्॥",
-      "sourceRef": "गणेश पंचरत्नम",
-      "meaning": "जो गज के मुख वाले हैं, भूतगणों द्वारा सेवित हैं, कैथ और जामुन फल के प्रेमी हैं, माता उमा के पुत्र हैं और सभी शोकों का नाश करने वाले हैं, उन विघ्ननाशक गणेश के चरणकमलों को मैं प्रणाम करता हूँ।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_shiv_hanuman_mantra_c11c35f402",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं विश्वाधारं गगनसदृशं मेघवर्ण शुभांगम्। लक्ष्मीकान्तं कमलमनयं योगिभिर्ध्यानगम्यं वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्॥",
-      "sourceRef": "विष्णु ध्यान मन्त्र",
-      "meaning": "जिनका शांत आकार है, जो शेषनाग की शैया पर सोते हैं, जिनकी नाभि में कमल है, जो देवताओं के ईश्वर और संपूर्ण जगत के आधार हैं, उन विष्णु को मैं नमस्कार करता हूँ जो संसार के भय को हरने वाले हैं।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_shiv_hanuman_mantra_5ab96c396c",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "भजे प्रलंभबाहुमब्जनेत्रमद्भुतं प्रभुं जगद्गुरुं सदा सुशान्तमक्षरं निरंजनम्। भवापहं भवाभितप्तमानसानां जनाश्रयं च देशिकं समर्चयामि दैवतम्॥",
-      "sourceRef": "श्री राम रक्षा स्तोत्रम्",
-      "meaning": "मैं लंबी भुजाओं वाले, कमल नयन वाले, अद्भुत प्रभु, जगद्गुरु, सदैव शांत, अक्षर, निरंजन, संसार के संतापों को हरने वाले और शरणागत जनों के आश्रयरूप देवता का हमेशा पूजन करता हूँ।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_shiv_hanuman_mantra_952c800c86",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "आदित्यस्य नमस्कारं कुर्वन्ति दिने दिने। आयुः प्रज्ञा बलं वीर्यं तेजस् तेषां च जायते॥",
-      "sourceRef": "सूर्य स्तुति / पुराण",
-      "meaning": "जो मनुष्य प्रतिदिन सूर्यदेव को नमस्कार करते हैं, उनकी आयु, प्रज्ञा (बुद्धि), बल, वीर्य और आंतरिक तेज सदा बढ़ता रहता है। सूर्य उपासना आरोग्य और ऊर्जा का मूल स्त्रोत है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_upanishad_d933ce3c9e",
-      "shlokCategory": "upanishad",
-      "category": "upanishad",
-      "shlokText": "केनेषितं पतति प्रेषितं मनः कः प्राणः प्रथमः प्रयुक्तः। केनेषितां वाचमिमां वदन्ति चक्षुः श्रोत्रं क उ देवो युनक्ति॥",
-      "sourceRef": "केनोपनिषद् १.१",
-      "meaning": "किसकी प्रेरणा से यह मन अपने विषय की ओर प्रेषित होता है? कौन सा प्रथम प्राण इसे नियुक्त करता है? किसकी प्रेरणा से लोग इस वाणी को बोलते हैं? कौन देवता आँख और कान को नियुक्त करता है?",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "upanishad",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_upanishad_f7252b23c7",
-      "shlokCategory": "upanishad",
-      "category": "upanishad",
-      "shlokText": "नायमात्मा प्रवचनीन लभ्यो न मेधया न बहुना श्रुतेन। यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूं स्वाम्॥",
-      "sourceRef": "माण्डूक्योपनिषद् / मुण्डकोपनिषद् ३.२.३",
-      "meaning": "यह परमात्मा न तो अत्यधिक वचनों से, न बुद्धि से और न ही बहुत सुनने से प्राप्त होता है। यह आत्मा जिसे चुनता है, उसी को प्राप्त होता है और वह आत्मा自身の वास्तविक रूप को प्रकट करता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "upanishad",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_upanishad_8e071b1436",
-      "shlokCategory": "upanishad",
-      "category": "upanishad",
-      "shlokText": "सत्यं ज्ञानमनन्तं ब्रह्म यो वेद निहितं गुहायां परमे व्योमन्। सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा विपश्चिता॥",
-      "sourceRef": "तैत्तिरीयोपनिषद् २.१.1",
-      "meaning": "जो ब्रह्म सत्य, ज्ञान और अनंतस्वरूप है तथा जो परम आकाश रूपी बुद्धि की गुफा में निहित है, वह ज्ञानी पुरुष उस सर्वज्ञ ब्रह्म के साथ सभी कामनाओं का एक साथ अनुभव करता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "upanishad",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_upanishad_2b4b55e4a6",
-      "shlokCategory": "upanishad",
-      "category": "upanishad",
-      "shlokText": "तद्विजानीत तमेवैकं जानथ आत्मानमन्या वाचो विमुञ्चथ। अमृतस्यैष सेतुः॥",
-      "sourceRef": "मुण्डकोपनिषद् २.२.५",
-      "meaning": "तुम उसी एक अद्वितीय आत्मा को जानो और अन्य सब प्रकार की वाणी या बातों को छोड़ दो। यह आत्मा ही अमरता (मोक्ष) को प्राप्त करने का एकमात्र सेतु है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "upanishad",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_d97e6fdaa5",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "अनेकसंशयोच्छेदि परोक्षार्थस्य दर्शकम। सर्वस्य लोचनं शास्त्रं यस्य नास्तीत्यन्ध एव सः॥",
-      "sourceRef": "चाणक्य नीति ३.१५",
-      "meaning": "शास्त्र अनेक प्रकार के संशयों को दूर करने वाला और परोक्ष अर्थ को दिखाने वाला है। शास्त्र ही सबका नेत्र है, और जिसके पास शास्त्रज्ञान नहीं है, वह अंधा ही है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_dbbb826cb3",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "दुर्जनस्य च सर्पस्य वरं सर्पो न दुर्जनः। सर्पो दंशति काले च दुर्जनस्तु पदे पदे॥",
-      "sourceRef": "चाणक्य नीति २.४",
-      "meaning": "सर्प और दुर्जन में से सर्प ही श्रेष्ठ है, दुर्जन नहीं क्योंकि सर्प तो कभी-कभार ही डंसता है, परंतु दुर्जन व्यक्ति तो जीवन में पग-पग पर हानि पहुँचाता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_879e2c0209",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "उद्योगे नास्ति दारिद्र्यं जपो नास्ति पातकम्। मौने च कलह नास्ति नास्ति जाग्रतो भयम्॥",
-      "sourceRef": "चाणक्य नीति ५.६",
-      "meaning": "परिश्रम करने वाले को दरिद्रता नहीं रहती, ईश्वर का जप करने से पाप नहीं रहता, मौन रहने से कलह नहीं होती और जागृत रहने वाले को कोई भय नहीं होता।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_9d1e967836",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति जन्तवः। तस्माद् वक्तव्यं वचने का दरिद्रता॥",
-      "sourceRef": "चाणक्य नीति ३.१८",
-      "meaning": "प्रिय और मीठे वचन बोलने से सभी जीव प्रसन्न होते हैं। इसलिए मनुष्य को हमेशा प्रिय ही बोलना चाहिए, ऐसे वचने में कंजूसी या दरिद्रता कैसी? अर्थात् मीठा बोलने में धन खर्च नहीं होता।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_109a8a4653",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "यथा च धेनुवत्सेषु तिष्ठत्येव पयोनिधिः। तथा च भक्तिभावेषु सुप्रसन्नो जनार्दनः॥",
-      "sourceRef": "चाणक्य नीति ७.१",
-      "meaning": "जैसे गाय के बछड़े के प्रति उसके भीतर दूध भरा रहता है, वैसे ही सच्चे भक्त के प्रति भगवान जनार्दन सदैव प्रसन्न और कृपालु रहते हैं।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_8b0a89307b",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "सुखार्थं सर्वभूतानां माता च पिता च गुरुः। यदाप्नोति सुखं तस्य स एव हि सुखी जनः॥",
-      "sourceRef": "चाणक्य नीति ८.५",
-      "meaning": "माता, पिता और गुरु सभी प्राणियों के कल्याण और सुख की कामना करते हैं। जो व्यक्ति दूसरों को सुख पहुँचाता है, वास्तव में वही सच्चा सुखी मनुष्य कहलाता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_9054cdb47f",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "पुस्तकेषु हि या विद्या परहस्तगतं धनम्। कार्यकाले समुत्पन्ने न सा विद्या न तद्धनम्॥",
-      "sourceRef": "चाणक्य नीति १०.९",
-      "meaning": "पुस्तकों में बंद विद्या और दूसरे के हाथ में गया हुआ धन - ये दोनों ही आवश्यकता पड़ने पर किसी काम नहीं आते। विद्या अभ्यास में और धन अपने पास होने पर ही उपयोगी है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_1a4830816a",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "अनभ्यासे विषं विद्या अजीर्णे भोजनं विषम्। दलिद्रस्य विषं गोष्ठी वृद्धस्य तरुणी विषम्॥",
-      "sourceRef": "चाणक्य नीति १०.१२",
-      "meaning": "अभ्यास न करने पर विद्या विष बन जाती है, अपच होने पर भोजन विष बन जाता है, गरीब के लिए सभा या गोष्ठी विष है और वृद्ध व्यक्ति के लिए युवा पत्नी विष के समान कष्टदायी होती है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_01d33d9e7b",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "दारिद्र्यनाशकं दानं शीलमव्याधिनाशनम्। अशानं नाशकं दुःखं मतिमूर्खत्वनाशनम्॥",
-      "sourceRef": "चाणक्य नीति ११.३",
-      "meaning": "दान करने से दरिद्रता दूर होती है, अच्छा शील या आचरण रोगों का नाश करता है, ज्ञान दुखों को मिटाता है और विवेक मनुष्य की मूर्खता को समाप्त करता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_199e4fa00b",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "यस्य स्नेहस्तस्य भयं स्नेहो दुःखस्य भाजनम्। स्नेहमूलानि दुःखानि तानि त्यक्त्वा वसेत्सुखम्॥",
-      "sourceRef": "चाणक्य नीति १२.१",
-      "meaning": "जिसके मन में किसी के प्रति अत्यधिक मोह या स्नेह होता है, उसे हमेशा भय रहता है। स्नेह ही दुःख का मुख्य कारण है। मोह-स्नेह का त्याग करके ही मनुष्य सुखपूर्वक रह सकता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_f44a46548c",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "न कश्चित्कस्यचिन्मित्रं न कश्चित्कस्यचित्रिपुः। व्यवहारात्प्रजायन्ते मित्राणि रिपवस्तथा॥",
-      "sourceRef": "चाणक्य नीति १३.१",
-      "meaning": "संसार में कोई भी किसी का जन्मजात मित्र या शत्रु नहीं होता। आपसी व्यवहार, आचरण और वाणी के कारण ही लोग मित्र या शत्रु बनते हैं।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_8cf0004026",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "अलोलुपता च शौचं च दया चास्पृहयिता। आस्तिक्यं च सुशीलता च लक्षणं धर्मपद्धतेः॥",
-      "sourceRef": "चाणक्य नीति १४.५",
-      "meaning": "लोभ का अभाव, पवित्रता, दया, पराई वस्तु की इच्छा न रखना, ईश्वर पर श्रद्धा और उत्तम शील - ये सभी आचरण धर्म के सच्चे मार्ग और लक्षण हैं।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_chanakya_neeti_2cc8a128b6",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "गुणाः पूज्यन्ते न च रूपमर्थं विद्या च पूज्यते न कुलं च। सर्वत्र पूज्यते विद्या न तु देशे न च कुले॥",
-      "sourceRef": "चाणक्य नीति १७.२०",
-      "meaning": "संसार में मनुष्य के गुण पूजे जाते हैं, उसका रूप नहीं। उसकी विद्या और ज्ञान का आदर होता है, कुल का नहीं। विद्या की पूजा हर देश और हर स्थान पर होती है, केवल अपने देश में नहीं।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_subhashitani_e68d9bdf79",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "सत्यं ब्रूयात्प्रियं ब्रूयात् न ब्रूयात्सत्यमप्रियम्। प्रियं च नानृतं ब्रूयादेष धर्मः सनातनः॥",
-      "sourceRef": "मनुस्मृति ४.१३८",
-      "meaning": "मनुष्य को हमेशा सत्य बोलना चाहिए और प्रिय भी बोलना चाहिए। कभी ऐसा सत्य नहीं बोलना चाहिए जो दूसरों को अप्रिय लगे। इसी प्रकार अप्रिय लगने वाला झूठ भी नहीं बोलना चाहिए, यही सनातन धर्म है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_subhashitani_4aee2d0e73",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "वरं एको गुणी पुत्रो न च मूर्खशतानि अपि। एकश्चंद्रस्तमो हन्ति न च तारागणोऽपि च॥",
-      "sourceRef": "चाणक्य नीति / सुभाषितरत्नभाण्डागार",
-      "meaning": "सैकड़ों मूर्ख पुत्रों की अपेक्षा एक ही गुणी पुत्र श्रेष्ठ है। जिस प्रकार अकेला चंद्रमा ही अंधकार को नष्ट कर देता है, वैसा कार्य तारों का समूह मिलकर भी नहीं कर सकता।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_subhashitani_d4c7960341",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "परिश्रमो हि कर्तव्यो भाग्यं नाम वदन्ति ते। आत्मनः पौरुषेणैव सर्वं साध्यं भवेदिह॥",
-      "sourceRef": "हितोपदेश",
-      "meaning": "मनुष्य को हमेशा परिश्रम करना चाहिए, केवल भाग्य के भरोसे नहीं बैठना चाहिए। अपने खुद के पुरुषार्थ और कर्म से ही इस संसार में सब कुछ प्राप्त किया जा सकता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_hi_subhashitani_0ad5a41404",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "शरीरमाद्यं खलु धर्मसाधनम्।",
-      "sourceRef": "कालिदास कुमारसंभवम् ५.३३",
-      "meaning": "यह शरीर ही वास्तव में मनुष्य का सबसे पहला और मुख्य साधन है जिसके माध्यम से धर्म, अर्थ, काम और मोक्ष रूपी पुरुषार्थ को सिद्ध किया जा सकता है।",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "subhashitani",
         "sanskrit",
         "shloka"
       ]
