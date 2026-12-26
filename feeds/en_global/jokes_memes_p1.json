@@ -4,11 +4,910 @@
   "section": "jokes_memes",
   "page": 1,
   "pageSize": 200,
-  "totalItems": 456,
+  "totalItems": 502,
   "totalPages": 3,
   "hasMore": true,
-  "updatedAt": "2026-12-26T03:51:40.113Z",
+  "updatedAt": "2026-12-26T12:18:51.933Z",
   "items": [
+    {
+      "id": "joke_en_global_dry_wit_1bbc9e038a",
+      "format": "joke",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "My doctor told me to reduce my sodium intake.\nSo I must immediately stop taking everything people say with a grain of salt.",
+      "setup": "My doctor told me to reduce my sodium intake.",
+      "punchline": "So I must immediately stop taking everything people say with a grain of salt.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_008.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_008.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_adulting_life_58c0f78987",
+      "format": "joke",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "My favorite part of adulthood is wandering down grocery aisles.\nDebating if luxury olive oil is the key to finally turning my life around.",
+      "setup": "My favorite part of adulthood is wandering down grocery aisles.",
+      "punchline": "Debating if luxury olive oil is the key to finally turning my life around.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122600_2160_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122600_2160_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_work_tech_memes_79311adebc",
+      "format": "joke",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "Joining a virtual meeting three minutes early with your video on.\nSitting in excruciating silence while making intense eye contact with your own reflection.",
+      "setup": "Joining a virtual meeting three minutes early with your video on.",
+      "punchline": "Sitting in excruciating silence while making intense eye contact with your own reflection.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_punchy_oneliners_db723db1a8",
+      "format": "joke",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "I tried to catch some fog earlier today.\nI mist.",
+      "setup": "I tried to catch some fog earlier today.",
+      "punchline": "I mist.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_002.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_002.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_dry_wit_e7d8add2ce",
+      "format": "meme",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "Signing away your entire digital soul for local radar updates\nCongratulations, you have legally surrendered your firstborn child to a weather app.",
+      "setup": "Accepting the user agreement terms after reading zero lines of text",
+      "punchline": "Congratulations, you have legally surrendered your firstborn child to a weather app.",
+      "topCaption": "Signing away your entire digital soul for local radar updates",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_adulting_life_6b9623a314",
+      "format": "meme",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "Booking routine health checks as a busy adult\nAnd the receptionist asks if three years from now on a Tuesday works for you.",
+      "setup": "When you finally schedule that long-overdue dental appointment",
+      "punchline": "And the receptionist asks if three years from now on a Tuesday works for you.",
+      "topCaption": "Booking routine health checks as a busy adult",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_work_tech_memes_0576b4b38e",
+      "format": "meme",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "Modern corporate asynchronous communication at its finest\nInstead of a three-page corporate epic filled with unnecessary bullet points.",
+      "setup": "When someone sends an email that could easily have been a single sentence",
+      "punchline": "Instead of a three-page corporate epic filled with unnecessary bullet points.",
+      "topCaption": "Modern corporate asynchronous communication at its finest",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_punchy_oneliners_5fdef1fa4e",
+      "format": "meme",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "Cardio motivation levels in the modern era\nOnly if a pack of ferocious wolves is directly pursuing my sluggish soul.",
+      "setup": "When someone asks if you have ever considered running a marathon",
+      "punchline": "Only if a pack of ferocious wolves is directly pursuing my sluggish soul.",
+      "topCaption": "Cardio motivation levels in the modern era",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122606_6dbf_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122606_6dbf_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_dry_wit_1811354fcc",
+      "format": "joke",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "Parallel parking on a crowded street when traffic is stacking up behind you.\nNothing tests human grace quite like twenty strangers silently judging your geometric failure.",
+      "setup": "Parallel parking on a crowded street when traffic is stacking up behind you.",
+      "punchline": "Nothing tests human grace quite like twenty strangers silently judging your geometric failure.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_005.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_005.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_adulting_life_f32ba68021",
+      "format": "joke",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "Turning down social plans because you value your precious peace and quiet.\nThen immediately lying in the dark wondering why nobody invited you anywhere.",
+      "setup": "Turning down social plans because you value your precious peace and quiet.",
+      "punchline": "Then immediately lying in the dark wondering why nobody invited you anywhere.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_work_tech_memes_169b1ab0f6",
+      "format": "joke",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "Updating software on your work laptop right before a crucial presentation.\nWatching the progress bar freeze indefinitely at 99 percent pure panic.",
+      "setup": "Updating software on your work laptop right before a crucial presentation.",
+      "punchline": "Watching the progress bar freeze indefinitely at 99 percent pure panic.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_015.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_015.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_punchy_oneliners_e79fef7b29",
+      "format": "joke",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "I told my spouse they were drawing their eyebrows way too high.\nThey looked surprised.",
+      "setup": "I told my spouse they were drawing their eyebrows way too high.",
+      "punchline": "They looked surprised.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122506_98b6_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122506_98b6_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_dry_wit_251baea65e",
+      "format": "meme",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "Peak productivity through aesthetic plastic storage\nNow you just have an expensive container holding your messy disarray.",
+      "setup": "Buying an expensive organizing container to fix your cluttered life",
+      "punchline": "Now you just have an expensive container holding your messy disarray.",
+      "topCaption": "Peak productivity through aesthetic plastic storage",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122418_0d29_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122418_0d29_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_adulting_life_0b7cbb2f64",
+      "format": "meme",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "The Monday morning monetary reality check\nA gentle financial reminder that iced coffee was not, in fact, a wise investment.",
+      "setup": "Checking your bank account balance right after the weekend concludes",
+      "punchline": "A gentle financial reminder that iced coffee was not, in fact, a wise investment.",
+      "topCaption": "The Monday morning monetary reality check",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_work_tech_memes_78ac1cfcc0",
+      "format": "meme",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "The timeless troubleshooting ritual\nAnd miraculously, the ancient digital spirits accept your reboot offering.",
+      "setup": "When the IT department suggests turning your computer off and on again",
+      "punchline": "And miraculously, the ancient digital spirits accept your reboot offering.",
+      "topCaption": "The timeless troubleshooting ritual",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122612_e608_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122612_e608_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_punchy_oneliners_faabb4cd06",
+      "format": "meme",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "The sudden collapse of personal dignity\nAnd end up tripping over a completely flat stretch of pavement.",
+      "setup": "When you try to act mysterious and aloof in public",
+      "punchline": "And end up tripping over a completely flat stretch of pavement.",
+      "topCaption": "The sudden collapse of personal dignity",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_dry_wit_888d916ea9",
+      "format": "joke",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "Someone asks if I am having a productive morning.\nI successfully moved a mug from my desk to the kitchen sink, so practically a pioneer.",
+      "setup": "Someone asks if I am having a productive morning.",
+      "punchline": "I successfully moved a mug from my desk to the kitchen sink, so practically a pioneer.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122518_89cd_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122518_89cd_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_adulting_life_d81adb9e57",
+      "format": "joke",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "Attempting to fold fitted sheets properly according to internet tutorials.\nConceding defeat and rolling the fabric monster into a tragic fabric burrito.",
+      "setup": "Attempting to fold fitted sheets properly according to internet tutorials.",
+      "punchline": "Conceding defeat and rolling the fabric monster into a tragic fabric burrito.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_013.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_013.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_work_tech_memes_1aef1c040f",
+      "format": "joke",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "Writing 'per my previous email' to a colleague who refused to read.\nThe sophisticated corporate equivalent of unleashing digital fury.",
+      "setup": "Writing 'per my previous email' to a colleague who refused to read.",
+      "punchline": "The sophisticated corporate equivalent of unleashing digital fury.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_016.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_016.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_punchy_oneliners_ea37e09318",
+      "format": "joke",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "Parallel lines have so much in common.\nIt’s a shame they’ll never actually meet.",
+      "setup": "Parallel lines have so much in common.",
+      "punchline": "It’s a shame they’ll never actually meet.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_005.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_005.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_dry_wit_973484f4bc",
+      "format": "meme",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "The great culinary financial illusion\nAnd accidentally spend forty-eight dollars on specialty spices you will use exactly once.",
+      "setup": "When you try to save money by cooking at home instead of dining out",
+      "punchline": "And accidentally spend forty-eight dollars on specialty spices you will use exactly once.",
+      "topCaption": "The great culinary financial illusion",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122600_2160_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122600_2160_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_adulting_life_6e45fb7362",
+      "format": "meme",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "The grand illusion of early bedtime discipline\nStaring at the ceiling at 3 AM calculating how many hours of rest you missed.",
+      "setup": "Deciding to go to bed early to fix your chronically ruined sleep schedule",
+      "punchline": "Staring at the ceiling at 3 AM calculating how many hours of rest you missed.",
+      "topCaption": "The grand illusion of early bedtime discipline",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_003.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_003.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_work_tech_memes_456aa6341b",
+      "format": "meme",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "The weekend deployment avoidance strategy\nDeciding the server room is someone else's problem until Monday morning.",
+      "setup": "Finding a bug in your production code on a Friday afternoon",
+      "punchline": "Deciding the server room is someone else's problem until Monday morning.",
+      "topCaption": "The weekend deployment avoidance strategy",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_011.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_011.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_punchy_oneliners_0a59a928c6",
+      "format": "meme",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "The early morning productivity myth\nAnd embrace the grind before the sun even remembers why it exists.",
+      "setup": "When your motivational speaker friend tells you to wake up at 5 AM",
+      "punchline": "And embrace the grind before the sun even remembers why it exists.",
+      "topCaption": "The early morning productivity myth",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122418_0d29_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122418_0d29_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_dry_wit_d0b3dde807",
+      "format": "joke",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "I put my phone on airplane mode expecting it to sprout wings.\nTechnically it is flying, just straight into my couch cushions.",
+      "setup": "I put my phone on airplane mode expecting it to sprout wings.",
+      "punchline": "Technically it is flying, just straight into my couch cushions.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_adulting_life_cb8569fb9e",
+      "format": "joke",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "Paying utility bills every single month like clockwork.\nThanking inanimate objects like water heaters for consenting to keep me warm.",
+      "setup": "Paying utility bills every single month like clockwork.",
+      "punchline": "Thanking inanimate objects like water heaters for consenting to keep me warm.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_work_tech_memes_0f74e71979",
+      "format": "joke",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "Attending a workshop on synergy and cross-functional alignment.\nLeaving with zero new knowledge and three promotional pens.",
+      "setup": "Attending a workshop on synergy and cross-functional alignment.",
+      "punchline": "Leaving with zero new knowledge and three promotional pens.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_punchy_oneliners_02ff0afe93",
+      "format": "meme",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "External calmness versus internal chaos\nWhile your internal monologue screams in absolute panic.",
+      "setup": "Trying to maintain a sophisticated poker face during an awkward conversation",
+      "punchline": "While your internal monologue screams in absolute panic.",
+      "topCaption": "External calmness versus internal chaos",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122600_2160_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122600_2160_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_dry_wit_9aa81f3b64",
+      "format": "meme",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "Engineering genius meets absolute spatial confusion\nBuilding a futuristic sculpture that somehow resembles a medieval torture device.",
+      "setup": "Trying to assemble flat-pack furniture without looking at the manual",
+      "punchline": "Building a futuristic sculpture that somehow resembles a medieval torture device.",
+      "topCaption": "Engineering genius meets absolute spatial confusion",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122518_89cd_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122518_89cd_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_adulting_life_dbf85c420c",
+      "format": "meme",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "Good intentions meeting vegetable mortality\nAnd watch them slowly transform into a mysterious science experiment in the crisper drawer.",
+      "setup": "When you buy healthy vegetables with grand culinary ambitions",
+      "punchline": "And watch them slowly transform into a mysterious science experiment in the crisper drawer.",
+      "topCaption": "Good intentions meeting vegetable mortality",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_006.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_006.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_work_tech_memes_6572413de0",
+      "format": "meme",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "Maximum security meeting maximum user frustration\nAnd you still accidentally type it wrong on the third consecutive attempt.",
+      "setup": "When your password requires lowercase, uppercase, numbers, and ancient runes",
+      "punchline": "And you still accidentally type it wrong on the third consecutive attempt.",
+      "topCaption": "Maximum security meeting maximum user frustration",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_008.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_008.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_punchy_oneliners_8a4f97ece5",
+      "format": "joke",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "I told my wife she was drawing her makeup too dramatic.\nShe looked shocked.",
+      "setup": "I told my wife she was drawing her makeup too dramatic.",
+      "punchline": "She looked shocked.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_006.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_006.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_dry_wit_d3445eb232",
+      "format": "joke",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "Walking into a hardware store for a single screw and walking out three hours later.\nNow the proud owner of a pneumatic nail gun and zero screws.",
+      "setup": "Walking into a hardware store for a single screw and walking out three hours later.",
+      "punchline": "Now the proud owner of a pneumatic nail gun and zero screws.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_adulting_life_4ce8c08d7b",
+      "format": "joke",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "The exhilarating thrill of checking the mail box every afternoon.\nOnly to discover another envelope reminding you that bills exist.",
+      "setup": "The exhilarating thrill of checking the mail box every afternoon.",
+      "punchline": "Only to discover another envelope reminding you that bills exist.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_work_tech_memes_9295a97b02",
+      "format": "joke",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "Explaining to a relative what your job in the tech industry actually entails.\nWatching their eyes glaze over after the word 'cloud' is mentioned.",
+      "setup": "Explaining to a relative what your job in the tech industry actually entails.",
+      "punchline": "Watching their eyes glaze over after the word 'cloud' is mentioned.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_003.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_003.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_punchy_oneliners_791cce82fb",
+      "format": "meme",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "Urban navigation triumphs\nAnd plunge your sneaker directly into the deepest abyss of mud.",
+      "setup": "When you try to look cool while stepping over a puddle on the sidewalk",
+      "punchline": "And plunge your sneaker directly into the deepest abyss of mud.",
+      "topCaption": "Urban navigation triumphs",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_dry_wit_04f784db27",
+      "format": "meme",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "Weekend renovation expectations versus reality\nAnd realize your walls are made of sheer hope and crumbling drywall.",
+      "setup": "When you attempt a DIY home improvement project from an online tutorial",
+      "punchline": "And realize your walls are made of sheer hope and crumbling drywall.",
+      "topCaption": "Weekend renovation expectations versus reality",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_adulting_life_45de8a740a",
+      "format": "meme",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "The harsh math of strict personal budgeting\nAnd instantly realize those exact luxuries were the only things keeping you sane.",
+      "setup": "When you try to save money by cutting out all small daily luxuries",
+      "punchline": "And instantly realize those exact luxuries were the only things keeping you sane.",
+      "topCaption": "The harsh math of strict personal budgeting",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_013.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_013.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_work_tech_memes_f44463e4a9",
+      "format": "meme",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "The ultimate corporate nightmare scenario\nAnd watch five hundred colleagues witness your casual Friday reply.",
+      "setup": "When you accidentally hit 'Reply All' on a company-wide email chain",
+      "punchline": "And watch five hundred colleagues witness your casual Friday reply.",
+      "topCaption": "The ultimate corporate nightmare scenario",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_punchy_oneliners_790fe28b39",
+      "format": "meme",
+      "jokeCategory": "punchy_oneliners",
+      "category": "punchy_oneliners",
+      "text": "Physics applied to daily office conversations\nWhich is why some people appear bright until you hear them speak.",
+      "setup": "Light travels faster than sound.",
+      "punchline": "Which is why some people appear bright until you hear them speak.",
+      "topCaption": "Physics applied to daily office conversations",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_002.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_002.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "punchy_oneliners",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_dry_wit_6e034da26b",
+      "format": "meme",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "The exact moment motivation leaves the body\nAnd your phone battery drops to one percent.",
+      "setup": "When you finally decide to get your life together",
+      "punchline": "And your phone battery drops to one percent.",
+      "topCaption": "The exact moment motivation leaves the body",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_015.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_015.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_adulting_life_2ea2c445b2",
+      "format": "joke",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "I put my phone on airplane mode, but it's not flying anywhere.\nFalse advertising at its finest.",
+      "setup": "I put my phone on airplane mode, but it's not flying anywhere.",
+      "punchline": "False advertising at its finest.",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122612_e608_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122612_e608_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "joke_en_global_work_tech_memes_1a0de4b7b4",
+      "format": "joke",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "The hardest part of working remotely is resisting the urge\nTo send an automated reply saying 'I have been eaten by wolves.'",
+      "setup": "The hardest part of working remotely is resisting the urge",
+      "punchline": "To send an automated reply saying 'I have been eaten by wolves.'",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_011.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_011.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "joke",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_dry_wit_4cfa16c008",
+      "format": "meme",
+      "jokeCategory": "dry_wit",
+      "category": "dry_wit",
+      "text": "Ancient technology still haunting modern pockets\nIs an archaeological excavation of past regrets.",
+      "setup": "Trying to untangle wired headphones in 2026",
+      "punchline": "Is an archaeological excavation of past regrets.",
+      "topCaption": "Ancient technology still haunting modern pockets",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122606_6dbf_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122606_6dbf_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dry_wit",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_adulting_life_5a069a27f4",
+      "format": "meme",
+      "jokeCategory": "adulting_life",
+      "category": "adulting_life",
+      "text": "The daily quest for purpose\nFollowed by opening the refrigerator door to stare at nothing.",
+      "setup": "Adulting is mostly just walking around your house wondering what you came into this room for.",
+      "punchline": "Followed by opening the refrigerator door to stare at nothing.",
+      "topCaption": "The daily quest for purpose",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_016.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_016.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "adulting_life",
+        "meme",
+        "global_humor"
+      ]
+    },
+    {
+      "id": "meme_en_global_work_tech_memes_10a1fe906c",
+      "format": "meme",
+      "jokeCategory": "work_tech_memes",
+      "category": "work_tech_memes",
+      "text": "Every Monday morning corporate experience\nAnd then they proceed to talk for another forty-five minutes.",
+      "setup": "When someone says 'This meeting could have been an email'",
+      "punchline": "And then they proceed to talk for another forty-five minutes.",
+      "topCaption": "Every Monday morning corporate experience",
+      "languageCode": "en_global",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "work_tech_memes",
+        "meme",
+        "global_humor"
+      ]
+    },
     {
       "id": "meme_en_global_dry_wit_0aa5ce0690",
       "format": "meme",
@@ -3006,904 +3905,6 @@
       "tags": [
         "dry_wit",
         "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_adulting_life_bc37facad6",
-      "format": "meme",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "Grocery shopping while hungry\nReturning home with twelve bags of potato chips and zero actual ingredients.",
-      "setup": "Going to the grocery store when you are genuinely hungry.",
-      "punchline": "Returning home with twelve bags of potato chips and zero actual ingredients.",
-      "topCaption": "Grocery shopping while hungry",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_011.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_011.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_work_tech_memes_685e0c95e0",
-      "format": "meme",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "Code compiling successfully\nImmediate suspicion that reality is about to glitch.",
-      "setup": "When your code finally compiles without errors on the very first try.",
-      "punchline": "Immediate suspicion that reality is about to glitch.",
-      "topCaption": "Code compiling successfully",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_punchy_oneliners_ffc73924dd",
-      "format": "joke",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "I stayed up all night playing poker with tarot cards.\nI got a full house and a full prophecy.",
-      "setup": "I stayed up all night playing poker with tarot cards.",
-      "punchline": "I got a full house and a full prophecy.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_dry_wit_0bd3eae017",
-      "format": "joke",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "Parallel lines have so much in common.\nIt's a shame they'll never meet.",
-      "setup": "Parallel lines have so much in common.",
-      "punchline": "It's a shame they'll never meet.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_adulting_life_f728882243",
-      "format": "joke",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "My bank account sent me a notification today.\nIt just laughed quietly and closed the app.",
-      "setup": "My bank account sent me a notification today.",
-      "punchline": "It just laughed quietly and closed the app.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_013.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_013.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_work_tech_memes_65d97922df",
-      "format": "joke",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "IT support told me to restart my machine.\nThe universal remedy for curing digital existential dread.",
-      "setup": "IT support told me to restart my machine.",
-      "punchline": "The universal remedy for curing digital existential dread.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_punchy_oneliners_24e8b20ba4",
-      "format": "meme",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "Aesthetic coffee photo attempt\nAccidentally spilling the entire mug onto your fresh paperwork.",
-      "setup": "When you try to take an aesthetic photo of your morning coffee cup.",
-      "punchline": "Accidentally spilling the entire mug onto your fresh paperwork.",
-      "topCaption": "Aesthetic coffee photo attempt",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_016.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_016.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_dry_wit_90471af141",
-      "format": "meme",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "DIY furniture assembly complete\nStructural integrity is now purely based on optimism.",
-      "setup": "When you successfully assemble a piece of flat-pack furniture and have three mysterious screws left over.",
-      "punchline": "Structural integrity is now purely based on optimism.",
-      "topCaption": "DIY furniture assembly complete",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_adulting_life_a5f4eb6c20",
-      "format": "meme",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "Room-to-room memory wipe\nNPC loading screen activated in real life.",
-      "setup": "Standing in the middle of your living room holding an object, completely forgetting why you walked in there.",
-      "punchline": "NPC loading screen activated in real life.",
-      "topCaption": "Room-to-room memory wipe",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_work_tech_memes_806cb0ff87",
-      "format": "meme",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "Accidental video camera activation\nFrantically diving out of the frame like an action hero.",
-      "setup": "Joining a video conference call while forgetting your camera is turned on.",
-      "punchline": "Frantically diving out of the frame like an action hero.",
-      "topCaption": "Accidental video camera activation",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_punchy_oneliners_b2e725bda7",
-      "format": "joke",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "Did you hear about the mathematician who's afraid of negative numbers?\nHe will stop at nothing to avoid them.",
-      "setup": "Did you hear about the mathematician who's afraid of negative numbers?",
-      "punchline": "He will stop at nothing to avoid them.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_dry_wit_d858abe0df",
-      "format": "joke",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "I told my doctor that I broke my arm in two places.\nHe told me to stop going to those places.",
-      "setup": "I told my doctor that I broke my arm in two places.",
-      "punchline": "He told me to stop going to those places.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_adulting_life_fef0be1a58",
-      "format": "joke",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "I told myself I was going to be productive this weekend.\nMy couch staged a peaceful protest and I lost.",
-      "setup": "I told myself I was going to be productive this weekend.",
-      "punchline": "My couch staged a peaceful protest and I lost.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_016.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_016.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_work_tech_memes_06f5e10849",
-      "format": "joke",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "I tried organizing my desktop files into tidy folders.\nNow I have a folder called 'Miscellaneous Stuff' containing my entire digital life.",
-      "setup": "I tried organizing my desktop files into tidy folders.",
-      "punchline": "Now I have a folder called 'Miscellaneous Stuff' containing my entire digital life.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_punchy_oneliners_d9aa77ccf9",
-      "format": "meme",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "Weekend rain forecast\nPermission granted to stay indoors and do absolutely nothing.",
-      "setup": "Looking at the weekend forecast showing rain after a long stressful week.",
-      "punchline": "Permission granted to stay indoors and do absolutely nothing.",
-      "topCaption": "Weekend rain forecast",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_008.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_008.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_dry_wit_f8b0350620",
-      "format": "meme",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "Reading the terms and conditions\nScrolling through fifty pages of legal jargon in zero point two seconds.",
-      "setup": "Trying to read the terms and conditions box before clicking agree.",
-      "punchline": "Scrolling through fifty pages of legal jargon in zero point two seconds.",
-      "topCaption": "Reading the terms and conditions",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_adulting_life_87754006d5",
-      "format": "meme",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "The joy of cancelled weekend plans\nCanceling plans is the ultimate luxury form of self-care.",
-      "setup": "Realizing that weekend social plans mean getting dressed in real pants after dark.",
-      "punchline": "Canceling plans is the ultimate luxury form of self-care.",
-      "topCaption": "The joy of cancelled weekend plans",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_work_tech_memes_76d89cc56e",
-      "format": "meme",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "Reviewing past project code\nStaring at your own ancient code wondering who wrote this nonsense.",
-      "setup": "Writing documentation for a project you built three years ago.",
-      "punchline": "Staring at your own ancient code wondering who wrote this nonsense.",
-      "topCaption": "Reviewing past project code",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_punchy_oneliners_82cf38cb01",
-      "format": "joke",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "I finally got around to reading the user terms and conditions.\nApparently, I now legally owe my firstborn child to a weather app in Delaware.",
-      "setup": "I finally got around to reading the user terms and conditions.",
-      "punchline": "Apparently, I now legally owe my firstborn child to a weather app in Delaware.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_dry_wit_08d9204378",
-      "format": "joke",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "My doctor told me to start drinking more water to clear my skin and boost my energy.\nSo far, I've successfully cleared my schedule to visit the restroom every eleven minutes.",
-      "setup": "My doctor told me to start drinking more water to clear my skin and boost my energy.",
-      "punchline": "So far, I've successfully cleared my schedule to visit the restroom every eleven minutes.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_003.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_003.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_adulting_life_bba9be8023",
-      "format": "joke",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "Nothing makes you feel quite like an accomplished adult quite like getting excited about a new sponge.\nThat dual-texture scrubbing power really turns Friday nights into an absolute rave.",
-      "setup": "Nothing makes you feel quite like an accomplished adult quite like getting excited about a new sponge.",
-      "punchline": "That dual-texture scrubbing power really turns Friday nights into an absolute rave.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_work_tech_memes_e338f81dfd",
-      "format": "joke",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "Joining a virtual meeting where everyone is muted and staring into the void.\nIt feels less like a corporate strategy sync and more like a high-stakes staring contest.",
-      "setup": "Joining a virtual meeting where everyone is muted and staring into the void.",
-      "punchline": "It feels less like a corporate strategy sync and more like a high-stakes staring contest.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_punchy_oneliners_5192223566",
-      "format": "meme",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "Professional productivity optics\nScrolling furiously through a spreadsheet you completely memorized three hours ago.",
-      "setup": "Trying to look busy when someone walks past your desk.",
-      "punchline": "Scrolling furiously through a spreadsheet you completely memorized three hours ago.",
-      "topCaption": "Professional productivity optics",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_dry_wit_a39f11d394",
-      "format": "meme",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "The DIY Project Experience\nCongratulations, you now own three new tools and a slightly larger hole in the wall.",
-      "setup": "Attempting to fix a minor home repair without calling a professional.",
-      "punchline": "Congratulations, you now own three new tools and a slightly larger hole in the wall.",
-      "topCaption": "The DIY Project Experience",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_002.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_002.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_adulting_life_d6009899ae",
-      "format": "meme",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "When you try to save money by cooking at home\nEnjoy your artisanal bowl of plain buttered pasta eaten directly off the countertop.",
-      "setup": "Planning to cook a gourmet meal instead of ordering delivery.",
-      "punchline": "Enjoy your artisanal bowl of plain buttered pasta eaten directly off the countertop.",
-      "topCaption": "When you try to save money by cooking at home",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_015.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_015.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_work_tech_memes_5667e1508e",
-      "format": "meme",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "IT troubleshooting mastery\nI am basically a digital wizard performing ancient magic.",
-      "setup": "Resolving a complex technical software bug simply by closing and reopening the application.",
-      "punchline": "I am basically a digital wizard performing ancient magic.",
-      "topCaption": "IT troubleshooting mastery",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_dry_wit_dd5e7897ee",
-      "format": "joke",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "My philosophy on morning exercise is entirely built on avoidance.\nIf I run fast enough from my responsibilities, does that technically count as cardio?",
-      "setup": "My philosophy on morning exercise is entirely built on avoidance.",
-      "punchline": "If I run fast enough from my responsibilities, does that technically count as cardio?",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_work_tech_memes_d55975eab5",
-      "format": "meme",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "The diplomatic translation layer\nThe corporate equivalent of politely reaching across the table to slap someone with a rolled-up magazine.",
-      "setup": "Sending an email that reads 'per my previous message'.",
-      "punchline": "The corporate equivalent of politely reaching across the table to slap someone with a rolled-up magazine.",
-      "topCaption": "The diplomatic translation layer",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_005.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_005.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_dry_wit_11632f4fe2",
-      "format": "joke",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "My plant died because I gave it too much attention, which is honestly the most relatable botanical metaphor for my entire social life.\nEven the cactus left a negative review.",
-      "setup": "My plant died because I gave it too much attention, which is honestly the most relatable botanical metaphor for my entire social life.",
-      "punchline": "Even the cactus left a negative review.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_010.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_adulting_life_33fe5e7abe",
-      "format": "joke",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "Adulting is mostly just walking around your apartment wondering what you forgot to turn off.\nAnd then discovering you left your entire life choices on medium heat.",
-      "setup": "Adulting is mostly just walking around your apartment wondering what you forgot to turn off.",
-      "punchline": "And then discovering you left your entire life choices on medium heat.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_012.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_work_tech_memes_04bd06f637",
-      "format": "joke",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "My boss told me to have a good day.\nSo I went home.",
-      "setup": "My boss told me to have a good day.",
-      "punchline": "So I went home.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_015.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_015.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_punchy_oneliners_5f1f0935d3",
-      "format": "joke",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "I used to think I was indecisive, but now I am not so sure.\nOr maybe I am, who can really tell.",
-      "setup": "I used to think I was indecisive, but now I am not so sure.",
-      "punchline": "Or maybe I am, who can really tell.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_009.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_dry_wit_dcddf4041f",
-      "format": "meme",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "Peak decision-making process at 8:00 AM on a Monday\nI love making life-altering productivity decisions from underneath a heavy blanket burrito.",
-      "setup": "Deciding whether to get up or stay in bed for three more hours.",
-      "punchline": "I love making life-altering productivity decisions from underneath a heavy blanket burrito.",
-      "topCaption": "Peak decision-making process at 8:00 AM on a Monday",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_004.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_adulting_life_a6bbc759b8",
-      "format": "meme",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "The grocery store optimism curve\nThe fresh spinach watched me consume dry loops of sugar while questioning its life choices.",
-      "setup": "Buying groceries with grand culinary ambitions versus eating cereal straight from the box at midnight.",
-      "punchline": "The fresh spinach watched me consume dry loops of sugar while questioning its life choices.",
-      "topCaption": "The grocery store optimism curve",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_014.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_work_tech_memes_29c41ab31f",
-      "format": "meme",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "The universal pause of corporate dread\nWatching the little loading dots spin is the modern equivalent of prayer.",
-      "setup": "Restarting your computer after it freezes during an important presentation.",
-      "punchline": "Watching the little loading dots spin is the modern equivalent of prayer.",
-      "topCaption": "The universal pause of corporate dread",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_002.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_002.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_punchy_oneliners_e94f774f5a",
-      "format": "meme",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "Giving pep talks while your inner world is on fire\nI am basically a life coach living in a cardboard box of questionable choices.",
-      "setup": "Giving advice to friends when your own life is a complete circus.",
-      "punchline": "I am basically a life coach living in a cardboard box of questionable choices.",
-      "topCaption": "Giving pep talks while your inner world is on fire",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_013.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_013.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_dry_wit_7d89eb9713",
-      "format": "joke",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "I told my doctor I broke my arm in two places.\nHe strongly advised me to stop visiting those two specific places.",
-      "setup": "I told my doctor I broke my arm in two places.",
-      "punchline": "He strongly advised me to stop visiting those two specific places.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_adulting_life_81414c5e18",
-      "format": "joke",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "My favorite childhood memory is not paying bills.\nAlso eating cake for breakfast, but mostly the financial ignorance.",
-      "setup": "My favorite childhood memory is not paying bills.",
-      "punchline": "Also eating cake for breakfast, but mostly the financial ignorance.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_006.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_006.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_work_tech_memes_c19f999139",
-      "format": "joke",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "I put 'fast learner' on my resume, which is just a fancy way of saying I panic until I figure it out.\nSurvival is the ultimate curriculum.",
-      "setup": "I put 'fast learner' on my resume, which is just a fancy way of saying I panic until I figure it out.",
-      "punchline": "Survival is the ultimate curriculum.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_003.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_003.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_punchy_oneliners_adc38adab8",
-      "format": "meme",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "The art of staring blankly into the middle distance\nEnigma level: expert sleepy potato.",
-      "setup": "Trying to look mysterious when you are actually just tired and confused.",
-      "punchline": "Enigma level: expert sleepy potato.",
-      "topCaption": "The art of staring blankly into the middle distance",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_007.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_dry_wit_a5d19f3690",
-      "format": "meme",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "Time dilation during late-night snack heating\nThree seconds feels like an archaeological excavation epoch.",
-      "setup": "Waiting for the microwave beep when you are starving.",
-      "punchline": "Three seconds feels like an archaeological excavation epoch.",
-      "topCaption": "Time dilation during late-night snack heating",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_005.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_005.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_adulting_life_0dad3c031c",
-      "format": "meme",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "The calendar trap every introvert falls into\nWhy did past me hate future me so much?",
-      "setup": "When you schedule a social event three weeks in advance and it finally arrives.",
-      "punchline": "Why did past me hate future me so much?",
-      "topCaption": "The calendar trap every introvert falls into",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122418_0d29_08.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122418_0d29_08.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_work_tech_memes_0aa4f20b52",
-      "format": "meme",
-      "jokeCategory": "work_tech_memes",
-      "category": "work_tech_memes",
-      "text": "Passive aggression in the digital workplace\nThe professional corporate translation for 'can you actually read please'.",
-      "setup": "Sending an email that says 'per my last email'.",
-      "punchline": "The professional corporate translation for 'can you actually read please'.",
-      "topCaption": "Passive aggression in the digital workplace",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_001.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "work_tech_memes",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "meme_en_global_punchy_oneliners_26b2439907",
-      "format": "meme",
-      "jokeCategory": "punchy_oneliners",
-      "category": "punchy_oneliners",
-      "text": "Unexpected social encounters in aisle four\nTime to pretend we are both incredibly fascinating and wealthy.",
-      "setup": "Running into someone you haven't seen in years at the grocery store.",
-      "punchline": "Time to pretend we are both incredibly fascinating and wealthy.",
-      "topCaption": "Unexpected social encounters in aisle four",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_008.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_008.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "punchy_oneliners",
-        "meme",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_dry_wit_123edaac2b",
-      "format": "joke",
-      "jokeCategory": "dry_wit",
-      "category": "dry_wit",
-      "text": "My roommate told me to stop impersonating a flamingo.\nI had to put my foot down.",
-      "setup": "My roommate told me to stop impersonating a flamingo.",
-      "punchline": "I had to put my foot down.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_011.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_011.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dry_wit",
-        "joke",
-        "global_humor"
-      ]
-    },
-    {
-      "id": "joke_en_global_adulting_life_fa68270d5e",
-      "format": "joke",
-      "jokeCategory": "adulting_life",
-      "category": "adulting_life",
-      "text": "The hardest part of making dinner is deciding what to make.\nThe second hardest part is eating cereal instead.",
-      "setup": "The hardest part of making dinner is deciding what to make.",
-      "punchline": "The second hardest part is eating cereal instead.",
-      "languageCode": "en_global",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122500_fc5a_08.jpg",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "adulting_life",
-        "joke",
         "global_humor"
       ]
     }

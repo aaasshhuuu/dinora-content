@@ -4,11 +4,811 @@
   "section": "shayari",
   "page": 1,
   "pageSize": 200,
-  "totalItems": 402,
+  "totalItems": 452,
   "totalPages": 3,
   "hasMore": true,
-  "updatedAt": "2026-12-26T03:50:08.008Z",
+  "updatedAt": "2026-12-26T12:11:44.432Z",
   "items": [
+    {
+      "id": "shayari_gu_broken_heart_5ee4fdf2ef",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "કાચની જેમ તૂટી ગઈ છે હવે આ જિંદગી,\nતારા વિના દરેક પળ લાગે છે અડધી અધૂરી.",
+      "writerName": "મીરાં",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122606_6dbf_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_d03cd539b3",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "આંખોથી શરુ થયેલી આ સફર દિલ સુધી પહોંચી,\nતારું હોવું જ મારા શ્વાસની ઓળખ બની ગઈ.",
+      "writerName": "હૃદય",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_zindagi_21cd47e0c1",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "જિંદગી એક વણઉકેલાયેલી પહેલી છે અહીં,\nજેને સમજીએ છીએ એ જ દૂર થઈ જાય છે.",
+      "writerName": "વિશાલ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122606_6dbf_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_tanhaai_4b0cf85118",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "અંધારી રાત્રે આ દીવો પણ પૂછે છે મને,\nકેમ તું આટલો એકલો થઈ ગયો છે સખી?",
+      "writerName": "અભિલાષા",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_attitude_bfcab74a53",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "અમારી કિંમત તો એ લોકો જ સમજી શકે છે,\nજેમના નસીબમાં અમારો સાથ ક્યારેય નહોતો.",
+      "writerName": "રૂદ્ર",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122518_89cd_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "attitude",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_dosti_b53baa0cd4",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "મુસીબતમાં જે સૌથી પહેલા દોડી આવે,\nએ જ સાચો મિત્ર આ દુનિયામાં કહેવાય.",
+      "writerName": "સુમિત",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dosti",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_0be690a333",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "આંસુઓથી ભીંજાયેલી આ રાતો હવે પૂછે છે,\nકેમ તું એને યાદ કરે છે જે તારો ક્યારેય નહોતો?",
+      "writerName": "સમય",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_9bb196ac26",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "તારા ચહેરાનું સ્મિત જોઈને દિવસ ઉગે છે,\nતારી યાદો વગર તો મારો સુરજ પણ નથી આથમતો.",
+      "writerName": "પ્રેમ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_zindagi_961ee1f9b7",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "કાંટાઓ પર ચાલવાની આદત પાડી દીધી છે,\nફૂલોની સુગંધ તો હવે માત્ર ભ્રમ લાગે છે.",
+      "writerName": "આકાશ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_tanhaai_43d2a2ba26",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "છાંયા પણ હવે સાથ છોડીને જતા રહ્યા,\nઆટલી ગીચ ભીડમાં પણ હું સાવ એકલો છું.",
+      "writerName": "મૌન",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_attitude_6e5fbda024",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "અમે તો સમય જોઈને બદલાતા નથી દોસ્ત,\nઅમારા માટે તો સમય પણ આપણી રાહ જુએ છે.",
+      "writerName": "વીર",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122612_e608_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "attitude",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_dosti_84a9534e67",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "રૂપિયા પૈસાથી તો દુનિયા ખરીદી શકાય દોસ્ત,\nપણ સાચી દોસ્તી તો માત્ર નસીબથી મળે છે.",
+      "writerName": "અમિત",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dosti",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_ab3cd2d503",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "વિશ્વાસનો પાયો એવો કાચો નીકળ્યો,\nઅમે જેને શ્વાસ ગણતા એ જ મુસાફર નીકળ્યો.",
+      "writerName": "દિશા",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_d5db3b4ee6",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "ખુદાએ પૂછ્યું શું માંગવું છે તારે જીવનમાં,\nમેં બસ તારી સાથે વિતાવેલી દરેક પળ માંગી.",
+      "writerName": "પ્રિયા",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_zindagi_af1283d7cc",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "સમયની ચાલ કોઈ રોકી શક્યું નથી આજ સુધી,\nઆજે તું રડે છે કાલે કોઈ બીજું હસતું હશે.",
+      "writerName": "પાર્થ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_tanhaai_4edf144198",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "ખામોશી એટલી વધી ગઈ છે આ રૂમમાં,\nકે હવે ઘડિયાળનો ટીક ટીક અવાજ પણ વાગે છે.",
+      "writerName": "સંદીપ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_attitude_7be2299d05",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "ગરોળી બનીને દીવાલો પર નથી ચાલતા અમે,\nસિંહની જેમ જીવવાની આપણી પુરાણી આદત છે.",
+      "writerName": "વિક્રમ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "attitude",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_dosti_fdac894b84",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "તારી એક હાકલ પર બધું છોડીને આવી જઈશ,\nદોસ્તીનો આ સંબંધ તો સાત જન્મ સુધીનો છે.",
+      "writerName": "રોહિત",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dosti",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_d04fb2ec5e",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "દરવાજો આજેય ખુલ્લો રાખ્યો છે હવા માટે,\nપણ હવે તારા પગલાંનો અવાજ નથી આવતો.",
+      "writerName": "અનંત",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_665f31c1b0",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "પ્રેમ એટલે માત્ર પામવું એવું નથી,\nપ્રેમ તો બસ તારા નામથી જીવી જવું છે.",
+      "writerName": "સ્નેહ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122518_89cd_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_zindagi_db93aa0516",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "મુસાફરી લાંબી છે ને મંઝિલ અજાણ છે,\nછતાંય આ પગ આગળ વધવા જ તૈયાર છે.",
+      "writerName": "ધૈર્ય",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_tanhaai_5fdb6a5556",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "રાતની ચાંદની પણ હવે ઠંડી લાગે છે,\nએકલા જીવવાની આદત હવે પાકી થઈ ગઈ છે.",
+      "writerName": "જ્યોતિ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_attitude_71c40a74a2",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "જેમનાથી નફરત પણ સરખી નથી થતી આજ સુધી,\nએ લોકો આજે આપણી પીઠ પાછળ વાતો કરે છે.",
+      "writerName": "કરણ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122600_2160_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "attitude",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_dosti_228ce5ad4d",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "અમારી ભૂલો પર જે ઠપકો પણ આપે ને સાથે રડે,\nએવો દોસ્ત તો ભાગ્યશાળીઓને જ મળે છે.",
+      "writerName": "મનીષ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dosti",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_8de60041ed",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "સંબંધોના બજારમાં વફાદારી વેચાતી નથી,\nઅને આપણા ભાગે માત્ર દગાબાજી આવી.",
+      "writerName": "ભાવના",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_59511c6f84",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "તારા પાયલના અવાજથી ગુંજે છે આ ઘર,\nદરેક ધબકારા પર હવે માત્ર તારું જ નામ છે.",
+      "writerName": "મિલન",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122612_e608_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_zindagi_f8e34f8f0e",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "સુખ અને દુઃખ તો જિંદગીના બે પલ્લા છે,\nક્યારેક વજન વધે તો ક્યારેક હળવા થઈ જવાય.",
+      "writerName": "તરંગ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_tanhaai_59fa09e10f",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "કોણ સાંભળે છે આ મૂગા દિલની ફરિયાદ,\nદીવાલો પણ હવે મારી સામે જોઈને રડે છે.",
+      "writerName": "દિગ્વિજય",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_attitude_f8183f7c83",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "અમારો અંદાજ જ કંઈક અલગ છે દુનિયાથી,\nલોકો નકલ કરે છે પણ આપણી બરાબરી નથી કરી શકતા.",
+      "writerName": "અર્જુન",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122606_6dbf_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "attitude",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_dosti_db9a10c75e",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "વખ્ત ગમે તેવો ખરાબ કેમ ન હોય જીવનમાં,\nતારો સાથ હોય તો કોઈ ડર નથી લાગતો.",
+      "writerName": "રાહુલ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dosti",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_6af9cf3e0b",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "તારા ગયા પછી આ ઘર પણ સૂનું લાગે છે,\nદીવાલો પણ હવે આપણા વિયોગની વાતો કરે છે.",
+      "writerName": "નિશાંત",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_39c33c4cfa",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "સાંજની ચામાં જે મીઠાશ શોધતો હતો,\nએ મીઠાશ હવે તારી વાતોમાં મળી જાય છે.",
+      "writerName": "રૂચિ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_zindagi_4672583001",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "કોઈ પૂછે કે કેમ જીવો છો આ દુનિયામાં,\nઅમે કહીએ છીએ કે બસ શ્વાસ લેવાનો બાકી છે.",
+      "writerName": "ભાવેશ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_tanhaai_1ecda89ffd",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "આખી રાત સન્નાટો જાગતો રહે છે અહીં,\nઅંધારું પણ હવે તો પોતાના જેવું લાગે છે.",
+      "writerName": "એકાંત",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_attitude_bf82edff95",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "જે અગ્નિથી આખી દુનિયા બળીને રાખ થાય છે,\nએ અગ્નિને પણ આપણે કાબૂમાં રાખતા શીખ્યા છીએ.",
+      "writerName": "અગ્નિ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "attitude",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_dosti_bf14a76c70",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "લાખોની ભીડમાં પણ જે ઓળખી જાય આંખોથી,\nએવી અનોખી દોસ્તી આપણી હંમેશા રહેશે.",
+      "writerName": "દીપક",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dosti",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_3adda3074c",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "ખૂબ સંભાળીને રાખ્યો હતો એ કાચનો સંબંધ,\nએક ક્ષણમાં એણે પથ્થર મારીને તોડી નાખ્યો.",
+      "writerName": "રૂપા",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_917916460a",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "નસીબની રેખાઓ ભલે ગમે તેવી હોય,\nમારા હાથમાં હવે ફક્ત તારો જ હાથ છે.",
+      "writerName": "જીવન",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122600_2160_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_zindagi_f508d5af85",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "કાંટાઓ વચ્ચે પણ હસવું શીખી લીધું છે,\nજિંદગી તારી આ હઠ આગળ ઝૂકવું નથી.",
+      "writerName": "મુસાફર",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_attitude_14ace3dbad",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "અમારી કિંમત તો એ લોકો જ સમજે છે,\nજેમને અમે વગર માંગે બધું આપી દીધું.",
+      "writerName": "અંદાજ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "attitude",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_dosti_f67944c274",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "તોફાનોમાં પણ જે હાથ પકડી રાખે મજબૂતીથી,\nએવી દોસ્તી નસીબવાળાને જ મળે છે.",
+      "writerName": "સાથી",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "dosti",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_752b0e0e72",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "હવે કોઈનાથી કોઈ અપેક્ષા જ નથી રાખી,\nદર્દ સહન કરવાની આદત હવે પાકી થઈ ગઈ છે.",
+      "writerName": "શાંતિ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_29660bf348",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "તારા પ્રેમમાં ડૂબી જવું હવે ગમે છે મને,\nઆ દુનિયાની ભીડથી સાવ દૂર જવું છે તારી સાથે.",
+      "writerName": "કુંજ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_zindagi_62aaef6e61",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "સમયની રેતી સરકી જાય છે મુઠ્ઠીમાંથી,\nબસ યાદોના નિશાન બાકી રહી જાય છે.",
+      "writerName": "સમયચક્ર",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122606_6dbf_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_attitude_c2f25f517e",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "સૂરજની જેમ ચમકવું હોય જો દોસ્ત,\nતો પહેલાં અંધારા સામે લડવું પડે.",
+      "writerName": "તેજ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "attitude",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_2c5cc47d06",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "વરસાદની બૂંદોમાં તારી યાદો ભીંજાઈ ગઈ,\nઆંખોમાંથી વહેતું પાણી આજે ફરીથી જીતી ગયું.",
+      "writerName": "મયુરી",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_2a336d3bc3",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "તારી આંખોના સમુદ્રમાં ડૂબવું છે મારે,\nકિનારાની પરવા હવે કોને છે અહીં?",
+      "writerName": "ધડકન",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122612_e608_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_4928c3d4f1",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "કાચના ટુકડાઓની જેમ વેરાયા છે સંબંધો,\nહવે તો અરીસા સામે જોવાની પણ હિંમત નથી.",
+      "writerName": "વિરહી મન",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_ishq_f6a2a1b74f",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "શ્વાસોની સુગંધમાં બસ તારું જ નામ છે,\nઆ પ્રેમ નહીં તો બીજું શું અંજામ છે?",
+      "writerName": "રૂપ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ishq",
+        "shayari",
+        "gu"
+      ]
+    },
+    {
+      "id": "shayari_gu_broken_heart_2fd93506b0",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "ભરોસો તોડનારને સજા શું આપવી દોસ્ત,\nહવે તો એના પડછાયાથી પણ ડર લાગે છે.",
+      "writerName": "અધૂરી રાહ",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122518_89cd_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "gu"
+      ]
+    },
     {
       "id": "shayari_gu_broken_heart_2b6f405053",
       "poetryCategory": "broken_heart",
@@ -2401,806 +3201,6 @@
       "writerName": "રૂદ્ર",
       "languageCode": "gu",
       "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "attitude",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_dosti_a25dc397eb",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "મિત્રતાનો સંબંધ લોહીના સંબંધથી પણ મોટો છે,\nજે મુસીબતમાં હાથ પકડે એ જ સાચો યાર છે.",
-      "writerName": "માનવ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dosti",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_64f156f1f2",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "જેને પામવાની દુઆ કરતા થાક્યા નહીં,\nઆજે એ જ શખ્સને ભૂલવાની ભીખ માંગીએ છીએ.",
-      "writerName": "ધ્વનિ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_ishq_e474a2806e",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "પ્રેમ એટલે માત્ર પામી લેવું નથી હોતું,\nપ્રેમ તો બસ નામ જોડાઈ જવાની ખુશી છે.",
-      "writerName": "હર્ષ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "ishq",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_zindagi_63fe3a04d2",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "સમયની રેતી મુઠ્ઠીમાંથી સરકી રહી છે,\nઅને આપણે બસ પકડવાની કોશિશમાં છીએ.",
-      "writerName": "કલ્પના",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_tanhaai_ec5baf3ab7",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "ઓરડાની દીવાલો પણ હવે ઓળખે છે આપણને,\nઆપણે તો અવાજ વગર જીવતા શીખી લીધું.",
-      "writerName": "ભાવના",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_attitude_97d78546e2",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "સૂરજની જેમ ચમકવું હોય તો તપવું પડે,\nઅમે તો જાતે જ બળીને અજવાળા કર્યા છે.",
-      "writerName": "કરણ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "attitude",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_dosti_275fae0535",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "લાખો દુશ્મનો સામે હોય તો પણ ડર નથી,\nકેમ કે પાછળ મારા ભાઈઓની તાકાત ઊભી છે.",
-      "writerName": "યુવરાજ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dosti",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_7122a5a66e",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "વિશ્વાસની દીવાલમાં પડી ગઈ એવી તિરાડ,\nકે હવે કોઈનો પણ પડછાયો પણ ડરાવે છે.",
-      "writerName": "મનન",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_ishq_ad55e07a60",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "તારા સ્મિતનો અજવાળો એવો છવાયો દિલ પર,\nકે અંધારામાં પણ રસ્તો શોધવો નથી પડતો.",
-      "writerName": "અંશ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "ishq",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_zindagi_3152facf62",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "સુખ અને દુઃખ તો બસ ઋતુઓની જેમ આવે છે,\nઆપણું મન જ હંમેશાં ઘરની છત બની રહે છે.",
-      "writerName": "દેવેન્દ્ર",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_tanhaai_5985198606",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "કોલાહલથી ભરેલી આ દુનિયાની વચ્ચે,\nમારી અંદર એક શાંત ખીણ વસે છે.",
-      "writerName": "જીત",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_attitude_a8a3163fc1",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "અમારી શૈલીની નકલ ભલે બધા કરે,\nપણ અમારું વ્યક્તિત્વ કોઈ મેળવી નથી શકતું.",
-      "writerName": "આરવ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "attitude",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_dosti_416f078a8a",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "સુખમાં તો બધા સાથે ઊભા રહે છે અહીં,\nસાચો દોસ્ત એ છે જે આંસુ પણ વહેંચી લે.",
-      "writerName": "તાનિયા",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dosti",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_9fe1ccca13",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "વાતોના પુરાવાઓ સળગાવી દીધા મેં આજે,\nબસ તારી યાદોનો ધુમાડો હજી આંખોમાં છે.",
-      "writerName": "મીરા",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_ishq_4747e54fc0",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "ધડકનોમાં નામ તારું એમ વણાઈ ગયું છે,\nકે શ્વાસ લેતા પણ તારો જ અહેસાસ થાય છે.",
-      "writerName": "વૈશાલી",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "ishq",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_zindagi_2aa6ec3dde",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "હારીને જીતવાની કળા જેને આવડી ગઈ,\nતેણે જિંદગીની સાચી બાજી જીતી લીધી.",
-      "writerName": "ભાવેશ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_tanhaai_96f0fde090",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "જ્યારે કોઈ સાથ આપનારું ન બચ્યું,\nત્યારે ખુદનો પડછાયો જ પરમાણુ બની ગયો.",
-      "writerName": "દીપક",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_attitude_2066e16a3f",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "લોકોની પરવા કરવાનું આપણે ક્યારનું છોડી દીધું,\nહવે તો માત્ર આપણા પોતાના નિયમો ચાલે છે.",
-      "writerName": "વીર",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "attitude",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_dosti_473def6dae",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "વર્ષો વીતી જાય પણ મિત્રતા ઓછી ન થાય,\nઆ સંબંધ તો સમયના પ્રવાહથી પણ પર છે.",
-      "writerName": "કુણાલ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dosti",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_3290d65400",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "દર્દ છુપાવવાની આદત એવી પડી ગઈ,\nકે હવે લોકો આપણને ખુશખુશાલ માને છે.",
-      "writerName": "આકાશ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_ishq_3f6053f238",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "નસીબની લકીરો ભલે ગમે તેટલી ધૂંધળી હોય,\nતારું નામ વાંચતા જ બધું સ્પષ્ટ થઈ જાય છે.",
-      "writerName": "ધ્રુવ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "ishq",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_zindagi_3c7b20d2c1",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "જીવન કોઈ વ્યાખ્યા કે કોયડો નથી,\nઆ તો બસ જીવી લેવાની એક કવિતા છે.",
-      "writerName": "જ્યોતિ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_tanhaai_bd0c6e8df2",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "ખામોશીની ભાષા સમજનારા બહુ ઓછા છે,\nઅહીં તો દરેક જણ માત્ર અવાજ પારખે છે.",
-      "writerName": "કિંજલ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_attitude_1bbf1e5307",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "અમારો મિજાજ સમુદ્ર જેવો શાંત છે,\nપણ જો છલકાયા તો તૂફાન નક્કી છે.",
-      "writerName": "સમર્થ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "attitude",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_dosti_6a0eee9031",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "અમારી દોસ્તોની મહેફિલ કંઈક એવી છે,\nકે દુનિયાની ખુશીઓ પણ એની સામે ફીકી પડે.",
-      "writerName": "પૂજા",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dosti",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_70ff1b98f9",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "તારા વગર જીવવું ક્યાં અશક્ય હતું,\nબસ તારી સાથે જીવવાની જીદ છૂટી ગઈ.",
-      "writerName": "પાયલ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_ishq_5c075a8003",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "તારી સાથે વિતાવેલી દરેક એક ક્ષણ,\nજીવનભરની પૂંજી બનીને ધબકે છે.",
-      "writerName": "પ્રીતિ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "ishq",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_zindagi_b1e7e7bdc6",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "હર એક વળાંક પર એક નવો પાઠ શીખવે છે,\nઆ જિંદગી પણ કેટલી સમજદાર શિક્ષક છે.",
-      "writerName": "વિજય",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_tanhaai_d2a207d04c",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "રાતની ચાંદની સાથે વાતચીત ચાલે છે,\nઆપણું દર્દ પણ હવે અમારું હમસફર છે.",
-      "writerName": "ચિરાગ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_attitude_f6790f2867",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "પીઠ પાછળ વાતો કરનારાઓની શું ફિકર રાખવી,\nસિંહ ક્યારેય કૂતરાઓના ભસવાથી ડરતો નથી.",
-      "writerName": "નિરવ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "attitude",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_dosti_cfdbf077e9",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "કોઈ પણ બોલ્યા વગર દિલની વાત જાણી લે,\nબસ આ જ તો યારીની સૌથી સુંદર ભાષા છે.",
-      "writerName": "સાગર",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dosti",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_40df763481",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "એક તરફી પ્રેમનો હિસાબ પણ અજીબ છે,\nનફામાં આંસુ અને ખોટમાં જીવ ગયો.",
-      "writerName": "જિગર",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_ishq_870be9c314",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "મુલાકાત ભલે અલ્પકાલીન રહી આપણી,\nપણ યાદોનો સિલસિલો સદીઓ સુધી ચાલશે.",
-      "writerName": "મયુર",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "ishq",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_zindagi_a0a3c01093",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "મુશ્કેલીઓ તો દરિયાના મોજાં જેવી છે મિત્ર,\nઆવશે અને ટકરાઈને પાછી વહી જશે.",
-      "writerName": "નિશા",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_tanhaai_1c1c5b1fcd",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "ભીડમાં હોવા છતાં જે એકાંત અનુભવાય,\nએ દર્દની હદનો પહેલો પડાવ હોય છે.",
-      "writerName": "રેખા",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_attitude_cf6e4b8645",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "જેની નજરોમાં આપણી કોઈ કિંમત નથી,\nએની દુનિયામાં આપણું હોવું પણ જરૂરી નથી.",
-      "writerName": "દેવ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "attitude",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_dosti_0b51d01c21",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "મુસીબતના વાદળો ભલે ગમે તેટલા ઘેરા હોય,\nદોસ્તોનો સાથ હોય તો તોફાન પણ શરમાઈ જાય.",
-      "writerName": "હાર્દિક",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dosti",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_38010cac47",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "સબંધોની ભીડમાં એટલા એકાંત થઈ ગયા,\nકે પોતાના જ પડછાયાએ ઓળખવાનું છોડી દીધું.",
-      "writerName": "રૂપા",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_ishq_e82a2c47a5",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "નયનોની ભાષા હવે શબ્દોથી પરે છે,\nબસ તારી એક ઝલક જ રાહત બની જાય છે.",
-      "writerName": "આનંદ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "ishq",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_zindagi_c7dafc4236",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "આપણે તો મુસાફર છીએ અજાણ્યા રસ્તાના,\nકોઈ મંઝિલની લાલચ નથી, બસ ચાલવું ગમે છે.",
-      "writerName": "રવિ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_tanhaai_9a89178b9f",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "આપણી તન્હાઈ પણ હવે ઈર્ષા કરે છે તારી,\nકે તું ન હોવા છતાં પણ માત્ર તું જ છે.",
-      "writerName": "સાહિલ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_attitude_48689f40b5",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "અમે ક્યારેય કોઈના રસ્તે નથી આવતા,\nપણ જે ટકરાય તેને ક્યારેય નથી ભૂલતા.",
-      "writerName": "જય",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "attitude",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_dosti_1881c4ceee",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "જીવનના દરેક વળાંક પર સાથ નિભાવનાર,\nએવો એક અણમોલ ભાઈ એટલે દોસ્ત અમારો.",
-      "writerName": "આકાશ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "dosti",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_88f6e4cd03",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "તૂટેલા કાચની જેમ વેરાયા છે સંબંધો,\nહવે કોઈને અડકતા પણ ડર લાગે છે.",
-      "writerName": "સમીર",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_d1465d83d5",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "શ્વાસ તો ચાલે છે પણ જીવ નથી શરીરમાં,\nતારા વગર આ ઘર હવે મસાણ જેવું લાગે છે.",
-      "writerName": "મીરા",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_broken_heart_8cff3134d7",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "કાચની જેમ તૂટ્યા પછી અવાજ ન થયો,\nબસ આંખોમાંથી સાચો પ્રવાહ વહી ગયો.",
-      "writerName": "સમીર અજાણ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_ishq_96034fdf55",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "તારી નજરોનો નશો જ કંઈક અલગ છે,\nઆખું દિલ હવે તારા નામ પર ફિદા છે.",
-      "writerName": "રાહુલ ત્રિવેદી",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "ishq",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_zindagi_20e3a2ed2c",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "જિંદગી એક સફર છે અજાણ્યા રસ્તાઓની,\nક્યારેક ખુશી તો ક્યારેક યાદોની વાતોની.",
-      "writerName": "ચિરાગ દવે",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_tanhaai_505ec05b69",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "અંધારી રાતમાં પડછાયો પણ સાથ છોડી દે છે,\nઆ એકાંતની ભીડમાં મન બહુ રડે છે.",
-      "writerName": "ભાવેશ દરબાર",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-25",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "gu"
-      ]
-    },
-    {
-      "id": "shayari_gu_attitude_a34a301c3b",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "અમારી કિંમત એ લોકો સમજી શકે છે,\nજેમને આપણી પરખ કરવાની આવડત છે.",
-      "writerName": "કરણસિંહ રાઠોડ",
-      "languageCode": "gu",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
       "mediaType": "image",
       "publishDate": "2026-12-25",
       "tags": [

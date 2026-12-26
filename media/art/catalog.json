@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T03:53:05.281Z",
+  "updatedAt": "2026-12-26T12:21:32.716Z",
   "maxPerPool": 120,
   "pools": {
     "billionaire": [
+      {
+        "id": "art_billionaire_2026122612_e608_09",
+        "path": "media/art/billionaire/art_billionaire_2026122612_e608_09.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122612_e608_09.jpg",
+        "bytes": 484095,
+        "createdAt": "2026-12-26T12:06:05.854Z",
+        "promptHash": "4abc3efc2baf"
+      },
+      {
+        "id": "art_billionaire_2026122612_e608_01",
+        "path": "media/art/billionaire/art_billionaire_2026122612_e608_01.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122612_e608_01.jpg",
+        "bytes": 293703,
+        "createdAt": "2026-12-26T12:06:02.957Z",
+        "promptHash": "4abc3efc2baf"
+      },
       {
         "id": "art_billionaire_2026122606_6dbf_09",
         "path": "media/art/billionaire/art_billionaire_2026122606_6dbf_09.jpg",
@@ -117,6 +133,22 @@
     ],
     "biography": [
       {
+        "id": "art_biography_2026122612_e608_10",
+        "path": "media/art/biography/art_biography_2026122612_e608_10.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122612_e608_10.jpg",
+        "bytes": 756051,
+        "createdAt": "2026-12-26T12:06:09.854Z",
+        "promptHash": "07efa79ea797"
+      },
+      {
+        "id": "art_biography_2026122612_e608_02",
+        "path": "media/art/biography/art_biography_2026122612_e608_02.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122612_e608_02.jpg",
+        "bytes": 554386,
+        "createdAt": "2026-12-26T12:06:03.228Z",
+        "promptHash": "07efa79ea797"
+      },
+      {
         "id": "art_biography_2026122606_6dbf_10",
         "path": "media/art/biography/art_biography_2026122606_6dbf_10.jpg",
         "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122606_6dbf_10.jpg",
@@ -221,6 +253,22 @@
       }
     ],
     "reality": [
+      {
+        "id": "art_reality_2026122612_e608_11",
+        "path": "media/art/reality/art_reality_2026122612_e608_11.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122612_e608_11.jpg",
+        "bytes": 371323,
+        "createdAt": "2026-12-26T12:06:07.842Z",
+        "promptHash": "727301255cf9"
+      },
+      {
+        "id": "art_reality_2026122612_e608_03",
+        "path": "media/art/reality/art_reality_2026122612_e608_03.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122612_e608_03.jpg",
+        "bytes": 409027,
+        "createdAt": "2026-12-26T12:06:02.897Z",
+        "promptHash": "727301255cf9"
+      },
       {
         "id": "art_reality_2026122606_6dbf_11",
         "path": "media/art/reality/art_reality_2026122606_6dbf_11.jpg",
@@ -347,6 +395,22 @@
       }
     ],
     "shloka_sacred": [
+      {
+        "id": "art_shloka_sacred_2026122612_e608_12",
+        "path": "media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_12.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_12.jpg",
+        "bytes": 773145,
+        "createdAt": "2026-12-26T12:06:08.281Z",
+        "promptHash": "4db334bb1f36"
+      },
+      {
+        "id": "art_shloka_sacred_2026122612_e608_04",
+        "path": "media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_04.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_04.jpg",
+        "bytes": 836964,
+        "createdAt": "2026-12-26T12:06:02.717Z",
+        "promptHash": "4db334bb1f36"
+      },
       {
         "id": "art_shloka_sacred_2026122606_6dbf_12",
         "path": "media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_12.jpg",
@@ -495,6 +559,14 @@
     ],
     "shayari_mood": [
       {
+        "id": "art_shayari_mood_2026122612_e608_05",
+        "path": "media/art/shayari_mood/art_shayari_mood_2026122612_e608_05.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122612_e608_05.jpg",
+        "bytes": 364644,
+        "createdAt": "2026-12-26T12:06:05.718Z",
+        "promptHash": "b7cd408fc99f"
+      },
+      {
         "id": "art_shayari_mood_2026122606_6dbf_05",
         "path": "media/art/shayari_mood/art_shayari_mood_2026122606_6dbf_05.jpg",
         "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122606_6dbf_05.jpg",
@@ -601,6 +673,14 @@
     ],
     "morning_nature": [
       {
+        "id": "art_morning_nature_2026122612_e608_06",
+        "path": "media/art/morning_nature/art_morning_nature_2026122612_e608_06.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122612_e608_06.jpg",
+        "bytes": 562218,
+        "createdAt": "2026-12-26T12:06:04.376Z",
+        "promptHash": "122ae52815b5"
+      },
+      {
         "id": "art_morning_nature_2026122606_6dbf_06",
         "path": "media/art/morning_nature/art_morning_nature_2026122606_6dbf_06.jpg",
         "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122606_6dbf_06.jpg",
@@ -699,6 +779,14 @@
       }
     ],
     "desi_joke_bg": [
+      {
+        "id": "art_desi_joke_bg_2026122612_e608_07",
+        "path": "media/art/desi_joke_bg/art_desi_joke_bg_2026122612_e608_07.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122612_e608_07.jpg",
+        "bytes": 546332,
+        "createdAt": "2026-12-26T12:06:06.700Z",
+        "promptHash": "ca3b8682ad41"
+      },
       {
         "id": "art_desi_joke_bg_2026122606_6dbf_07",
         "path": "media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
@@ -875,6 +963,14 @@
       }
     ],
     "global_meme_bg": [
+      {
+        "id": "art_global_meme_bg_2026122612_e608_08",
+        "path": "media/art/global_meme_bg/art_global_meme_bg_2026122612_e608_08.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/global_meme_bg/art_global_meme_bg_2026122612_e608_08.jpg",
+        "bytes": 487607,
+        "createdAt": "2026-12-26T12:06:08.011Z",
+        "promptHash": "b5ffee217178"
+      },
       {
         "id": "art_global_meme_bg_2026122606_6dbf_08",
         "path": "media/art/global_meme_bg/art_global_meme_bg_2026122606_6dbf_08.jpg",
