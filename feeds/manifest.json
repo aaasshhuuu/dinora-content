@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schema": "dinora_sharded_content_v3",
-  "updatedAt": "2026-12-27T12:38:22.135Z",
+  "updatedAt": "2026-12-27T21:49:23.028Z",
   "supportedLanguages": [
     "hi",
     "gu",
@@ -21,20 +21,20 @@
     "maxItemsPerBucket": 2000
   },
   "totals": {
-    "items": 14369,
-    "pages": 83,
-    "artworks": 183
+    "items": 15379,
+    "pages": 89,
+    "artworks": 195
   },
   "artCatalogUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/catalog.json",
   "artPools": {
-    "billionaire": 22,
-    "biography": 21,
-    "reality": 24,
-    "shloka_sacred": 27,
-    "shayari_mood": 18,
-    "morning_nature": 17,
-    "desi_joke_bg": 28,
-    "global_meme_bg": 26
+    "billionaire": 24,
+    "biography": 23,
+    "reality": 26,
+    "shloka_sacred": 29,
+    "shayari_mood": 19,
+    "morning_nature": 18,
+    "desi_joke_bg": 29,
+    "global_meme_bg": 27
   },
   "languages": {
     "hi": {
@@ -43,9 +43,9 @@
         "section": "quotes",
         "pageSize": 200,
         "maxItems": 2000,
-        "pageCount": 8,
-        "itemCount": 1536,
-        "updatedAt": "2026-12-27T12:22:10.958Z",
+        "pageCount": 9,
+        "itemCount": 1658,
+        "updatedAt": "2026-12-27T21:42:07.945Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p1.json",
         "pages": [
           {
@@ -53,56 +53,63 @@
             "path": "feeds/hi/quotes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:22:10.958Z"
+            "updatedAt": "2026-12-27T21:42:07.945Z"
           },
           {
             "page": 2,
             "path": "feeds/hi/quotes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:22:10.958Z"
+            "updatedAt": "2026-12-27T21:42:07.945Z"
           },
           {
             "page": 3,
             "path": "feeds/hi/quotes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p3.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:22:10.958Z"
+            "updatedAt": "2026-12-27T21:42:07.945Z"
           },
           {
             "page": 4,
             "path": "feeds/hi/quotes_p4.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p4.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:22:10.958Z"
+            "updatedAt": "2026-12-27T21:42:07.945Z"
           },
           {
             "page": 5,
             "path": "feeds/hi/quotes_p5.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p5.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:22:10.958Z"
+            "updatedAt": "2026-12-27T21:42:07.945Z"
           },
           {
             "page": 6,
             "path": "feeds/hi/quotes_p6.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p6.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:22:10.958Z"
+            "updatedAt": "2026-12-27T21:42:07.945Z"
           },
           {
             "page": 7,
             "path": "feeds/hi/quotes_p7.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p7.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:22:10.958Z"
+            "updatedAt": "2026-12-27T21:42:07.945Z"
           },
           {
             "page": 8,
             "path": "feeds/hi/quotes_p8.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p8.json",
-            "itemCount": 136,
-            "updatedAt": "2026-12-27T12:22:10.958Z"
+            "itemCount": 200,
+            "updatedAt": "2026-12-27T21:42:07.945Z"
+          },
+          {
+            "page": 9,
+            "path": "feeds/hi/quotes_p9.json",
+            "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/quotes_p9.json",
+            "itemCount": 58,
+            "updatedAt": "2026-12-27T21:42:07.945Z"
           }
         ]
       },
@@ -111,9 +118,9 @@
         "section": "shayari",
         "pageSize": 200,
         "maxItems": 2000,
-        "pageCount": 8,
-        "itemCount": 1558,
-        "updatedAt": "2026-12-27T12:26:41.153Z",
+        "pageCount": 9,
+        "itemCount": 1683,
+        "updatedAt": "2026-12-27T21:45:04.061Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p1.json",
         "pages": [
           {
@@ -121,56 +128,63 @@
             "path": "feeds/hi/shayari_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:26:41.153Z"
+            "updatedAt": "2026-12-27T21:45:04.061Z"
           },
           {
             "page": 2,
             "path": "feeds/hi/shayari_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:26:41.153Z"
+            "updatedAt": "2026-12-27T21:45:04.061Z"
           },
           {
             "page": 3,
             "path": "feeds/hi/shayari_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p3.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:26:41.153Z"
+            "updatedAt": "2026-12-27T21:45:04.061Z"
           },
           {
             "page": 4,
             "path": "feeds/hi/shayari_p4.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p4.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:26:41.153Z"
+            "updatedAt": "2026-12-27T21:45:04.061Z"
           },
           {
             "page": 5,
             "path": "feeds/hi/shayari_p5.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p5.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:26:41.153Z"
+            "updatedAt": "2026-12-27T21:45:04.061Z"
           },
           {
             "page": 6,
             "path": "feeds/hi/shayari_p6.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p6.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:26:41.153Z"
+            "updatedAt": "2026-12-27T21:45:04.061Z"
           },
           {
             "page": 7,
             "path": "feeds/hi/shayari_p7.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p7.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:26:41.153Z"
+            "updatedAt": "2026-12-27T21:45:04.061Z"
           },
           {
             "page": 8,
             "path": "feeds/hi/shayari_p8.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p8.json",
-            "itemCount": 158,
-            "updatedAt": "2026-12-27T12:26:41.153Z"
+            "itemCount": 200,
+            "updatedAt": "2026-12-27T21:45:04.061Z"
+          },
+          {
+            "page": 9,
+            "path": "feeds/hi/shayari_p9.json",
+            "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shayari_p9.json",
+            "itemCount": 83,
+            "updatedAt": "2026-12-27T21:45:04.061Z"
           }
         ]
       },
@@ -180,8 +194,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 6,
-        "itemCount": 1003,
-        "updatedAt": "2026-12-27T12:34:37.919Z",
+        "itemCount": 1055,
+        "updatedAt": "2026-12-27T21:48:26.712Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shlokas_p1.json",
         "pages": [
           {
@@ -189,42 +203,42 @@
             "path": "feeds/hi/shlokas_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shlokas_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:34:37.919Z"
+            "updatedAt": "2026-12-27T21:48:26.712Z"
           },
           {
             "page": 2,
             "path": "feeds/hi/shlokas_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shlokas_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:34:37.919Z"
+            "updatedAt": "2026-12-27T21:48:26.712Z"
           },
           {
             "page": 3,
             "path": "feeds/hi/shlokas_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shlokas_p3.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:34:37.919Z"
+            "updatedAt": "2026-12-27T21:48:26.712Z"
           },
           {
             "page": 4,
             "path": "feeds/hi/shlokas_p4.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shlokas_p4.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:34:37.919Z"
+            "updatedAt": "2026-12-27T21:48:26.712Z"
           },
           {
             "page": 5,
             "path": "feeds/hi/shlokas_p5.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shlokas_p5.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:34:37.919Z"
+            "updatedAt": "2026-12-27T21:48:26.712Z"
           },
           {
             "page": 6,
             "path": "feeds/hi/shlokas_p6.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/shlokas_p6.json",
-            "itemCount": 3,
-            "updatedAt": "2026-12-27T12:34:37.919Z"
+            "itemCount": 55,
+            "updatedAt": "2026-12-27T21:48:26.712Z"
           }
         ]
       },
@@ -234,8 +248,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 8,
-        "itemCount": 1460,
-        "updatedAt": "2026-12-27T12:31:11.179Z",
+        "itemCount": 1582,
+        "updatedAt": "2026-12-27T21:46:57.450Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/jokes_memes_p1.json",
         "pages": [
           {
@@ -243,56 +257,56 @@
             "path": "feeds/hi/jokes_memes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/jokes_memes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:11.179Z"
+            "updatedAt": "2026-12-27T21:46:57.450Z"
           },
           {
             "page": 2,
             "path": "feeds/hi/jokes_memes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/jokes_memes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:11.179Z"
+            "updatedAt": "2026-12-27T21:46:57.450Z"
           },
           {
             "page": 3,
             "path": "feeds/hi/jokes_memes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/jokes_memes_p3.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:11.179Z"
+            "updatedAt": "2026-12-27T21:46:57.450Z"
           },
           {
             "page": 4,
             "path": "feeds/hi/jokes_memes_p4.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/jokes_memes_p4.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:11.179Z"
+            "updatedAt": "2026-12-27T21:46:57.450Z"
           },
           {
             "page": 5,
             "path": "feeds/hi/jokes_memes_p5.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/jokes_memes_p5.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:11.179Z"
+            "updatedAt": "2026-12-27T21:46:57.450Z"
           },
           {
             "page": 6,
             "path": "feeds/hi/jokes_memes_p6.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/jokes_memes_p6.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:11.179Z"
+            "updatedAt": "2026-12-27T21:46:57.450Z"
           },
           {
             "page": 7,
             "path": "feeds/hi/jokes_memes_p7.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/jokes_memes_p7.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:11.179Z"
+            "updatedAt": "2026-12-27T21:46:57.450Z"
           },
           {
             "page": 8,
             "path": "feeds/hi/jokes_memes_p8.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/hi/jokes_memes_p8.json",
-            "itemCount": 60,
-            "updatedAt": "2026-12-27T12:31:11.179Z"
+            "itemCount": 182,
+            "updatedAt": "2026-12-27T21:46:57.450Z"
           }
         ]
       }
@@ -304,8 +318,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 4,
-        "itemCount": 626,
-        "updatedAt": "2026-12-27T12:23:07.132Z",
+        "itemCount": 676,
+        "updatedAt": "2026-12-27T21:43:03.095Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/quotes_p1.json",
         "pages": [
           {
@@ -313,28 +327,28 @@
             "path": "feeds/gu/quotes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/quotes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:23:07.132Z"
+            "updatedAt": "2026-12-27T21:43:03.095Z"
           },
           {
             "page": 2,
             "path": "feeds/gu/quotes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/quotes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:23:07.132Z"
+            "updatedAt": "2026-12-27T21:43:03.095Z"
           },
           {
             "page": 3,
             "path": "feeds/gu/quotes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/quotes_p3.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:23:07.132Z"
+            "updatedAt": "2026-12-27T21:43:03.095Z"
           },
           {
             "page": 4,
             "path": "feeds/gu/quotes_p4.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/quotes_p4.json",
-            "itemCount": 26,
-            "updatedAt": "2026-12-27T12:23:07.132Z"
+            "itemCount": 76,
+            "updatedAt": "2026-12-27T21:43:03.095Z"
           }
         ]
       },
@@ -343,9 +357,9 @@
         "section": "shayari",
         "pageSize": 200,
         "maxItems": 2000,
-        "pageCount": 3,
-        "itemCount": 561,
-        "updatedAt": "2026-12-27T12:28:17.772Z",
+        "pageCount": 4,
+        "itemCount": 609,
+        "updatedAt": "2026-12-27T21:45:36.986Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/shayari_p1.json",
         "pages": [
           {
@@ -353,21 +367,28 @@
             "path": "feeds/gu/shayari_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/shayari_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:28:17.772Z"
+            "updatedAt": "2026-12-27T21:45:36.986Z"
           },
           {
             "page": 2,
             "path": "feeds/gu/shayari_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/shayari_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:28:17.772Z"
+            "updatedAt": "2026-12-27T21:45:36.986Z"
           },
           {
             "page": 3,
             "path": "feeds/gu/shayari_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/shayari_p3.json",
-            "itemCount": 161,
-            "updatedAt": "2026-12-27T12:28:17.772Z"
+            "itemCount": 200,
+            "updatedAt": "2026-12-27T21:45:36.986Z"
+          },
+          {
+            "page": 4,
+            "path": "feeds/gu/shayari_p4.json",
+            "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/shayari_p4.json",
+            "itemCount": 9,
+            "updatedAt": "2026-12-27T21:45:36.986Z"
           }
         ]
       },
@@ -377,8 +398,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 3,
-        "itemCount": 433,
-        "updatedAt": "2026-12-27T12:35:33.698Z",
+        "itemCount": 459,
+        "updatedAt": "2026-12-27T21:48:42.830Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/shlokas_p1.json",
         "pages": [
           {
@@ -386,21 +407,21 @@
             "path": "feeds/gu/shlokas_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/shlokas_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:35:33.698Z"
+            "updatedAt": "2026-12-27T21:48:42.830Z"
           },
           {
             "page": 2,
             "path": "feeds/gu/shlokas_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/shlokas_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:35:33.698Z"
+            "updatedAt": "2026-12-27T21:48:42.830Z"
           },
           {
             "page": 3,
             "path": "feeds/gu/shlokas_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/shlokas_p3.json",
-            "itemCount": 33,
-            "updatedAt": "2026-12-27T12:35:33.698Z"
+            "itemCount": 59,
+            "updatedAt": "2026-12-27T21:48:42.830Z"
           }
         ]
       },
@@ -410,8 +431,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 4,
-        "itemCount": 607,
-        "updatedAt": "2026-12-27T12:31:45.605Z",
+        "itemCount": 655,
+        "updatedAt": "2026-12-27T21:47:11.712Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/jokes_memes_p1.json",
         "pages": [
           {
@@ -419,28 +440,28 @@
             "path": "feeds/gu/jokes_memes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/jokes_memes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:45.605Z"
+            "updatedAt": "2026-12-27T21:47:11.712Z"
           },
           {
             "page": 2,
             "path": "feeds/gu/jokes_memes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/jokes_memes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:45.605Z"
+            "updatedAt": "2026-12-27T21:47:11.712Z"
           },
           {
             "page": 3,
             "path": "feeds/gu/jokes_memes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/jokes_memes_p3.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:31:45.605Z"
+            "updatedAt": "2026-12-27T21:47:11.712Z"
           },
           {
             "page": 4,
             "path": "feeds/gu/jokes_memes_p4.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/gu/jokes_memes_p4.json",
-            "itemCount": 7,
-            "updatedAt": "2026-12-27T12:31:45.605Z"
+            "itemCount": 55,
+            "updatedAt": "2026-12-27T21:47:11.712Z"
           }
         ]
       }
@@ -451,9 +472,9 @@
         "section": "quotes",
         "pageSize": 200,
         "maxItems": 2000,
-        "pageCount": 3,
-        "itemCount": 566,
-        "updatedAt": "2026-12-27T12:24:05.158Z",
+        "pageCount": 4,
+        "itemCount": 616,
+        "updatedAt": "2026-12-27T21:43:38.141Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/quotes_p1.json",
         "pages": [
           {
@@ -461,21 +482,28 @@
             "path": "feeds/mr/quotes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/quotes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:24:05.158Z"
+            "updatedAt": "2026-12-27T21:43:38.141Z"
           },
           {
             "page": 2,
             "path": "feeds/mr/quotes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/quotes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:24:05.158Z"
+            "updatedAt": "2026-12-27T21:43:38.141Z"
           },
           {
             "page": 3,
             "path": "feeds/mr/quotes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/quotes_p3.json",
-            "itemCount": 166,
-            "updatedAt": "2026-12-27T12:24:05.158Z"
+            "itemCount": 200,
+            "updatedAt": "2026-12-27T21:43:38.141Z"
+          },
+          {
+            "page": 4,
+            "path": "feeds/mr/quotes_p4.json",
+            "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/quotes_p4.json",
+            "itemCount": 16,
+            "updatedAt": "2026-12-27T21:43:38.141Z"
           }
         ]
       },
@@ -484,9 +512,9 @@
         "section": "shayari",
         "pageSize": 200,
         "maxItems": 2000,
-        "pageCount": 3,
-        "itemCount": 564,
-        "updatedAt": "2026-12-27T12:28:58.844Z",
+        "pageCount": 4,
+        "itemCount": 614,
+        "updatedAt": "2026-12-27T21:45:48.934Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/shayari_p1.json",
         "pages": [
           {
@@ -494,21 +522,28 @@
             "path": "feeds/mr/shayari_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/shayari_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:28:58.844Z"
+            "updatedAt": "2026-12-27T21:45:48.934Z"
           },
           {
             "page": 2,
             "path": "feeds/mr/shayari_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/shayari_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:28:58.844Z"
+            "updatedAt": "2026-12-27T21:45:48.934Z"
           },
           {
             "page": 3,
             "path": "feeds/mr/shayari_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/shayari_p3.json",
-            "itemCount": 164,
-            "updatedAt": "2026-12-27T12:28:58.844Z"
+            "itemCount": 200,
+            "updatedAt": "2026-12-27T21:45:48.934Z"
+          },
+          {
+            "page": 4,
+            "path": "feeds/mr/shayari_p4.json",
+            "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/shayari_p4.json",
+            "itemCount": 14,
+            "updatedAt": "2026-12-27T21:45:48.934Z"
           }
         ]
       },
@@ -518,8 +553,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 3,
-        "itemCount": 412,
-        "updatedAt": "2026-12-27T12:36:07.934Z",
+        "itemCount": 415,
+        "updatedAt": "2026-12-27T21:48:57.179Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/shlokas_p1.json",
         "pages": [
           {
@@ -527,21 +562,21 @@
             "path": "feeds/mr/shlokas_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/shlokas_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:36:07.934Z"
+            "updatedAt": "2026-12-27T21:48:57.179Z"
           },
           {
             "page": 2,
             "path": "feeds/mr/shlokas_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/shlokas_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:36:07.934Z"
+            "updatedAt": "2026-12-27T21:48:57.179Z"
           },
           {
             "page": 3,
             "path": "feeds/mr/shlokas_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/shlokas_p3.json",
-            "itemCount": 12,
-            "updatedAt": "2026-12-27T12:36:07.934Z"
+            "itemCount": 15,
+            "updatedAt": "2026-12-27T21:48:57.179Z"
           }
         ]
       },
@@ -551,8 +586,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 3,
-        "itemCount": 542,
-        "updatedAt": "2026-12-27T12:32:28.995Z",
+        "itemCount": 552,
+        "updatedAt": "2026-12-27T21:47:25.134Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/jokes_memes_p1.json",
         "pages": [
           {
@@ -560,21 +595,21 @@
             "path": "feeds/mr/jokes_memes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/jokes_memes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:32:28.995Z"
+            "updatedAt": "2026-12-27T21:47:25.134Z"
           },
           {
             "page": 2,
             "path": "feeds/mr/jokes_memes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/jokes_memes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:32:28.995Z"
+            "updatedAt": "2026-12-27T21:47:25.134Z"
           },
           {
             "page": 3,
             "path": "feeds/mr/jokes_memes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/mr/jokes_memes_p3.json",
-            "itemCount": 142,
-            "updatedAt": "2026-12-27T12:32:28.995Z"
+            "itemCount": 152,
+            "updatedAt": "2026-12-27T21:47:25.134Z"
           }
         ]
       }
@@ -586,8 +621,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 4,
-        "itemCount": 650,
-        "updatedAt": "2026-12-27T12:25:11.807Z",
+        "itemCount": 700,
+        "updatedAt": "2026-12-27T21:44:32.285Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/quotes_p1.json",
         "pages": [
           {
@@ -595,28 +630,28 @@
             "path": "feeds/en_in/quotes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/quotes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:25:11.807Z"
+            "updatedAt": "2026-12-27T21:44:32.285Z"
           },
           {
             "page": 2,
             "path": "feeds/en_in/quotes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/quotes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:25:11.807Z"
+            "updatedAt": "2026-12-27T21:44:32.285Z"
           },
           {
             "page": 3,
             "path": "feeds/en_in/quotes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/quotes_p3.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:25:11.807Z"
+            "updatedAt": "2026-12-27T21:44:32.285Z"
           },
           {
             "page": 4,
             "path": "feeds/en_in/quotes_p4.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/quotes_p4.json",
-            "itemCount": 50,
-            "updatedAt": "2026-12-27T12:25:11.807Z"
+            "itemCount": 100,
+            "updatedAt": "2026-12-27T21:44:32.285Z"
           }
         ]
       },
@@ -626,8 +661,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 3,
-        "itemCount": 530,
-        "updatedAt": "2026-12-27T12:29:22.735Z",
+        "itemCount": 580,
+        "updatedAt": "2026-12-27T21:46:04.929Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/shayari_p1.json",
         "pages": [
           {
@@ -635,21 +670,21 @@
             "path": "feeds/en_in/shayari_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/shayari_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:29:22.735Z"
+            "updatedAt": "2026-12-27T21:46:04.929Z"
           },
           {
             "page": 2,
             "path": "feeds/en_in/shayari_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/shayari_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:29:22.735Z"
+            "updatedAt": "2026-12-27T21:46:04.929Z"
           },
           {
             "page": 3,
             "path": "feeds/en_in/shayari_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/shayari_p3.json",
-            "itemCount": 130,
-            "updatedAt": "2026-12-27T12:29:22.735Z"
+            "itemCount": 180,
+            "updatedAt": "2026-12-27T21:46:04.929Z"
           }
         ]
       },
@@ -659,8 +694,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 3,
-        "itemCount": 479,
-        "updatedAt": "2026-12-27T12:37:41.235Z",
+        "itemCount": 501,
+        "updatedAt": "2026-12-27T21:49:09.343Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/shlokas_p1.json",
         "pages": [
           {
@@ -668,21 +703,21 @@
             "path": "feeds/en_in/shlokas_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/shlokas_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:37:41.235Z"
+            "updatedAt": "2026-12-27T21:49:09.343Z"
           },
           {
             "page": 2,
             "path": "feeds/en_in/shlokas_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/shlokas_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:37:41.235Z"
+            "updatedAt": "2026-12-27T21:49:09.343Z"
           },
           {
             "page": 3,
             "path": "feeds/en_in/shlokas_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/shlokas_p3.json",
-            "itemCount": 79,
-            "updatedAt": "2026-12-27T12:37:41.235Z"
+            "itemCount": 101,
+            "updatedAt": "2026-12-27T21:49:09.343Z"
           }
         ]
       },
@@ -692,8 +727,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 4,
-        "itemCount": 671,
-        "updatedAt": "2026-12-27T12:32:59.887Z",
+        "itemCount": 721,
+        "updatedAt": "2026-12-27T21:47:55.742Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/jokes_memes_p1.json",
         "pages": [
           {
@@ -701,28 +736,28 @@
             "path": "feeds/en_in/jokes_memes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/jokes_memes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:32:59.887Z"
+            "updatedAt": "2026-12-27T21:47:55.742Z"
           },
           {
             "page": 2,
             "path": "feeds/en_in/jokes_memes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/jokes_memes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:32:59.887Z"
+            "updatedAt": "2026-12-27T21:47:55.742Z"
           },
           {
             "page": 3,
             "path": "feeds/en_in/jokes_memes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/jokes_memes_p3.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:32:59.887Z"
+            "updatedAt": "2026-12-27T21:47:55.742Z"
           },
           {
             "page": 4,
             "path": "feeds/en_in/jokes_memes_p4.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_in/jokes_memes_p4.json",
-            "itemCount": 71,
-            "updatedAt": "2026-12-27T12:32:59.887Z"
+            "itemCount": 121,
+            "updatedAt": "2026-12-27T21:47:55.742Z"
           }
         ]
       }
@@ -733,9 +768,9 @@
         "section": "quotes",
         "pageSize": 200,
         "maxItems": 2000,
-        "pageCount": 3,
-        "itemCount": 592,
-        "updatedAt": "2026-12-27T12:25:36.210Z",
+        "pageCount": 4,
+        "itemCount": 641,
+        "updatedAt": "2026-12-27T21:44:43.091Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/quotes_p1.json",
         "pages": [
           {
@@ -743,21 +778,28 @@
             "path": "feeds/en_global/quotes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/quotes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:25:36.210Z"
+            "updatedAt": "2026-12-27T21:44:43.091Z"
           },
           {
             "page": 2,
             "path": "feeds/en_global/quotes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/quotes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:25:36.210Z"
+            "updatedAt": "2026-12-27T21:44:43.091Z"
           },
           {
             "page": 3,
             "path": "feeds/en_global/quotes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/quotes_p3.json",
-            "itemCount": 192,
-            "updatedAt": "2026-12-27T12:25:36.210Z"
+            "itemCount": 200,
+            "updatedAt": "2026-12-27T21:44:43.091Z"
+          },
+          {
+            "page": 4,
+            "path": "feeds/en_global/quotes_p4.json",
+            "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/quotes_p4.json",
+            "itemCount": 41,
+            "updatedAt": "2026-12-27T21:44:43.091Z"
           }
         ]
       },
@@ -767,8 +809,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 3,
-        "itemCount": 490,
-        "updatedAt": "2026-12-27T12:30:02.871Z",
+        "itemCount": 500,
+        "updatedAt": "2026-12-27T21:46:17.792Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/shayari_p1.json",
         "pages": [
           {
@@ -776,21 +818,21 @@
             "path": "feeds/en_global/shayari_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/shayari_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:30:02.871Z"
+            "updatedAt": "2026-12-27T21:46:17.792Z"
           },
           {
             "page": 2,
             "path": "feeds/en_global/shayari_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/shayari_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:30:02.871Z"
+            "updatedAt": "2026-12-27T21:46:17.792Z"
           },
           {
             "page": 3,
             "path": "feeds/en_global/shayari_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/shayari_p3.json",
-            "itemCount": 90,
-            "updatedAt": "2026-12-27T12:30:02.871Z"
+            "itemCount": 100,
+            "updatedAt": "2026-12-27T21:46:17.792Z"
           }
         ]
       },
@@ -800,8 +842,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 3,
-        "itemCount": 446,
-        "updatedAt": "2026-12-27T12:38:21.983Z",
+        "itemCount": 474,
+        "updatedAt": "2026-12-27T21:49:22.901Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/shlokas_p1.json",
         "pages": [
           {
@@ -809,21 +851,21 @@
             "path": "feeds/en_global/shlokas_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/shlokas_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:38:21.983Z"
+            "updatedAt": "2026-12-27T21:49:22.901Z"
           },
           {
             "page": 2,
             "path": "feeds/en_global/shlokas_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/shlokas_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:38:21.983Z"
+            "updatedAt": "2026-12-27T21:49:22.901Z"
           },
           {
             "page": 3,
             "path": "feeds/en_global/shlokas_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/shlokas_p3.json",
-            "itemCount": 46,
-            "updatedAt": "2026-12-27T12:38:21.983Z"
+            "itemCount": 74,
+            "updatedAt": "2026-12-27T21:49:22.901Z"
           }
         ]
       },
@@ -833,8 +875,8 @@
         "pageSize": 200,
         "maxItems": 2000,
         "pageCount": 4,
-        "itemCount": 643,
-        "updatedAt": "2026-12-27T12:33:34.674Z",
+        "itemCount": 688,
+        "updatedAt": "2026-12-27T21:48:06.183Z",
         "latestPageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/jokes_memes_p1.json",
         "pages": [
           {
@@ -842,28 +884,28 @@
             "path": "feeds/en_global/jokes_memes_p1.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/jokes_memes_p1.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:33:34.674Z"
+            "updatedAt": "2026-12-27T21:48:06.183Z"
           },
           {
             "page": 2,
             "path": "feeds/en_global/jokes_memes_p2.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/jokes_memes_p2.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:33:34.674Z"
+            "updatedAt": "2026-12-27T21:48:06.183Z"
           },
           {
             "page": 3,
             "path": "feeds/en_global/jokes_memes_p3.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/jokes_memes_p3.json",
             "itemCount": 200,
-            "updatedAt": "2026-12-27T12:33:34.674Z"
+            "updatedAt": "2026-12-27T21:48:06.183Z"
           },
           {
             "page": 4,
             "path": "feeds/en_global/jokes_memes_p4.json",
             "url": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/en_global/jokes_memes_p4.json",
-            "itemCount": 43,
-            "updatedAt": "2026-12-27T12:33:34.674Z"
+            "itemCount": 88,
+            "updatedAt": "2026-12-27T21:48:06.183Z"
           }
         ]
       }
