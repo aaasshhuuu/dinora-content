@@ -4,11 +4,368 @@
   "section": "shlokas",
   "page": 3,
   "pageSize": 200,
-  "totalItems": 452,
+  "totalItems": 473,
   "totalPages": 3,
   "hasMore": false,
-  "updatedAt": "2026-12-26T21:22:33.329Z",
+  "updatedAt": "2026-12-27T03:26:52.215Z",
   "items": [
+    {
+      "id": "shloka_en_in_cn_09_09",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "विद्या मित्रं प्रवासेषु भार्या मित्रं गृहेषु च।\nव्याधितस्यौषधं मित्रं धर्मो मित्रं मृतस्य च॥",
+      "sourceRef": "Chanakya Neeti 5.15",
+      "meaning": "Knowledge is a friend on travels, a spouse at home, medicine in sickness, and righteousness is the true companion beyond death.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_mnt_hanuman_chalisa_doha1",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु जो दायकु फल चारि॥",
+      "sourceRef": "Hanuman Chalisa, Doha 1",
+      "meaning": "Cleansing the mirror of my mind with the sacred dust of the Guru’s lotus feet, I sing the pure glory of Sri Rama, bestower of life’s four goals.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_sub_kakah_krishnah",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "काकः कृष्णः पिकः कृष्णः को भेदः पिककाकयोः।\nवसन्तसमये प्राप्ते काकः काकः पिकः पिकः॥",
+      "sourceRef": "Classic Sanskrit Subhashita",
+      "meaning": "Both crow and cuckoo are black—who can tell them apart by color alone? Yet when spring arrives, a crow is a crow and a cuckoo is a cuckoo.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_up_na_ayam_atma",
+      "shlokCategory": "upanishad",
+      "category": "upanishad",
+      "shlokText": "नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन।\nयमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूं स्वाम्॥",
+      "sourceRef": "Katha Upanishad 1.2.23",
+      "meaning": "The highest Self is not won by clever speeches, sharp intellect, or vast reading alone; it reveals itself to the sincere heart.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "upanishad",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_gita_03_19",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "तस्मादसक्तः सततं कार्यं कर्म समाचर।\nअसक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः॥",
+      "sourceRef": "Bhagavad Gita 3.19",
+      "meaning": "Therefore, perform your obligatory duty constantly without attachment; by working selflessly, one attains the highest state.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_rcm_dheeraj_dharm",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "धीरज धरम मित्र अरु नारी।\nआपद काल परिखिअहिं चारी॥",
+      "sourceRef": "Ramcharitmanas, Aranya Kanda 4.7",
+      "meaning": "Patience, righteousness, a true friend, and one’s spouse—all four are truly tested in times of adversity.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_cn_10_01",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "धनहीनो न हीनश्च धनिकः स सुनिश्चयः।\nविद्यारत्नेन यो हीनः स हीनः सर्ववस्तुषु॥",
+      "sourceRef": "Chanakya Neeti 10.1",
+      "meaning": "One lacking money is not truly poor if rich in wisdom; one devoid of the jewel of knowledge lacks everything of value.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_mnt_nasai_rog",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "नासै रोग हरै सब पीरा।\nजपत निरंतर हनुमत बीरा॥",
+      "sourceRef": "Hanuman Chalisa, Chaupai 25",
+      "meaning": "All ailments vanish and every pain is removed by constantly remembering the courageous Lord Hanuman.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_sub_satyam_bruyat",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "सत्यं ब्रूयात्प्रियं ब्रूयान्न ब्रूयात्सत्यमप्रियम्।\nप्रियं च नानृतं ब्रूयादेष धर्मः सनातनः॥",
+      "sourceRef": "Manusmriti 4.138",
+      "meaning": "Speak the truth and speak pleasantly; do not utter harsh truth, nor flatter with pleasing falsehood—this is the eternal code.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_up_dwa_suparna",
+      "shlokCategory": "upanishad",
+      "category": "upanishad",
+      "shlokText": "द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते।\nतयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति॥",
+      "sourceRef": "Mundaka Upanishad 3.1.1",
+      "meaning": "Two inseparable birds sit upon the same tree of life—one tastes the sweet and bitter fruits of action, while the other watches in silent calm.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "upanishad",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_gita_03_21",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।\nस यत्प्रमाणं कुरुते लोकस्तदनुवर्तते॥",
+      "sourceRef": "Bhagavad Gita 3.21",
+      "meaning": "Whatever a noble leader does, others follow; whatever standards they set by their conduct, the world adopts.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_rcm_jahan_sumati",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "जहँ सुमति तहँ संपति नाना।\nजहँ कुमति तहँ बिपति निदाना॥",
+      "sourceRef": "Ramcharitmanas, Sundara Kanda 39.6",
+      "meaning": "Where wisdom and harmony dwell, abundance flourishes in countless forms; where folly rules, ruin ultimately follows.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_cn_10_17",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "अलसस्य कुतो विद्या अविद्यस्य कुतो धनम्।\nअधनस्य कुतो मित्रममित्रस्य कुतः सुखम्॥",
+      "sourceRef": "Chanakya Neeti 10.17",
+      "meaning": "How can the lazy gain knowledge, the ignorant gain wealth, the destitute sustain allies, or the lonely find true peace.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_mnt_sankat_te",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "संकट तें हनुमान छुड़ावै।\nमन क्रम बचन ध्यान जो लावै॥",
+      "sourceRef": "Hanuman Chalisa, Chaupai 26",
+      "meaning": "Hanuman rescues from every calamity whoever meditates on Him sincerely with thought, word, and deed.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_sub_yatra_naryastu",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "यत्र नार्यस्तु पूज्यन्ते रमन्ते तत्र देवताः।\nयत्रैतास्तु न पूज्यन्ते सर्वास्तत्राफलाः क्रियाः॥",
+      "sourceRef": "Manusmriti 3.56",
+      "meaning": "Where women are honored and respected, divine grace flourishes; where they are dishonored, all noble efforts bear no fruit.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_up_na_tasya_rogo",
+      "shlokCategory": "upanishad",
+      "category": "upanishad",
+      "shlokText": "न तस्य रोगो न जरा न मृत्युः।\nप्राप्तस्य योगाग्निमयं शरीरम्॥",
+      "sourceRef": "Shvetashvatara Upanishad 2.12",
+      "meaning": "For one whose being is refined in the gentle fire of yoga, neither disease, frailty, nor fear of death holds sway.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "upanishad",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_gita_03_35",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्।\nस्वधर्मे निधनं श्रेयः परधर्मो भयावहः॥",
+      "sourceRef": "Bhagavad Gita 3.35",
+      "meaning": "Better is one’s own dharma, though imperfect, than the dharma of another well performed; living true to your path brings peace.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_rcm_nirmal_man",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "निर्मल मन जन सो मोहि पावा।\nमोहि कपट छल छिद्र न भावा॥",
+      "sourceRef": "Ramcharitmanas, Sundara Kanda 43.5",
+      "meaning": "Only the person with a pure, guileless heart attains Me; deceit, hypocrisy, and crookedness never please Me.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_cn_11_04",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "त्यज दुर्जनसंसर्गं भज साधुसमागमम्।\nकुरु पुण्यमहोरात्रं स्मर नित्यमनित्यताम्॥",
+      "sourceRef": "Chanakya Neeti 11.4",
+      "meaning": "Forsake toxic company and seek the fellowship of noble souls; do good day and night, remembering life’s fleeting nature.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_mnt_ashta_siddhi",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "अष्ट सिद्धि नौ निधि के दाता।\nअस बर दीन जानकी माता॥",
+      "sourceRef": "Hanuman Chalisa, Chaupai 31",
+      "meaning": "By the boon of Mother Sita, Lord Hanuman is the bestower of the eight spiritual powers and nine treasures.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_in_sub_chintaniya",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "चिन्तनीया हि विपदामादावेव प्रतिक्रिया।\nन कूपखननं युक्तं प्रदीप्ते वह्निना गृहे॥",
+      "sourceRef": "Hitopadesha / Classic Subhashita",
+      "meaning": "Think of remedies before trouble strikes; it is unwise to start digging a well after the house has already caught fire.",
+      "languageCode": "en_in",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_en_in_up_mahavakyas",
       "shlokCategory": "upanishad",
