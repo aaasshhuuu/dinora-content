@@ -1,7 +1,7 @@
 {
   "version": 3,
   "schema": "dinora_sharded_content_v3",
-  "updatedAt": "2026-12-28T04:02:38.930Z",
+  "updatedAt": "2026-12-28T15:25:06.257Z",
   "manifestUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/feeds/manifest.json",
   "artCatalogUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/catalog.json",
   "supportedLanguages": [
@@ -18,168 +18,168 @@
     "jokes_memes"
   ],
   "totals": {
-    "items": 16302,
-    "pages": 90,
-    "artworks": 207
+    "items": 17084,
+    "pages": 95,
+    "artworks": 219
   },
   "artPools": {
-    "billionaire": 26,
-    "biography": 25,
-    "reality": 28,
-    "shloka_sacred": 31,
-    "shayari_mood": 20,
-    "morning_nature": 19,
-    "desi_joke_bg": 30,
-    "global_meme_bg": 28
+    "billionaire": 28,
+    "biography": 27,
+    "reality": 30,
+    "shloka_sacred": 33,
+    "shayari_mood": 21,
+    "morning_nature": 20,
+    "desi_joke_bg": 31,
+    "global_meme_bg": 29
   },
   "byLanguage": {
     "hi": {
-      "totalItems": 6355,
-      "totalPages": 33,
+      "totalItems": 6676,
+      "totalPages": 36,
       "sections": {
         "quotes": {
-          "pageCount": 9,
-          "itemCount": 1783,
-          "updatedAt": "2026-12-28T03:52:46.960Z"
+          "pageCount": 10,
+          "itemCount": 1866,
+          "updatedAt": "2026-12-28T15:06:45.191Z"
         },
         "shayari": {
-          "pageCount": 9,
-          "itemCount": 1768,
-          "updatedAt": "2026-12-28T03:56:13.287Z"
+          "pageCount": 10,
+          "itemCount": 1852,
+          "updatedAt": "2026-12-28T15:12:42.873Z"
         },
         "shlokas": {
           "pageCount": 6,
-          "itemCount": 1100,
-          "updatedAt": "2026-12-28T04:01:22.134Z"
+          "itemCount": 1149,
+          "updatedAt": "2026-12-28T15:22:37.943Z"
         },
         "jokes_memes": {
-          "pageCount": 9,
-          "itemCount": 1704,
-          "updatedAt": "2026-12-28T03:58:13.704Z"
+          "pageCount": 10,
+          "itemCount": 1809,
+          "updatedAt": "2026-12-28T15:17:16.659Z"
         }
       }
     },
     "gu": {
-      "totalItems": 2513,
+      "totalItems": 2680,
       "totalPages": 15,
       "sections": {
         "quotes": {
           "pageCount": 4,
-          "itemCount": 726,
-          "updatedAt": "2026-12-28T03:53:19.947Z"
+          "itemCount": 776,
+          "updatedAt": "2026-12-28T15:07:20.429Z"
         },
         "shayari": {
           "pageCount": 4,
-          "itemCount": 658,
-          "updatedAt": "2026-12-28T03:56:28.962Z"
+          "itemCount": 708,
+          "updatedAt": "2026-12-28T15:13:23.015Z"
         },
         "shlokas": {
           "pageCount": 3,
-          "itemCount": 464,
-          "updatedAt": "2026-12-28T04:01:43.365Z"
+          "itemCount": 482,
+          "updatedAt": "2026-12-28T15:23:25.091Z"
         },
         "jokes_memes": {
           "pageCount": 4,
-          "itemCount": 665,
-          "updatedAt": "2026-12-28T03:59:55.633Z"
+          "itemCount": 714,
+          "updatedAt": "2026-12-28T15:18:52.204Z"
         }
       }
     },
     "mr": {
-      "totalItems": 2334,
-      "totalPages": 14,
+      "totalItems": 2410,
+      "totalPages": 15,
       "sections": {
         "quotes": {
           "pageCount": 4,
-          "itemCount": 664,
-          "updatedAt": "2026-12-28T03:53:35.241Z"
+          "itemCount": 674,
+          "updatedAt": "2026-12-28T15:08:59.612Z"
         },
         "shayari": {
           "pageCount": 4,
-          "itemCount": 663,
-          "updatedAt": "2026-12-28T03:57:01.432Z"
+          "itemCount": 673,
+          "updatedAt": "2026-12-28T15:14:44.619Z"
         },
         "shlokas": {
           "pageCount": 3,
-          "itemCount": 415,
-          "updatedAt": "2026-12-28T04:02:03.951Z"
+          "itemCount": 421,
+          "updatedAt": "2026-12-28T15:23:44.118Z"
         },
         "jokes_memes": {
-          "pageCount": 3,
-          "itemCount": 592,
-          "updatedAt": "2026-12-28T04:00:12.641Z"
+          "pageCount": 4,
+          "itemCount": 642,
+          "updatedAt": "2026-12-28T15:19:27.816Z"
         }
       }
     },
     "en_in": {
-      "totalItems": 2634,
-      "totalPages": 14,
+      "totalItems": 2749,
+      "totalPages": 15,
       "sections": {
         "quotes": {
           "pageCount": 4,
-          "itemCount": 750,
-          "updatedAt": "2026-12-28T03:54:07.992Z"
+          "itemCount": 798,
+          "updatedAt": "2026-12-28T15:09:36.655Z"
         },
         "shayari": {
-          "pageCount": 3,
-          "itemCount": 590,
-          "updatedAt": "2026-12-28T03:57:18.293Z"
+          "pageCount": 4,
+          "itemCount": 640,
+          "updatedAt": "2026-12-28T15:15:41.414Z"
         },
         "shlokas": {
           "pageCount": 3,
-          "itemCount": 523,
-          "updatedAt": "2026-12-28T04:02:18.244Z"
+          "itemCount": 530,
+          "updatedAt": "2026-12-28T15:24:40.675Z"
         },
         "jokes_memes": {
           "pageCount": 4,
-          "itemCount": 771,
-          "updatedAt": "2026-12-28T04:00:30.964Z"
+          "itemCount": 781,
+          "updatedAt": "2026-12-28T15:20:49.661Z"
         }
       }
     },
     "en_global": {
-      "totalItems": 2466,
+      "totalItems": 2569,
       "totalPages": 14,
       "sections": {
         "quotes": {
           "pageCount": 4,
-          "itemCount": 690,
-          "updatedAt": "2026-12-28T03:54:20.338Z"
+          "itemCount": 700,
+          "updatedAt": "2026-12-28T15:10:55.179Z"
         },
         "shayari": {
           "pageCount": 3,
-          "itemCount": 550,
-          "updatedAt": "2026-12-28T03:57:40.452Z"
+          "itemCount": 600,
+          "updatedAt": "2026-12-28T15:16:12.051Z"
         },
         "shlokas": {
           "pageCount": 3,
           "itemCount": 493,
-          "updatedAt": "2026-12-28T04:02:38.711Z"
+          "updatedAt": "2026-12-28T15:25:06.119Z"
         },
         "jokes_memes": {
           "pageCount": 4,
-          "itemCount": 733,
-          "updatedAt": "2026-12-28T04:00:51.599Z"
+          "itemCount": 776,
+          "updatedAt": "2026-12-28T15:21:15.955Z"
         }
       }
     }
   },
   "bySection": {
     "quotes": {
-      "totalItems": 4613,
-      "totalPages": 25
+      "totalItems": 4814,
+      "totalPages": 26
     },
     "shayari": {
-      "totalItems": 4229,
-      "totalPages": 23
+      "totalItems": 4473,
+      "totalPages": 25
     },
     "shlokas": {
-      "totalItems": 2995,
+      "totalItems": 3075,
       "totalPages": 18
     },
     "jokes_memes": {
-      "totalItems": 4465,
-      "totalPages": 24
+      "totalItems": 4722,
+      "totalPages": 26
     }
   }
 }
