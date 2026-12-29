@@ -4,11 +4,62 @@
   "section": "shlokas",
   "page": 3,
   "pageSize": 200,
-  "totalItems": 450,
+  "totalItems": 453,
   "totalPages": 3,
   "hasMore": false,
-  "updatedAt": "2026-12-29T14:32:48.435Z",
+  "updatedAt": "2026-12-29T23:07:40.355Z",
   "items": [
+    {
+      "id": "shloka_mr_sub_chintaniya",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "चिन्तनीया हि विपदामादावेव प्रतिक्रिया।\nन कूपखननं युक्तं प्रदीप्ते वह्निना गृहे॥",
+      "sourceRef": "हितोपदेश / सुभाषित",
+      "meaning": "संकट येण्यापूर्वीच त्यावर उपाय शोधून ठेवावा; घराला आग लागल्यावर विहीर खोदणे शहाणपणाचे नसते.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_up_mahavakyas",
+      "shlokCategory": "upanishad",
+      "category": "upanishad",
+      "shlokText": "प्रज्ञानं ब्रह्म। अहं ब्रह्मास्मि।\nतत्त्वमसि। अयमात्मा ब्रह्म॥",
+      "sourceRef": "चतुर्वेद महावाक्य",
+      "meaning": "शुद्ध जाणीवच ब्रह्म आहे, मी तेच अविनाशी तत्त्व आहे, तूही तेच आहेस आणि हा आत्माच ब्रह्म आहे—हेच वेदांचे सार आहे.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "upanishad",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_gita_04_07",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
+      "sourceRef": "श्रीमद्भगवद्गीता ४.७",
+      "meaning": "हे भारता, जेव्हा जेव्हा धर्माची हानी होते आणि अधर्म वाढतो, तेव्हा तेव्हा मी स्वतः अवतार घेतो.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_mr_rcm_sakal_padarth",
       "shlokCategory": "ramayan",
