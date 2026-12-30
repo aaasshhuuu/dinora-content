@@ -4,11 +4,919 @@
   "section": "jokes_memes",
   "page": 2,
   "pageSize": 200,
-  "totalItems": 831,
+  "totalItems": 878,
   "totalPages": 5,
   "hasMore": true,
-  "updatedAt": "2026-12-30T13:39:02.016Z",
+  "updatedAt": "2026-12-30T23:11:58.813Z",
   "items": [
+    {
+      "id": "joke_gu_dosti_yaari_cfd337e6cb",
+      "format": "joke",
+      "jokeCategory": "dosti_yaari",
+      "category": "dosti_yaari",
+      "text": "પહેલો મિત્ર: 'ભાઈ, મારે ડાયેટિંગ કરવું છે એટલે આજે ફળ જ ખાવા છે.'\nબીજો મિત્ર: 'વાંધો નહીં, તો પછી આપણે કેળાની વેફર અને સફરજનનું જ્યૂસ મંગાવી લઈએ!'",
+      "setup": "પહેલો મિત્ર: 'ભાઈ, મારે ડાયેટિંગ કરવું છે એટલે આજે ફળ જ ખાવા છે.'",
+      "punchline": "બીજો મિત્ર: 'વાંધો નહીં, તો પછી આપણે કેળાની વેફર અને સફરજનનું જ્યૂસ મંગાવી લઈએ!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122712_18da_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122712_18da_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "dosti_yaari",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_office_boss_8b80c5065c",
+      "format": "meme",
+      "jokeCategory": "office_boss",
+      "category": "office_boss",
+      "text": "વીકડેઝની શરૂઆતમાં બૉસનો અચાનક મેસેજ પૉપ-અપ\nબધા કર્મચારીઓ નોટિફિકેશન જોઈને હાર્ટ અટેક જેવી સ્થિતિમાં આવી જાય છે!",
+      "setup": "જ્યારે મંગળવારે સવારે ઓફિસના વોટ્સએપ ગ્રુપમાં બૉસનો મેસેજ આવે.",
+      "punchline": "બધા કર્મચારીઓ નોટિફિકેશન જોઈને હાર્ટ અટેક જેવી સ્થિતિમાં આવી જાય છે!",
+      "topCaption": "વીકડેઝની શરૂઆતમાં બૉસનો અચાનક મેસેજ પૉપ-અપ",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_006.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_006.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "office_boss",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_mummy_papa_933183f9aa",
+      "format": "joke",
+      "jokeCategory": "mummy_papa",
+      "category": "mummy_papa",
+      "text": "પપ્પાએ દીકરાને કહ્યું: 'અમારા જમાનામાં અમે દફતર ઉપાડીને પાંચ કિલોમીટર ચાલીને શાળાએ જતા.'\nદીકરો બોલ્યો: 'પપ્પા, હવે તો સ્કૂલ બસ પણ ઘર આગળ આવે છે છતાં તમે મોડા પડો છો!'",
+      "setup": "પપ્પાએ દીકરાને કહ્યું: 'અમારા જમાનામાં અમે દફતર ઉપાડીને પાંચ કિલોમીટર ચાલીને શાળાએ જતા.'",
+      "punchline": "દીકરો બોલ્યો: 'પપ્પા, હવે તો સ્કૂલ બસ પણ ઘર આગળ આવે છે છતાં તમે મોડા પડો છો!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "mummy_papa",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_cricket_desi_509e4e84c2",
+      "format": "meme",
+      "jokeCategory": "cricket_desi",
+      "category": "cricket_desi",
+      "text": "ગલી ક્રિકેટની પીચ પર અણધાર્યો અને ઝડપી ફિયાસ્કો\nએ પહેલે જ બોલે ક્લીન બોલ્ડ થઈને પેવેલિયન પાછો આવી જાય છે!",
+      "setup": "જ્યારે ગલી ક્રિકેટમાં સૌથી નબળા ખેલાડીને ઓપનિંગમાં મોકલવામાં આવે.",
+      "punchline": "એ પહેલે જ બોલે ક્લીન બોલ્ડ થઈને પેવેલિયન પાછો આવી જાય છે!",
+      "topCaption": "ગલી ક્રિકેટની પીચ પર અણધાર્યો અને ઝડપી ફિયાસ્કો",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122700_3fda_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122700_3fda_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "cricket_desi",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_chintu_mintu_f0b20c4ea6",
+      "format": "joke",
+      "jokeCategory": "chintu_mintu",
+      "category": "chintu_mintu",
+      "text": "ચિન્ટુ એકદમ દૂર હતો ત્યારે તેને ફોન કરીને મિન્ટુ કહેવા લાગ્યો.\nતેણે કહ્યું, કાં કેમ મિન્ટુ કહેવા લાગ્યો?",
+      "setup": "ચિન્ટુ એકદમ દૂર હતો ત્યારે તેને ફોન કરીને મિન્ટુ કહેવા લાગ્યો.",
+      "punchline": "તેણે કહ્યું, કાં કેમ મિન્ટુ કહેવા લાગ્યો?",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "chintu_mintu",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_pati_patni_0ec18c55e9",
+      "format": "meme",
+      "jokeCategory": "pati_patni",
+      "category": "pati_patni",
+      "text": "પતિને પત્ની કહેવાની કોઈ વાત નથી?\nકારણ કે તે તો પતિ જ છે એમ કહેવાય છે.",
+      "punchline": "કારણ કે તે તો પતિ જ છે એમ કહેવાય છે.",
+      "topCaption": "પતિને પત્ની કહેવાની કોઈ વાત નથી?",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "pati_patni",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_teacher_student_0bd28a6a8f",
+      "format": "joke",
+      "jokeCategory": "teacher_student",
+      "category": "teacher_student",
+      "text": "શિક્ષકે વર્ગમાં પૂછ્યું: 'ચિન્ટુ, જો પૃથ્વી એક ભૂતની છે તો તમે કેવી રીતે પૃથ્વી પર આવ્યા છો?'\nચિન્ટુએ કહ્યું: 'મારે ભૂત કરવા માટે મારી માતાએ મને શીખવ્યું નથી.'",
+      "setup": "શિક્ષકે વર્ગમાં પૂછ્યું: 'ચિન્ટુ, જો પૃથ્વી એક ભૂતની છે તો તમે કેવી રીતે પૃથ્વી પર આવ્યા છો?'",
+      "punchline": "ચિન્ટુએ કહ્યું: 'મારે ભૂત કરવા માટે મારી માતાએ મને શીખવ્યું નથી.'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122612_e608_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122612_e608_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "teacher_student",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_doctor_patient_e14c96b327",
+      "format": "meme",
+      "jokeCategory": "doctor_patient",
+      "category": "doctor_patient",
+      "text": "ડૉક્ટરને દર્દી કહેવાની કોઈ વાત નથી?\nકારણ કે તે તો ડૉક્ટર જ છે એમ કહેવાય છે.",
+      "punchline": "કારણ કે તે તો ડૉક્ટર જ છે એમ કહેવાય છે.",
+      "topCaption": "ડૉક્ટરને દર્દી કહેવાની કોઈ વાત નથી?",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_018.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_018.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "doctor_patient",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_dosti_yaari_ce99fdf98d",
+      "format": "joke",
+      "jokeCategory": "dosti_yaari",
+      "category": "dosti_yaari",
+      "text": "મિત્રોને કહેવા માટે મિત્રને ક્યાંથી પાડવો હશે?\nમિત્રને પાડવા માટે મિત્રને જ પાડવો હોય છે.",
+      "setup": "મિત્રોને કહેવા માટે મિત્રને ક્યાંથી પાડવો હશે?",
+      "punchline": "મિત્રને પાડવા માટે મિત્રને જ પાડવો હોય છે.",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122506_98b6_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122506_98b6_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "dosti_yaari",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_office_boss_03d8f8cca4",
+      "format": "meme",
+      "jokeCategory": "office_boss",
+      "category": "office_boss",
+      "text": "બોસને બોસ કહેવાની કોઈ વાત નથી?\nકારણ કે તે તો બોસ જ છે એમ કહેવાય છે.",
+      "punchline": "કારણ કે તે તો બોસ જ છે એમ કહેવાય છે.",
+      "topCaption": "બોસને બોસ કહેવાની કોઈ વાત નથી?",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_007.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_007.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "office_boss",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_mummy_papa_d4f117efdf",
+      "format": "joke",
+      "jokeCategory": "mummy_papa",
+      "category": "mummy_papa",
+      "text": "પપ્પાએ ગુસ્સામાં દીકરાને કહ્યું: 'તમારા જમાનામાં મારી જરૂર નહીં હતી એટલે તમારે દૂધ પીવા માટે બારણું ખોલવાની જરૂર નહીં હતી.'\nદીકરાએ કહ્યું: 'પપ્પા, મારા જમાનામાં તમારી જરૂર હતી એટલે મારા મામાએ તમને દૂધ પીવા માટે બારણું ખોલ્યું હતું.'",
+      "setup": "પપ્પાએ ગુસ્સામાં દીકરાને કહ્યું: 'તમારા જમાનામાં મારી જરૂર નહીં હતી એટલે તમારે દૂધ પીવા માટે બારણું ખોલવાની જરૂર નહીં હતી.'",
+      "punchline": "દીકરાએ કહ્યું: 'પપ્પા, મારા જમાનામાં તમારી જરૂર હતી એટલે મારા મામાએ તમને દૂધ પીવા માટે બારણું ખોલ્યું હતું.'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_016.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_016.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "mummy_papa",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_cricket_desi_a6726ff209",
+      "format": "meme",
+      "jokeCategory": "cricket_desi",
+      "category": "cricket_desi",
+      "text": "ગલી ક્રિકેટમાં બોલ સીધો કોઈના ઘરની બહાર નહીં થાય છે.\nકારણ કે તેઓ બોલવાની જરૂર નથી એટલે તેઓ બોલતા નથી.",
+      "punchline": "કારણ કે તેઓ બોલવાની જરૂર નથી એટલે તેઓ બોલતા નથી.",
+      "topCaption": "ગલી ક્રિકેટમાં બોલ સીધો કોઈના ઘરની બહાર નહીં થાય છે.",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_011.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_011.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "cricket_desi",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_chintu_mintu_7f28a9ed9a",
+      "format": "joke",
+      "jokeCategory": "chintu_mintu",
+      "category": "chintu_mintu",
+      "text": "ચિન્ટુએ પોતાના પિતાને કહ્યું: 'પપ્પા, હું તમારા જેવો વિશ્વવિદ્યાલયમાં જવા માંગું છું.'\nપપ્પાએ કહ્યું: 'ત્યારે તું મારા જેવો બેઠો કરી લે એટલે હું તારા જેવો વિશ્વવિદ્યાલયમાં જવા દેવાં.'",
+      "setup": "ચિન્ટુએ પોતાના પિતાને કહ્યું: 'પપ્પા, હું તમારા જેવો વિશ્વવિદ્યાલયમાં જવા માંગું છું.'",
+      "punchline": "પપ્પાએ કહ્યું: 'ત્યારે તું મારા જેવો બેઠો કરી લે એટલે હું તારા જેવો વિશ્વવિદ્યાલયમાં જવા દેવાં.'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "chintu_mintu",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_chintu_mintu_590f370ee6",
+      "format": "joke",
+      "jokeCategory": "chintu_mintu",
+      "category": "chintu_mintu",
+      "text": "મિન્ટુએ ચિન્ટુને પૂછ્યું: 'તારા પપ્પા રસોડામાં કેમ બેઠા છે?'\nચિન્ટુ: 'મમ્મીએ આજે ગરમાગરમ મેનુ બનાવ્યું છે પણ એમાં ગુસ્સો ફ્રી મળ્યો છે!'",
+      "setup": "મિન્ટુએ ચિન્ટુને પૂછ્યું: 'તારા પપ્પા રસોડામાં કેમ બેઠા છે?'",
+      "punchline": "ચિન્ટુ: 'મમ્મીએ આજે ગરમાગરમ મેનુ બનાવ્યું છે પણ એમાં ગુસ્સો ફ્રી મળ્યો છે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122612_e608_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122612_e608_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "chintu_mintu",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_pati_patni_fc555f41b2",
+      "format": "meme",
+      "jokeCategory": "pati_patni",
+      "category": "pati_patni",
+      "text": "જ્યારે પત્ની પૂછે કે આપણે પહેલી વાર ક્યાં મળ્યા હતા\nપતિ: 'ભગવાનનો આભાર કે ડેટા પેક કરતાં આપણા સંબંધો વધારે લાંબા ચાલ્યા!'",
+      "setup": "પત્નીએ પતિને લગ્નજીવને કેટલા વર્ષ થયા તે યાદ કરાવતા કહ્યું",
+      "punchline": "પતિ: 'ભગવાનનો આભાર કે ડેટા પેક કરતાં આપણા સંબંધો વધારે લાંબા ચાલ્યા!'",
+      "topCaption": "જ્યારે પત્ની પૂછે કે આપણે પહેલી વાર ક્યાં મળ્યા હતા",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122712_18da_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122712_18da_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "pati_patni",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_teacher_student_869efd13a2",
+      "format": "joke",
+      "jokeCategory": "teacher_student",
+      "category": "teacher_student",
+      "text": "શિક્ષકે વિદ્યાર્થીને પૂછ્યું: 'આ વાક્યનો ભૂતકાળ બોલ - હું ચોરી કરું છું.'\nવિદ્યાર્થી: 'હું પકડાઈ ગયો અને પોલીસ સ્ટેશનમાં છું સાહેબ!'",
+      "setup": "શિક્ષકે વિદ્યાર્થીને પૂછ્યું: 'આ વાક્યનો ભૂતકાળ બોલ - હું ચોરી કરું છું.'",
+      "punchline": "વિદ્યાર્થી: 'હું પકડાઈ ગયો અને પોલીસ સ્ટેશનમાં છું સાહેબ!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_004.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_004.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "teacher_student",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_doctor_patient_8e53538adf",
+      "format": "meme",
+      "jokeCategory": "doctor_patient",
+      "category": "doctor_patient",
+      "text": "જ્યારે વજન ઘટાડવાનો ગોલ ફક્ત વિચારોમાં જ રહે\nદર્દી: 'ડૉક્ટર સાહેબ, સવારે ચા પીએ પછી સીધા સોફા પર દોડું તો ચાલે?'",
+      "setup": "ડૉક્ટરે દર્દીને રોજ સવારે ચાલવાની સલાહ આપી",
+      "punchline": "દર્દી: 'ડૉક્ટર સાહેબ, સવારે ચા પીએ પછી સીધા સોફા પર દોડું તો ચાલે?'",
+      "topCaption": "જ્યારે વજન ઘટાડવાનો ગોલ ફક્ત વિચારોમાં જ રહે",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "doctor_patient",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_dosti_yaari_6caec29aae",
+      "format": "joke",
+      "jokeCategory": "dosti_yaari",
+      "category": "dosti_yaari",
+      "text": "મિત્રએ બીજા મિત્રને કહ્યું: 'યાર, મારી પર્સનલ લાઈફમાં બહુ પ્રોબ્લેમ છે.'\nબીજો મિત્ર: 'સારું થયું મેં ક્યારેય મારી લાઈફમાં પર્સનલ જેવું કંઈ રાખ્યું જ નથી, બધું પબ્લિક જ છે!'",
+      "setup": "મિત્રએ બીજા મિત્રને કહ્યું: 'યાર, મારી પર્સનલ લાઈફમાં બહુ પ્રોબ્લેમ છે.'",
+      "punchline": "બીજો મિત્ર: 'સારું થયું મેં ક્યારેય મારી લાઈફમાં પર્સનલ જેવું કંઈ રાખ્યું જ નથી, બધું પબ્લિક જ છે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "dosti_yaari",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_office_boss_4b8764a8b4",
+      "format": "meme",
+      "jokeCategory": "office_boss",
+      "category": "office_boss",
+      "text": "સોમવારની સવારે ઓફિસ પહોંચતાની સાથે જ થાકી જવું\nકર્મચારી: 'એટલો ઝડપથી નીકળી ગયો કે એવું લાગ્યું કે મેં ફક્ત આંખ ઝપકાવી હોય!'",
+      "setup": "બોસે સોમવારે સવારે કર્મચારીને પૂછ્યું: 'વીકેન્ડ કેવો રહ્યો?'",
+      "punchline": "કર્મચારી: 'એટલો ઝડપથી નીકળી ગયો કે એવું લાગ્યું કે મેં ફક્ત આંખ ઝપકાવી હોય!'",
+      "topCaption": "સોમવારની સવારે ઓફિસ પહોંચતાની સાથે જ થાકી જવું",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "office_boss",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_mummy_papa_e9b077abb2",
+      "format": "joke",
+      "jokeCategory": "mummy_papa",
+      "category": "mummy_papa",
+      "text": "મમ્મીએ દીકરાને રજાઈમાંથી બહાર કાઢતા કહ્યું: 'જો સૂર્યોદય થઈ ગયો!'\nદીકરો: 'મમ્મી, સૂરજ રોજ ઊગે છે પણ મારી ઊંઘ દરરોજ પાછી નથી આવતી!'",
+      "setup": "મમ્મીએ દીકરાને રજાઈમાંથી બહાર કાઢતા કહ્યું: 'જો સૂર્યોદય થઈ ગયો!'",
+      "punchline": "દીકરો: 'મમ્મી, સૂરજ રોજ ઊગે છે પણ મારી ઊંઘ દરરોજ પાછી નથી આવતી!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_018.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_018.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "mummy_papa",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_cricket_desi_104006cade",
+      "format": "meme",
+      "jokeCategory": "cricket_desi",
+      "category": "cricket_desi",
+      "text": "જ્યારે બોલ ખોવાઈ જાય ત્યારે ખેલાડીઓની પલાયન થવાની સ્પીડ\nબધા જ ખેલાડીઓ એવી રીતે ભાગ્યા જાણે અગાસી પરથી કોઈ ઈનામ વહેંચાતું હોય!",
+      "setup": "ગલી ક્રિકેટમાં બેટ્સમેને જોરદાર શૉટ માર્યો અને બોલ બાજુવાળાની અગાસી પર પડ્યો",
+      "punchline": "બધા જ ખેલાડીઓ એવી રીતે ભાગ્યા જાણે અગાસી પરથી કોઈ ઈનામ વહેંચાતું હોય!",
+      "topCaption": "જ્યારે બોલ ખોવાઈ જાય ત્યારે ખેલાડીઓની પલાયન થવાની સ્પીડ",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_009.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_009.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "cricket_desi",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_chintu_mintu_2fff8fb2ab",
+      "format": "meme",
+      "jokeCategory": "chintu_mintu",
+      "category": "chintu_mintu",
+      "text": "વર્ષના અંતે કબાટ ખોલતા અચાનક ભૂલી ગયેલું હોમવર્ક મળી જવું\nચિન્ટુ: 'ભાઈ, આ તો પુરાતત્વ વિભાગને મળેલી કોઈ પ્રાચીન મૂર્તિ જેવી લાગે છે!'",
+      "setup": "મિન્ટુએ સ્કૂલના દફતરમાંથી હોમવર્કની નોટ શોધી કાઢી",
+      "punchline": "ચિન્ટુ: 'ભાઈ, આ તો પુરાતત્વ વિભાગને મળેલી કોઈ પ્રાચીન મૂર્તિ જેવી લાગે છે!'",
+      "topCaption": "વર્ષના અંતે કબાટ ખોલતા અચાનક ભૂલી ગયેલું હોમવર્ક મળી જવું",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_005.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_005.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "chintu_mintu",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_pati_patni_7e7fca0d51",
+      "format": "joke",
+      "jokeCategory": "pati_patni",
+      "category": "pati_patni",
+      "text": "પતિએ પત્નીને રસોડામાં ચા બનાવતી વખતે પૂછ્યું: 'આજની ચામાં ખાસ શું છે?'\nપત્ની: 'ખાસ એ છે કે આ ચા મેં પૂરા પ્યારથી બનાવી છે અને તમારે બિલકુલ બોલ્યા વગર પીવાની છે!'",
+      "setup": "પતિએ પત્નીને રસોડામાં ચા બનાવતી વખતે પૂછ્યું: 'આજની ચામાં ખાસ શું છે?'",
+      "punchline": "પત્ની: 'ખાસ એ છે કે આ ચા મેં પૂરા પ્યારથી બનાવી છે અને તમારે બિલકુલ બોલ્યા વગર પીવાની છે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "pati_patni",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_chintu_mintu_c7629eedc1",
+      "format": "joke",
+      "jokeCategory": "chintu_mintu",
+      "category": "chintu_mintu",
+      "text": "ચિન્ટુએ મિંટુને પૂછ્યું: 'તારા પપ્પા હંમેશાં હાથમાં રૂમાલ બાંધીને કેમ ફરે છે?'\nમિંટુએ કહ્યું: 'એ ભૂલી ન જાય કે આજે મમ્મીએ કઈ કઈ વસ્તુઓ લાવવાનું કહ્યું છે!'",
+      "setup": "ચિન્ટુએ મિંટુને પૂછ્યું: 'તારા પપ્પા હંમેશાં હાથમાં રૂમાલ બાંધીને કેમ ફરે છે?'",
+      "punchline": "મિંટુએ કહ્યું: 'એ ભૂલી ન જાય કે આજે મમ્મીએ કઈ કઈ વસ્તુઓ લાવવાનું કહ્યું છે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "chintu_mintu",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_pati_patni_518ed2a082",
+      "format": "joke",
+      "jokeCategory": "pati_patni",
+      "category": "pati_patni",
+      "text": "પતિએ રાત્રે પત્નીને કહ્યું: 'જો તું મારી સાથે વ્રત રાખીશ, તો મને લાંબું આયુષ્ય મળશે.'\nપત્નીએ કહ્યું: 'અરે વાહ! તો પછી દરરોજ ઉપવાસ કરવાનું લિસ્ટ હું જ બનાવી દઉં છું!'",
+      "setup": "પતિએ રાત્રે પત્નીને કહ્યું: 'જો તું મારી સાથે વ્રત રાખીશ, તો મને લાંબું આયુષ્ય મળશે.'",
+      "punchline": "પત્નીએ કહ્યું: 'અરે વાહ! તો પછી દરરોજ ઉપવાસ કરવાનું લિસ્ટ હું જ બનાવી દઉં છું!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "pati_patni",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_teacher_student_9392f6439a",
+      "format": "joke",
+      "jokeCategory": "teacher_student",
+      "category": "teacher_student",
+      "text": "શિક્ષકે વર્ગમાં પૂછ્યું: 'કોઈ મને બતાવી શકે છે કે પાણી ક્યારે ઉકળે છે?'\nવિદ્યાર્થીએ ઊભા થઈને કહ્યું: 'સર, જ્યારે ગેસ ચાલુ હોય ત્યારે!'",
+      "setup": "શિક્ષકે વર્ગમાં પૂછ્યું: 'કોઈ મને બતાવી શકે છે કે પાણી ક્યારે ઉકળે છે?'",
+      "punchline": "વિદ્યાર્થીએ ઊભા થઈને કહ્યું: 'સર, જ્યારે ગેસ ચાલુ હોય ત્યારે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122500_fc5a_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122500_fc5a_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "teacher_student",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_doctor_patient_74077a681d",
+      "format": "joke",
+      "jokeCategory": "doctor_patient",
+      "category": "doctor_patient",
+      "text": "દર્દીએ ડૉક્ટરને કહ્યું: 'ડૉક્ટર સાહેબ, મને રાત્રે ઊંઘ નથી આવતી, બહુ ચિંતા થાય છે.'\nડૉક્ટરે ચિઠ્ઠી પર લખી આપ્યું: 'પહેલા સ્માર્ટફોનને ઓશિકાથી દસ ફૂટ દૂર રાખો.'",
+      "setup": "દર્દીએ ડૉક્ટરને કહ્યું: 'ડૉક્ટર સાહેબ, મને રાત્રે ઊંઘ નથી આવતી, બહુ ચિંતા થાય છે.'",
+      "punchline": "ડૉક્ટરે ચિઠ્ઠી પર લખી આપ્યું: 'પહેલા સ્માર્ટફોનને ઓશિકાથી દસ ફૂટ દૂર રાખો.'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "doctor_patient",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_dosti_yaari_6fc3299ba2",
+      "format": "joke",
+      "jokeCategory": "dosti_yaari",
+      "category": "dosti_yaari",
+      "text": "પહેલો દોસ્ત: 'યાર, તું મને દરરોજ ચા પીવડાવે છે, આનો બદલો હું કેવી રીતે ચૂકવીશ?'\nબીજો દોસ્ત: 'કાંઈ વાંધો નહીં, આવતીકાલે ચાની સાથે ગાંઠિયા પણ તારે જ મંગાવવાના!'",
+      "setup": "પહેલો દોસ્ત: 'યાર, તું મને દરરોજ ચા પીવડાવે છે, આનો બદલો હું કેવી રીતે ચૂકવીશ?'",
+      "punchline": "બીજો દોસ્ત: 'કાંઈ વાંધો નહીં, આવતીકાલે ચાની સાથે ગાંઠિયા પણ તારે જ મંગાવવાના!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "dosti_yaari",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_office_boss_8fab7ff138",
+      "format": "joke",
+      "jokeCategory": "office_boss",
+      "category": "office_boss",
+      "text": "બોસે કર્મચારીને કહ્યું: 'તમે દરરોજ ઓફિસમાં દસ મિનિટ મોડા કેમ આવો છો?'\nકર્મચારીએ કહ્યું: 'સાહેબ, જો હું સમયસર આવું, તો કોઈ મારી વેલ્યુ જ નહીં સમજે!'",
+      "setup": "બોસે કર્મચારીને કહ્યું: 'તમે દરરોજ ઓફિસમાં દસ મિનિટ મોડા કેમ આવો છો?'",
+      "punchline": "કર્મચારીએ કહ્યું: 'સાહેબ, જો હું સમયસર આવું, તો કોઈ મારી વેલ્યુ જ નહીં સમજે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_009.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_009.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "office_boss",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_mummy_papa_77856f1a01",
+      "format": "joke",
+      "jokeCategory": "mummy_papa",
+      "category": "mummy_papa",
+      "text": "મમ્મીએ દીકરાને કહ્યું: 'બેટા, જલ્દી સૂઈ જા, નહીં તો સવારે વહેલા ઉઠી શકીશ નહીં.'\nદીકરાએ કહ્યું: 'મમ્મી, ચિંતા ન કરો, હું સવારે ઉઠવાનો જ નથી!'",
+      "setup": "મમ્મીએ દીકરાને કહ્યું: 'બેટા, જલ્દી સૂઈ જા, નહીં તો સવારે વહેલા ઉઠી શકીશ નહીં.'",
+      "punchline": "દીકરાએ કહ્યું: 'મમ્મી, ચિંતા ન કરો, હું સવારે ઉઠવાનો જ નથી!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_014.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_014.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "mummy_papa",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_cricket_desi_c5739c0227",
+      "format": "joke",
+      "jokeCategory": "cricket_desi",
+      "category": "cricket_desi",
+      "text": "ગલી ક્રિકેટમાં બેટિંગ કરતા બેટ્સમેને બોલરને કહ્યું: 'જરા સંભાળીને બોલ નાખજે, મારું બેટ બહુ મોંઘું છે.'\nબોલરે કહ્યું: 'ચિંતા ના કર, હું બોલ સીધો તારા બેટ પર જ નહીં, પડોશીના કાચ પર નાખીશ!'",
+      "setup": "ગલી ક્રિકેટમાં બેટિંગ કરતા બેટ્સમેને બોલરને કહ્યું: 'જરા સંભાળીને બોલ નાખજે, મારું બેટ બહુ મોંઘું છે.'",
+      "punchline": "બોલરે કહ્યું: 'ચિંતા ના કર, હું બોલ સીધો તારા બેટ પર જ નહીં, પડોશીના કાચ પર નાખીશ!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_018.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_018.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "cricket_desi",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_chintu_mintu_1290b1c170",
+      "format": "meme",
+      "jokeCategory": "chintu_mintu",
+      "category": "chintu_mintu",
+      "text": "જ્યારે નસીબ એકદમ સાથ આપે\nચિન્ટુના ચહેરા પર આવ્યું ખુશીનું એવોર્ડ વિનિંગ સ્મિત!",
+      "setup": "જ્યારે ચિન્ટુને ખબર પડી કે હોમવર્ક પૂરું ન કરવા પર પણ ટીચર રજા પર છે",
+      "punchline": "ચિન્ટુના ચહેરા પર આવ્યું ખુશીનું એવોર્ડ વિનિંગ સ્મિત!",
+      "topCaption": "જ્યારે નસીબ એકદમ સાથ આપે",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_015.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_015.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "chintu_mintu",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_pati_patni_7121be4204",
+      "format": "meme",
+      "jokeCategory": "pati_patni",
+      "category": "pati_patni",
+      "text": "રોજિંદી સાંજનું સૌથી મોટું રહસ્ય\nઅને પતિએ કહ્યું 'જે તને ગમે એ', પછી શરૂ થઈ અડધા કલાકની ચર્ચા!",
+      "setup": "જ્યારે પત્નીએ પૂછ્યું કે 'આજે જમવામાં શું બનાવું?'",
+      "punchline": "અને પતિએ કહ્યું 'જે તને ગમે એ', પછી શરૂ થઈ અડધા કલાકની ચર્ચા!",
+      "topCaption": "રોજિંદી સાંજનું સૌથી મોટું રહસ્ય",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122712_18da_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122712_18da_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "pati_patni",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_teacher_student_728c25c5cd",
+      "format": "meme",
+      "jokeCategory": "teacher_student",
+      "category": "teacher_student",
+      "text": "વર્ગખંડમાં અચાનક આવેલું ભૂકંપ\nઅને હોમવર્ક ન કરનાર વિદ્યાર્થીનું હાર્ટબીટ વધી ગયું!",
+      "setup": "જ્યારે ટીચરે અચાનક નોટબુક ચેક કરવાનું શરૂ કર્યું",
+      "punchline": "અને હોમવર્ક ન કરનાર વિદ્યાર્થીનું હાર્ટબીટ વધી ગયું!",
+      "topCaption": "વર્ગખંડમાં અચાનક આવેલું ભૂકંપ",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122800_d34d_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122800_d34d_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "teacher_student",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_doctor_patient_625d010523",
+      "format": "meme",
+      "jokeCategory": "doctor_patient",
+      "category": "doctor_patient",
+      "text": "ડૉક્ટરની સલાહ અને આપણો અમલ\nઅને પેશન્ટે ઘરે આવીને તરત ડાયરીમાં નવો ડાયેટ પ્લાન લખવાનું શરૂ કર્યું.",
+      "setup": "જ્યારે ડૉક્ટરે પેશન્ટને ખાંડ અને ચા બંધ કરવાની કડક સલાહ આપી",
+      "punchline": "અને પેશન્ટે ઘરે આવીને તરત ડાયરીમાં નવો ડાયેટ પ્લાન લખવાનું શરૂ કર્યું.",
+      "topCaption": "ડૉક્ટરની સલાહ અને આપણો અમલ",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_006.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_006.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "doctor_patient",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_dosti_yaari_2ce3088b45",
+      "format": "meme",
+      "jokeCategory": "dosti_yaari",
+      "category": "dosti_yaari",
+      "text": "દોસ્તોની વફાદારીની અનોખી પરીક્ષા\nઅને હોટલમાં જઈને મેનૂ કાર્ડ જોતા જ એનો ફોન અચાનક 'બંધ' થઈ જાય!",
+      "setup": "જ્યારે મિત્ર એમ કહે કે 'આજે પાર્ટી મારી તરફથી છે!'",
+      "punchline": "અને હોટલમાં જઈને મેનૂ કાર્ડ જોતા જ એનો ફોન અચાનક 'બંધ' થઈ જાય!",
+      "topCaption": "દોસ્તોની વફાદારીની અનોખી પરીક્ષા",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_003.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_003.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "dosti_yaari",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_office_boss_1d677d891b",
+      "format": "joke",
+      "jokeCategory": "office_boss",
+      "category": "office_boss",
+      "text": "ઓફિસના મેનેજરે સ્ટાફને પૂછ્યું: 'આજે સોમવાર છે એટલે બધા આટલા ઉદાસ કેમ છો?'\nએક કર્મચારીએ કહ્યું: 'સાહેબ, વીકેન્ડ માત્ર બે દિવસ જ કેમ ચાલે છે, એનું દુઃખ છે!'",
+      "setup": "ઓફિસના મેનેજરે સ્ટાફને પૂછ્યું: 'આજે સોમવાર છે એટલે બધા આટલા ઉદાસ કેમ છો?'",
+      "punchline": "એક કર્મચારીએ કહ્યું: 'સાહેબ, વીકેન્ડ માત્ર બે દિવસ જ કેમ ચાલે છે, એનું દુઃખ છે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122700_3fda_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122700_3fda_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "office_boss",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_mummy_papa_4cd5cc3ef0",
+      "format": "meme",
+      "jokeCategory": "mummy_papa",
+      "category": "mummy_papa",
+      "text": "ઘરની ટેકનોલોજી સપોર્ટ ટીમ\nત્યારે ઘરના નાના છોકરાને જ ટેકનિકલ એક્સપર્ટ માનવામાં આવે છે.",
+      "setup": "જ્યારે પપ્પા નવું ગેજેટ લાવે અને એ ચલાવતા ન આવડે",
+      "punchline": "ત્યારે ઘરના નાના છોકરાને જ ટેકનિકલ એક્સપર્ટ માનવામાં આવે છે.",
+      "topCaption": "ઘરની ટેકનોલોજી સપોર્ટ ટીમ",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_016.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_016.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "mummy_papa",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_cricket_desi_40378d531b",
+      "format": "meme",
+      "jokeCategory": "cricket_desi",
+      "category": "cricket_desi",
+      "text": "ક્રિકેટ પ્રેમીઓનો સૌથી મોટો દુશ્મન વરસાદ\nઅને અચાનક ધોધમાર વરસાદ શરૂ થઈ જાય!",
+      "setup": "જ્યારે રવિવારે સવારે સોસાયટીની ટર્ફ પર મેચ રમવાની હોય",
+      "punchline": "અને અચાનક ધોધમાર વરસાદ શરૂ થઈ જાય!",
+      "topCaption": "ક્રિકેટ પ્રેમીઓનો સૌથી મોટો દુશ્મન વરસાદ",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "cricket_desi",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_chintu_mintu_505df6d063",
+      "format": "joke",
+      "jokeCategory": "chintu_mintu",
+      "category": "chintu_mintu",
+      "text": "ચિન્ટુ રડતો રડતો ઘરે આવ્યો અને મમ્મીને બોલ્યો: 'સ્કૂલની બસવાળા ભાઈ મને રોજ ખોટા રસ્તે લઈ જાય છે.'\nમમ્મીએ પૂછ્યું: 'કેમ બેટા?' ચિન્ટુ: 'કારણ કે હું રોજ કહું છું કે ઘરે જવું છે, છતાં એ આગળ નીકળી જાય છે!'",
+      "setup": "ચિન્ટુ રડતો રડતો ઘરે આવ્યો અને મમ્મીને બોલ્યો: 'સ્કૂલની બસવાળા ભાઈ મને રોજ ખોટા રસ્તે લઈ જાય છે.'",
+      "punchline": "મમ્મીએ પૂછ્યું: 'કેમ બેટા?' ચિન્ટુ: 'કારણ કે હું રોજ કહું છું કે ઘરે જવું છે, છતાં એ આગળ નીકળી જાય છે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_011.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_011.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "chintu_mintu",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_pati_patni_238b067abf",
+      "format": "joke",
+      "jokeCategory": "pati_patni",
+      "category": "pati_patni",
+      "text": "પત્નીએ ગુસ્સામાં પતિને કહ્યું: 'તમે મને ક્યારેય કોઈ સારી ગિફ્ટ નથી આપતા!'\nપતિએ શાંતિથી કહ્યું: 'તારા જેવી પત્ની મળ્યા પછી દુનિયાની બીજી કઈ ગિફ્ટ બાકી રહે?'",
+      "setup": "પત્નીએ ગુસ્સામાં પતિને કહ્યું: 'તમે મને ક્યારેય કોઈ સારી ગિફ્ટ નથી આપતા!'",
+      "punchline": "પતિએ શાંતિથી કહ્યું: 'તારા જેવી પત્ની મળ્યા પછી દુનિયાની બીજી કઈ ગિફ્ટ બાકી રહે?'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122706_a8bc_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122706_a8bc_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "pati_patni",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_teacher_student_27ad885472",
+      "format": "joke",
+      "jokeCategory": "teacher_student",
+      "category": "teacher_student",
+      "text": "પ્રોફેસરે વિદ્યાર્થીને કહ્યું: 'તમારો આ નિબંધ બરાબર નથી, આ તો મેં ગયા વર્ષે બીજા વિદ્યાર્થીનો વાંચેલો લાગ્યો.'\nવિદ્યાર્થીએ કહ્યું: 'સર, સારી ચીજવસ્તુઓ સમય સાથે બદલાતી નથી!'",
+      "setup": "પ્રોફેસરે વિદ્યાર્થીને કહ્યું: 'તમારો આ નિબંધ બરાબર નથી, આ તો મેં ગયા વર્ષે બીજા વિદ્યાર્થીનો વાંચેલો લાગ્યો.'",
+      "punchline": "વિદ્યાર્થીએ કહ્યું: 'સર, સારી ચીજવસ્તુઓ સમય સાથે બદલાતી નથી!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "teacher_student",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_doctor_patient_a8349c2a07",
+      "format": "joke",
+      "jokeCategory": "doctor_patient",
+      "category": "doctor_patient",
+      "text": "ડૉક્ટરે દર્દીને પૂછ્યું: 'તમે દવા નિયમિત લો છો ને?'\nદર્દીએ કહ્યું: 'હા ડૉક્ટરસાહેબ, દવા લેતા પહેલાં હું ભગવાનને પ્રાર્થના પણ કરું છું કે આ સાજી કરી દે!'",
+      "setup": "ડૉક્ટરે દર્દીને પૂછ્યું: 'તમે દવા નિયમિત લો છો ને?'",
+      "punchline": "દર્દીએ કહ્યું: 'હા ડૉક્ટરસાહેબ, દવા લેતા પહેલાં હું ભગવાનને પ્રાર્થના પણ કરું છું કે આ સાજી કરી દે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_017.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_017.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "doctor_patient",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_dosti_yaari_a9ce663fb9",
+      "format": "joke",
+      "jokeCategory": "dosti_yaari",
+      "category": "dosti_yaari",
+      "text": "એક મિત્રએ બીજાને પૂછ્યું: 'પ્રેમ અને મિત્રતામાં શું ફરક છે?'\nબીજાએ હસીને કહ્યું: 'પ્રેમ અંધ હોય છે, પણ મિત્રો તો પૂરેપૂરા પાગલ હોય છે!'",
+      "setup": "એક મિત્રએ બીજાને પૂછ્યું: 'પ્રેમ અને મિત્રતામાં શું ફરક છે?'",
+      "punchline": "બીજાએ હસીને કહ્યું: 'પ્રેમ અંધ હોય છે, પણ મિત્રો તો પૂરેપૂરા પાગલ હોય છે!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122506_98b6_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122506_98b6_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "dosti_yaari",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "meme_gu_office_boss_123a68f5b2",
+      "format": "meme",
+      "jokeCategory": "office_boss",
+      "category": "office_boss",
+      "text": "વ્હોટ્સએપ ગ્રુપનું સૌથી ખતરનાક મૌન\nત્યારે આખું ગ્રુપ એકદમ ચૂપ થઈ જાય છે અને કોઈ રિપ્લાય નથી કરતું.",
+      "setup": "જ્યારે ઓફિસના ગ્રુપમાં બોસનો મેસેજ આવે 'તમારે બધાએ રવિવારે પણ કામ પર આવવાનું છે'",
+      "punchline": "ત્યારે આખું ગ્રુપ એકદમ ચૂપ થઈ જાય છે અને કોઈ રિપ્લાય નથી કરતું.",
+      "topCaption": "વ્હોટ્સએપ ગ્રુપનું સૌથી ખતરનાક મૌન",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_005.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_005.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "office_boss",
+        "meme",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_mummy_papa_bad8b8dd4e",
+      "format": "joke",
+      "jokeCategory": "mummy_papa",
+      "category": "mummy_papa",
+      "text": "પપ્પાએ ગુસ્સામાં દીકરાને પૂછ્યું: 'આ રિપોર્ટ કાર્ડમાં આટલા ઓછા માર્ક્સ કેમ આવ્યા છે?'\nદીકરાએ કહ્યું: 'પપ્પા, ટીચર પાસે પેન ખૂટી ગઈ હશે એટલે મારા માર્ક્સ ઓછા લખાયા!'",
+      "setup": "પપ્પાએ ગુસ્સામાં દીકરાને પૂછ્યું: 'આ રિપોર્ટ કાર્ડમાં આટલા ઓછા માર્ક્સ કેમ આવ્યા છે?'",
+      "punchline": "દીકરાએ કહ્યું: 'પપ્પા, ટીચર પાસે પેન ખૂટી ગઈ હશે એટલે મારા માર્ક્સ ઓછા લખાયા!'",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "mummy_papa",
+        "joke",
+        "desi_humor"
+      ]
+    },
+    {
+      "id": "joke_gu_cricket_desi_d39f59e67b",
+      "format": "joke",
+      "jokeCategory": "cricket_desi",
+      "category": "cricket_desi",
+      "text": "ગલી ક્રિકેટના નિયમ મુજબ જેનો બેટ અને બોલ હોય, એને જ પહેલી બેટિંગ મળે.\nએટલે જ નાના છોકરાઓ હંમેશાં 'બેટના માલિક' બનવા માટે ઝઘડતા હોય છે!",
+      "setup": "ગલી ક્રિકેટના નિયમ મુજબ જેનો બેટ અને બોલ હોય, એને જ પહેલી બેટિંગ મળે.",
+      "punchline": "એટલે જ નાના છોકરાઓ હંમેશાં 'બેટના માલિક' બનવા માટે ઝઘડતા હોય છે!",
+      "languageCode": "gu",
+      "mediaType": "image",
+      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_015.jpg",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_015.jpg",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "cricket_desi",
+        "joke",
+        "desi_humor"
+      ]
+    },
     {
       "id": "meme_gu_chintu_mintu_da8a0a0ce7",
       "format": "meme",
@@ -2980,922 +3888,6 @@
       "tags": [
         "pati_patni",
         "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_teacher_student_ef29daa2d9",
-      "format": "joke",
-      "jokeCategory": "teacher_student",
-      "category": "teacher_student",
-      "text": "પ્રોફેસરે વિદ્યાર્થીને પૂછ્યું: 'તમે લેક્ચરમાં મોડા કેમ આવ્યા?'\nવિદ્યાર્થીએ કહ્યું: 'સર, રસ્તા પર બોર્ડ માર્યું હતું કે આગળ સ્કૂલ છે, ધીમે ચાલો! એટલે હું ધીમે ધીમે આવ્યો!'",
-      "setup": "પ્રોફેસરે વિદ્યાર્થીને પૂછ્યું: 'તમે લેક્ચરમાં મોડા કેમ આવ્યા?'",
-      "punchline": "વિદ્યાર્થીએ કહ્યું: 'સર, રસ્તા પર બોર્ડ માર્યું હતું કે આગળ સ્કૂલ છે, ધીમે ચાલો! એટલે હું ધીમે ધીમે આવ્યો!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_002.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_002.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "teacher_student",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_doctor_patient_528ac8823a",
-      "format": "meme",
-      "jokeCategory": "doctor_patient",
-      "category": "doctor_patient",
-      "text": "જ્યારે ડૉક્ટરની સલાહ સાંભળીને ચક્કર આવી જાય\nડૉક્ટર: 'તો દવા ખાધા પહેલાં પૂરતી ઊંઘ પૂરી કરી લેવી જોઈએ ને!'",
-      "setup": "જ્યારે દર્દી ડૉક્ટરને કહે કે દવા ખાધા પછી ઊંઘ બહુ આવે છે",
-      "punchline": "ડૉક્ટર: 'તો દવા ખાધા પહેલાં પૂરતી ઊંઘ પૂરી કરી લેવી જોઈએ ને!'",
-      "topCaption": "જ્યારે ડૉક્ટરની સલાહ સાંભળીને ચક્કર આવી જાય",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "doctor_patient",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_dosti_yaari_82b4118d39",
-      "format": "joke",
-      "jokeCategory": "dosti_yaari",
-      "category": "dosti_yaari",
-      "text": "પહેલો દોસ્ત: 'યાર, મારી પર્સનાલિટી એવી છે કે છોકરીઓ મને જોતા જ મોઢું ફેરવી લે છે.'\nબીજો દોસ્ત: 'અરે ભાઈ, એ તો તારા સારા સંસ્કાર છે કે તું એમને શરમાવી દે છે!'",
-      "setup": "પહેલો દોસ્ત: 'યાર, મારી પર્સનાલિટી એવી છે કે છોકરીઓ મને જોતા જ મોઢું ફેરવી લે છે.'",
-      "punchline": "બીજો દોસ્ત: 'અરે ભાઈ, એ તો તારા સારા સંસ્કાર છે કે તું એમને શરમાવી દે છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_005.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_005.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "dosti_yaari",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_cricket_desi_e764f2236a",
-      "format": "meme",
-      "jokeCategory": "cricket_desi",
-      "category": "cricket_desi",
-      "text": "ગલી ક્રિકેટનો સૌથી મોટો રોમાંચક ક્ષણ\nબધા જ ખેલાડીઓ એવી રીતે ગાયબ થઈ જાય જાણે કોઈ જાદુ થયો હોય!",
-      "setup": "જ્યારે ગલી ક્રિકેટમાં બોલ સીધો કોઈના ઘરની બાલ્કનીમાં જઈને પડે",
-      "punchline": "બધા જ ખેલાડીઓ એવી રીતે ગાયબ થઈ જાય જાણે કોઈ જાદુ થયો હોય!",
-      "topCaption": "ગલી ક્રિકેટનો સૌથી મોટો રોમાંચક ક્ષણ",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122500_fc5a_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122500_fc5a_07.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "cricket_desi",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_chintu_mintu_e4ce89941d",
-      "format": "meme",
-      "jokeCategory": "chintu_mintu",
-      "category": "chintu_mintu",
-      "text": "પરીક્ષા હોલમાં ચિન્ટુની હાલત\nત્યારે પેનની સાથે સાથે આપણું મગજ પણ બંધ થઈ જાય છે!",
-      "setup": "જ્યારે પરીક્ષામાં પેપર અઘરું આવે છે",
-      "punchline": "ત્યારે પેનની સાથે સાથે આપણું મગજ પણ બંધ થઈ જાય છે!",
-      "topCaption": "પરીક્ષા હોલમાં ચિન્ટુની હાલત",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_009.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_009.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "chintu_mintu",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_pati_patni_291a919674",
-      "format": "meme",
-      "jokeCategory": "pati_patni",
-      "category": "pati_patni",
-      "text": "ટીવી રિમોટ માટેની કાયમી જંગ\nત્યારે રિમોટ પર અમારો કોઈ અધિકાર નથી રહેતો!",
-      "setup": "જ્યારે પત્ની ટીવી પર પોતાનો ફેવરિટ સિરિયલ જોવા બેસે છે",
-      "punchline": "ત્યારે રિમોટ પર અમારો કોઈ અધિકાર નથી રહેતો!",
-      "topCaption": "ટીવી રિમોટ માટેની કાયમી જંગ",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_007.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_007.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "pati_patni",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_teacher_student_4e09f8cb49",
-      "format": "meme",
-      "jokeCategory": "teacher_student",
-      "category": "teacher_student",
-      "text": "શિક્ષકની એન્ટ્રી અને હોમવર્કનું રહસ્ય\nત્યારે નોટબુક ગાયબ થઈ જવાનો ચમત્કાર થાય છે!",
-      "setup": "જ્યારે હોમવર્ક ચેક કરવાનો વારો આવે છે",
-      "punchline": "ત્યારે નોટબુક ગાયબ થઈ જવાનો ચમત્કાર થાય છે!",
-      "topCaption": "શિક્ષકની એન્ટ્રી અને હોમવર્કનું રહસ્ય",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122500_fc5a_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122500_fc5a_07.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "teacher_student",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_chintu_mintu_1dbdefd30f",
-      "format": "joke",
-      "jokeCategory": "chintu_mintu",
-      "category": "chintu_mintu",
-      "text": "પપ્પાએ ચિન્ટુને પૂછ્યું: 'આજે રિપોર્ટ કાર્ડ કેમ નથી લાવ્યો?'\nચિન્ટુ બોલ્યો: 'પપ્પા, દોસ્ત લઈ ગયો છે, એને એના પપ્પાને ડરાવવા માટે નકૂશો જોઈતો હતો!'",
-      "setup": "પપ્પાએ ચિન્ટુને પૂછ્યું: 'આજે રિપોર્ટ કાર્ડ કેમ નથી લાવ્યો?'",
-      "punchline": "ચિન્ટુ બોલ્યો: 'પપ્પા, દોસ્ત લઈ ગયો છે, એને એના પપ્પાને ડરાવવા માટે નકૂશો જોઈતો હતો!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "chintu_mintu",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_pati_patni_53bbd90992",
-      "format": "joke",
-      "jokeCategory": "pati_patni",
-      "category": "pati_patni",
-      "text": "પતિએ પત્નીને પૂછ્યું: 'આપણા લગ્ન પછી તને શું સૌથી મોટો ફાયદો થયો?'\nપત્નીએ હસીને કહ્યું: 'હવે મારે ભૂતથી ડરવાની જરૂર નથી પડતી, મેં રોજેરોજ તમારી સાથે રહેવાની પ્રેક્ટિસ કરી લીધી છે!'",
-      "setup": "પતિએ પત્નીને પૂછ્યું: 'આપણા લગ્ન પછી તને શું સૌથી મોટો ફાયદો થયો?'",
-      "punchline": "પત્નીએ હસીને કહ્યું: 'હવે મારે ભૂતથી ડરવાની જરૂર નથી પડતી, મેં રોજેરોજ તમારી સાથે રહેવાની પ્રેક્ટિસ કરી લીધી છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "pati_patni",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_teacher_student_c9be9204a9",
-      "format": "joke",
-      "jokeCategory": "teacher_student",
-      "category": "teacher_student",
-      "text": "શિક્ષકે વિદ્યાર્થીને કહ્યું: 'આજે તે જે નિબંધ લખ્યો છે તેમાં અડધાથી વધુ શબ્દો ખોટા છે!'\nવિદ્યાર્થી બોલ્યો: 'સાહેબ, શબ્દો સાચા છે, પણ ડિક્શનરીનું એડિશન જૂનું હશે!'",
-      "setup": "શિક્ષકે વિદ્યાર્થીને કહ્યું: 'આજે તે જે નિબંધ લખ્યો છે તેમાં અડધાથી વધુ શબ્દો ખોટા છે!'",
-      "punchline": "વિદ્યાર્થી બોલ્યો: 'સાહેબ, શબ્દો સાચા છે, પણ ડિક્શનરીનું એડિશન જૂનું હશે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "teacher_student",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_chintu_mintu_171bbf73f5",
-      "format": "meme",
-      "jokeCategory": "chintu_mintu",
-      "category": "chintu_mintu",
-      "text": "વર્ગખંડમાં અચાનક સવાલ પૂછાય ત્યારે\nત્યારે બારી બહાર જોવાનો સમય આવી જાય છે!",
-      "setup": "જ્યારે શિક્ષક અચાનક પૂછે છે કે મેં શું ભણાવ્યું?",
-      "punchline": "ત્યારે બારી બહાર જોવાનો સમય આવી જાય છે!",
-      "topCaption": "વર્ગખંડમાં અચાનક સવાલ પૂછાય ત્યારે",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_014.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_014.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "chintu_mintu",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_pati_patni_8f424bcbc9",
-      "format": "meme",
-      "jokeCategory": "pati_patni",
-      "category": "pati_patni",
-      "text": "કબાટ સફાઈ અભિયાન અને આપત્તિ\nત્યારે પતિના જૂના મિત્રો સાથેના ફોટા નીકળી જાય છે!",
-      "setup": "જ્યારે પત્ની કબાટ સાફ કરવા બેસે છે",
-      "punchline": "ત્યારે પતિના જૂના મિત્રો સાથેના ફોટા નીકળી જાય છે!",
-      "topCaption": "કબાટ સફાઈ અભિયાન અને આપત્તિ",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122506_98b6_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122506_98b6_07.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "pati_patni",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_teacher_student_ed903e8886",
-      "format": "meme",
-      "jokeCategory": "teacher_student",
-      "category": "teacher_student",
-      "text": "વેકેશનના છેલ્લા દિવસની રાત\nત્યારે યાદ આવે છે કે હોમવર્ક તો હજુ ખોલ્યું જ નથી!",
-      "setup": "જ્યારે વેકેશન પૂરું થવા આવે છે",
-      "punchline": "ત્યારે યાદ આવે છે કે હોમવર્ક તો હજુ ખોલ્યું જ નથી!",
-      "topCaption": "વેકેશનના છેલ્લા દિવસની રાત",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "teacher_student",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_chintu_mintu_001a377268",
-      "format": "joke",
-      "jokeCategory": "chintu_mintu",
-      "category": "chintu_mintu",
-      "text": "ચિન્ટુએ મિંટુને પૂછ્યું: 'તારા પપ્પા જ્યારે ગુસ્સે થાય છે ત્યારે તું શું કરે છે?'\nમિંટુ: 'હું ટીવી ચાલુ કરીને ઍડવર્ટાઇઝ જોવા લાગુ છું, કારણ કે એમાં પણ ગેરંટી સાથે પાછા લેવાની વાત હોય છે!'",
-      "setup": "ચિન્ટુએ મિંટુને પૂછ્યું: 'તારા પપ્પા જ્યારે ગુસ્સે થાય છે ત્યારે તું શું કરે છે?'",
-      "punchline": "મિંટુ: 'હું ટીવી ચાલુ કરીને ઍડવર્ટાઇઝ જોવા લાગુ છું, કારણ કે એમાં પણ ગેરંટી સાથે પાછા લેવાની વાત હોય છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "chintu_mintu",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_pati_patni_976e60ff72",
-      "format": "meme",
-      "jokeCategory": "pati_patni",
-      "category": "pati_patni",
-      "text": "જ્યારે પતિ રસોઈ બનાવવાની જીદ કરે\nપત્ની તરત જ ફોન કાઢીને ઓનલાઈન ફૂડ ડિલિવરી એપ ઓપન કરી દે છે!",
-      "setup": "જ્યારે પતિ રસોડામાં જઈને પત્નીને કહે કે આજે રસોઈ હું બનાવીશ",
-      "punchline": "પત્ની તરત જ ફોન કાઢીને ઓનલાઈન ફૂડ ડિલિવરી એપ ઓપન કરી દે છે!",
-      "topCaption": "જ્યારે પતિ રસોઈ બનાવવાની જીદ કરે",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122506_98b6_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122506_98b6_07.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "pati_patni",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_teacher_student_b7057665e6",
-      "format": "joke",
-      "jokeCategory": "teacher_student",
-      "category": "teacher_student",
-      "text": "શિક્ષકે વિદ્યાર્થીને પૂછ્યું: 'આપણા દેશમાં સૌથી મોટો ખજાનો ક્યાં આવેલો છે?'\nવિદ્યાર્થી: 'સર, મમ્મીની સાડીની નીચે સંતાડેલા પાકીટમાં!'",
-      "setup": "શિક્ષકે વિદ્યાર્થીને પૂછ્યું: 'આપણા દેશમાં સૌથી મોટો ખજાનો ક્યાં આવેલો છે?'",
-      "punchline": "વિદ્યાર્થી: 'સર, મમ્મીની સાડીની નીચે સંતાડેલા પાકીટમાં!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "teacher_student",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_chintu_mintu_9e046ee503",
-      "format": "meme",
-      "jokeCategory": "chintu_mintu",
-      "category": "chintu_mintu",
-      "text": "જ્યારે હોમવર્ક ચેક કરવાનો સમય આવે\nચિન્ટુ પોતાની બેગમાંથી અજાણ્યા દેશનો નકશો કાઢીને બતાવવા લાગે!",
-      "setup": "જ્યારે મિંટુ હોમવર્ક કર્યા વગર સ્કૂલે જાય અને ટીચર નોટબુક માંગે",
-      "punchline": "ચિન્ટુ પોતાની બેગમાંથી અજાણ્યા દેશનો નકશો કાઢીને બતાવવા લાગે!",
-      "topCaption": "જ્યારે હોમવર્ક ચેક કરવાનો સમય આવે",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "chintu_mintu",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_pati_patni_296a19df1d",
-      "format": "joke",
-      "jokeCategory": "pati_patni",
-      "category": "pati_patni",
-      "text": "પતિએ પત્નીને પૂછ્યું: 'આપણા લગ્ન પછી તને ક્યારેય એવું લાગ્યું કે તારી પસંદગી ખોટી હતી?'\nપત્ની: 'ના ક્યારેય નહીં, કારણ કે તારી પસંદગી જ સાબિત કરે છે કે મારી ચોઇસ કેટલી પરફેક્ટ છે!'",
-      "setup": "પતિએ પત્નીને પૂછ્યું: 'આપણા લગ્ન પછી તને ક્યારેય એવું લાગ્યું કે તારી પસંદગી ખોટી હતી?'",
-      "punchline": "પત્ની: 'ના ક્યારેય નહીં, કારણ કે તારી પસંદગી જ સાબિત કરે છે કે મારી ચોઇસ કેટલી પરફેક્ટ છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "pati_patni",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_chintu_mintu_6c2726b419",
-      "format": "joke",
-      "jokeCategory": "chintu_mintu",
-      "category": "chintu_mintu",
-      "text": "ચિન્ટુએ મિન્ટુને પૂછ્યું: 'તારા પપ્પા રસોડામાં કેમ બેઠા છે?'\nમિન્ટુએ કહ્યું: 'મમ્મીએ આજે ગરમાગરમ રોટલી સાથે લેપટોપનો પાસવર્ડ પણ પૂછ્યો છે!'",
-      "setup": "ચિન્ટુએ મિન્ટુને પૂછ્યું: 'તારા પપ્પા રસોડામાં કેમ બેઠા છે?'",
-      "punchline": "મિન્ટુએ કહ્યું: 'મમ્મીએ આજે ગરમાગરમ રોટલી સાથે લેપટોપનો પાસવર્ડ પણ પૂછ્યો છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chintu_mintu",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_pati_patni_547ef0f63e",
-      "format": "joke",
-      "jokeCategory": "pati_patni",
-      "category": "pati_patni",
-      "text": "પતિએ પત્નીને કહ્યું: 'પ્રિયે, આપણા લગ્નને દસ વર્ષ થઈ ગયા, પણ તારો ગુસ્સો જરાય ઓછો નથી થયો.'\nપત્નીએ હસીને કહ્યું: 'એ તો આપણો પ્રેમ છે જે સમયની સાથે પક્કો થતો જાય છે!'",
-      "setup": "પતિએ પત્નીને કહ્યું: 'પ્રિયે, આપણા લગ્નને દસ વર્ષ થઈ ગયા, પણ તારો ગુસ્સો જરાય ઓછો નથી થયો.'",
-      "punchline": "પત્નીએ હસીને કહ્યું: 'એ તો આપણો પ્રેમ છે જે સમયની સાથે પક્કો થતો જાય છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "pati_patni",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_teacher_student_51884f976c",
-      "format": "joke",
-      "jokeCategory": "teacher_student",
-      "category": "teacher_student",
-      "text": "શિક્ષકે વર્ગમાં પૂછ્યું: 'કહો જોઈએ, શૂન્યની શોધ કોણે કરી?'\nવિદ્યાર્થીએ ઊભા થઈને કહ્યું: 'સાહેબ, અમારા ગણિતના પેપરે જ આ વર્ષે શૂન્યની સચોટ શોધ કરી છે!'",
-      "setup": "શિક્ષકે વર્ગમાં પૂછ્યું: 'કહો જોઈએ, શૂન્યની શોધ કોણે કરી?'",
-      "punchline": "વિદ્યાર્થીએ ઊભા થઈને કહ્યું: 'સાહેબ, અમારા ગણિતના પેપરે જ આ વર્ષે શૂન્યની સચોટ શોધ કરી છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122418_0d29_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122418_0d29_07.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "teacher_student",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_doctor_patient_c51a9f73a2",
-      "format": "joke",
-      "jokeCategory": "doctor_patient",
-      "category": "doctor_patient",
-      "text": "દર્દીએ ડૉક્ટરને કહ્યું: 'ડૉક્ટરસાહેબ, મને રાત્રે ઊંઘ નથી આવતી અને સવારે આંખ નથી ખુલતી!'\nડૉક્ટરે કહ્યું: 'કોઈ વાંધો નહીં, બપોરે સૂઈ જાઓ અને રાત્રે જાગો, સંતુલન જળવાઈ રહેશે!'",
-      "setup": "દર્દીએ ડૉક્ટરને કહ્યું: 'ડૉક્ટરસાહેબ, મને રાત્રે ઊંઘ નથી આવતી અને સવારે આંખ નથી ખુલતી!'",
-      "punchline": "ડૉક્ટરે કહ્યું: 'કોઈ વાંધો નહીં, બપોરે સૂઈ જાઓ અને રાત્રે જાગો, સંતુલન જળવાઈ રહેશે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_013.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "doctor_patient",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_dosti_yaari_981806b251",
-      "format": "joke",
-      "jokeCategory": "dosti_yaari",
-      "category": "dosti_yaari",
-      "text": "એક દોસ્તે બીજા દોસ્તને કહ્યું: 'યાર, તું મને દરરોજ ચા પવડાવે છે, આનો રહસ્ય શું છે?'\nબીજા દોસ્તે કહ્યું: 'બીજું કંઈ નથી, મારું પર્સ તારા ખિસ્સામાં જ ભૂલી જાઉં છું એટલે!'",
-      "setup": "એક દોસ્તે બીજા દોસ્તને કહ્યું: 'યાર, તું મને દરરોજ ચા પવડાવે છે, આનો રહસ્ય શું છે?'",
-      "punchline": "બીજા દોસ્તે કહ્યું: 'બીજું કંઈ નથી, મારું પર્સ તારા ખિસ્સામાં જ ભૂલી જાઉં છું એટલે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_007.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_007.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "dosti_yaari",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_office_boss_3f69694dc6",
-      "format": "joke",
-      "jokeCategory": "office_boss",
-      "category": "office_boss",
-      "text": "બૉસે કર્મચારીને ગુસ્સાથી પૂછ્યું: 'તમે સોમવારે ઓફિસે કેમ નહોતા આવ્યા?'\nકર્મચારીએ કહ્યું: 'સાહેબ, સોમવાર એટલો બોરિંગ હતો કે મને એમ થયું કે મારે આવવું જ ન જોઈએ!'",
-      "setup": "બૉસે કર્મચારીને ગુસ્સાથી પૂછ્યું: 'તમે સોમવારે ઓફિસે કેમ નહોતા આવ્યા?'",
-      "punchline": "કર્મચારીએ કહ્યું: 'સાહેબ, સોમવાર એટલો બોરિંગ હતો કે મને એમ થયું કે મારે આવવું જ ન જોઈએ!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_001.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_001.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "office_boss",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_mummy_papa_38edb56597",
-      "format": "joke",
-      "jokeCategory": "mummy_papa",
-      "category": "mummy_papa",
-      "text": "દીકરાએ પપ્પાને પૂછ્યું: 'પપ્પા, તમે જ્ઞાની છો તો કહો, દુનિયામાં સૌથી શક્તિશાળી કોણ?'\nપપ્પાએ કહ્યું: 'બેટા, જે ઘરની અંદર મમ્મીના હાથમાં વણલોટો હોય, એ જ સૌથી શક્તિશાળી ગણાય!'",
-      "setup": "દીકરાએ પપ્પાને પૂછ્યું: 'પપ્પા, તમે જ્ઞાની છો તો કહો, દુનિયામાં સૌથી શક્તિશાળી કોણ?'",
-      "punchline": "પપ્પાએ કહ્યું: 'બેટા, જે ઘરની અંદર મમ્મીના હાથમાં વણલોટો હોય, એ જ સૌથી શક્તિશાળી ગણાય!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_018.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_018.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "mummy_papa",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_cricket_desi_4b9be71ffb",
-      "format": "joke",
-      "jokeCategory": "cricket_desi",
-      "category": "cricket_desi",
-      "text": "ગલી ક્રિકેટમાં બેટિંગ કરતા બેટ્સમેને બોલરને કહ્યું: 'જરા ધ્યાનથી નાખજે, બોલ નવો છે.'\nબોલરે કહ્યું: 'ચિંતા ન કર ભાઈ, બોલ ભલે નવો હોય, પણ તારી બેટિંગ જોઈને એને પણ વૃદ્ધાશ્રમ યાદ આવી જશે!'",
-      "setup": "ગલી ક્રિકેટમાં બેટિંગ કરતા બેટ્સમેને બોલરને કહ્યું: 'જરા ધ્યાનથી નાખજે, બોલ નવો છે.'",
-      "punchline": "બોલરે કહ્યું: 'ચિંતા ન કર ભાઈ, બોલ ભલે નવો હોય, પણ તારી બેટિંગ જોઈને એને પણ વૃદ્ધાશ્રમ યાદ આવી જશે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_010.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_010.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "cricket_desi",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_chintu_mintu_5f3164cef5",
-      "format": "meme",
-      "jokeCategory": "chintu_mintu",
-      "category": "chintu_mintu",
-      "text": "જ્યારે બેસ્ટ રેન્ક લાવવાની ગેરેન્ટી ફેલ જાય\nપપ્પાએ કહ્યું: 'બેટા, તે તો પેપરને બિલકુલ નવો નેકોર્ડ રાખ્યો છે!'",
-      "setup": "જ્યારે ચિન્ટુ પહેલીવાર પરીક્ષામાં આખો પેપર કોરો છોડીને ઘરે આવ્યો",
-      "punchline": "પપ્પાએ કહ્યું: 'બેટા, તે તો પેપરને બિલકુલ નવો નેકોર્ડ રાખ્યો છે!'",
-      "topCaption": "જ્યારે બેસ્ટ રેન્ક લાવવાની ગેરેન્ટી ફેલ જાય",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_017.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_017.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chintu_mintu",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_pati_patni_c0a9dce0bb",
-      "format": "meme",
-      "jokeCategory": "pati_patni",
-      "category": "pati_patni",
-      "text": "પતિદેવની માસ્ટરપીસ રસોઈ કળા\nપત્નીએ કહ્યું: 'તમે રસોડામાં નહીં, સીધા આર્ટ ગેલેરીમાં એક્ઝિબિશન લગાવો!'",
-      "setup": "જ્યારે પતિ રસોડામાં ચા બનાવવા ગયો અને આખું વાસણ કાળું કરી દીધું",
-      "punchline": "પત્નીએ કહ્યું: 'તમે રસોડામાં નહીં, સીધા આર્ટ ગેલેરીમાં એક્ઝિબિશન લગાવો!'",
-      "topCaption": "પતિદેવની માસ્ટરપીસ રસોઈ કળા",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_016.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_016.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "pati_patni",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_teacher_student_814fd6b842",
-      "format": "meme",
-      "jokeCategory": "teacher_student",
-      "category": "teacher_student",
-      "text": "પરીક્ષા હોલમાં દૈવી મદદની અપેક્ષા\nજાણે ઉપરથી કોઈ દિવ્ય પ્રેરણા સીધી કોપીમાં ઉતરવાની હોય!",
-      "setup": "જ્યારે પ્રોફેસરે અઘરો સવાલ પૂછ્યો અને વિદ્યાર્થીએ આકાશ તરફ જોવા માંડ્યું",
-      "punchline": "જાણે ઉપરથી કોઈ દિવ્ય પ્રેરણા સીધી કોપીમાં ઉતરવાની હોય!",
-      "topCaption": "પરીક્ષા હોલમાં દૈવી મદદની અપેક્ષા",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_009.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_009.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "teacher_student",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_doctor_patient_c0c0534b87",
-      "format": "meme",
-      "jokeCategory": "doctor_patient",
-      "category": "doctor_patient",
-      "text": "મીઠાઈ વગરની જિંદગી\nદર્દીની ચામાંથી મીઠાશની સાથે જીવનનો ઉત્સાહ પણ ગાયબ થઈ ગયો!",
-      "setup": "જ્યારે ડૉક્ટરે દર્દીને ખાંડ ખાવાની સખત મનાઈ ફરમાવી",
-      "punchline": "દર્દીની ચામાંથી મીઠાશની સાથે જીવનનો ઉત્સાહ પણ ગાયબ થઈ ગયો!",
-      "topCaption": "મીઠાઈ વગરની જિંદગી",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_003.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_003.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "doctor_patient",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_dosti_yaari_a017f1bb8e",
-      "format": "meme",
-      "jokeCategory": "dosti_yaari",
-      "category": "dosti_yaari",
-      "text": "દોસ્તોની નાણાકીય માયાજાળ\nબાકીના દોસ્તો તેને જાસૂસી એજન્સીમાં ગોતવા નીકળી પડ્યા!",
-      "setup": "જ્યારે કોઈ મિત્ર પાર્ટીમાં બિલ ચૂકવવાનો સમય આવે ત્યારે અચાનક ગાયબ થઈ જાય",
-      "punchline": "બાકીના દોસ્તો તેને જાસૂસી એજન્સીમાં ગોતવા નીકળી પડ્યા!",
-      "topCaption": "દોસ્તોની નાણાકીય માયાજાળ",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122600_2160_07.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "dosti_yaari",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_office_boss_659e1c176f",
-      "format": "meme",
-      "jokeCategory": "office_boss",
-      "category": "office_boss",
-      "text": "સોમવાર સવારની ઓફિસ સંસ્કૃતિ\nકોમ્પ્યુટર સ્ક્રીન તરફ એવું ધ્યાન કેન્દ્રિત થાય જાણે નોબેલ પ્રાઇઝ મળવાનું હોય!",
-      "setup": "સોમવારે સવારે બૉસનું કેબિનમાં આગમન થાય અને આખી ઓફિસમાં પીઠ સીધી થઈ જાય",
-      "punchline": "કોમ્પ્યુટર સ્ક્રીન તરફ એવું ધ્યાન કેન્દ્રિત થાય જાણે નોબેલ પ્રાઇઝ મળવાનું હોય!",
-      "topCaption": "સોમવાર સવારની ઓફિસ સંસ્કૃતિ",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_006.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_006.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "office_boss",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_mummy_papa_8428ab64b8",
-      "format": "meme",
-      "jokeCategory": "mummy_papa",
-      "category": "mummy_papa",
-      "text": "મમ્મીનું સફાઈ અભિયાન\nઘરનું વાતાવરણ અચાનક આંતરરાષ્ટ્રીય સરહદ જેવું તણાવપૂર્ણ બની જાય!",
-      "setup": "જ્યારે મમ્મી ઘરની સફાઈ કરવાનું શરૂ કરે અને બધાને પોતાના જૂના દસ્તાવેજો સંતાડવા પડે",
-      "punchline": "ઘરનું વાતાવરણ અચાનક આંતરરાષ્ટ્રીય સરહદ જેવું તણાવપૂર્ણ બની જાય!",
-      "topCaption": "મમ્મીનું સફાઈ અભિયાન",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_008.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "mummy_papa",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_cricket_desi_71bcf7f039",
-      "format": "meme",
-      "jokeCategory": "cricket_desi",
-      "category": "cricket_desi",
-      "text": "ગલી ક્રિકેટનો સૌથી મોટો ખતરો\nબધા ખેલાડીઓ એક જ સેકન્ડમાં આખી સોસાયટીમાં વેરવિખેર થઈ જાય!",
-      "setup": "જ્યારે રવિવારે સોસાયટીના નાકે ક્રિકેટ રમતી વખતે કાચ તૂટી જાય",
-      "punchline": "બધા ખેલાડીઓ એક જ સેકન્ડમાં આખી સોસાયટીમાં વેરવિખેર થઈ જાય!",
-      "topCaption": "ગલી ક્રિકેટનો સૌથી મોટો ખતરો",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122518_89cd_07.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "cricket_desi",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_chintu_mintu_b78d42161b",
-      "format": "joke",
-      "jokeCategory": "chintu_mintu",
-      "category": "chintu_mintu",
-      "text": "શિક્ષકે ચિન્ટુને પૂછ્યું: 'પૃથ્વી ગોળ છે કે ચપટી?'\nચિન્ટુએ કહ્યું: 'સાહેબ, જ્યાં સુધી મમ્મીની પકોડી મળે છે, પૃથ્વી ગમે તેવી હોય મને ફરક નથી પડતો!'",
-      "setup": "શિક્ષકે ચિન્ટુને પૂછ્યું: 'પૃથ્વી ગોળ છે કે ચપટી?'",
-      "punchline": "ચિન્ટુએ કહ્યું: 'સાહેબ, જ્યાં સુધી મમ્મીની પકોડી મળે છે, પૃથ્વી ગમે તેવી હોય મને ફરક નથી પડતો!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_011.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_011.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chintu_mintu",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_pati_patni_2932db0b90",
-      "format": "joke",
-      "jokeCategory": "pati_patni",
-      "category": "pati_patni",
-      "text": "પતિએ પત્નીને પૂછ્યું: 'આજે રાત્રે ખાવામાં શું બનાવ્યું છે?'\nપત્નીએ કહ્યું: 'એવી સરપ્રાઈઝ ડિશ છે કે ખાઈને તમે સીધા ભૂતકાળમાં પહોંચી જશો!'",
-      "setup": "પતિએ પત્નીને પૂછ્યું: 'આજે રાત્રે ખાવામાં શું બનાવ્યું છે?'",
-      "punchline": "પત્નીએ કહ્યું: 'એવી સરપ્રાઈઝ ડિશ છે કે ખાઈને તમે સીધા ભૂતકાળમાં પહોંચી જશો!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_015.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_015.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "pati_patni",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_teacher_student_ba2b3de415",
-      "format": "joke",
-      "jokeCategory": "teacher_student",
-      "category": "teacher_student",
-      "text": "શિક્ષકે વિદ્યાર્થીને કહ્યું: 'તારા અક્ષરો ખૂબ ખરાબ છે, કોઈ ડૉક્ટર બનજે!'\nવિદ્યાર્થીએ કહ્યું: 'સાહેબ, મેં તો પહેલેથી જ એન્જિનિયર બનવાનું નક્કી કર્યું છે જેથી મકાન પણ તમારા અક્ષરો જેવું જ ટેઢું બને!'",
-      "setup": "શિક્ષકે વિદ્યાર્થીને કહ્યું: 'તારા અક્ષરો ખૂબ ખરાબ છે, કોઈ ડૉક્ટર બનજે!'",
-      "punchline": "વિદ્યાર્થીએ કહ્યું: 'સાહેબ, મેં તો પહેલેથી જ એન્જિનિયર બનવાનું નક્કી કર્યું છે જેથી મકાન પણ તમારા અક્ષરો જેવું જ ટેઢું બને!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_002.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_002.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "teacher_student",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_doctor_patient_f82077434a",
-      "format": "joke",
-      "jokeCategory": "doctor_patient",
-      "category": "doctor_patient",
-      "text": "ડૉક્ટરે દર્દીને તપાસીને કહ્યું: 'તમને ઠંડી હવા લાગી ગઈ છે, થોડો આરામ કરો.'\nદર્દી બોલ્યો: 'ડૉક્ટર, ઠંડી મને નથી લાગી, આ તો પત્નીનો ઠંડો સ્વભાવ છે જે સીધો ફેફસાં સુધી પહોંચી ગયો છે!'",
-      "setup": "ડૉક્ટરે દર્દીને તપાસીને કહ્યું: 'તમને ઠંડી હવા લાગી ગઈ છે, થોડો આરામ કરો.'",
-      "punchline": "દર્દી બોલ્યો: 'ડૉક્ટર, ઠંડી મને નથી લાગી, આ તો પત્નીનો ઠંડો સ્વભાવ છે જે સીધો ફેફસાં સુધી પહોંચી ગયો છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_012.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "doctor_patient",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_dosti_yaari_6ec2c9050d",
-      "format": "joke",
-      "jokeCategory": "dosti_yaari",
-      "category": "dosti_yaari",
-      "text": "દોસ્તે ફોન કરીને પૂછ્યું: 'ક્યાં છે ભાઈ? જલ્દી આવ, તારી રાહ જોઉં છું.'\nસામેથી દોસ્ત બોલ્યો: 'બસ ભાઈ, બે મિનિટમાં નીકળું છું, નાહીને માત્ર કપડાં જ પહેરવાના બાકી છે!'",
-      "setup": "દોસ્તે ફોન કરીને પૂછ્યું: 'ક્યાં છે ભાઈ? જલ્દી આવ, તારી રાહ જોઉં છું.'",
-      "punchline": "સામેથી દોસ્ત બોલ્યો: 'બસ ભાઈ, બે મિનિટમાં નીકળું છું, નાહીને માત્ર કપડાં જ પહેરવાના બાકી છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_017.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_017.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "dosti_yaari",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_office_boss_71c9b10be1",
-      "format": "joke",
-      "jokeCategory": "office_boss",
-      "category": "office_boss",
-      "text": "કર્મચારીએ બૉસને અરજી આપી: 'સાહેબ, મારે અડધી રજા જોઈએ છે, લગ્નમાં જવું છે.'\nબૉસે કહ્યું: 'પહેલાં તારા પોતાના લગ્ન તો થવા દે!' કર્મચારી બોલ્યો: 'સાહેબ, આ તો પ્રેક્ટિસ માટે છે!'",
-      "setup": "કર્મચારીએ બૉસને અરજી આપી: 'સાહેબ, મારે અડધી રજા જોઈએ છે, લગ્નમાં જવું છે.'",
-      "punchline": "બૉસે કહ્યું: 'પહેલાં તારા પોતાના લગ્ન તો થવા દે!' કર્મચારી બોલ્યો: 'સાહેબ, આ તો પ્રેક્ટિસ માટે છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122606_6dbf_07.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "office_boss",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_mummy_papa_08fcfb4482",
-      "format": "joke",
-      "jokeCategory": "mummy_papa",
-      "category": "mummy_papa",
-      "text": "મમ્મીએ દીકરાને રસોડામાં બોલાવીને કહ્યું: 'આજે ચા તે બનાવી છે કે ઝેર?'\nદીકરાએ હસીને કહ્યું: 'મમ્મી, ચા તો મેં જ બનાવી છે, પણ પીધા પછી તમારો પ્રેમ જોઈને અમૃત જેવું લાગે છે!'",
-      "setup": "મમ્મીએ દીકરાને રસોડામાં બોલાવીને કહ્યું: 'આજે ચા તે બનાવી છે કે ઝેર?'",
-      "punchline": "દીકરાએ હસીને કહ્યું: 'મમ્મી, ચા તો મેં જ બનાવી છે, પણ પીધા પછી તમારો પ્રેમ જોઈને અમૃત જેવું લાગે છે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_016.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_016.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "mummy_papa",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "joke_gu_cricket_desi_add9a185f7",
-      "format": "joke",
-      "jokeCategory": "cricket_desi",
-      "category": "cricket_desi",
-      "text": "અમ્પાયરે આઉટ આપતા જ બેટ્સમેને ગુસ્સાથી બેટ જમીન પર પછાડ્યું.\nઅમ્પાયરે કહ્યું: 'બેટ ભલે પછાડ, પણ પેવેલિયનનો રસ્તો તો ગુગલ મેપ વગર પણ તારે જ શોધવો પડશે!'",
-      "setup": "અમ્પાયરે આઉટ આપતા જ બેટ્સમેને ગુસ્સાથી બેટ જમીન પર પછાડ્યું.",
-      "punchline": "અમ્પાયરે કહ્યું: 'બેટ ભલે પછાડ, પણ પેવેલિયનનો રસ્તો તો ગુગલ મેપ વગર પણ તારે જ શોધવો પડશે!'",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122612_e608_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122612_e608_07.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "cricket_desi",
-        "joke",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_chintu_mintu_8910dce336",
-      "format": "meme",
-      "jokeCategory": "chintu_mintu",
-      "category": "chintu_mintu",
-      "text": "બાળકોની શંકાસ્પદ શાંતિ\nમોટા ભાઈએ શંકા વ્યક્ત કરી: 'નક્કી દાંતમાં કંઈક મોટું કૌભાંડ થયું છે!'",
-      "setup": "જ્યારે મિન્ટુએ ચોકલેટ ખાધા પછી અચાનક ચુપકીદી સાધી લીધી",
-      "punchline": "મોટા ભાઈએ શંકા વ્યક્ત કરી: 'નક્કી દાંતમાં કંઈક મોટું કૌભાંડ થયું છે!'",
-      "topCaption": "બાળકોની શંકાસ્પદ શાંતિ",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_001.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_001.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chintu_mintu",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_pati_patni_4bb960452f",
-      "format": "meme",
-      "jokeCategory": "pati_patni",
-      "category": "pati_patni",
-      "text": "શોપિંગનું ભયાનક સત્ય\nપતિનું બેંક બેલેન્સ અને આત્મા બંને ધ્રૂજવા લાગ્યા!",
-      "setup": "જ્યારે પત્નીએ કહ્યું કે 'મારે કંઈ જ ખરીદવું નથી, ફક્ત એક નજર નાખવી છે'",
-      "punchline": "પતિનું બેંક બેલેન્સ અને આત્મા બંને ધ્રૂજવા લાગ્યા!",
-      "topCaption": "શોપિંગનું ભયાનક સત્ય",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_010.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_010.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "pati_patni",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_teacher_student_74bc2fb55b",
-      "format": "meme",
-      "jokeCategory": "teacher_student",
-      "category": "teacher_student",
-      "text": "વિદ્યાર્થીઓની કાયમી વેદના\nવિદ્યાર્થીઓનો આખો સમૂહ શોકસભામાં બેસી ગયો!",
-      "setup": "જ્યારે સરકારે હોમવર્ક બંધ કરવાનો કોઈ કાયદો ન બનાવ્યો",
-      "punchline": "વિદ્યાર્થીઓનો આખો સમૂહ શોકસભામાં બેસી ગયો!",
-      "topCaption": "વિદ્યાર્થીઓની કાયમી વેદના",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_014.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_014.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "teacher_student",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_doctor_patient_9d19cc7edd",
-      "format": "meme",
-      "jokeCategory": "doctor_patient",
-      "category": "doctor_patient",
-      "text": "મેડિકલ બિલનો આઘાત\nદર્દીએ કહ્યું: 'સાહેબ, આ દવા લઉં કે પછી ડાયરેક્ટ પ્રોપર્ટી મારા નામે કરી દઉં?'",
-      "setup": "જ્યારે ડૉક્ટરે મોંઘી દવાઓનું લિસ્ટ પકડાવ્યું",
-      "punchline": "દર્દીએ કહ્યું: 'સાહેબ, આ દવા લઉં કે પછી ડાયરેક્ટ પ્રોપર્ટી મારા નામે કરી દઉં?'",
-      "topCaption": "મેડિકલ બિલનો આઘાત",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122500_fc5a_07.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_2026122500_fc5a_07.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "doctor_patient",
-        "meme",
-        "desi_humor"
-      ]
-    },
-    {
-      "id": "meme_gu_dosti_yaari_096503ec38",
-      "format": "meme",
-      "jokeCategory": "dosti_yaari",
-      "category": "dosti_yaari",
-      "text": "બચપણના પાપી મિત્રોનું મિલન\nઆજુબાજુના લોકો તેમને જોઈને સુરક્ષા વધારી દે છે!",
-      "setup": "જ્યારે બે જૂના મિત્રો ભેગા મળીને પોતાની જૂની તોફાની વાતો યાદ કરવા લાગે",
-      "punchline": "આજુબાજુના લોકો તેમને જોઈને સુરક્ષા વધારી દે છે!",
-      "topCaption": "બચપણના પાપી મિત્રોનું મિલન",
-      "languageCode": "gu",
-      "mediaType": "image",
-      "imageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_011.jpg",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/desi_joke_bg/art_desi_joke_bg_011.jpg",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "dosti_yaari",
-        "meme",
         "desi_humor"
       ]
     }

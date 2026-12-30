@@ -4,11 +4,487 @@
   "section": "shlokas",
   "page": 2,
   "pageSize": 200,
-  "totalItems": 546,
+  "totalItems": 574,
   "totalPages": 3,
   "hasMore": true,
-  "updatedAt": "2026-12-30T04:15:18.068Z",
+  "updatedAt": "2026-12-30T23:14:26.402Z",
   "items": [
+    {
+      "id": "shloka_en_global_chanakya_neeti_4146cd75d8",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "आयुषः क्षणएकोऽपि न लभ्यो स्वर्णकोटिभिः। स चेद्वृथा नीयते त्सु का नु हानिः अतोऽपरम्॥",
+      "sourceRef": "Chanakya Neeti 2.1",
+      "meaning": "Even a single lost moment of life cannot be retrieved back even with crores of gold coins. Therefore, wasting time uselessly is the greatest possible loss.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122700_3fda_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_04ad85dfc1",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "साहित्यसङ्गीतकलविहीनः साक्षात्पशुः पुच्छविषाणहीनः। तृणं न खादन्नपि जीवमानस्तद्भागधेयं परमं पशूनाम्॥",
+      "sourceRef": "Bhartrihari Nitishataka",
+      "meaning": "A person devoid of literature, music, and art is literally an animal without a tail and horns. Though he does not eat grass, he lives, which is sheer good fortune for the grazing beasts.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_511db84a57",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "वरं पर्वतमूर्ध्नि स्थिते सिंहैः सहारण्ये वासो न तु मूर्खजनेषु सह वासः कदाचन।",
+      "sourceRef": "Subhashitani",
+      "meaning": "It is far better to dwell in a wild forest atop a mountain alongside fierce lions than to live in the company of foolish and arrogant people ever.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_2685c3d3fe",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "परस्परं विरोधोऽयं यद्गुणेषु गुणाः स्थिताः। शीलं प्रधानं पुरुषे तद्गुणाः सर्वतो मुखाः॥",
+      "sourceRef": "Panchatantra",
+      "meaning": "Good character is the foremost ornament of a human being. When virtue and good conduct reside in a person, all other positive qualities naturally follow them.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_cc545a065c",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "वृक्षाः फलान्विताः भूमौ नम्राः तिष्ठन्ति सर्वदा। गुणिनां लक्षणं चैव नम्रता सर्वदा भवेत्॥",
+      "sourceRef": "Subhashitani",
+      "meaning": "Trees laden with sweet ripe fruits always bend low toward the earth. Similarly, true humility is the unmistakable hallmark of wise and accomplished people.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_3b9a3b466e",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "शान्तितुल्यं तपो नास्ति न संतोषात्परं सुखम्। नास्ति तृष्णापरा व्याधिर्न च धर्मो दयापरः॥",
+      "sourceRef": "Subhashitani",
+      "meaning": "There is no spiritual austerity equal to inner peace, no happiness greater than contentment, no disease worse than unbridled greed, and no virtue higher than compassion.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_39d82b5dad",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "जलस्य बिन्दुनिपातेन क्रमशः पूर्यते घटः। स हेतुः सर्वविद्यानां धर्मस्य च धनस्य च॥",
+      "sourceRef": "Subhashitani",
+      "meaning": "Just as a pot fills up gradually by the continuous falling of water drops, so too knowledge, virtue, and wealth are accumulated through patient, persistent effort.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_7daeca5b0f",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "नास्ति विद्यासमं चक्षु नास्ति सत्यसमं तपः। नास्ति रागसमं दुःख नास्ति त्यागसमं सुखम्॥",
+      "sourceRef": "Subhashitani",
+      "meaning": "There is no vision equal to knowledge, no penance equal to truth, no suffering comparable to emotional attachment, and no happiness superior to the joy of selfless renunciation.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_457391f2ff",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "पुष्पे गन्धं तिल्पे तैलं काष्ठे वह्ननि पयसि घृतम्। इक्षौ गुडं तथा आत्मनि पश्येत् ज्ञानं तथा आत्मनि॥",
+      "sourceRef": "Subhashitani",
+      "meaning": "Just as fragrance is inherent in flowers, oil in sesame seeds, fire in wood, butter in milk, and sweetness in sugarcane, the divine soul resides within the body.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_97fd6ff876",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "सत्यं ब्रूयात्प्रियं ब्रूयात् न ब्रूयात्सत्यमप्रियम्। प्रियं च नानृतं ब्रूयादेष धर्मः सनातनः॥",
+      "sourceRef": "Manusmriti 4.138",
+      "meaning": "Speak the truth, speak what is pleasing, and never speak an unpleasant truth. Do not speak pleasant falsehoods either; this is the eternal path of righteousness.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_ramayan_858b6df8df",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "जासु कृपा लब ते सुमतीरा। बहु विधि बनइ सोइ रघुबीरा॥",
+      "sourceRef": "Ramcharitmanas, Bal Kand",
+      "meaning": "By the grace of whom even a dull-witted person attains supreme wisdom, and by whose compassion all conditions become auspicious, may that same Lord Raghuvira be our eternal guide and protector.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_ramayan_a687e86a41",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "राम नाम मनि दीप दहुँ देहरी डारि। सुकृत बाहर जहँ चहुँ उजिआरि॥",
+      "sourceRef": "Ramcharitmanas, Bal Kand",
+      "meaning": "Placing the jewel-like name of Rama at the threshold of the mouth illuminates both the inner and outer realms, driving away the darkness of ignorance and spreading divine radiance everywhere.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_ramayan_776edce1d2",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "सियाराम मय सब जग जानी। करहुँ प्रनाम जोरि जुग पानी॥",
+      "sourceRef": "Ramcharitmanas, Bal Kand",
+      "meaning": "Recognizing the entire universe as pervaded by Sita and Rama, I bow before all beings with folded hands, seeing the supreme divine essence present in every single creation.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_ramayan_f1a082d9e1",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "निर्मल मन जन सो मोहि पावा। मोहि कपट छलन नहिं भावा॥",
+      "sourceRef": "Ramcharitmanas, Sundar Kand",
+      "meaning": "The Lord declares that only those with a pure and transparent heart attain Him, because deceit, hypocrisy, and cunning behavior are entirely contrary to His divine nature.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_shiv_hanuman_mantra_175cc6e121",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्। वातात्मजं वानरयूथमुख्यं श्रीरामदूतमशरण्यप्रपद्ये॥",
+      "sourceRef": "Hanuman Stotra",
+      "meaning": "I take refuge in the divine messenger of Lord Rama, Hanuman, who is swift as the mind, fast as the wind, master of the senses, foremost among intellectuals, and the leader of the monkey forces.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_shiv_hanuman_mantra_7e3941a5cf",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "प्रचण्डं प्रकृष्टं प्रगल्भं परेशं अखण्डं अजं भानुकोटिप्रकाशम्। त्रयः शूल निर्मूलनं शूलपाणिं भजेऽहं भवानीपतिं भावगम्यम्॥",
+      "sourceRef": "Shiv Rudrashtakam",
+      "meaning": "I worship the Lord of Bhavani, who is fierce, supreme, radiant as a million suns, unborn, and the destroyer of all threefold miseries, attainable solely through pure devotion and love.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-27",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_ramayan_edf406303d",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "जौं सुर नर मुनि सब सर साहिं। होइ न तस्कर फलरुचि जाहिं॥",
+      "sourceRef": "Shri Ramcharitmanas, Sundar Kand",
+      "meaning": "Even if gods, sages, and humans all join together to advise, the inherent nature and evil inclinations of a thief or wrongdoer do not change easily. True transformation requires genuine repentance and surrender to the divine.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_ramayan_b5ad59d262",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "प्रभु प्रताप बिषयनि तिनि पाई। प्रभु प्रताप पावक मति आई॥",
+      "sourceRef": "Shri Ramcharitmanas, Lanka Kand",
+      "meaning": "Through the glorious majesty and grace of the Lord, all worldly temptations are reduced to insignificance. The fire of divine realization purifies the intellect and burns away all attachments to transient material pleasures.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_shiv_hanuman_mantra_bb3a7d1854",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "बालार्ककोटिप्रतिभः त्रिनयनो रक्ताम्बरो लसदारः। पाशं सशूलमपि कपालमक्षस्रुतं दधत्करैः॥",
+      "sourceRef": "Shri Rudrashtakam",
+      "meaning": "Salutations to Lord Shiva, who radiates the splendor of a million rising suns, possesses three eyes, wears red garments, shines with divine ornaments, and holds in His hands the noose, the trident, the skull, and a rosary of rudraksha beads.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_shiv_hanuman_mantra_321b3fe215",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "विद्यावान गुणी अति चातुर। राम काज करिबे को आतुर॥",
+      "sourceRef": "Hanuman Chalisa",
+      "meaning": "Lord Hanuman is the embodiment of all learning, virtues, and supreme intelligence. He is ever eager and prompt to perform the sacred missions and tasks entrusted to Him by Lord Rama with absolute dedication.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_bhagavad_gita_873014d241",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "उद्धरेदात्मनात्मानं नात्मानमअवसादयेत्। आत्मैव ह्यत्मनो बन्धुरआत्मैव रिपुर्आत्मनः॥",
+      "sourceRef": "Bhagavad Gita 6.5",
+      "meaning": "One must deliver himself by means of his mind, and not degrade himself. The mind is the friend of the conditioned soul, and its enemy as well.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_bhagavad_gita_0055eecb9d",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु। मामेवैष्यसि युक्त्वैव आत्मानं मत्परायणः॥",
+      "sourceRef": "Bhagavad Gita 9.34",
+      "meaning": "Engage your mind always in thinking of Me, become My worshipper, offer your homage to me and come to Me. Being completely absorbed in Me, you will surely come.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_bhagavad_gita_cd4ceffa05",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "श्रेयान्स्वधर्मो विगुणः परधर्मस्त्स्वनुष्ठितात्। स्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम्॥",
+      "sourceRef": "Bhagavad Gita 18.47",
+      "meaning": "It is better to engage in one's own occupation, even though one may perform it imperfectly, than to accept another's occupation and perform it perfectly.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_bhagavad_gita_1dff513579",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "त्रिधा नरकस्येदं द्वारं नाशनमात्मनः। कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्॥",
+      "sourceRef": "Bhagavad Gita 16.21",
+      "meaning": "There are three gates leading to this hell—lust, anger, and greed. Every sane man should give these up, for they lead to the degradation of the soul.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_bhagavad_gita_7e94e86cd7",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति। भ्रामयन्सर्वभूतानि यन्त्रारूढानि मयया॥",
+      "sourceRef": "Bhagavad Gita 18.61",
+      "meaning": "The Supreme Lord is situated in the hearts of all living entities, O Arjuna, and is directing the wanderings of all entities, who are seated as on a machine, made of the material energy.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_chanakya_neeti_d9453bbd55",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "माता च निर्माता यस्य पिता यस्य गुरुस्तथा। अधिगतो हि यः शास्त्रे तस्य लोके भयं कुतः॥",
+      "sourceRef": "Chanakya Neeti 1.1",
+      "meaning": "One whose mother is his guide, whose father and teacher instruct him, and who has learned the scriptures properly—where does such a person have any fear in this world?",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_chanakya_neeti_f716d4b35b",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "कोऽतिभारः समर्थानां किं दूरं व्यवसायिनाम्। कोऽविद्वतः प्रियः कोऽधो विदुषां किं परं पदम्॥",
+      "sourceRef": "Chanakya Neeti 2.1",
+      "meaning": "What is too heavy for the capable? What is far for those with enterprise? What is foreign to the learned? Who is unpleasant to the sweet-spoken?",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_chanakya_neeti_7acd2ffe0f",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "दुर्लभं त्रयमेवैतद्देवानुग्रहहेतुकम्। मनुष्यत्वं मुमुक्षुत्वं महापुरुषसंश्रयः॥",
+      "sourceRef": "Chanakya Neeti 4.1",
+      "meaning": "These three things are very rare and occur only by the grace of God: human birth, the desire for spiritual liberation, and the shelter of great souls.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_en_global_chanakya_neeti_a5c505f3f6",
       "shlokCategory": "chanakya_neeti",
@@ -2929,482 +3405,6 @@
       "publishDate": "2026-12-24",
       "tags": [
         "bhagavad_gita",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_bhagavad_gita_903c53cd3f",
-      "shlokCategory": "bhagavad_gita",
-      "category": "bhagavad_gita",
-      "shlokText": "क्लेशोऽधिकतरस्तेषां अव्यक्तासक्तचेतसाम्। अव्यक्ता हि गतिर्दुःखं देहवद्भिरवाप्यते॥",
-      "sourceRef": "Bhagavad Gita 12.5",
-      "meaning": "For those whose minds are attached to the unmanifested, impersonal feature of the Supreme, advancement is very troublesome. To make progress in that discipline is always difficult for those who are embodied.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "bhagavad_gita",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_bhagavad_gita_193a030431",
-      "shlokCategory": "bhagavad_gita",
-      "category": "bhagavad_gita",
-      "shlokText": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वभावनियतं कर्म कुर्वन्नावप्नोति किल्बिषम्॥",
-      "sourceRef": "Bhagavad Gita 18.47",
-      "meaning": "It is better to engage in one's own occupation, even though one may perform it imperfectly, than to accept another's occupation and perform it perfectly. Duties prescribed according to one's nature are never affected by sinful reactions.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "bhagavad_gita",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_0cf78ea5e1",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "माता च निर्माता धाता पिता संरक्षणपरः। शिक्षाप्रदाता च गुरुरेते पञ्च पितरः स्मृताः॥",
-      "sourceRef": "Chanakya Neeti 2.15",
-      "meaning": "The mother who gives birth, the creator or provider, the father who protects, the teacher who imparts education, and one who gives spiritual guidance—these five are considered fathers.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_4959f3bc43",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "दुर्जनः प्रियवादिच नैतद्विश्वासकारणम्। मधु जिह्वाग्रे हृदये हलाहलम्॥",
-      "sourceRef": "Chanakya Neeti 2.16",
-      "meaning": "Even if a wicked person speaks sweetly, do not trust them. Honey may reside on the tip of their tongue, but deadly poison is hidden deep within their heart.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_4454ed8f9a",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "कः कालः कानि मित्राणि को देशः कौ व्ययागमौ। कस्याहं का च मे शक्तिः इति चिन्त्यं मुहुर्मुहुः॥",
-      "sourceRef": "Chanakya Neeti 1.7",
-      "meaning": "One should repeatedly reflect upon these questions: What is the opportune time? Who are my friends? What is this place? What are my income and expenditures? Whose am I, and what is my capacity?",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_17ae6c1d9b",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "अग्निः शेषं ऋणं शेषं व्याधिः शेषं तथैव च। पुनश्च वर्धते यस्मात् तस्माच्छेषं न कारयेत्॥",
-      "sourceRef": "Chanakya Neeti 3.17",
-      "meaning": "A remaining fire, a remaining debt, and a remaining disease—all three tend to grow again if left unfinished. Therefore, never leave any of them incomplete.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_687eff2833",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "माता शत्रुः पिता वैरी येन बालॊ न पाठितः। न शोभते सभामध्ये हंसमध्ये बको यथा॥",
-      "sourceRef": "Chanakya Neeti 2.10",
-      "meaning": "Those parents who do not educate their children are like enemies to them. An uneducated person does not shine in an assembly of intellectuals, just as a crane does not shine among graceful swans.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_f9f52c8271",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "अनभ्यासे विषं विद्या अजीर्णे भोजनं विषम्। दुरिद्रस्य विषं गोष्ठी वृद्धस्य तरुणी विषम्॥",
-      "sourceRef": "Chanakya Neeti 1.11",
-      "meaning": "Unpracticed knowledge becomes poison; heavy food is poison for one with indigestion; a public gathering is poison for a poor person; and a young wife is poison for an old man.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_ebcbb19f7d",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "सत्येन धार्यते पृथ्वी सत्येन तपते रविः। सत्येन वाति वायुश्च सर्वं सत्ये प्रतिष्ठितम्॥",
-      "sourceRef": "Chanakya Neeti 3.4",
-      "meaning": "The earth is sustained by truth; the sun shines by truth; the wind blows by truth; indeed, the entire cosmos rests securely upon truth.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_077a57ba25",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "कोकिलस्य स्वरो रूपं नारी रूपं पतिव्रतम्। विद्या रूपं कुरूपाणां क्षमा रूपं तपस्विनाम्॥",
-      "sourceRef": "Chanakya Neeti 1.18",
-      "meaning": "The beauty of a cuckoo lies in its sweet voice; the beauty of a woman is her devotion to her husband; the beauty of an unattractive person is education; and the beauty of an ascetic is forgiveness.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_04d06855b9",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "दुर्लभं त्रयमेवैतत् दैवानुकूल्यम। मानुषं पौुरुषं विप्र महापुरुषसंश्रयः॥",
-      "sourceRef": "Chanakya Neeti 5.5",
-      "meaning": "These three are extremely rare and achieved only by divine grace: human birth, the capacity for heroic enterprise, and the shelter of great noble souls.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_5e2dae97e6",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "विद्या ददाति विनयं विनयाद्याति पात्रताम्। पात्रत्वाद्धनमाप्नोति धनाद्धर्मस्ततः सुखम्॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "Knowledge grants humility, from humility comes worthiness, from worthiness one attains wealth, from wealth comes righteous living, and through righteousness comes ultimate happiness.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_fe0df592ab",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "यं शैवः समुपते शशिवेदान्तैः पौराणिकाः बौद्धः जैन इति प्रकर्षमनसा यं जैनकाः शासनम्। सोऽयं नो विदधातु वाञ्छितफलं त्रैलोक्यनाथो हरिः॥",
-      "sourceRef": "Bhartrihari Nitishataka",
-      "meaning": "May that supreme Lord of the three worlds fulfill our desired wishes, whom the Shaivites worship as Shiva, Vedantins as Brahman, ritualists as Karma, and Buddhists as Buddha.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_a60e5a7dfa",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "प्रारभ्यते न खलु विघ्नभयेन नीचैः प्रारभ्य विघ्नविहता विरमन्ति मध्याः। विघ्नैः पुनः पुनरपि प्रतिहन्यमानाः प्रारभ्य चोत्तमजना न परित्यजन्ति॥",
-      "sourceRef": "Bhartrihari Nitishataka",
-      "meaning": "Inferior people never start a task out of fear of obstacles. Average people start but stop when hindered. Superior people, though repeatedly challenged by obstacles, never give up until completion.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_6b9a614cb4",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "अयं निजः परो वेति गणना लघुचेतसाम्। उदारचरितानां तु वसुधैव कुटुंबकम्॥",
-      "sourceRef": "Maha Upanishad",
-      "meaning": "Only narrow-minded people categorize others as 'this is my relative, and this is a stranger.' For those of noble character and broad vision, the entire world is one single family.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_57a4376337",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "परप्रवादेषु करोति मङ्गलानि क्षणं हि जीवनम्। सदा समाचरेद्धर्मं तद्भवेत्परमं पदम्॥",
-      "sourceRef": "Manusmriti",
-      "meaning": "Since human life is fleeting and transient, one should constantly perform righteous deeds and speak auspicious words, for that alone leads to the highest spiritual state.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_f995c33eb6",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "गुणी गुणं वेत्ति न वेत्ति निर्गुणो बली बलं वेत्ति न वेत्ति निर्बलः। पिकस्य कोदस्य च भेदमाप्यं त्ति वसन्तो न हि वै करीशः॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "An appreciative person recognizes merit, while an unqualified person does not. A strong person knows strength, not the weak. Only spring knows the true nature of the cuckoo.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_176fcfc619",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "प्रियवाक्यप्रदानेन सर्वे तुष्यन्ति जन्तवः। तस्मादेव वक्तव्यं वचने का दरिद्रता॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "All living creatures are pleased by sweet and loving words. Therefore, always speak kindly; what poverty is there in uttering sweet words?",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_eb23c16e56",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "शनैः पन्थाः शनैः कण्ठा शनैः पर्वतलङ्घनम्। शनैर्विद्या शनैर्वित्तं पञ्चैतानि शनैः शनैः॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "Slowly travel the path, slowly spin the thread, slowly climb the mountain, slowly acquire true knowledge, and slowly accumulate wealth. These five are achieved gradually.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_d439eaf9b2",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "जलविन्दुनिपातेन क्रमशः पूर्यते घटः। स हेतुः सर्वविद्यानां धर्मस्य च धनस्य च॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "Just as an earthen pot fills up gradually by the constant falling of water droplets, similarly knowledge, righteousness, and wealth are accumulated through persistent daily effort.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_cf39af2e2e",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "संसारविषवृक्षस्य द्वे फले अमृतोपमे। सुभाषितरसास्वादनं सङ्गतः सज्जनैः सह॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "In this poisonous tree of material worldly existence, there are two nectar-like fruits: relishing sweet inspiring poetry and keeping the company of noble, wise individuals.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_8766f5775e",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "अलोलुपत्वमरोगित्वमनिन्दा गुरुसेवनम्। मितभाषित्वमध्यात्मा चेष्टा सत्सङ्गता सदा॥",
-      "sourceRef": "Vidur Neeti",
-      "meaning": "Absence of greed, good health, freedom from fault-finding, serving teachers, speaking measured words, spiritual inquiry, and perpetual company of the wise are marks of wisdom.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_d070f30d5a",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "आपत्सु मित्रं जानीयाद्युद्धे शूरं शुचिं धने। क्षीणेषु वित्तेषु बान्धवान्क्रीने सुतीषु च॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "Recognize a true friend in times of adversity, a brave soldier in battle, an honest person in financial matters, and true relatives when wealth has vanished.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_ramayan_fcf7b87b44",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "कामिक्रोधजये रक्ताः सर्वे जितेन्द्रियाः। कृपालवो महात्मानः सर्वभूतहिते रताः॥",
-      "sourceRef": "Valmiki Ramayana, Yuddha Kand",
-      "meaning": "Great souls who have conquered lust and anger are self-restrained, compassionate, and devoted to the welfare of all living beings without exception.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_ramayan_fe2c6bdb03",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "धीरो न मज्जति भयेषु न सीदति कार्येषु। कर्मण्येव हि यस्यैषा मतिर्नित्यं व्यवस्थिता॥",
-      "sourceRef": "Valmiki Ramayana, Ayodhya Kand",
-      "meaning": "The wise person does not sink into fear during crises nor falter in executing duties, as their mind remains firmly established in righteous action.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_shiv_hanuman_mantra_ac8b755743",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "बुद्धिबलं यशो धैर्यं निर्भयत्वमरोगता। अजाड्यं वाक्पटुत्वं च हनुमत्स्मरणान् भवेत्॥",
-      "sourceRef": "Hanuman Stotram",
-      "meaning": "By constantly remembering Lord Hanuman, one is blessed with intellect, strength, renown, courage, fearlessness, good health, alertness, and eloquence.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_shiv_hanuman_mantra_4162d3d962",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥",
-      "sourceRef": "Rigveda / Maha Mrunjaya Mantra",
-      "meaning": "We worship the three-eyed Lord Shiva who is fragrant and nourishes all beings. May He liberate us from death for the sake of immortality, just as a ripe cucumber is effortlessly detached from its vine.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_shiv_hanuman_mantra_4893f94222",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं विश्वाधारं गगनसदृशं मेघवर्ण शुभाङ्गम्। लक्ष्मीकान्तं कमलमनयनं योगिभिर्ध्यानगम्यं वन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्॥",
-      "sourceRef": "Vishnu Stotram",
-      "meaning": "I salute Lord Vishnu, the supreme lord of all worlds, whose form is peaceful, who rests on the serpent, who has a lotus navel, supports the cosmos, is sky-like and cloud-colored, beloved of Lakshmi, and attained through deep meditation.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "shiv_hanuman_mantra",
         "sanskrit",
         "shloka"
       ]
