@@ -7,8 +7,728 @@
   "totalItems": 2000,
   "totalPages": 10,
   "hasMore": true,
-  "updatedAt": "2026-12-29T23:01:10.287Z",
+  "updatedAt": "2026-12-30T04:09:17.137Z",
   "items": [
+    {
+      "id": "shayari_hi_broken_heart_fc55db7e75",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "दर्द की परछाईयों में कट रही है हर रात,\nकोई पूछने वाला नहीं हमारे हाल की बात।",
+      "writerName": "अनन्या रॉय",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_ishq_3631b2509b",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "इश्क़ की राहों में मुकाम कोई और नहीं,\nबस तेरा चेहरा और कोई सवाल नहीं।",
+      "writerName": "राहुल वर्मा",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "ishq",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_zindagi_0181b13dd9",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "हंसते हुए चेहरों के पीछे छिपे हैं कई राज़,\nकौन जानता है किस दिल में क्या है आज।",
+      "writerName": "नेहा शर्मा",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_tanhaai_d9d2009373",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "सन्नाटा चीखता है जब चारों तरफ अंधेरा हो,\nकोई पूछे ना हमसे कि दिल कितना मेरा हो।",
+      "writerName": "मोहित चौहान",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_attitude_69cbc7b15b",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "शेर कभी छुपकर शिकार नहीं करता,\nऔर हमारा अंदाज़ कभी फीका नहीं पड़ता।",
+      "writerName": "जसविंदर सिंह",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "attitude",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_dosti_98b177da29",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "वक़्त बदल जाता है, हालात बदल जाते हैं,\nपर सच्चे दोस्तों के जज़्बात कभी नहीं बदलते।",
+      "writerName": "निखिल भारद्वाज",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "dosti",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_broken_heart_710bf39797",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "छोड़ गए वो हमें राहों में तन्हा छोड़कर,\nजिन्हें अपनी धड़कनों से भी ज्यादा चाहा था।",
+      "writerName": "नमन शर्मा",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_ishq_ce7a6a40d8",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "हर धड़कन में तेरा ही नाम गूंजता है,\nजैसे सूने समंदर में साहिल झूमता है।",
+      "writerName": "तनवी महाजन",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "ishq",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_zindagi_42cf6e59a1",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "वक्त की रफ्तार से कोई जीत नहीं पाया,\nजो बीता कल था वो लौटकर नहीं आया।",
+      "writerName": "दीपक चौरसिया",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_tanhaai_2451446a3e",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "कमरे की दीवारों से अब बातें होने लगी हैं,\nलगता है तन्हाई से हमारी पक्की दोस्ती हो गई है।",
+      "writerName": "अमित सक्सेना",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_attitude_b86c7eb24a",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "हम मिजाज से थोड़े अलग और मस्त मौला हैं,\nहमारी शराफत को कमजोरी समझने की भूल मत करना।",
+      "writerName": "वरुण धवन",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "attitude",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_dosti_a781cf7693",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "बिना कहे दिल की बात जो समझ जाए,\nऐसी दोस्ती किस्मत वालों को मिल जाए।",
+      "writerName": "सना खान",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "dosti",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_broken_heart_4a1c7cc70d",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "विश्वास का शीशा जब एक बार टूट जाता है,\nफिर हर अक्स उस टूटे हुए कांच में रूठ जाता है।",
+      "writerName": "प्रिया तिवारी",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_ishq_c40c6fb3f6",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "तेरी धड़कनों की सरगम में मेरा नाम गूँजे,\nयह रूह का रिश्ता है जो सदियों तक चले।",
+      "writerName": "आरव सिंघानिया",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "ishq",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_zindagi_b67150bb7f",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "उलझनों के धागों को सुलझाते-सुलझाते,\nउम्र बीत चली इस सफर को मनाते-मनाते।",
+      "writerName": "ऋचा वाजपेयी",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_tanhaai_5176f68a6f",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "रात ढलती है तो साया भी साथ छोड़ देता है,\nइस सन्नाटे में दिल हर बार चीख उठ्ता है।",
+      "writerName": "तन्वी महाजन",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_attitude_14eb609e1b",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "तूफ़ानों से लड़ने का हुनर रखते हैं हम,\nरास्ते खुद बनाते हैं, किसी के मोहताज नहीं।",
+      "writerName": "दीक्षा राजपूत",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "attitude",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_dosti_a1b8d699c4",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "काँटे राहों के भी फूल बन जाते हैं,\nजब यार का कंधा साथ मिल जाता है।",
+      "writerName": "राहुल मिश्रा",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "dosti",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_broken_heart_756013d442",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "बिखरे हुए ख़्वाबों को समेटने चले थे हम,\nहथेलियों पर छाले ले कर वापस लौटे हैं।",
+      "writerName": "मयंक त्रिपाठी",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_ishq_22acb88856",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "नज़रें झुकीं तो इक़रार हो गया,\nबिन कहे दिल का हर इज़हार हो गया।",
+      "writerName": "मेधा पाटकर",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "ishq",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_zindagi_6819a879c2",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "वक़्त की धारा में हर निशाँ मिट जाता है,\nफिर भी इंसान उम्मीद का दिया जलाए रखता है।",
+      "writerName": "मनोज तिवारी",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_tanhaai_9f679ff0ea",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "भीड़भाड़ में भी एक अजीब सा खालीपन है,\nशायद अपनों के बीच ही सबसे बड़ा अकेलापन है।",
+      "writerName": "रोहित धवन",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_attitude_77a57fe5a1",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "अंदाज़ हमारा थोड़ा अलग है दुनिया से,\nहम नफरत भी शिद्दत से करते हैं और प्यार भी।",
+      "writerName": "अनीता नायर",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "attitude",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_dosti_77741e37f8",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "दूरियों से फर्क कहाँ पड़ता है यारों,\nदिल के करीब रहने वाले हमेशा पास रहते हैं।",
+      "writerName": "प्रिया शेट्टी",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "dosti",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_broken_heart_c1b4b1710e",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "उसने अलविदा कहा तो साँसें थम सी गईं,\nहम ख़ामोशी ओढ़ कर दीवारों से लिपट गए।",
+      "writerName": "अनामिका सिंह",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_ishq_de446c9103",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "तुम्हारी पलकों की छाँव में सुकून मिलता है,\nइस शोर भरी दुनिया में मेरा जुनूँ मिलता है।",
+      "writerName": "सिद्धार्थ नायर",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "ishq",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_zindagi_870edc1571",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "सफ़र लंबा है और पाँव में छाले बहुत हैं,\nहौसले बुलंद हों तो रास्ते भी टल जाते हैं।",
+      "writerName": "पूजा चौरसिया",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_tanhaai_cd43c110d5",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "खामोशियों के शोर ने नींद चुरा ली है,\nइस तन्हाई ने हमें हर खुशी से जुदा कर दिया है।",
+      "writerName": "मोहित कालरा",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_attitude_d021d9020a",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "अपने उसूलों पर जीना हमारी आदत है,\nझुकना तो हमने कभी सीखा ही नहीं किसी के आगे।",
+      "writerName": "रजत कपूर",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "attitude",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_dosti_43da7b3cb7",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "हर मुश्किल इम्तिहान में जो ढाल बन जाए,\nखुदा से माँगी हुई वो सबसे हसीन दुआ बन जाए।",
+      "writerName": "आकाश जैन",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "dosti",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_broken_heart_70019b3c33",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "ज़ख्म पुराना था मगर दर्द ताज़ा हो गया,\nजब तेरी गली से गुज़रने का इत्तेफ़ाक हुआ।",
+      "writerName": "राघवेंद्र शुक्ल",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_ishq_548d3465b2",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "साँसों की डोर से बँध गया है तेरा अक्स,\nतुझसे शुरू होती है मेरी हर इक सुबह-ए-शम।",
+      "writerName": "अनन्या रॉय",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "ishq",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_zindagi_01502775ee",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "कभी धूप कभी छाँह का खेल है ये संसार,\nमुस्कुरा कर जियो हर पल को ऐ यार।",
+      "writerName": "विशाल वर्मा",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_tanhaai_43594adeef",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "परछाई भी अंधेरे में साथ छोड़ जाती है,\nये बेदर्द तन्हाई पल-पल दिल को तड़पाती है।",
+      "writerName": "किरण बेदी",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_attitude_61fa7a25a3",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "वक्त बुरा है तो क्या हुआ, हौसले आज भी बुलंद हैं,\nशेर जब पीछे हटता है तो छलांग बड़ी होती है।",
+      "writerName": "हर्षवर्धन राव",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "attitude",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_dosti_5f26aa970c",
+      "poetryCategory": "dosti",
+      "category": "dosti",
+      "text": "लड़ते हैं, झगड़ते हैं, पर फिर गले लग जाते हैं,\nयारों की यारी के बिना ये दिन अधूरे रह जाते हैं।",
+      "writerName": "मनीष तलवार",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "dosti",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_broken_heart_b4a9a0ab6c",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "मोहब्बत के तराजू में वफ़ा तौलने चले थे,\nखुद ही कमज़ोर निकले और दिल हार बैठे।",
+      "writerName": "दिव्या शर्मा",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_ishq_9b522115b2",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "तेरी हँसी से रोशन है मेरी कायनात सारी,\nतुझसे ही जुड़ी है ये धड़कनें हमारी।",
+      "writerName": "विक्रम आदित्य",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "ishq",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_zindagi_77fa5e1f55",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "रोशनी की तलाश में अंधेरों से लड़ रहे हैं,\nखुद को तराश कर हम आगे बढ़ रहे हैं।",
+      "writerName": "नेहा कुलकर्णी",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_tanhaai_29680d55ac",
+      "poetryCategory": "tanhaai",
+      "category": "tanhaai",
+      "text": "मैं अकेला हूँ\nमेरे साथ कोई नहीं है\nलेकिन मैं अपने आप से बातें करता हूँ\nऔर अपने दिल की गहराइयों में उतरता हूँ",
+      "writerName": "एकांत शर्मा",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "tanhaai",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_attitude_90fd57ce95",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "खामोश ज़रूर हैं पर कमज़ोर नहीं,\nवक़्त आने पर जवाब देना भी जानते हैं।",
+      "writerName": "कृति सेनन",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "attitude",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_broken_heart_aa72d90283",
+      "poetryCategory": "broken_heart",
+      "category": "broken_heart",
+      "text": "राख हो चुके अरमानों को हवा क्या दे,\nजो अपने थे वही अब हमें सज़ा क्या दें।",
+      "writerName": "आदित्य वर्धन",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122500_fc5a_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "broken_heart",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_ishq_7eda802e0b",
+      "poetryCategory": "ishq",
+      "category": "ishq",
+      "text": "इश्क़ वो नशा है जो रूह में उतर जाए,\nफिर उम्र भर न होश का कोई ठिकाना रहे।",
+      "writerName": "श्रेया गोखले",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "ishq",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_zindagi_14aa5473e4",
+      "poetryCategory": "zindagi",
+      "category": "zindagi",
+      "text": "कदमों के निशान छोड़ जाना ही काफ़ी नहीं,\nइस सफ़र में किसी का दर्द भी बाँटना सीखो।",
+      "writerName": "संदीप रेड्डी",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "zindagi",
+        "shayari",
+        "hi"
+      ]
+    },
+    {
+      "id": "shayari_hi_attitude_f154c310a1",
+      "poetryCategory": "attitude",
+      "category": "attitude",
+      "text": "मैं अपने जीवन को अपने तरीके से जीता हूँ\nमैं अपने फैसलों पर खड़ा हूँ\nमैं अपने सपनों को पूरा करने के लिए लड़ता हूँ\nमैं अपने आप पर गर्व करता हूँ",
+      "writerName": "स्वाभिमान सिंह",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122506_98b6_05.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-25",
+      "tags": [
+        "attitude",
+        "shayari",
+        "hi"
+      ]
+    },
     {
       "id": "shayari_hi_broken_heart_f04afcc598",
       "poetryCategory": "broken_heart",
@@ -2485,726 +3205,6 @@
       "publishDate": "2026-12-24",
       "tags": [
         "attitude",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_dosti_f310e38bcf",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "दूरियां कभी रिश्तों को कम नहीं करतीं,\nयादों के धागे हमेशा पास रखते हैं।",
-      "writerName": "दीपक तलवार",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "dosti",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_broken_heart_9ea3242d90",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "धड़कनों ने भी अब बगावत कर दी है,\nतेरा नाम लेकर तड़पना छोड़ दिया है।",
-      "writerName": "नमन जैन",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_ishq_69bc36bd6b",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "तेरी धड़कन की सदाओं में बसता है घर मेरा,\nइस रूहानी सफर का कोई अंत नहीं।",
-      "writerName": "सिद्धार्थ नायर",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ishq",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_zindagi_a506e8e1de",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "फिसलती रेत सी है ये जिंदगी यारो,\nमुठ्ठी जितनी भी भींचो, निकल ही जाती है।",
-      "writerName": "पंकज तिवारी",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_tanhaai_c8a68b2c7c",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "रात के सन्नाटे में गूंजती है खामोशी,\nदिल की हर धड़कन अब चुभने लगी है।",
-      "writerName": "जितेन्द्र जोशी",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_attitude_b4257561fa",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "शौक हमारे ऊँचे हैं आसमान की तरह,\nकिसी की नज़रों से खुद को तौलते नहीं।",
-      "writerName": "हेमंत चौहान",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "attitude",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_dosti_0c1ac99ecb",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "हँसी तुम्हारी हो और दर्द हमारा हो,\nऐसी पक्की यारी का सजीला नज़ारा हो।",
-      "writerName": "इंद्रजीत मोइत्रा",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "dosti",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_broken_heart_b0ed5d58ab",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "उम्मीदों के महल पलभर में ढह गए,\nजब हवा का रुख हमारी तरफ हुआ।",
-      "writerName": "राघवेंद्र सिंह",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_ishq_a1373f83a8",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "मोहब्बत के सफ़र में जब से कदम रखा,\nजन्नत का हर नज़ारा कदमों में झुक गया।",
-      "writerName": "वरुण कश्यप",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ishq",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_zindagi_026d18df6a",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "तूफानों से लड़ने का हौसला जो रखा,\nकश्तियाँ खुद-ब-खुद किनारा पा गईं।",
-      "writerName": "राजेश मल्होत्रा",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_tanhaai_e733d8d428",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "खुद से ही बातें करने की आदत हो गई,\nजब से अपनों ने दूरियाँ बना लीं हमसे।",
-      "writerName": "कमल नयन",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_attitude_8f4ec39a02",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "मंजिल खुद चलकर हमारे पास आती है,\nक्योंकि हमने कभी झुकना सीखा नहीं।",
-      "writerName": "करणवीर सोलंकी",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "attitude",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_dosti_59dc0b9c58",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "तूफ़ानों में भी जो साथ निभाए वही यार है,\nबाकी सब तो इस दुनिया के बस किरदार हैं।",
-      "writerName": "राजेश वर्मा",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "dosti",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_broken_heart_6ee018f72b",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "किसको सुनाएं दास्ताँ-ए-वीरानी,\nअपनों ने ही लूट ली हमारी निशाणी।",
-      "writerName": "विवेक मिश्रा",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_ishq_9785f9e0d0",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "तेरी एक हँसी पर लुटा दें कायनात सारी,\nतू जो मिल जाए तो फिर चाहत ही क्या रही।",
-      "writerName": "अमित चतुर्वेदी",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ishq",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_zindagi_b413f5afae",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "जिंदगी एक खुला आसमान है यारो,\nइसे पिंजरे में कैद करने की भूल न करो।",
-      "writerName": "सुनील बंसल",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_tanhaai_25623c1e0a",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "तन्हाई का यह आलम अजीब है यारो,\nहर साया अब दुश्मन सा लगता है।",
-      "writerName": "नवीन चंद्र",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_attitude_ceaa570eec",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "किस्मत के भरोसे बैठना हमारी आदत नहीं,\nहम अपनी लकीरें खुद खींचते हैं।",
-      "writerName": "लक्ष्य सेन",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "attitude",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_dosti_3627cc3640",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "दोस्ती की राहों में कोई ग़म नहीं होता,\nजो साथ दे वही सच्चा हमदम होता है।",
-      "writerName": "सुरेश नायर",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "dosti",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_broken_heart_c05442376a",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "बिखरे हुए ख़्वाबों को समेटने चले थे हम,\nहाथों की लकीरों में सिफ़्र राख रह गई।",
-      "writerName": "मयंक त्रिपाठी",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_ishq_927190a4c3",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "तेरी सांसों की महक से महकती है सुबह मेरी,\nतुझसे शुरू होकर तुझपे ही खत्म होती है दुनिया मेरी।",
-      "writerName": "रोहित वाजपेयी",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ishq",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_zindagi_b17c37c8e0",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "जिंदगी के सफर में मुक़ाम अजीब आए,\nहंसते हुए चेहरों पर भी ग़म के पहरे नज़र आए।",
-      "writerName": "सत्यम दुबे",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_tanhaai_aacf027101",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "खामोश कमरा और सुलगती हुई सिगरेट का धुआं,\nतनहाई के इस शहर में मेरा कोई नहीं अपना।",
-      "writerName": "आशीष गुप्त",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_attitude_56b580bf2b",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "अंदाज़ हमारा सबसे जुदा है यारो,\nहम रास्ते खुद बनाते हैं, लकीरों के मोहताज नहीं।",
-      "writerName": "करण सिंह",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "attitude",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_dosti_1949681758",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "वक्त बदला लोग बदले पर यार वही रहे,\nमुसीबत के हर पल में चट्टान बन के खड़े रहे।",
-      "writerName": "मनोज पिल्लई",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "dosti",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_broken_heart_1fe648fe42",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "अश्कों के समंदर में कश्ती डुबो बैठे,\nजिन्हें मंज़िल समझा था वही रास्ता मोड़ गए।",
-      "writerName": "आकाश वार्ष्णेय",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_ishq_3aa0645dd1",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "नज़रों से जो उतरी तो दिल में उतर गई,\nइश्क़ की वो इबारत कुछ इस तरह असर कर गई।",
-      "writerName": "गौरव शुक्ला",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ishq",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_zindagi_762f01d899",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "वक्त की धारा में सब कुछ बह जाता है,\nबस पीछे छूट जाता है तो सिर्फ़ तर्जुबा।",
-      "writerName": "अमित बंसल",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_tanhaai_262701434b",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "परछाई ने भी साथ छोड़ दिया अंधेरे में,\nइस कदर तन्हा हुए कि खुद से भी डर लगने लगा।",
-      "writerName": "विशाल मल्होत्रा",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_attitude_f11a084ba7",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "रुतबा हमारा आसमान की बुलंदी जैसा है,\nगिराने वाले खुद थक जाएंगे, हम कभी झुकेंगे नहीं।",
-      "writerName": "अजय राणा",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "attitude",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_dosti_484d751d7d",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "आंसुओं को हंसी में बदलना कोई हमसे सीखे,\nयारों की महफ़िल में हर ग़म भुला दिया जाए।",
-      "writerName": "अमित घोष",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "dosti",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_broken_heart_3779367394",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "दिल के वीरान मस्कन में कोई आहट नहीं,\nतुम गए तो लगा जैसे कायनात ही उजड़ गई।",
-      "writerName": "प्रियांशु वर्मा",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_ishq_abf4a9fba5",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "धड़कनों की ज़ुबान से तेरा नाम पुकारा है,\nइस रूह के सफ़र में बस तू ही मेरा सहारा है।",
-      "writerName": "आदित्य नारायण",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ishq",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_zindagi_d5811eea92",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "हर सुबह नया सूरज नई उम्मीद लाता है,\nमुश्किलों से लड़ना ही तो जीना सिखाता है।",
-      "writerName": "विकास चौहान",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_008.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_tanhaai_8899a9ba39",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "रात के सन्नाटे में गूंजती है मेरी ही चीख,\nकोई सुनने वाला नहीं इस वीरान बियाबान में।",
-      "writerName": "कुणाल सिन्हा",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_attitude_d1ed0f3fc0",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "दुश्मनी भी हम हैसियत देखकर करते हैं,\nहर ऐरे-गैरे से उलझना हमारी फितरत में नहीं।",
-      "writerName": "राघवेंद्र प्रताप",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "attitude",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_dosti_a00eea1585",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "खुदा से क्या मांगे अपनी जिंदगी के लिए,\nजब यार ऐसा मिला जो हर दुआ में याद आए।",
-      "writerName": "विनीत नायर",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "dosti",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_broken_heart_6685f370b9",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "टूटे हुए कांच पर चलने की आदत सी हो गई,\nदर्द अब अपना सा और ग़ैर लगने लगे हैं अपने।",
-      "writerName": "विवेक चौबे",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_ishq_2e14efe839",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "तुम्हारी मुस्कान से खिल जाती है उदास शाम,\nमोहब्बत का इससे हसीन कोई और नाम क्या होगा।",
-      "writerName": "सार्थक जैन",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ishq",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_zindagi_21bb27157b",
-      "poetryCategory": "zindagi",
-      "category": "zindagi",
-      "text": "ख्वाहिशों के बोझ तले दब गई मासूमियत,\nसफ़र लंबा था और पाँव हो गए जख्मी।",
-      "writerName": "नीरज सिंह",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "zindagi",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_tanhaai_de31574317",
-      "poetryCategory": "tanhaai",
-      "category": "tanhaai",
-      "text": "तनहाई के साए में कट रही है हर रात,\nअब तो खामोशी से भी होने लगी है बात।",
-      "writerName": "दीपक कश्यप",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "tanhaai",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_attitude_8bd418795b",
-      "poetryCategory": "attitude",
-      "category": "attitude",
-      "text": "शौक हमारे ऊँचे हैं किसी को झुकाने के नहीं,\nहम अपनी शर्तों पर जीते हैं किसी के इशारों पर नहीं।",
-      "writerName": "ध्रुव सहगल",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "attitude",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_dosti_2c6cfa0fc1",
-      "poetryCategory": "dosti",
-      "category": "dosti",
-      "text": "मुसीबत के वक्त जो ढाल बन कर खड़े हों,\nवही सच्चे यार होते हैं इस जहाँ में।",
-      "writerName": "विपुल नागर",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_2026122418_0d29_05.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "dosti",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_broken_heart_933cfc7eee",
-      "poetryCategory": "broken_heart",
-      "category": "broken_heart",
-      "text": "उसकी यादों के मलबे से क्या निकालते,\nजो अपना था ही नहीं उसे कैसे संभालते।",
-      "writerName": "सुमित मिश्रा",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "broken_heart",
-        "shayari",
-        "hi"
-      ]
-    },
-    {
-      "id": "shayari_hi_ishq_1a9b16f630",
-      "poetryCategory": "ishq",
-      "category": "ishq",
-      "text": "रूह के तारों को छू गया तेरा एहसास,\nदूर होकर भी तू हमेशा रहा मेरे पास।",
-      "writerName": "निखिल रस्तोगी",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shayari_mood/art_shayari_mood_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-24",
-      "tags": [
-        "ishq",
         "shayari",
         "hi"
       ]

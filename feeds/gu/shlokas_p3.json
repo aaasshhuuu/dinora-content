@@ -4,11 +4,300 @@
   "section": "shlokas",
   "page": 3,
   "pageSize": 200,
-  "totalItems": 515,
+  "totalItems": 532,
   "totalPages": 3,
   "hasMore": false,
-  "updatedAt": "2026-12-29T23:07:20.739Z",
+  "updatedAt": "2026-12-30T04:13:38.929Z",
   "items": [
+    {
+      "id": "shloka_gu_mnt_gayatri",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं।\nभर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्॥",
+      "sourceRef": "ઋગ્વેદ ૩.૬૨.૧૦ (ગાયત્રી મંત્ર)",
+      "meaning": "અમે તે તેજસ્વી અને પ્રાણસ્વરૂપ પરમાત્માનું ધ્યાન ધરીએ છીએ; તે અમારી બુદ્ધિને સદમાર્ગે પ્રેરિત કરે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_sub_udyamena",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः।\nन हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः॥",
+      "sourceRef": "હિતોપદેશ / સુભાષિતરત્નભાંડાગાર",
+      "meaning": "કાર્ય મહેનતથી જ સિદ્ધ થાય છે, માત્ર મનમાં ઈચ્છા કરવાથી નહીં; સૂતેલા સિંહના મોઢામાં હરણ આપમેળે આવતાં નથી.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_up_ishavasyam",
+      "shlokCategory": "upanishad",
+      "category": "upanishad",
+      "shlokText": "ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्॥",
+      "sourceRef": "ઈશાવાસ્યોપનિષદ ૧",
+      "meaning": "આ જગતમાં જે કંઈ અસ્તિત્વ ધરાવે છે તે સર્વ ઈશ્વરથી વ્યાપ્ત છે; માટે ત્યાગભાવથી તેનો ઉપભોગ કરો અને લોભ ન રાખો.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "upanishad",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_gita_02_20",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः।\nअजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे॥",
+      "sourceRef": "શ્રીમદ્ભગવદ્ગીતા ૨.૨૦",
+      "meaning": "આત્મા ક્યારેય જન્મતો નથી અને ક્યારેય મરતો નથી. તે અજન્મા, નિત્ય, શાશ્વત અને સનાતન છે; શરીરના નાશથી તેનો નાશ થતો નથી.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_ram_valmiki_utsaha",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "उत्साहो बलवानार्य नास्त्युत्साहात्परं बलम्।\nसोत्साहस्य हि लोकेषु न किञ्चिदपि दुर्लभम्॥",
+      "sourceRef": "વાલ્મીકિ રામાયણ, કિષ્કિંધાકાંડ ૧.૧૨૧",
+      "meaning": "ઉત્સાહ જ સૌથી મોટું બળ છે, ઉત્સાહથી મોટી કોઈ શક્તિ નથી; ઉત્સાહી વ્યક્તિ માટે જગતમાં કશું જ દુર્લભ નથી.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_cn_02_11",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "माता शत्रुः पिता वैरी येन बालो न पाठितः।\nन शोभते सभामध्ये हंसमध्ये बको यथा॥",
+      "sourceRef": "ચાણક્ય નીતિ ૨.૧૧",
+      "meaning": "જે માતાપિતા સંતાનને શિક્ષણ આપતા નથી તે શત્રુ સમાન છે; કારણ કે અશિક્ષિત વ્યક્તિ વિદ્વાનોની સભામાં હંસો વચ્ચે બગલા જેવો લાગે છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_mnt_mahamrityunjaya",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्।\nउर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात्॥",
+      "sourceRef": "ઋગ્વેદ ૭.૫૯.૧૨ (મહામૃત્યુંજય મંત્ર)",
+      "meaning": "અમે ત્રિનેત્ર, સુગંધિત અને સૌનું પોષણ કરનાર ભગવાન શિવનું પૂજન કરીએ છીએ; તે અમને ભયથી મુક્ત કરી અમૃતત્વ આપે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_sub_vidya_dadati",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "विद्या ददाति विनयं विनयाद्याति पात्रताम्।\nपात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम्॥",
+      "sourceRef": "હિતોપદેશ, પ્રસ્તાવના ૬",
+      "meaning": "વિદ્યા વિનય આપે છે, વિનયથી યોગ્યતા આવે છે, યોગ્યતાથી ધન મળે છે, ધનથી ધર્મ થાય છે અને તેમાંથી સાચું સુખ પ્રાપ્ત થાય છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_up_kurvanneveha",
+      "shlokCategory": "upanishad",
+      "category": "upanishad",
+      "shlokText": "कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः।\nएवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे॥",
+      "sourceRef": "ઈશાવાસ્યોપનિષદ ૨",
+      "meaning": "આ સંસારમાં નિષ્કામ કર્મ કરતા રહીને જ સો વર્ષ જીવવાની ઈચ્છા રાખવી; કર્મના બંધનથી મુક્ત રહેવાનો આ જ શ્રેષ્ઠ માર્ગ છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "upanishad",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_gita_02_22",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।\nतथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही॥",
+      "sourceRef": "શ્રીમદ્ભગવદ્ગીતા ૨.૨૨",
+      "meaning": "જેમ મનુષ્ય જૂનાં વસ્ત્રો ત્યાગીને નવાં વસ્ત્રો ધારણ કરે છે, તેમ આત્મા જૂનું શરીર છોડીને નવું શરીર ધારણ કરે છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_ram_aapadam",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "आपदामपहर्तारं दातारं सर्वसम्पदाम्।\nलोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम्॥",
+      "sourceRef": "શ્રીરામ રક્ષા સ્તોત્ર / રામાયણ સ્તુતિ",
+      "meaning": "સર્વ વિપત્તિઓ હરનાર, સર્વ સુખ-સંપત્તિ આપનાર અને લોકોને આનંદ આપનાર શ્રીરામને હું વારંવાર વંદન કરું છું.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_cn_03_10",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "रूपयौवनसम्पन्ना विशालकुलसम्भवाः।\nविद्याहीना न शोभन्ते निर्गन्धा इव किंशुकाः॥",
+      "sourceRef": "ચાણક્ય નીતિ ૩.૧૦",
+      "meaning": "રૂપ, યૌવન અને ઊંચા કુળમાં જન્મ છતાં વિદ્યા વિનાનો મનુષ્ય સુગંધ વિનાના કેસૂડાના ફૂલની જેમ શોભતો નથી.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_mnt_karpura_gauram",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम्।\nसदा वसन्तं हृदयारविन्दे भवं भवानीसहितं नमामि॥",
+      "sourceRef": "યજુર્વેદ / શિવ સ્તુતિ",
+      "meaning": "કપૂર જેવા ઉજ્જ્વળ, કરુણાના અવતાર અને હૃદયકમળમાં સદા બિરાજમાન ભગવાન શિવ તથા માતા ભવાનીને હું વંદન કરું છું.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_sub_na_choraharyam",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "न चौरहार्यं न च राजहार्यं न भ्रातृभाज्यं न च भारकारि।\nव्यये कृते वर्धत एव नित्यं विद्याधनं सर्वधनप्रधानम्॥",
+      "sourceRef": "નીતિશતક / સુભાષિતરત્નભાંડાગાર",
+      "meaning": "વિદ્યા રૂપી ધનને ચોર ચોરી શકતો નથી, રાજા લઈ શકતો નથી, ભાઈઓ વહેંચી શકતા નથી; ખર્ચવાથી તે સતત વધે જ છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_up_uttishthata",
+      "shlokCategory": "upanishad",
+      "category": "upanishad",
+      "shlokText": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत।\nक्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदन्ति॥",
+      "sourceRef": "કઠોપનિષદ ૧.૩.૧૪",
+      "meaning": "ઉઠો, જાગો અને શ્રેષ્ઠ જ્ઞાનીઓ પાસે જઈ સત્યનું જ્ઞાન પ્રાપ્ત કરો; આ માર્ગ તલવારની ધાર પર ચાલવા જેવો કઠિન છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "upanishad",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_gita_02_23",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः।\nन चैनं क्लेदयन्त्यापो न शोषयति मारुतः॥",
+      "sourceRef": "શ્રીમદ્ભગવદ્ગીતા ૨.૨૩",
+      "meaning": "આ આત્માને ન શસ્ત્રો કાપી શકે છે, ન અગ્નિ બાળી શકે છે, ન પાણી ભીંજવી શકે છે અને ન પવન સુકવી શકે છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_rcm_varnanam",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "वर्णानामर्थसंघानां रसानां छन्दसामपि।\nमङ्गलानां च कर्तारौ वन्दे वाणीविनायकौ॥",
+      "sourceRef": "શ્રીરામચરિતમાનસ, બાલકાંડ ૧",
+      "meaning": "અક્ષરો, અર્થો, રસો, છંદો અને સર્વ મંગલના કર્તા માતા સરસ્વતી અને શ્રીગણેશજીને હું વંદન કરું છું.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-23",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_gu_cn_03_16",
       "shlokCategory": "chanakya_neeti",
