@@ -4,11 +4,761 @@
   "section": "quotes",
   "page": 3,
   "pageSize": 200,
-  "totalItems": 1039,
+  "totalItems": 1089,
   "totalPages": 6,
   "hasMore": true,
-  "updatedAt": "2026-12-31T13:43:54.847Z",
+  "updatedAt": "2026-12-31T23:00:27.839Z",
   "items": [
+    {
+      "id": "quote_en_global_biography_c4eaf65533",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "Before you embark on any enterprise, ask yourself three questions: Why am I doing it, what the results might be, and will I succeed? Only when you think deeply and find satisfactory answers, go ahead.",
+      "author": "Chanakya",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122706_a8bc_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_42bb23b76d",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "Hardship strips away superficial acquaintances and leaves only the few who stand immovable beside you when the weather turns harsh and the lights go out.",
+      "author": "Observer",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_c6cb89067f",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "Perform your daily duties with total dedication, offering the fruits of your labor to the divine, untouched by anxiety over praise or blame.",
+      "author": "Karma Yogi",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_02bf0ecc07",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "Dawn arrives without fanfare, yet its quiet light dismantles the entire kingdom of night. Enter your morning with that same absolute, silent authority.",
+      "author": "Dawn Watcher",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122500_fc5a_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_d3e331e245",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "Never risk permanent capital for temporary applause. The greatest fortunes are accumulated by those who possess the iron discipline to wait out entire market cycles in total silence.",
+      "author": "Market Historian",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122612_e608_09.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_biography_e09ef88543",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "Take up one idea. Make that one idea your life—think of it, dream of it, live on that idea. Let the brain, muscles, nerves, every part of your body, be full of that idea, and just leave every other idea alone.",
+      "author": "Swami Vivekananda",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122700_3fda_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_16e0576644",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "Protect your boundaries like a fortress. Not everyone deserves access to your energy, your time, or the quiet sanctuary of your unfolding inner peace.",
+      "author": "Realist",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122706_a8bc_11.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_8ca5fb7d54",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "Inner surrender is not defeat; it is the profound realization that holding onto illusion causes suffering, while releasing control invites infinite grace.",
+      "author": "Bhakta",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_f8b1205846",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "Morning clarity is a rare window before the world demands your attention. Use this pristine stillness to map your intent and protect your focus.",
+      "author": "Early Riser",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122606_6dbf_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_761f41cde2",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "Quiet execution creates durable monopolies. While the crowd is busy announcing every intention on public stages, the master builder secures the supply chain and controls the distribution.",
+      "author": "Venture Alchemist",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122600_2160_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_biography_06e8295b12",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "If you fail, never give up because F.A.I.L. means First Attempt In Learning. End is not the end, if dead, effort is delayed. If you get No as an answer, remember N.O. means Next Opportunity.",
+      "author": "APJ Abdul Kalam",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122612_e608_10.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_be2b2b6c1c",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "Outgrow the need for validation. Walk away from tables where your worth is negotiated, and build your own table where integrity is the only currency accepted.",
+      "author": "Wayfarer",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122706_a8bc_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_f11dc772d8",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "Find refuge in the quiet sanctuary of your heart. When external chaos overwhelms your senses, turn inward and rest in eternal stillness.",
+      "author": "Seeker",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122612_e608_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_14855ab7d2",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "Sunrise rewards those who rise to meet the day with discipline. While others sleep, the foundation of your future victory is already being laid.",
+      "author": "Morning Scout",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122418_0d29_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_9ded5f9029",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "Compounding rewards extreme patience. Treat your capital like an ancient forest; you plant the seeds without expecting shade tomorrow, knowing the canopy will outlast generations.",
+      "author": "Wealth Architect",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122700_3fda_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_biography_0f8cfa8c29",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "I do not believe in taking right decisions. I take decisions and then make them right. Courage and conviction transform ordinary choices into historic milestones.",
+      "author": "Ratan Tata",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122700_3fda_10.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_94fb54b6ad",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "Silence is your most impenetrable shield. When the world demands explanations, offer them only the quiet dignity of your uninterrupted progress.",
+      "author": "Stoic",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122712_18da_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_c38a26dd29",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "True strength flows from Dharma. When you walk the path of righteousness without compromise, unseen doors open and fear dissolves into pure faith.",
+      "author": "Sage",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122806_5ed6_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_65960ebc62",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "Let the crisp dawn air cleanse your mind of yesterday's residue. Every sunrise is a blank parchment waiting for the ink of your decisive action.",
+      "author": "Horizon",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_ee898fe10a",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "Liquidity is oxygen in a freezing room. Keep your powder dry and your leverage near zero so that when panic arrives, you buy assets at pennies on the dollar.",
+      "author": "Macro Investor",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_biography_885e612fef",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "Think big, think fast, think ahead. Ideas are no one's monopoly. The person who moves first captures the territory while others are still debating the blueprint.",
+      "author": "Dhirubhai Ambani",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122806_5ed6_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_a2ad22e34b",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "Carrying heavy responsibilities in absolute silence is the true price of leadership. Do not look for applause; your results will speak when the time is right.",
+      "author": "Veteran",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122600_2160_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_3aba6bd57e",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "Every breath is an offering. Let your work become worship, and let your silence become a prayer whispered to the infinite cosmos.",
+      "author": "Mystic",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122706_a8bc_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_46264fcb58",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "Peaceful new beginnings require no loud announcements. Plant your daily intentions in the quiet soil of the early morning and watch them thrive.",
+      "author": "Aura",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122800_d34d_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_abb62ea7ca",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "A business without pricing power is merely a charity for its customers and employees. Protect your margins like a medieval king guards the inner keep.",
+      "author": "Industrialist",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122518_89cd_09.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_biography_32280d44fa",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "Manpower without unity is not a strength unless it is harmonized and united properly, then it becomes a spiritual power that can move mountains and reshape nations.",
+      "author": "Sardar Patel",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122506_98b6_10.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_16e2cc5a3e",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "Not every battle requires your sword. Sometimes the ultimate victory is refusing to engage in trivial conflicts designed to drain your precious focus.",
+      "author": "Strategist",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122506_98b6_11.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_ec3aef0fd7",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "Anxiety is simply the ego's refusal to trust the unfolding order of the universe. Breathe deep, let go of the steering wheel, and walk in grace.",
+      "author": "Devotee",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_de73a1900b",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "The first hour of the day dictates the quality of the remaining twenty-three. Guard your morning routine as if your entire empire depends upon it.",
+      "author": "Chronos",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122600_2160_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_6aef159913",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "True leverage requires neither debt nor employees; it is found in code and media that work for you globally while you sleep without consuming your mental bandwidth.",
+      "author": "Digital Pioneer",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122518_89cd_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_biography_d041298f49",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "We read the world wrong and say that it deceives us. The butterfly counts not months but moments, and has time enough.",
+      "author": "Rabindranath Tagore",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122506_98b6_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_bb06344c19",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "Time is an unforgiving asset. Every hour spent entertaining empty drama is an hour stolen from your masterwork and your peace of mind.",
+      "author": "Chronicles",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122612_e608_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_78329afc6e",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "In the temple of the inner self, no bells are needed. Pure intention and a quiet conscience form the highest form of daily adoration.",
+      "author": "Pujari",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122700_3fda_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_16c4a109b0",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "Sunrise carries the quiet promise of renewal. Step into the morning light unburdened by past mistakes and fully armed with today's resolve.",
+      "author": "Sol",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122806_5ed6_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_47619f9bca",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "Master the art of walking away from bad deals where the terms are dictated by ego rather than mathematics. Discipline is choosing long-term sovereignty over short-term vanity.",
+      "author": "Venture Sage",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122500_fc5a_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_biography_5b4fec0941",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "Arise, awake, and stop not until the goal is reached. Strength is life; weakness is death.",
+      "author": "Swami Vivekananda",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122612_e608_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_d1172fb711",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "When the foundation is solid, outside storms only test its strength. Let the noise rage; your inner core remains untouched and unshakeable.",
+      "author": "Anchor",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122806_5ed6_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_9f24d4710c",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "Faith is not blind belief; it is the quiet anchor that holds your soul steady when the oceans of life rage and the compass fails.",
+      "author": "Pilgrim",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122706_a8bc_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_3c8e856e35",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "A disciplined morning routine is the armor that protects your mind from the random chaos of a hyper-connected world. Own your dawn.",
+      "author": "Zenith",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122612_e608_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_ed80393a33",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "True capital allocation is the art of saying no to a thousand brilliant distractions so that your singular focus can compound undisturbed for decades.",
+      "author": "Strategic Investor",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122500_fc5a_09.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_biography_c9ededc9e1",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "You have to dream before your dreams can come true. Transform adversity into an unyielding engine for national progress.",
+      "author": "APJ Abdul Kalam",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122600_2160_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_13310325a0",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "Outgrowing fake circles is not an act of cruelty; it is the silent preservation of your mental bandwidth and hard-earned peace.",
+      "author": "Observer of Life",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122418_0d29_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_f2952085ee",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "Perform your appointed actions with absolute dedication, entirely unattached to the fruit, and find unshakeable peace within the storm.",
+      "author": "Bhagavad Gita",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122518_89cd_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_4e4edc83b6",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "The early dawn offers a pristine slate. Claim this quiet hour to forge the discipline that will dictate your entire day.",
+      "author": "Dawn Watcher",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_0f6de4345e",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "Asymmetric leverage requires zero applause. Build systems that generate wealth quietly while the world is still distracted by noisy ambitions.",
+      "author": "Venture Tactician",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122418_0d29_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_reality_4a2203b40a",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "Protect your boundaries with absolute silence. Explanations dilute your power, while quiet distance permanently restores your sovereignty.",
+      "author": "Realist",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122506_98b6_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "reality",
+        "life_reality"
+      ]
+    },
+    {
+      "id": "quote_en_global_bhakti_e716545f60",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "Surrender anxiety at the altar of Dharma. When your duty is offered as worship, fear dissolves into profound, enduring strength.",
+      "author": "Temple Sage",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "bhakti",
+        "bhakti_daily"
+      ]
+    },
+    {
+      "id": "quote_en_global_morning_913bd10a38",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "Inhale the stillness of sunrise. Let the first rays of light anchor your mind in clarity, purpose, and unhurried intention.",
+      "author": "Early Riser",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "morning",
+        "morning_festival"
+      ]
+    },
+    {
+      "id": "quote_en_global_billionaire_b02ae3f13e",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "True capital allocation is about saying no to a thousand good opportunities so you can fund the single inevitable paradigm shift without dilution.",
+      "author": "Venture Strategist",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122506_98b6_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset"
+      ]
+    },
+    {
+      "id": "quote_en_global_biography_2fc3c921eb",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "A leader must remain detached from both praise and calumny, treating duty as an absolute offering to the state rather than personal glory.",
+      "author": "Chanakya",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122712_18da_10.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-28",
+      "tags": [
+        "biography",
+        "legends_biography"
+      ]
+    },
     {
       "id": "quote_en_global_reality_6b1e8230b7",
       "pillar": "life_reality",
@@ -2257,762 +3007,6 @@
       "tags": [
         "reality",
         "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_b4b4484a4e",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "Perform your daily labor as a pure offering to the divine, releasing all anxious attachment to the fruits of your exertion.",
-      "author": "Karma Yogi",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_880299886d",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "Dawn offers a clean slate, washing away yesterday's failures with the pure, cool light of a brand new morning.",
-      "author": "Sunrise Meditation",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_195f8ebed6",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "True leverage requires building systems that function flawlessly while you sleep, removing emotion from every critical allocation decision.",
-      "author": "Global Venture Architect",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122600_2160_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_47ceb97552",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "Arise, awake, and stop not until the goal is reached; let your inner strength shatter every external limitation you encounter.",
-      "author": "Swami Vivekananda",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122700_3fda_02.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_60bdae608d",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Outgrowing fake circles is the first silent milestone of maturity; you stop trading your scarce energy for temporary inclusion.",
-      "author": "Solitary Observer",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122506_98b6_11.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_a10bd4200b",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "Inner surrender is the profound realization that while you control your effort, the ultimate outcome rests in higher hands.",
-      "author": "Devotional Path",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122700_3fda_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_30565ffd6d",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "Morning clarity is a fragile window of absolute silence; use it to set your internal compass before the world makes demands.",
-      "author": "Dawn Discipline",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122600_2160_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_440b2fa2ea",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "Compound interest rewards the disciplined who endure decades of obscurity without chasing the fleeting applause of the crowd.",
-      "author": "Long-Term Value Investor",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122418_0d29_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_3cb62ec8fe",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "Dreams are not what you see in sleep; dreams are things which do not let you sleep until you bring them into reality.",
-      "author": "APJ Abdul Kalam",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122700_3fda_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_41df07dec3",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Heavy responsibilities are carried in silence because true strength never advertises its burdens to an indifferent gallery.",
-      "author": "Life Reality",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122606_6dbf_03.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_0b153604d0",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "Quiet faith sustains the soul through storms that shatter every intellectual framework you spent years building.",
-      "author": "Sanatana Wisdom",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_2a4a5c64d8",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "Sunrise gratitude transforms ordinary routine into a sacred ritual, acknowledging the sheer gift of another breath.",
-      "author": "Early Contemplation",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_c0e5cf0bab",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "Liquidity is oxygen in times of systemic shock. Hold reserves not out of fear, but to acquire prime assets when panic sets in.",
-      "author": "Macro Capitalist",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122418_0d29_09.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_2b834f1cd9",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "Goodness and philanthropy are not mere add-ons to business; they are the very core that gives commercial success enduring meaning.",
-      "author": "Ratan Tata",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_2423f9ef7a",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Resilience in hardship is forged when you accept that nobody is coming to save you, and your survival depends entirely on your own spine.",
-      "author": "Unyielding Spirit",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122600_2160_11.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_c3a7b37f6e",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "Temple calm is not found in grand architecture, but in the stillness of a heart that has ceased its internal agitation.",
-      "author": "Inner Shrine",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_7626567ef5",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "Peaceful new beginnings require no fanfare; they are born in the quiet moments before the first alarm sounds.",
-      "author": "Morning Calm",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122700_3fda_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_e9239e9dce",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "Enterprise longevity demands sacrificing short-term public approval for structural durability and uncompromised balance sheet integrity.",
-      "author": "Industrial Titan",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122506_98b6_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_25e690662f",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "Manpower without unity is like a fractured mirror; bring diverse fragments together to forge an unbreakable national resolve.",
-      "author": "Sardar Patel",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122600_2160_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_1551237f8a",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Valuing time means walking away from drama, pointless debates, and trivial obligations that drain your spirit without adding value.",
-      "author": "Time Auditor",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122418_0d29_03.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_4492c67516",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "Strength from Dharma remains unshakable because it draws its power from eternal cosmic order rather than shifting social trends.",
-      "author": "Dharmic Anchor",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_a8f61428fb",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "Auspicious seasonal warmth arrives when you align your daily habits with the rhythmic awakening of nature at dawn.",
-      "author": "Seasonal Harmony",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122606_6dbf_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_f1606ac4bb",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "Speed of execution matters, but direction of velocity matters more. Ensure your entire organization moves toward a singular, high-conviction goal.",
-      "author": "Silicon Valley Operator",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122700_3fda_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_1618bbd121",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "They may kill me, but they cannot kill my ideas. They can crush my body, but they will not break my spirit.",
-      "author": "Bhagat Singh",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122518_89cd_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_c2a5f838c0",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Silence is often the most powerful response to provocation; it starves chaos of the oxygen it desperately needs to grow.",
-      "author": "Quiet Mind",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122700_3fda_11.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_9c28b4fcac",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "Offer your daily worries to the sacred fire, stepping into the world with a light step and a fearless, devotional heart.",
-      "author": "Daily Ritual",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_3e98ad30d0",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "Rise before the sun stirs the streets, and claim the pristine hours of the morning for deep, uninterrupted focus.",
-      "author": "Dawn Protocol",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122418_0d29_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_e8c9498a6f",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "Quiet execution creates monopolies; loud announcements merely invite unnecessary competition into your emerging markets.",
-      "author": "Private Equity Pioneer",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_f3d4935331",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "The butterfly counts not months but moments, and has enough time to live a complete, luminous existence.",
-      "author": "Rabindranath Tagore",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122612_e608_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_25afce2010",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Accepting human nature without bitterness frees you from the exhausting expectation that everyone should possess your integrity.",
-      "author": "Pragmatic Wisdom",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122506_98b6_03.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_afda640208",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "True prayer is the total cessation of mental chatter, allowing the quiet presence of the divine to fill your entire being.",
-      "author": "Contemplative Saint",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_3ad9fb5dae",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "The morning breeze carries the promise of renewal; breathe it in deeply and release all anchors holding you to the past.",
-      "author": "Morning Breath",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122518_89cd_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_c7a40b9736",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "Risk is not volatility; risk is the probability of irreversible loss. Price every transaction with absolute mathematical clarity.",
-      "author": "Risk Management Director",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122518_89cd_09.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_0d862c7603",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "Science is about independent thinking and rigorous observation, refusing to accept dogma simply because it wears the cloak of tradition.",
-      "author": "C.V. Raman",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122506_98b6_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_2d1e53dbb2",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Most conflicts dissolve the moment you stop needing the last word and start prioritizing your peace of mind above ego.",
-      "author": "Mature Outlook",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_1797b41076",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "Walk through the marketplace of the world with your hands engaged in duty and your mind anchored firmly at the lotus feet.",
-      "author": "Mystic Tradition",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_b5923f8dc9",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "Greet the morning sun with a steady mind and a prepared spirit, ready to execute your highest priorities without hesitation.",
-      "author": "Daybreak Intent",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_433d9849a8",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "True capital allocation requires the patience to sit in absolute stillness while mediocre operators chase fleeting noise, deploying heavy weight only when asymmetric mispricing appears.",
-      "author": "Strategic Allocator",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_f87bee178e",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "We must think of the long-term future of our nation, building scientific institutions that outlive generations of transient politicians.",
-      "author": "Homi Bhabha",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122418_0d29_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_40a57b9efa",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Maturity arrives the moment you stop explaining your choices to people who are committed to misunderstanding your foundation.",
-      "author": "Unfiltered Reality",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122606_6dbf_11.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_d827e3e05e",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "Surrender your anxiety at the threshold of the inner sanctum, knowing that every outcome is already held in the palm of the divine cosmic order.",
-      "author": "Karma Yogi",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_0c733713b2",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "The early dawn offers a rare window of absolute cognitive sovereignty before the chaotic demands of the world begin to echo.",
-      "author": "Morning Clarity",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_bd1d3e4bc1",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "Compound growth is the quiet reward of ruthless elimination, discarding ninety percent of shiny distractions to compound value in a single domain over decades.",
-      "author": "Long-Term Operator",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122506_98b6_09.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_f592032170",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "In the face of impossible odds, maintain absolute calm and direct your analytical mind toward solving the immediate technical constraint.",
-      "author": "Vikram Sarabhai",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122600_2160_02.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_a3ff46338c",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Carrying heavy responsibilities in absolute silence builds a spine of steel that no amount of public applause could ever forge.",
-      "author": "Quiet Resilience",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122518_89cd_03.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_en_global_bhakti_fd11f3d5eb",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "Dharma is not a garment worn for public display, but the invisible anchor that keeps your soul steady amidst raging external storms.",
-      "author": "Sanatana Wisdom",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_en_global_morning_08f84c6d34",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "Greet the rising sun not with grandiose resolutions, but with the quiet determination to execute today's labor with flawless integrity.",
-      "author": "Sunrise Discipline",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_en_global_billionaire_50f392cd91",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "Capital preservation precedes aggressive expansion. He who protects his downside through turbulent market cycles ultimately buys assets at a profound discount when others are forced to liquidate.",
-      "author": "Global Investor",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122418_0d29_09.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset",
-        "festival",
-        "christmas"
-      ]
-    },
-    {
-      "id": "quote_en_global_biography_796af80689",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "A man is great by deeds, not by birth. When duty calls, personal comfort must be completely surrendered for the protection and upliftment of the commonwealth.",
-      "author": "Chanakya",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122506_98b6_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "biography",
-        "legends_biography",
-        "festival",
-        "christmas"
-      ]
-    },
-    {
-      "id": "quote_en_global_reality_e97e56c376",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "Protecting your inner peace often requires total silence. You do not owe an explanation or a rebuttal to every critic who misunderstands your journey.",
-      "author": "Silent Observer",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "reality",
-        "life_reality",
-        "festival",
-        "christmas"
       ]
     }
   ]
