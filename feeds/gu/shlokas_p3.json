@@ -4,11 +4,113 @@
   "section": "shlokas",
   "page": 3,
   "pageSize": 200,
-  "totalItems": 562,
+  "totalItems": 568,
   "totalPages": 3,
   "hasMore": false,
-  "updatedAt": "2026-12-31T04:24:03.595Z",
+  "updatedAt": "2026-12-31T13:53:07.828Z",
   "items": [
+    {
+      "id": "shloka_gu_chanakya_neeti_ec9d470c76",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "मूर्खस्य पञ्चचिह्नानि गर्वो दुर्वचनं तथा। चञ्चलं च स्थिरीभावः परोक्तं नैव मन्यते॥",
+      "sourceRef": "ચાણક્ય નીતિ ૬.૪",
+      "meaning": "મૂર્ખ વ્યક્તિના પાંચ લક્ષણો છે: અહંકાર, કઠોર કે ખરાબ વચનો બોલવા, અસ્થિરતા, પોતાની જાતને શ્રેષ્ઠ માનવી અને બીજાની સાચી વાત કે સલાહનો સ્વીકાર ન કરવો.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-24",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_chanakya_neeti_8e5e6c5652",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "कोऽतिभारः समर्थानां किं दूरं व्यवसायिनाम्। को विदेशः सुविद्यानां कः प्रियः प्रियाभाषिणाम्॥",
+      "sourceRef": "ચાણક્ય નીતિ ૭.૫",
+      "meaning": "સમર્થ લોકો માટે શું ભારે છે? ઉદ્યોગીઓ માટે શું દૂર છે? ઉત્તમ વિદ્યાવાળા માટે કયો દેશ વિદેશ છે? અને મધુર ભાષીઓ માટે કોણ અપ્રિય છે?",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-24",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_chanakya_neeti_910df70ba0",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "संसारविषवृक्षस्य द्वे फले अमृतेोपमे। सुभाषितरसास्वादनं सङ्गतः सज्जनानाम्॥",
+      "sourceRef": "ચાણક્ય નીતિ ૨.૨૦",
+      "meaning": "આ સંસારરૂપી વિષ વૃક્ષનાં બે ફળો અમૃત સમાન છે: એક સુંદર સુભાષિતોનો સ્વાદ અને બીજું સજ્જનોનો ઉત્તમ સંગ.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-24",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_subhashitani_05707678ed",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "काव्यशास्त्रविनोदेन कालो गच्छति धीमताम्। व्यसनेन तु मूर्खानां निद्रया कलहेन वा॥",
+      "sourceRef": "સુભાષિત",
+      "meaning": "બુદ્ધિશાળી લોકોનો સમય કાવ્ય અને શાસ્ત્રોના વિનોદમાં પસાર થાય છે, જ્યારે મૂર્ખ લોકોનો સમય વ્યસન, ઊંઘ કે ઝઘડામાં બગડે છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-24",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_subhashitani_0dfc867219",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "विद्या ददाति विनयं विनयाद्याति पात्रताम्। पात्रत्वाद्धनमाप्नोति धनाद्धर्मस्ततः सुखम्॥",
+      "sourceRef": "સુભાષિત",
+      "meaning": "વિદ્યા વિનય આપે છે, વિનયથી યોગ્યતા આવે છે, યોગ્યતાથી ધન પ્રાપ્ત થાય છે, ધનથી ધર્મ થાય છે અને ધર્મથી પરમ સુખ મળે છે.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-24",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_gu_subhashitani_5946c69f4a",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "उद्योगिनं पुरुषसिंहमुपैति लक्ष्मीर्दैवम् हि दैवमिति कापुरुषा वदन्ति। दैव प्रहाय कुरु पौरुषमात्मशक्त्या यत्ने कृते यदि न सिध्यति कोऽत्र दोषः॥",
+      "sourceRef": "પંચતંત્ર",
+      "meaning": "ઉદ્યોગી સિંહ જેવા પુરુષને લક્ષ્મી વરે છે. માત્ર કાયર લોકો જ નસીબ નસીબ રટે છે. પુરુષાર્થ કરો, જો પ્રયત્ન છતાં સફળતા ન મળે તો તેમાં તમારો કોઈ દોષ નથી.",
+      "languageCode": "gu",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-24",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_gu_subhashitani_c3b81ebf74",
       "shlokCategory": "subhashitani",
