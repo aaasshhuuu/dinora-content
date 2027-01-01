@@ -4,11 +4,96 @@
   "section": "shlokas",
   "page": 1,
   "pageSize": 200,
-  "totalItems": 529,
+  "totalItems": 534,
   "totalPages": 3,
   "hasMore": true,
-  "updatedAt": "2027-01-01T14:24:40.654Z",
+  "updatedAt": "2027-01-01T23:07:54.333Z",
   "items": [
+    {
+      "id": "shloka_mr_ramayan_f1798c2f19",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "होइहि वही जो राम रचि राखा। को करि सरक करै अभिलाषा॥",
+      "sourceRef": "श्रीरामचरितमानस - बालकांड",
+      "meaning": "या जगात तीच घटना घडते जी श्रीरामांनी आधीच ठरवून ठेवली आहे. मग मनुष्य आपल्या इच्छेनुसार निरर्थक प्रयत्न करून कशाला हट्ट धरतो? ईश्वरी नियमांवर विश्वास ठेवा.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026123106_356b_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_ramayan_c3a6dc2b8d",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "प्रभु काह करिहि तिन कर जोइ। जेहि सन प्रमद प्रीति नित होई॥",
+      "sourceRef": "श्रीरामचरितमानस - सुंदरकांड",
+      "meaning": "परमात्मा आपल्या भक्तांच्या बाबतीत तेच करतो, ज्यामध्ये भक्ताचे कल्याण आणि त्याच्याशी असलेले प्रेम सतत दृढ होत राहील.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026123006_27cf_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_shiv_hanuman_mantra_25b2cc2992",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "नमामीशमीशान निर्वाणरूपं विभुं व्यापकं ब्रह्म वेदस्वरूपम्। निजं निर्गुण निर्विकल्पं निरीहं चिदाकाशमाकाशवासं भजेऽहम्॥",
+      "sourceRef": "श्रीरुद्राष्टकम - स्तोत्र",
+      "meaning": "हे मोक्षस्वरूप, सर्वव्यापी, वेदस्वरूप, निर्गुण, निर्विकल्प आणि आकाशरूपी वस्त्र धारण करणाऱ्या हे ईशाना, मी तुम्हाला सतत नमस्कार करतो.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122918_e39e_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_shiv_hanuman_mantra_066509c1af",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "जटाकटाहसंभ्रमभ्रमन्निलिम्पनिर्झरी विलोलवीचिवल्लरी विराजमानमूर्धनि। धगज्ज्वलद्धलागलत्पट्ठैः पावके महोद्धरे सुरेष्वकारि सत्पदं कृताकरः शिवोऽवतात्॥",
+      "sourceRef": "शिव तांडव स्तोत्रम्",
+      "meaning": "ज्यांच्या जटांमधून गंगेचा प्रवाह वेगाने फिरत आहे आणि ज्यांच्या मस्तकावर अग्नी धगधगत आहे, ते भगवान शिव आमचे रक्षण करोत.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122906_25f0_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_upanishad_727712dcd1",
+      "shlokCategory": "upanishad",
+      "category": "upanishad",
+      "shlokText": "ईशावास्यमिदं सर्वं यत्किंच जगत्यां जगत्। तेन त्यक्तेन भुंजीथा मा गृधः कस्यस्विद्धनम्॥",
+      "sourceRef": "ईशावास्योपनिषद् - मंत्र १",
+      "meaning": "या संपूर्ण जगतमध्ये जे काही चल-अचल आहे, ते सर्व ईश्वराद्वारे व्याप्त आहे. म्हणून त्यागाच्या भावनेने संसाराचा उपभोग घ्या. कोणाचेही धन बळकावण्याची किंवा लोभ धरण्याची इच्छा करू नका.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026123018_2bf2_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "upanishad",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_mr_bhagavad_gita_2b3c246569",
       "shlokCategory": "bhagavad_gita",
@@ -3320,91 +3405,6 @@
       "publishDate": "2026-12-26",
       "tags": [
         "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_chanakya_neeti_b314be4544",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "अग्निः शेषं ऋणं शेषं व्याधिः शेषं तथैव च। पुनश्च वर्धते यस्मात् तस्माच्छेषं न कारयेत्॥",
-      "sourceRef": "चाणक्य नीति ५.१०",
-      "meaning": "अग्नीचा अवशेष, कर्जाचा अवशेष आणि रोगाचा अवशेष जर थोडा जरी उरला, तर ते पुन्हा वेगाने वाढतात. त्यामुळे या तिन्ही गोष्टींचा पूर्णपणे नायनाट करावा, कधीही उघड्या ठेवू नये.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_chanakya_neeti_778228333e",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "यथा चकेन चक्रण रथस्य गतिर्भवेत्। एवं पौरुषमकारेन विना दैवं न सिद्ध्यति॥",
-      "sourceRef": "चाणक्य नीति ९.४",
-      "meaning": "ज्याप्रमाणे एकाच चाकाने रथाची गती होऊ शकत नाही, त्याचप्रमाणे केवळ नशिबावर अवलंबून राहून कर्म किंवा पुरुषार्थ केल्याशिवाय यश मिळत नाही.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_chanakya_neeti_ed4d6e5d37",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "दुर्जनः प्रियवाग्वादी नैतद्विश्वासकारणम्। मधु जिह्वाग्रे हृदये तु हलाहलम्॥",
-      "sourceRef": "चाणक्य नीति २.१६",
-      "meaning": "दुर्जन मनुष्य जर गोड बोलत असेल, तर त्यावर कधीही विश्वास ठेऊ नये. कारण त्याच्या जिभेच्या अग्रभागी मध असतो, परंतु त्याच्या हृदयात मात्र विषारी हलाहल भरलेले असते.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_subhashitani_2e8388c162",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "उद्यमः समो बन्धुनास्ति योजकस्तस्य दुर्लभः। यं कृत्वा न अवसीदति न च कुर्यात्पलायनम्॥",
-      "sourceRef": "पंचतंत्र - मित्रभेद",
-      "meaning": "उद्यम किंवा पराक्रम यासारखा दुसरा कोणताही खरा बंधू नाही. जो मनुष्य उद्यमी असतो, तो कधीही संकटात हताश होत नाही आणि युद्धापासून पळ काढत नाही.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_subhashitani_c8f6d7904b",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "न चोराहार्यं न च राजहार्यं न भ्रातृभाज्यं न च भारकारि। व्यये कृते वर्धत एव नित्यं विद्याधनं सर्वधनप्रधानम्॥",
-      "sourceRef": "भर्तृहरि नीतिशतकम्",
-      "meaning": "विद्यारूपी धन चोराने चोरता येत नाही, राजाला जप्त करता येत नाही, भावांमध्ये वाटता येत नाही आणि ते वजनाने जडही नसते. हे विद्याधन खर्च केल्याने सतत वाढते, त्यामुळे सर्व धनात ते प्रधान आहे.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-26",
-      "tags": [
-        "subhashitani",
         "sanskrit",
         "shloka"
       ]

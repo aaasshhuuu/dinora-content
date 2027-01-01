@@ -4,11 +4,96 @@
   "section": "shlokas",
   "page": 2,
   "pageSize": 200,
-  "totalItems": 529,
+  "totalItems": 534,
   "totalPages": 3,
   "hasMore": true,
-  "updatedAt": "2027-01-01T14:24:40.654Z",
+  "updatedAt": "2027-01-01T23:07:54.333Z",
   "items": [
+    {
+      "id": "shloka_mr_chanakya_neeti_b314be4544",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "अग्निः शेषं ऋणं शेषं व्याधिः शेषं तथैव च। पुनश्च वर्धते यस्मात् तस्माच्छेषं न कारयेत्॥",
+      "sourceRef": "चाणक्य नीति ५.१०",
+      "meaning": "अग्नीचा अवशेष, कर्जाचा अवशेष आणि रोगाचा अवशेष जर थोडा जरी उरला, तर ते पुन्हा वेगाने वाढतात. त्यामुळे या तिन्ही गोष्टींचा पूर्णपणे नायनाट करावा, कधीही उघड्या ठेवू नये.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_chanakya_neeti_778228333e",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "यथा चकेन चक्रण रथस्य गतिर्भवेत्। एवं पौरुषमकारेन विना दैवं न सिद्ध्यति॥",
+      "sourceRef": "चाणक्य नीति ९.४",
+      "meaning": "ज्याप्रमाणे एकाच चाकाने रथाची गती होऊ शकत नाही, त्याचप्रमाणे केवळ नशिबावर अवलंबून राहून कर्म किंवा पुरुषार्थ केल्याशिवाय यश मिळत नाही.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_chanakya_neeti_ed4d6e5d37",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "दुर्जनः प्रियवाग्वादी नैतद्विश्वासकारणम्। मधु जिह्वाग्रे हृदये तु हलाहलम्॥",
+      "sourceRef": "चाणक्य नीति २.१६",
+      "meaning": "दुर्जन मनुष्य जर गोड बोलत असेल, तर त्यावर कधीही विश्वास ठेऊ नये. कारण त्याच्या जिभेच्या अग्रभागी मध असतो, परंतु त्याच्या हृदयात मात्र विषारी हलाहल भरलेले असते.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_subhashitani_2e8388c162",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "उद्यमः समो बन्धुनास्ति योजकस्तस्य दुर्लभः। यं कृत्वा न अवसीदति न च कुर्यात्पलायनम्॥",
+      "sourceRef": "पंचतंत्र - मित्रभेद",
+      "meaning": "उद्यम किंवा पराक्रम यासारखा दुसरा कोणताही खरा बंधू नाही. जो मनुष्य उद्यमी असतो, तो कधीही संकटात हताश होत नाही आणि युद्धापासून पळ काढत नाही.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_mr_subhashitani_c8f6d7904b",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "न चोराहार्यं न च राजहार्यं न भ्रातृभाज्यं न च भारकारि। व्यये कृते वर्धत एव नित्यं विद्याधनं सर्वधनप्रधानम्॥",
+      "sourceRef": "भर्तृहरि नीतिशतकम्",
+      "meaning": "विद्यारूपी धन चोराने चोरता येत नाही, राजाला जप्त करता येत नाही, भावांमध्ये वाटता येत नाही आणि ते वजनाने जडही नसते. हे विद्याधन खर्च केल्याने सतत वाढते, त्यामुळे सर्व धनात ते प्रधान आहे.",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-26",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_mr_subhashitani_e1cb52983c",
       "shlokCategory": "subhashitani",
@@ -3320,91 +3405,6 @@
       "publishDate": "2026-12-23",
       "tags": [
         "bhagavad_gita",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_ram_valmiki_dharma",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "रामो विग्रहवान् धर्मः साधुः सत्यपराक्रमः।\nराजा सर्वस्य लोकस्य देवानां मघवानिव॥",
-      "sourceRef": "वाल्मिकी रामायण, अरण्यकांड ३७.१३",
-      "meaning": "श्रीराम हे साक्षात धर्माचे मूर्तिमंत रूप आहेत; ते सज्जन, सत्यपराक्रमी आणि संपूर्ण जगाचे आदर्श आहेत.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-23",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_cn_01_06",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "आपदर्थे धनं रक्षेद्दारान् रक्षेद्धनैरपि।\nआत्मानं सततं रक्षेद्दारैरपि धनैरपि॥",
-      "sourceRef": "चाणक्य नीती १.६",
-      "meaning": "संकटकाळासाठी धन जपून ठेवावे, धन खर्च करूनही कुटुंबाचे रक्षण करावे आणि सर्व काही देऊनही स्वतःचे व आत्मसन्मानाचे रक्षण करावे.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-23",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_mnt_gayatri",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं।\nभर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्॥",
-      "sourceRef": "ऋग्वेद ३.६२.१० (गायत्री मंत्र)",
-      "meaning": "त्या तेजस्वी आणि कल्याणकारी परमात्म्याचे आम्ही ध्यान करतो; तो आमच्या बुद्धीला सन्मार्गाकडे प्रेरित करो.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-23",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_sub_udyamena",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः।\nन हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः॥",
-      "sourceRef": "हितोपदेश / सुभाषितरत्नभांडागार",
-      "meaning": "कोणतेही काम केवळ इच्छा धरून नाही तर कष्टानेच पूर्ण होते; झोपलेल्या सिंहाच्या तोंडात हरणे आपोआप येत नाहीत.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-23",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_mr_up_ishavasyam",
-      "shlokCategory": "upanishad",
-      "category": "upanishad",
-      "shlokText": "ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्॥",
-      "sourceRef": "ईशावास्योपनिषद १",
-      "meaning": "या चराचर सृष्टीत जे काही आहे ते सर्व ईश्वराने व्यापलेले आहे; म्हणून त्यागाच्या भावनेने उपभोग घ्या आणि कोणाच्याही धनाचा लोभ धरू नका.",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-23",
-      "tags": [
-        "upanishad",
         "sanskrit",
         "shloka"
       ]
