@@ -4,11 +4,861 @@
   "section": "quotes",
   "page": 4,
   "pageSize": 200,
-  "totalItems": 1279,
+  "totalItems": 1329,
   "totalPages": 7,
   "hasMore": true,
-  "updatedAt": "2027-01-02T04:02:05.790Z",
+  "updatedAt": "2027-01-02T12:51:40.973Z",
   "items": [
+    {
+      "id": "quote_mr_bhakti_4bd4c4073a",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "फळाची कोणतीही अपेक्षा न ठेवून केवळ कर्तव्य पार पाडणे आणि प्रत्येक श्वासात ईश्वराचे स्मरण करणे हेच खरे कर्मयोग जीवन आहे.",
+      "author": "स्वामी विवेकानंद",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_1c7895f416",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "नवीन वर्षाच्या पहिल्या सूर्यकिरणांसोबत जुन्या व्यथा मागे सारून नव्या उमेदीने आणि स्पष्ट विचारांनी आयुष्याची नवी मांडणी करा.",
+      "author": "नवे वर्ष २०२७",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122506_98b6_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_f7504b4ca2",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "भांडवल हे केवळ पैशांचे नसते; ते वेळेची शिस्त, संयम आणि धोरणात्मक जोखीम घेण्याच्या क्षमतेचे मूक गणित असते.",
+      "author": "रतन टाटा",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122906_25f0_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_35991eb361",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "कठोर वास्तवाशी सामना करताना तोंडाने स्पष्टीकरण देण्यापेक्षा मौन धारण करून कृतीतून उत्तर देणे अधिक प्रभावी ठरते.",
+      "author": "चाणक्य",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122712_18da_11.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_85f7e3b9c9",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "संकटांच्या अथांग सागरात जेव्हा सगळे मार्ग बंद होतात, तेव्हा अंतरंगातील श्रद्धा आणि नामस्मरण माणसाला सुरक्षित किनारा देतात.",
+      "author": "संत ज्ञानेश्वर",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_c87f9feb39",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "सकाळची प्रसन्न वेळ ही केवळ एक दिवस सुरू होण्याची वेळ नाही, तर ती स्वतःशी प्रामाणिक राहून नवा संकल्प करण्याची सुवर्णसंधी आहे.",
+      "author": "प्रभात चिंतन",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122700_3fda_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_44b2c0f5ef",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "अल्पकालीन नफ्यापेक्षा दीर्घकालीन भांडवल निर्मितीवर लक्ष ठेवा. जी संपत्ती शांततेने वाढते, तीच पिढ्यान्‌पिढ्या टिकून राहते.",
+      "author": "गुंतवणूक धोरणकार",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122612_e608_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_biography_26ded60207",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "साम्राज्य केवळ तलवारीच्या पात्यावर उभे राहत नाही, तर ते रयतेच्या विश्वासावर आणि सुयोग्य कररचनेवर टिकून राहते.",
+      "author": "छत्रपती शिवाजी महाराज",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122906_25f0_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_0eb0f40585",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "आयुष्यात काही माणसे सोडून जातात तेव्हा दुःखी होऊ नका, कारण निसर्ग तुमच्या आयुष्यातून अनावश्यक भार कमी करत असतो.",
+      "author": "अनुभवसिद्ध सत्य",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_c0d2ee2b93",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "मनातील सर्व चिंता आणि अहंकार ईश्वराच्या चरणी अर्पण करा. जेव्हा खांदे हलके होतात, तेव्हाच भक्तीचा खरा आनंद मिळतो.",
+      "author": "आध्यात्मिक अनुभूती",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122712_18da_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_a7857518e7",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "सकाळची पहिली पहाट म्हणजे निसर्गाचे एक नवीन वरदान आहे. भूतकाळातील चुका मागे सोडून आज एक सुंदर सुरुवात करा.",
+      "author": "प्रभात चिंतन",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122606_6dbf_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_6ee6676ea5",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "बाजारपेठेतील अनिश्चिततेच्या लाटांवर स्वार होण्यासाठी भावनिक स्थिरता आणि रोख रकमेचे पाठबळ सर्वात मोठे शस्त्र असते.",
+      "author": "सिंडिकेट प्रमुख",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122906_25f0_09.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_biography_74fb40f904",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "शिक्षण हे वाघिणीचे दूध आहे, आणि जो ते प्राशन करेल तो निश्चितच गुरगुरल्याशिवाय राहणार नाही.",
+      "author": "डॉ. बाबासाहेब आंबेडकर",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122506_98b6_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_4f244ba4e2",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "स्वतःच्या मनाची शांती गमावून मिळवलेल्या कोणत्याही यशाची किंवा संपत्तीची पाटेवर काहीही किंमत उरत नाही.",
+      "author": "मानवी स्वभावाचे वास्तव",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122800_d34d_11.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_f9160bdb69",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "फळाची कोणतीही अपेक्षा न करता आपले कर्तव्य करत राहा. ईश्वर स्वतः योग्य वेळी तुमच्या श्रद्धेचे चीज करतो.",
+      "author": "कर्मयोग",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122706_a8bc_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_894d7b4298",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "नवीन वर्षाचे आगमन म्हणजे केवळ कॅलेंडर बदलणे नव्हे, तर विचारांची पाने पलटून नवीन उमेदीने जगण्याची नवी संधी.",
+      "author": "नववर्ष संकल्प २०२७",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122418_0d29_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_3f47e0605e",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "ज्या गुंतवणुकीत त्वरित कौतुक मिळते, तिथे भविष्यातील तोटा लपलेला असतो. मूकपणे केलेले संयमी मूल्यमापन संपत्ती निर्माण करते.",
+      "author": "सिंडिकेट प्रमुख",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122712_18da_09.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_biography_633398bc2e",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "प्रत्येक व्यक्तीमध्ये अफाट ऊर्जा असते. तिचा योग्य दिशेने विकास करणे म्हणजेच खरी राष्ट्रसेवा.",
+      "author": "स्वामी विवेकानंद",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122818_9a78_10.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_e2db53a7bd",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "आयुष्यातील सर्वात कठीण जबाबदाऱ्या अनेकदा एकांतातच पार पाडाव्या लागतात, तिथे टाळ्या वाजवणारे कोणीही नसते.",
+      "author": "प्रौढ वास्तव्य",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122700_3fda_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_aebea0284f",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "मंदिरातील घंटा किंवा शांत पहाट केवळ कान तृप्त करत नाही, तर ती आत्म्याला बाहेरील गोंधळापासून मुक्त करते.",
+      "author": "अंतरंग साधना",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_146f87ed59",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "शांत पहाटे घेतलेला एक निश्चयी निर्णय तुमच्या संपूर्ण वर्षाचे भाग्य बदलण्याची ताकद ठेवतो. मन शांत ठेवा.",
+      "author": "प्रभात दर्शन",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_004.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_eb6316753a",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "खरा श्रीमंत तो आहे जो गर्दीच्या मागे धावण्याऐवजी एकांतात स्वतःची संपत्ती आणि विचार दोन्ही वाढवण्याची ताकद राखतो.",
+      "author": "उद्योजक मानसशास्त्र",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122700_3fda_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_biography_3baeb867c6",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "स्वप्न ती नसतात जी आपण झोपेत पाहतो, तर स्वप्न ती असतात जी आपल्याला झोपू देत नाहीत.",
+      "author": "डॉ. ए. पी. जे. अब्दुल कलाम",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122706_a8bc_10.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_4ffa636eae",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "प्रत्येक व्यक्तीला खुश ठेवण्याचा प्रयत्न करणे हा स्वतःशीच केलेला विश्वासघात आहे. स्वतःच्या सीमा आखणे आवश्यक असते.",
+      "author": "आत्मपरीक्षण",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122806_5ed6_11.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_ea6e8fd6d6",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "धर्मावर अचल श्रद्धा ठेवून घेतलेला प्रत्येक निर्णय माणसाला कधीही खचू देत नाही. तो आतून वज्राइतका कठोर बनवतो.",
+      "author": "सनातन चिंतन",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122706_a8bc_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_05c4feafa1",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "आजचा सूर्योदय तुमच्या आयुष्यातील सर्व अंधकार दूर करो आणि तुमच्या प्रयत्नांना सुवर्णयशाचे तेज मिळवून देवो.",
+      "author": "शुभ प्रभात",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122600_2160_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_928a20230d",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "तुमची प्रत्येक पैशाची बचत ही तुमच्या भविष्यातील स्वातंत्र्याची पायाभरणी असते. दिखाव्यासाठी खर्च करणे हा गुलामगिरीचा मार्ग आहे.",
+      "author": "अर्थ धोरणकार",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_002.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_biography_ba812f14d4",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "देशासाठी जगणे आणि देशासाठी मरणे यातच आयुष्याची खरी सार्थकता आहे. विचार हे कधीही मरण पावतात नाहीत.",
+      "author": "भगत सिंग",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122818_9a78_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_5db857761e",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "खोटी गर्दी जमा करण्यापेक्षा मोजकीच पण संकटसमयी पाठीशी उभी राहणारी माणसे असणे हेच खऱ्या आयुष्याचे यश आहे.",
+      "author": "जीवनमूल्ये",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122906_25f0_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_a33a1a9438",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "अहंकाराचा त्याग केल्याशिवाय ईश्वराची प्रचिती येत नाही. पाणी जसे सखल भागात वाहते, तसेचकृपाही नम्र मनाकडे धावते.",
+      "author": "भक्ती मार्ग",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_b24ad5eccd",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "नवीन वर्षाच्या या पहिल्या दिवशी आनंदाची उधळण होऊ दे. प्रत्येक घरात समृद्धी आणि आरोग्याची नवी पहाट येवो.",
+      "author": "नूतन वर्ष २०२७",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122906_25f0_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_c9ea0e8240",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "निर्णय घेताना भावनांना बाजूला ठेवा. जेव्हा जग गोंधळात असते, तेव्हाच स्पष्ट आणि थंड डोक्याने घेतलेला निर्णय सुवर्णकाळ घडवतो.",
+      "author": "मुख्य कार्यकारी अधिकारी",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122906_25f0_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_biography_46bbd80d4c",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "व्यवसाय म्हणजे केवळ नफा कमावणे नव्हे, तर समाजाच्या प्रत्येक घटकाला सोबत घेऊन पुढे जाण्याची नैतिक जबाबदारी.",
+      "author": "रतन टाटा",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122700_3fda_02.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_3020be7b48",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "वेळ ही अशी नदी आहे जिथे तुम्ही कधीही दोनदा पाय ठेवू शकत नाही. प्रत्येक सेकंदाचा सदुपयोग हाच सर्वोत्तम धर्म आहे.",
+      "author": "काळ आणि वेळ",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122700_3fda_11.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_a915b9cdf6",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "जगात सर्व काही बदलू शकते, परंतु ईश्वराचे प्रेम आणि आंतरिक शक्तीचा स्रोत कधीही सुकत नाही. तोच खरा आधार आहे.",
+      "author": "दिव्य सांत्वन",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122500_fc5a_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_06f18a63a6",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "निसर्गाची प्रत्येक सकाळ आपल्याला सांगते की, कितीही काळाकुट अंधार असला तरी सूर्य उगवल्याशिवाय राहत नाही.",
+      "author": "निसर्ग संवाद",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122818_9a78_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_b419c1c8a4",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "साम्राज्ये एका रात्रीत उभी राहत नाहीत. विटा रचताना होणारा त्रास सहन करण्याची तयारी ठेवणारेच अंतिम विजेते ठरतात.",
+      "author": "संस्थापक",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122806_5ed6_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_biography_17d5ebb7e9",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "संकटांच्या ढगामागे नेहमीच यशाचा सूर्य दडलेला असतो. फक्त आत्मविश्वासाने त्या अंधाराला सामोरे जाण्याची हिंमत हवी.",
+      "author": "लोकमान्य टिळक",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122500_fc5a_10.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_69519adad0",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "अपयशाची भीती बाळगून निष्क्रिय राहण्यापेक्षा धैर्येने पडणे आणि पुन्हा उभे राहणे माणसाला अधिक परिपक्व करते.",
+      "author": "वास्तववादी दृष्टीकोन",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122506_98b6_11.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_565d34e6c2",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "मूकपणे केलेले चांगले कर्म हे ढोल बडवून केलेल्या दानापेक्षा कैक पटीने श्रेष्ठ असते. ईश्वराशी थेट जोडणारा तोच सेतू आहे.",
+      "author": "संतवाणी",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122700_3fda_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_8ea194866a",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "सकाळच्या कोवळ्या उन्हात घेतलेला एक दीर्घ श्वास शरीराला आणि मनाला संपूर्णपणे ताजेतवाने करून टाकतो.",
+      "author": "आनंदी सकाळ",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122506_98b6_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_9df475fa60",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "बाजारपेठेतील तात्कालिक घसरणीवर लक्ष न देता, ज्यांनी दीर्घकालीन संपत्तीच्या निर्मितीवर लक्ष केंद्रित केले, त्यांनीच खऱ्या अर्थाने अथांग भांडवल आणि आर्थिक स्थैर्य निर्माण केले.",
+      "author": "वॉरेन बफे",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122706_a8bc_01.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_biography_d851ca7034",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "ज्या समाजात स्त्रीचा सन्मान राखला जात नाही, तिथली कोणतीही संस्कृती टिकू शकत नाही. आधी स्वावलंबन मग इतर सर्व.",
+      "author": "महात्मा ज्योतिराव फुले",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_001.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_ecf4b57372",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "शांत राहा, कारण तुमचा प्रत्येक शब्द स्पष्टीकरण मागणाऱ्या जगासाठी अमूल्य वेळ वाया घालवतो. कृती बोलू द्या.",
+      "author": "मूक संयम",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122818_9a78_03.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_c1c8d9dfcc",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "श्वासोच्छ्वास म्हणजेच देवाची पूजा आहे. प्रत्येक क्षणी कृतज्ञता व्यक्त करणे हीच सर्वोच्च आध्यात्मिक साधना आहे.",
+      "author": "योगसाधना",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122818_9a78_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_morning_9784479c40",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "नववर्षाच्या स्वागतासाठी सज्ज व्हा. जुन्या आठवणींना निरोप देऊन नव्या स्वप्नांना सत्यात उतरवण्याची हीच योग्य वेळ आहे.",
+      "author": "नवचैतन्य",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122800_d34d_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_billionaire_0853c13997",
+      "pillar": "billionaire_mindset",
+      "category": "billionaire",
+      "text": "दिखाव्यासाठी संपत्ती उधळणारे लोक लवकरच संपतात, पण शांतपणे आणि गुप्तपणे केलेली पैशांची गुंतवणूक व शिस्तबद्ध जोखीम व्यवस्थापन माणसाला कायमचे आर्थिक स्वातंत्र्य देते.",
+      "author": "कार्ल गुस्ताव",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122800_d34d_09.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "billionaire",
+        "billionaire_mindset",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_biography_ffce1ac4a9",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "स्वप्न ती नसतात जी आपण झोपेत पाहतो, तर स्वप्न ती असतात जी आपल्याला कधीच झोपू देत नाहीत. प्रत्येक युवकाने आपल्या ध्येयासाठी अथांग परिश्रमांची जोड दिली पाहिजे.",
+      "author": "डॉ. ए. पी. जे. अब्दुल कलाम",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122606_6dbf_10.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_reality_befd1fdcb4",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "आयुष्यात काही माणसे आपल्याला सोडून जातात तेव्हा दुःखी होण्यापेक्षा, स्वतःच्या मनाची आंतरीक शांती जपणे आणि स्वतःच्या सीमा ठरवणे हेच खऱ्या प्रगतीचे लक्षण असते.",
+      "author": "अनुभवी जीवनप्रवास",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122500_fc5a_11.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_mr_bhakti_23e7710b94",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "फळाची कोणतीही अपेक्षा न ठेवता आपले कर्तव्य प्रामाणिकपणे पार पाडणे म्हणजेच खरी भक्ती होय. सर्व चिंता ईश्वराच्या चरणी अर्पण करून मनाने शांत राहा.",
+      "author": "स्वामी विवेकानंद",
+      "languageCode": "mr",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122818_9a78_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-29",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
     {
       "id": "quote_mr_morning_b00bde33bb",
       "pillar": "morning_festival",
@@ -2262,756 +3112,6 @@
       "author": "सी. व्ही. रामन",
       "languageCode": "mr",
       "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122706_a8bc_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_8af3291365",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "मूकपणे केलेले चांगले कर्म हे ढोल बडवून केलेल्या प्रसिद्धीपेक्षा कैक पटीने श्रेष्ठ असते.",
-      "author": "मूक सेवक",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122600_2160_03.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_1fca4a0af7",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "अहंकाराचा त्याग केल्याशिवाय ईश्वराची प्रचिती येत नाही. रिकाम्या भाड्यातच पाण्याचा साठा होऊ शकतो.",
-      "author": "संत तुकाराम",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_336c9011f8",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "सकाळची पहिली पहाट म्हणजे निसर्गाचे एक शांत संगीत असते, जे फक्त मन शांत ठेवूनच ऐकू येते.",
-      "author": "सकाळचा गंध",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_e8e7ef9125",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "बाजारपेठेतील तात्कालिक अस्थिरतेवर लक्ष ठेवण्याऐवजी दीर्घकालीन मालकीवर आणि भांडवलाच्या योग्य वाटपावर लक्ष केंद्रित करा. खरी संपत्ती शांतपणे घेतलेल्या संयमी निर्णयांनी निर्माण होते.",
-      "author": "धीरूभाई अंबानी",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122712_18da_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_81863f2173",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "स्वप्न ती नाहीत जी झोपेत पडतात, तर स्वप्न ती आहेत जी तुम्हाला झोपू देत नाहीत. तुमच्या ध्येयावर अखंड निष्ठा ठेवा आणि प्रत्येक संकटावर कष्टाच्या बळावर मात करा.",
-      "author": "ए. पी. जे. अब्दुल कलाम",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122700_3fda_02.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_0cd44213d5",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "स्वतःच्या मनाची शांती गमावून मिळवलेल्या कोणत्याही यशाला काहीच अर्थ नाही. जी माणसे तुम्हाला समजून घेत नाहीत, त्यांच्यापासून शांतपणे दुरावणे म्हणजेच खरी बौद्धिक प्रगती.",
-      "author": "अनुभवसिद्ध जीवनसत्य",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122500_fc5a_03.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_30858c8ffd",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "फळाची अपेक्षा न करता आपले कर्म करत राहा. ईश्वरावर पूर्ण श्रद्धा ठेवून केलेले प्रामाणिक काम म्हणजेच खरी भक्ती आणि तेच खरे कर्मयोग आहे.",
-      "author": "भगवद्गीता",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122706_a8bc_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_3da06682c2",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "सकाळची पहिली किरणे आणि सुसंवादी विचारांची स्पंदने तुमच्या दिवसाची योग्य दिशा ठरवतात. आजचा प्रत्येक क्षण पूर्ण सजगतेने आणि उत्साहाने जगा.",
-      "author": "प्रभात चिंतन",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122518_89cd_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_45351de20e",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "जोखीम न पत्करणे हीच आयुष्यातील सर्वात मोठी जोखीम आहे. पैशांची बचत महत्त्वाची आहे, पण त्याहून अधिक महत्त्वाचे म्हणजे योग्य वेळी योग्य क्षेत्रात मोठी गुंतवणूक करण्याची हिंमत ठेवणे.",
-      "author": "रतन टाटा",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_aa91108968",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "उठा, जागी व्हा आणि जोपर्यंत ध्येय प्राप्त होत नाही तोपर्यंत थांब ू नका. तुमच्यातील अनंत शक्तीवर विश्वास ठेवा, कारण तुम्ही स्वतःच तुमचे भाग्यविधाते आहात.",
-      "author": "स्वामी विवेकानंद",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122506_98b6_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_5720747808",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "आयुск्यात जबाबदाऱ्यांचे ओझे अनेकदा एकांतातच पेरावे लागते. गर्दीत ओरडण्यापेक्षा शांत राहून आपली कर्तव्ये पार पाडणे हेच खऱ्या परिपक्वतेचे लक्षण आहे.",
-      "author": "अनुभवसिद्ध जीवनसत्य",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_8c67b47f20",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "मनातील सर्व चिंता आणि अहंकार ईश्वराच्या चरणी अर्पण करा. जेव्हा तुम्ही स्वतःचे रक्षण करणे सोडता, तेव्हा अदृश्य शक्ती तुमच्या पाठीशी उभी राहते.",
-      "author": "संत ज्ञानेश्वर",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_8ba8811798",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "शांत पहाटे घेतलेला एक निश्चयी निर्णय संपूर्ण दिवसाचे चित्र बदलू शकतो. भूतकाळ आणि भविष्याची चिंता सोडून वर्तमानात पाऊल टाका.",
-      "author": "प्रभात चिंतन",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_d788c7615d",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "अफाट संपत्ती निर्माण करणे हा नशिबाचा खेळ नसून, तो दररोजच्या अत्यंत शिस्तबद्ध भांडवल नियोजनाचा आणि शांतपणे घेतलेल्या कठीण निर्णयांचा परिणाम असतो.",
-      "author": "दीर्घकालीन गुंतवणूकदार",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122500_fc5a_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_3a23fa2311",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "राष्ट्ररक्षणासाठी जर मला माझे संपूर्ण आयुष्य आणि प्राणही अर्पण करावे लागले, तर माझ्या मनात कोणतीही भीती किंवा शंका असणार नाही.",
-      "author": "शेख हसिना",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122600_2160_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_e41cfab872",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "स्वतःच्या मनाची शांतता टिकवून ठेवण्यासाठी काही लोकांपासून आणि अनावश्यक वादांपासून मौन पाळून अंतर राखणे हीच सर्वात मोठी बुद्धिमत्ता आहे.",
-      "author": "जीवनाचा अनुभव",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_77c0f02c67",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "दैनंदिन जीवनातील प्रत्येक काम परमेश्वराचे कार्य मानून अत्यंत प्रामाणिकपणे करणे म्हणजेच खऱ्या अर्थाने कर्मयोग आचरणात आणणे होय.",
-      "author": "भगवद्गीता सार",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_d3f432c0bb",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "प्रत्येक नवीन सूर्योदय आपल्याला निसर्गाने दिलेली एक नवी कोरी पाटी असतो, ज्यावर तुम्ही तुमच्या कष्टाने सुवर्ण अक्ष ओंवळू शकता.",
-      "author": "प्रभात चिंतन",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122706_a8bc_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_2c2ad987cb",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "गोंधळलेल्या बाजारात धावपळ करण्यापेक्षा, योग्य संधीसाठी वर्षांनुवर्षे एकनिष्ठपणे शांत बसण्याची क्षमता असणारा माणूसच शेवटी खरा संपत्ती निर्माता ठरतो.",
-      "author": "असिमेट्रिक लीव्हरेज",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122700_3fda_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_a0c9081657",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "शत्रू कितीही शक्तिशाली असला तरी स्वराज्य रक्षणासाठी प्राणांची बाзы लावणारा मावळा कधीही पाठीमागे हटत नाही.",
-      "author": "छत्रपती शिवाजी महाराज",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122612_e608_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_30f6c0e408",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "आयुष्यात काही माणसे सोडून देणे गरजेचे असते, कारण प्रत्येकासोबत चालणे शक्य नसते आणि ओझं घेऊन प्रवास करणे अशक्य असते.",
-      "author": "शांतता आणि वास्तव",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122606_6dbf_11.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_a6be4b398d",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "अहंकाराचा त्याग करून सर्व काही त्या परमशक्तीच्या चरणी अर्पण करणे आणि फळाची अपेक्षा न ठेवता कर्म करणे हीच उत्तम भक्ती आहे.",
-      "author": "संत वाणी",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_27876ac6da",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "सकाळची प्रसन्न वेळ ही बाहेरील जगाचा आवाज ऐकण्याची नसून, स्वतःच्या अंतराळातील स्वप्नांना आणि उद्दिष्टांना नव्याने आकार देण्याची असते.",
-      "author": "सकाळचा प्रकाश",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_9c517eb0f9",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "कोणतीही मोठी उद्योजकता तात्काळ मिळणाऱ्या प्रसिद्धीवर टिकत नाही; ती मौन राहाऊन केलेल्या कठोर अंमलबजावणीवर आणि पुनरावृत्तीवर उभी असते.",
-      "author": "धोरणात्मक विचारवंत",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122506_98b6_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_02553bff47",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "विज्ञानातील प्रत्येक शोध हा निसर्गाच्या गूढ नियमांना समजून घेण्याचा एक शांत आणि अथक प्रवास असतो, ज्याला सीमा नसतात.",
-      "author": "सी. व्ही. रामन",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122418_0d29_02.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_7de71985e1",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "मोठ्या जबाबदाऱ्या पेलताना अनेकदा आपले अश्रू स्वतःलाच पुसावे लागतात, कारण जगाला केवळ तुमची कामगिरी दिसते, वेदना नाही.",
-      "author": "मूक संघर्ष",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122418_0d29_03.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_0afd074cdc",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "मंदिराच्या गाभाऱ्यातील शांतता आणि मनातील गाभाऱ्यातील श्रद्धा जेव्हा एकत्र येतात, तेव्हा सर्व प्रकारची भीती आणि चिंता नष्ट होऊन जाते.",
-      "author": "आध्यात्मिक अनुभूती",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_dbddb84e95",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "सूर्योदयाच्या पहिल्या किरणांसोबत मनातील कालचे सर्व मळमळ आणि नैराश्य झटकून देऊन एका नवीन ऊर्जेने कामाला सुरुवात करा.",
-      "author": "निसर्ग नियम",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122606_6dbf_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_7133aed7e9",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "बाजारपेठेतील तात्कालिक आवाजापासून दूर राहून, केवळ दीर्घकालीन चक्रवाढ वाढीवर लक्ष केंद्रित करणारा गुंतवणूकदार कधीही अपयशी होत नाही.",
-      "author": "पूंजीपती",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122606_6dbf_09.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_9381d0c88a",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "देशासाठी काम करताना स्वतःच्या वैयक्तिक सुखाचा त्याग करणे हे प्रत्येक सुसंस्कृत नागरिकाचे सर्वात पहिले आणि पवित्र कर्तव्य आहे.",
-      "author": "सरदार पटेल",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122700_3fda_02.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_b2987fab9f",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "अडचणीच्या काळात जेव्हा सर्व मार्ग बंद झाल्यासारखे वाटतात, तेव्हा स्वतःच्या आत्मविश्वासावर केलेली भिंतच तुम्हाला सुरक्षित ठेवते.",
-      "author": "अटल वास्तव",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_48c2ff8e4f",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "धर्माचे आचरण करणे म्हणजे दिखावा करणे नव्हे, तर संकटाच्या काळातही नैतिक मूल्ये आणि सत्याची कास कधीही न सोडणे होय.",
-      "author": "सनातन मूल्य",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_05e9e57056",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "सकाळची शांतता ही माणसाला विचार करण्याची आणि दिवसभरातील कठीण निर्णयांसाठी स्वतःला मानसिकदृष्ट्या तयार करण्याची शक्ती देते.",
-      "author": "प्रभातनिशी",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_006.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_7ccc5fe594",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "जोखीम टाळणे म्हणजे संपत्ती गमावणे नव्हे, तर जोखीम नीट न समजता आंधळेपणाने उडी मारणे हे सर्वात मोठे आर्थिक आत्मघाताचे लक्षण आहे.",
-      "author": "जोखीम व्यवस्थापक",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122612_e608_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_e16a2f0fca",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "शिक्षणाचे उद्दिष्ट केवळ पदव्या मिळवणे नसून, संकटसमयी अत्यंत विचारी आणि कणखर निर्णय घेण्याची मानसिक क्षमता निर्माण करणे आहे.",
-      "author": "स्वामी विवेकानंद",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122700_3fda_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_4392b1f8f0",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "बनावट माणसांच्या गर्दीत हरवून जाण्यापेक्षा स्वतःच्या सहवासात आनंदी राहणे हजार पटीने अधिक शांततादायक आणि फायद्याचे ठरते.",
-      "author": "आंतरिक सत्य",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122612_e608_11.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_0720506210",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "ज्याच्या मनात ईश्वराबद्दल निखळ आणि अचल विश्वास असतो, त्याला जगातील कोणतीही वादळे आणि संकटे कधीही पराभूत करू शकत नाहीत.",
-      "author": "शांत श्रद्धा",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_860a9de93b",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "निसर्गाची ही सुंदर पहाट आपल्याला शिकवते की अंधार कितीही गडद असला तरी, प्रत्येक रात्रीनंतर सूर्य उगवल्याशिवाय राहत नाही.",
-      "author": "सूर्योदय दर्शन",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_002.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_923a89fb85",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "खरी संपत्ती ती आहे जी मोजता येत नाही; ती तुमची मालकी नसलेल्या वेळेवर आणि तुमच्या इच्छेनुसार जगण्याच्या स्वातंत्र्यावर आधारलेली असते.",
-      "author": "स्वतंत्र विचारवंत",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122700_3fda_09.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_b7fc8eeb7f",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "कोणत्याही महान कार्याची सुरुवात एकांतातील निष्ठेने होते. गर्दीत मिळणारी टाळी महत्त्वाची नसते, तर केलेल्या कष्टाची प्रामाणिक साक्ष महत्त्वाची असते.",
-      "author": "डॉ. ए. पी. जे. अब्दुल कलाम",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122418_0d29_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_7da36b8c04",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "वेळ ही अशी नदी आहे जी कधीही मागे येत नाही; त्यामुळे प्रत्येक क्षणाचा योग्य वापर करून मौल्यवान आयुष्य सार्थकी लावणे गरजेचे आहे.",
-      "author": "कालातीत वास्तव",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122518_89cd_03.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_caaa79ed44",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "जीवनातील प्रत्येक सुखाचे आणि दुःखाचे प्रसंग परमेश्वराची कृपा मानून स्वीकारणे हेच खऱ्या भक्ताचे सर्वात मोठे लक्षण मानले जाते.",
-      "author": "भक्ती मार्ग",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_383f88ba99",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "पहाटेची निर्मळ हवा आणि शांत वातावरण माणसाला त्याच्या मूळ कर्तव्याची आणि ध्येयाची आठवण करून देऊन नवीन भरारी घेण्यासाठी प्रेरित करते.",
-      "author": "सकाळची ऊर्जा",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122600_2160_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_867c41b2c3",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "उद्योगात यश मिळवण्यासाठी भावनिक निर्णय घेणे टाळावे लागते. मूक गांभीर्य आणि आकडेवारीचा ताळेबंद हेच सर्वोत्तम मार्गदर्शक आहेत.",
-      "author": "संयम आणि भांडवल",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_1f81e9375f",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "स्वतःच्या बुद्धिमत्तेवर अफाट विश्वास ठेवून केलेल्या प्रयोगांमधूनच मानवी संस्कृतीचे पुढचे पर्व आकाराला येत असते.",
-      "author": "निकोला टेस्ला",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122500_fc5a_02.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "biography",
-        "legends_biography"
-      ]
-    },
-    {
-      "id": "quote_mr_reality_18263bde72",
-      "pillar": "life_reality",
-      "category": "reality",
-      "text": "खरे आयुष्य सोशल मीडियावरील चकाकीत नसून, पडद्यामागे निमूटपणे चाललेला कष्टाचा आणि संघर्षाचा एक अत्यंत खडतर प्रवास असतो.",
-      "author": "वास्तववादी दृष्टी",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026122500_fc5a_11.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "reality",
-        "life_reality"
-      ]
-    },
-    {
-      "id": "quote_mr_bhakti_4cfecbddd5",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "मनातील सर्व शंका, लोभ आणि मोह बाजूला सारून केलेल्या एकाग्र नामजपातूनच आत्म्याला खरी शांती आणि परमोच्च आनंद मिळतो.",
-      "author": "अंतर्ज्ञान",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122518_89cd_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "bhakti",
-        "bhakti_daily"
-      ]
-    },
-    {
-      "id": "quote_mr_morning_2b12ec16f4",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "दिवसाची सुरुवात जर शांत आणि सकारात्मक विचारांनी झाली, तर वाटेत कितीही अडचणी आल्या तरी मार्ग काढणे सोपे होऊन जाते.",
-      "author": "सुप्रभात संकल्प",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122506_98b6_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "morning",
-        "morning_festival"
-      ]
-    },
-    {
-      "id": "quote_mr_billionaire_bfb5608160",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "कौशल्य, भांडवल आणि वेळ यांचे योग्य संतुलन साधून केलेली मूक गुंतवणूक ही भविष्यातील अफाट सत्तेची आणि स्थिरतेची नांदी असते.",
-      "author": "दीर्घकालीन रणनीतीकार",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122518_89cd_01.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-27",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset"
-      ]
-    },
-    {
-      "id": "quote_mr_biography_d324da6624",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "मानवी जीवनातील सर्वात मोठी परीक्षा तेव्हा होते, जेव्हा सर्वजण तुमच्या विरोधात उभे असतात आणि तुम्ही केवळ सत्याच्या बाजूने ठाम असता.",
-      "author": "महानुभाव संत",
-      "languageCode": "mr",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122500_fc5a_10.jpg",
       "mediaType": "image",
       "publishDate": "2026-12-27",
       "tags": [

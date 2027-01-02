@@ -4,11 +4,283 @@
   "section": "shlokas",
   "page": 1,
   "pageSize": 200,
-  "totalItems": 713,
+  "totalItems": 729,
   "totalPages": 4,
   "hasMore": true,
-  "updatedAt": "2027-01-02T04:06:45.202Z",
+  "updatedAt": "2027-01-02T13:07:40.060Z",
   "items": [
+    {
+      "id": "shloka_en_global_bhagavad_gita_8475422d8d",
+      "shlokCategory": "bhagavad_gita",
+      "category": "bhagavad_gita",
+      "shlokText": "श्रेयान्स्वधर्मो विगुणः परधर्मत्स्वनुष्ठितात्। स्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम्॥",
+      "sourceRef": "Bhagavad Gita 18.47",
+      "meaning": "It is better to engage in one's own occupation, even though one may perform it imperfectly, than to accept another's occupation and perform it perfectly.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2027010218_074a_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "bhagavad_gita",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_chanakya_neeti_ad37ec9896",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "अधीतं नाधीतं यस्य लोके व्याकरणं विना। तस्माद् व्याकरणं वेद्यं शब्दाः शुद्ध्यन्ति येन वै॥",
+      "sourceRef": "Chanakya Neeti 2.1",
+      "meaning": "Learning without mastering grammar is incomplete. Grammar must be learned to ensure correct speech and purity of words.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_chanakya_neeti_1c4655db63",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "आयुः कर्म च वित्तं च विद्या निधनमेव च। पञ्चैतानि हि सृज्यन्त ेगर्भस्थस्यैव देहिनः॥",
+      "sourceRef": "Chanakya Neeti 4.1",
+      "meaning": "Length of life, actions, wealth, learning, and the time of death—these five things are predestined while the living entity is still in the womb.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_chanakya_neeti_a049398a58",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "अनभ्यासविषं विद्या अजीर्णे भोजनं विषम्। दुरिद्धरस्य विषं गोष्ठी वृद्धस्य तरुणं विषम्॥",
+      "sourceRef": "Chanakya Neeti 5.2",
+      "meaning": "Unpracticed knowledge becomes poison; food taken during indigestion is poison; a gathering of wicked people is poison for the destitute; and a young wife is poison for an old man.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2027010100_08a1_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_chanakya_neeti_558176a0ec",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "मूर्खस्य पञ्चचिह्नानि गर्वो दुर्वचनं तथा। चञ्चलत्वं च वादश्च परवाक्येष्वनादरः॥",
+      "sourceRef": "Chanakya Neeti 7.1",
+      "meaning": "There are five signs of a fool: arrogance, harsh speech, restlessness, argumentative nature, and disrespect towards the words of others.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026123100_09a3_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_chanakya_neeti_880af6f39d",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "निर्धनो धनमिच्छति वाचं चैतुष्पदो नरः। मानवाः स्वर्गमिच्छन्ति मोक्षमिच्छन्ति देवताः॥",
+      "sourceRef": "Chanakya Neeti 10.5",
+      "meaning": "The poor man desires wealth, animals desire the power of speech, human beings desire heaven, and celestial demigods desire liberation.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026123006_27cf_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_chanakya_neeti_6c3ec45950",
+      "shlokCategory": "chanakya_neeti",
+      "category": "chanakya_neeti",
+      "shlokText": "अग्निहोत्रं विना वेदा न प्रजल्पेत्कदाचन। आचारप्रभवो धर्मो धर्मेण ह्यन्य उच्यते॥",
+      "sourceRef": "Chanakya Neeti 11.2",
+      "meaning": "Righteous conduct originates from good character and disciplined habits. Virtue sustains society and protects humanity from chaos.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "chanakya_neeti",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_f7fb44e053",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "वृक्षाः फलावतान्ताः फलिनो भवन्ति वृक्षाः खलु दूरतः। मूर्खाश्च पण्डिताश्चैव न नमन्ते कदाचन॥",
+      "sourceRef": "Bhartrihari Nitishataka",
+      "meaning": "Just as fruit-laden trees bend low with weight, virtuous people are humble. In contrast, fools, like dry wood, never bend.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026123106_356b_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_b3e5e57976",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "यत्र विद्वान्त्र पूज्यते यत्र धान्यं सुसञ्चितम्। दम्पत्योः कलहो नास्ति तत्र श्रीः स्वयं माता॥",
+      "sourceRef": "Subhashitani",
+      "meaning": "Where wise men are honored, where grain is well stored, and where there is no marital discord, prosperity dwells by itself.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2027010106_c00d_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_dac9ffc889",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "असंजातभयान्मृत्युः कुतो वा सञ्चये मनः। बालिशो बत भूतानि गच्छन्ति यममन्दिरम्॥",
+      "sourceRef": "Mahabharata (Vidur Neeti)",
+      "meaning": "Death strikes before fear is even conceived, yet people foolishly keep hoarding wealth as if immortal, walking blindly towards the abode of death.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122818_9a78_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_58d89ea611",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "काकः कृष्णः पिकः कोः को भेदः पिककाकयोः। वसन्तसमये प्राप्ते काकः काकः पिकः पिकः॥",
+      "sourceRef": "Subhashitani",
+      "meaning": "The crow is black and the cuckoo is black; what is the difference between them? When spring arrives, the voice reveals the cuckoo from the crow.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026123000_32b6_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_734d74f085",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "वरं प्रज्ञा न सा विद्या विद्यायाः प्रज्ञा वरीयसी। प्रज्ञाहीना विनश्यन्ति यथा ते काष्ठकुट्टकाः॥",
+      "sourceRef": "Panchatantra",
+      "meaning": "Wisdom is superior to mere knowledge. Knowledge without practical wisdom or common sense leads to destruction, like the scholars in the fable who brought a lion back to life.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026123118_0e04_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_subhashitani_f5bd97b765",
+      "shlokCategory": "subhashitani",
+      "category": "subhashitani",
+      "shlokText": "हस्तस्य भूषणं दानं सत्यं कण्ठस्य भूषणम्। श्रोत्रस्य भूषणं शास्त्रं भूषणैः किं प्रयोजनम्॥",
+      "sourceRef": "Bhartrihari Nitishataka",
+      "meaning": "Charity is the true ornament of the hand, truth is the ornament of the neck, and listening to wisdom is the ornament of the ear. What need is there of physical ornaments?",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122806_5ed6_12.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "subhashitani",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_ramayan_63f0b5655f",
+      "shlokCategory": "ramayan",
+      "category": "ramayan",
+      "shlokText": "तुलसीदास मम हृदय विहारा। करहु सदा सीतहि सह धारा॥",
+      "sourceRef": "Shri Ramcharitmanas, Uttar Kand",
+      "meaning": "Tulsidas prays that Lord Rama, accompanied by Mother Sita, may eternally reside and sport within the sacred sanctuary of his heart, granting supreme peace.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122518_89cd_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "ramayan",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_shiv_hanuman_mantra_62797ba96e",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "विद्या विन सम्पन्न ब्राह्मण गवि हस्तिनि। शुनि चैव श्वपाके च पण्डिताः समदर्शिनः॥",
+      "sourceRef": "Hanuman Chalisa (Tulsidas)",
+      "meaning": "Victory to you, O Hanuman, ocean of wisdom and virtue. Salutations to the king of monkeys who is the swift messenger of Lord Rama and dispeller of fear.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122506_98b6_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
+    {
+      "id": "shloka_en_global_shiv_hanuman_mantra_6170b08512",
+      "shlokCategory": "shiv_hanuman_mantra",
+      "category": "shiv_hanuman_mantra",
+      "shlokText": "प्रभु कालिकाल निषेध रूपं श्रीनारायणं गुरुमुपास्महे।",
+      "sourceRef": "Shiv Tandav Stotram (Ravana)",
+      "meaning": "With his matted locks swaying, the Ganges flowing through them, and the fire of divine cosmic dance blazing on his forehead, I adore Lord Shiva.",
+      "languageCode": "en_global",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_04.jpg",
+      "mediaType": "image",
+      "publishDate": "2027-01-02",
+      "tags": [
+        "shiv_hanuman_mantra",
+        "sanskrit",
+        "shloka"
+      ]
+    },
     {
       "id": "shloka_en_global_bhagavad_gita_d01230cf32",
       "shlokCategory": "bhagavad_gita",
@@ -3133,278 +3405,6 @@
       "publishDate": "2026-12-30",
       "tags": [
         "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_1673bbe4cc",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "नास्ति विद्यासमं चक्षु नास्ति सत्यसमं तपः। नास्ति रागसमं दुःखं नास्ति त्यागसमं सुखम्॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "There is no eye equal to knowledge, no penance equal to truth, no misery equal to worldly attachment, and no happiness equal to the profound joy of sacrifice and renunciation.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122500_fc5a_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_ba07312d66",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "साहित्यसङ्गीतकलविहीनः साक्षात्पशुः पुच्छविषाणहीनः। तृणं न खादन्नपि जीवंस्तद्भागधेयं परमं पशूनाम्॥",
-      "sourceRef": "Hitopadesha",
-      "meaning": "A person devoid of literature, music, and fine arts is literally an animal in human form, lacking only a tail and horns. Even though he does not eat grass, he lives, which is a supreme stroke of good fortune for real animals.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_007.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_ab449f8b8d",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "वृक्षाः फलान्विताः भूमौ नम्राः तिष्ठन्ति सर्वदा। गुणिनाः च नराः सर्वे मूर्खाः गर्जन्ति सर्वदा॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "Fruit-laden trees always bow low to the ground. Similarly, truly wise and virtuous people remain humble, whereas foolish people are arrogant and boastful at all times.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122800_d34d_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_32eb26f198",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "शान्तितुल्यं तपो नास्ति न संतोषात्परं सुखम्। नास्ति तृष्णापरा व्याधिर्नास्ति च धर्मो दयापरः॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "There is no spiritual austerity equal to mental peace, no happiness higher than contentment, no disease more agonizing than unquenchable craving, and no virtue greater than compassion.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122712_18da_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_subhashitani_47200e07be",
-      "shlokCategory": "subhashitani",
-      "category": "subhashitani",
-      "shlokText": "परस्परं विरोधोऽयं यद्गुणेषु गुणाः स्थिताः। शीलं प्रधानं पुरुषे तद्गुणानां च कारणम्॥",
-      "sourceRef": "Subhashitani",
-      "meaning": "Even among virtues, there is a harmonious interdependence. Character is considered the supreme ornament of a person, for it forms the foundational root of all other noble qualities.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "subhashitani",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_ramayan_00f667773e",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "माता रामो गतः पिता रामश्च। रामो मातुलो रामश्च। रामो ह्यावादिरामः।",
-      "sourceRef": "Ramayana, Bal Kand",
-      "meaning": "Lord Rama is my mother, father, and maternal uncle, He is the beginning and the end.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122906_25f0_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_shiv_hanuman_mantra_db6fa2e982",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "नमस्सोमाय च रुद्राय नमः।",
-      "sourceRef": "Rudrashtakam",
-      "meaning": "Salutations to Lord Shiva, who is the destroyer of all sins.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_005.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_upanishad_6ac7c41d11",
-      "shlokCategory": "upanishad",
-      "category": "upanishad",
-      "shlokText": "सत्यं ज्ञानं अनन्तं ब्रह्म।",
-      "sourceRef": "Taittiriya Upanishad 2.1.1",
-      "meaning": "Brahman is truth, knowledge, and infinity.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122800_d34d_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "upanishad",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_ramayan_87507bb709",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "रामो दाशरथिः शूरः सर्वशास्त्रभृतां वरः।",
-      "sourceRef": "Ramayana, Ayodhya Kand",
-      "meaning": "Lord Rama is the brave son of Dasharatha and the best among all the wielders of weapons.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_shiv_hanuman_mantra_8030a894c6",
-      "shlokCategory": "shiv_hanuman_mantra",
-      "category": "shiv_hanuman_mantra",
-      "shlokText": "श्री गणेशाय नमः।",
-      "sourceRef": "Ganesh Stotram",
-      "meaning": "Salutations to Lord Ganesha, the remover of obstacles.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122418_0d29_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "shiv_hanuman_mantra",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_ramayan_1746e9e3af",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "सियाराम मय सब जग जानी।",
-      "sourceRef": "Ramcharitmanas, Aranya Kand",
-      "meaning": "I know the whole world to be filled with Sita and Rama.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122806_5ed6_04.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_ramayan_85c06cf544",
-      "shlokCategory": "ramayan",
-      "category": "ramayan",
-      "shlokText": "राम नाम मनि दीप दहुँ देहरी।",
-      "sourceRef": "Ramcharitmanas, Uttara Kand",
-      "meaning": "The name of Rama is the lamp that illuminates the ten directions.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_003.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-30",
-      "tags": [
-        "ramayan",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_bhagavad_gita_bd8aed5bfa",
-      "shlokCategory": "bhagavad_gita",
-      "category": "bhagavad_gita",
-      "shlokText": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम्॥",
-      "sourceRef": "Bhagavad Gita 18.47",
-      "meaning": "It is better to engage in one's own occupation, even though one may perform it imperfectly, than to accept another's occupation and perform it perfectly. Duties prescribed according to one's nature are never affected by sinful reactions.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_004.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-29",
-      "tags": [
-        "bhagavad_gita",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_bhagavad_gita_76a3a89886",
-      "shlokCategory": "bhagavad_gita",
-      "category": "bhagavad_gita",
-      "shlokText": "अद्वेषष्टा सर्वभूतानां मैत्री करुण एव च। निर्ममो निरहङ्कारः समदुःखसुखः क्षमी॥",
-      "sourceRef": "Bhagavad Gita 12.13",
-      "meaning": "One who is not envious but is a kind friend to all living entities, who does not think himself a proprietor and is free from false ego, who is equal in both happiness and distress, and is always forgiving is very dear to Me.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122706_a8bc_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-29",
-      "tags": [
-        "bhagavad_gita",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_3e2c7861ea",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "माता शत्रुः पिता वैरी बलो येन पाठितः। न शोभते सभामध्ये हंसमध्ये बको यथा॥",
-      "sourceRef": "Chanakya Neeti 1.15",
-      "meaning": "That mother is an enemy, and that father is a foe, who has not educated their children. An uneducated person does not shine in an assembly of scholars, just as a crane does not shine among swans.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122606_6dbf_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-29",
-      "tags": [
-        "chanakya_neeti",
-        "sanskrit",
-        "shloka"
-      ]
-    },
-    {
-      "id": "shloka_en_global_chanakya_neeti_a710c1b7d3",
-      "shlokCategory": "chanakya_neeti",
-      "category": "chanakya_neeti",
-      "shlokText": "युवकः क्षीणवित्तस्य वित्तं भूयोऽपि लभ्यते। मनो विनष्टं पुरुषस्य पुनर्नैव हि लभ्यते॥",
-      "sourceRef": "Chanakya Neeti 2.5",
-      "meaning": "If a person loses wealth, he may acquire it again through effort. But when the vitality of youth and the peace of mind are lost, they are never recovered easily.",
-      "languageCode": "en_global",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_001.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-29",
-      "tags": [
-        "chanakya_neeti",
         "sanskrit",
         "shloka"
       ]

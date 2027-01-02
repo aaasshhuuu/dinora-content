@@ -7,8 +7,76 @@
   "totalItems": 2000,
   "totalPages": 10,
   "hasMore": true,
-  "updatedAt": "2027-01-02T04:01:21.036Z",
+  "updatedAt": "2027-01-02T12:49:24.902Z",
   "items": [
+    {
+      "id": "quote_hi_biography_005cd5910d",
+      "pillar": "legends_biography",
+      "category": "biography",
+      "text": "ज्ञान और विज्ञान की कोई सीमा नहीं होती, आपकी जिज्ञासा ही ब्रह्मांड के सबसे बड़े रहस्यों के द्वार खोलती है।",
+      "author": "सी. वी. रमन",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026123000_32b6_10.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-31",
+      "tags": [
+        "biography",
+        "legends_biography",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_hi_reality_fac5f2ca6d",
+      "pillar": "life_reality",
+      "category": "reality",
+      "text": "वक्त हर घाव भर देता है, बशर्ते आपने खुद को उस दौर से सीखने और आगे बढ़ने की अनुमति दी हो।",
+      "author": "समय साक्षी",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/reality/art_reality_2026123006_27cf_11.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-31",
+      "tags": [
+        "reality",
+        "life_reality",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_hi_bhakti_8400121c97",
+      "pillar": "bhakti_daily",
+      "category": "bhakti",
+      "text": "जीवन के हर उतार-चढ़ाव में जो व्यक्ति ईश्वर पर अटूट विश्वास रखता है, वह कभी विचलित नहीं होता।",
+      "author": "तुलसीदास",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122418_0d29_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-31",
+      "tags": [
+        "bhakti",
+        "bhakti_daily",
+        "festival",
+        "new_year"
+      ]
+    },
+    {
+      "id": "quote_hi_morning_14a936ba53",
+      "pillar": "morning_festival",
+      "category": "morning",
+      "text": "बीते हुए कल की असफलताओं को भूलकर आज की इस नई सुबह का स्वागत एक साफ मन से कीजिए।",
+      "author": "नया सवेरा",
+      "languageCode": "hi",
+      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122800_d34d_06.jpg",
+      "mediaType": "image",
+      "publishDate": "2026-12-31",
+      "tags": [
+        "morning",
+        "morning_festival",
+        "festival",
+        "new_year"
+      ]
+    },
     {
       "id": "quote_hi_billionaire_a4357e473d",
       "pillar": "billionaire_mindset",
@@ -3337,74 +3405,6 @@
       "tags": [
         "reality",
         "life_reality",
-        "festival",
-        "new_year"
-      ]
-    },
-    {
-      "id": "quote_hi_bhakti_5be37021ab",
-      "pillar": "bhakti_daily",
-      "category": "bhakti",
-      "text": "प्रार्थना केवल मांगना नहीं है, बल्कि अपनी छोटी इच्छाओं को ईश्वर की विशाल कृपा के सागर में पूरी तरह विसर्जित कर देना है।",
-      "author": "भक्ति मार्ग",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/shloka_sacred/art_shloka_sacred_2026122600_2160_12.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-31",
-      "tags": [
-        "bhakti",
-        "bhakti_daily",
-        "festival",
-        "new_year"
-      ]
-    },
-    {
-      "id": "quote_hi_morning_2db5a90ec0",
-      "pillar": "morning_festival",
-      "category": "morning",
-      "text": "भोर की पहली किरण हमारे जीवन में नए अवसरों, आशाओं और सकारात्मक ऊर्जा के द्वार खोल देती है।",
-      "author": "प्रातः काल चिंतन",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/morning_nature/art_morning_nature_2026122712_18da_06.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-31",
-      "tags": [
-        "morning",
-        "morning_festival",
-        "festival",
-        "new_year"
-      ]
-    },
-    {
-      "id": "quote_hi_billionaire_1ebd22aa23",
-      "pillar": "billionaire_mindset",
-      "category": "billionaire",
-      "text": "असममित लाभ तभी मिलते हैं जब आप भीड़ की अंधी दौड़ से बाहर निकलकर, दशकों की दूरदृष्टि के साथ चुपचाप सही फैसले लेते हैं।",
-      "author": "मौन रणनीतिकार",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/billionaire/art_billionaire_2026122612_e608_09.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-31",
-      "tags": [
-        "billionaire",
-        "billionaire_mindset",
-        "festival",
-        "new_year"
-      ]
-    },
-    {
-      "id": "quote_hi_biography_cea9cdc16f",
-      "pillar": "legends_biography",
-      "category": "biography",
-      "text": "सप वे नहीं हैं जो हम सोते समय देखते हैं, बल्कि सपने वे हैं जो हमें सोने ही नहीं देते।",
-      "author": "डॉक्टर एपीजे अब्दुल कलाम",
-      "languageCode": "hi",
-      "backgroundImageUrl": "https://cdn.jsdelivr.net/gh/aaasshhuuu/dinora-content@main/media/art/biography/art_biography_2026122918_e39e_10.jpg",
-      "mediaType": "image",
-      "publishDate": "2026-12-31",
-      "tags": [
-        "biography",
-        "legends_biography",
         "festival",
         "new_year"
       ]
